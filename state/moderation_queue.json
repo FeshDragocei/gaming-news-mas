@@ -495,12 +495,12 @@
     "approved_at": "2026-11-27T10:58:58.102940+00:00",
     "category": "business",
     "reason": "Marvelous запускает программу добровольных увольнений и планирует сократить 65 сотрудников на фоне реструктуризации консольного бизнеса. Это значимая бизнес-новость для индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-11-29T16:30:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-27T13:58:03.574094+03:00",
-    "updated_at": "2026-11-29T02:20:21.206261+00:00",
+    "updated_at": "2026-11-29T13:38:42.391566+00:00",
     "feedback": "auto"
   },
   {
@@ -645,6 +645,42 @@
     "human_rewrites": 0,
     "created_at": "2026-11-29T15:37:48.509897+03:00",
     "updated_at": "2026-11-29T12:39:11.249570+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "b523a86c29a1",
+      "title": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
+      "published_at": "Sun, 29 Nov 2026 12:40:06 +0000",
+      "snippet": "Tar Trek will transport players to the sequel's inky depths.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/wfCmgyWNKmbXxQgNqDdhZU-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Обновление Tar Trek для Subnautica 2 выйдет 1 декабря с новым регионом и мех-костюмом",
+      "body": "1 декабря выйдет крупное обновление Tar Trek для Subnautica 2, которое добавит новый регион Тар Дельта. По словам креативного директора Anthony Gallegos, этот регион стал страшнее остальных из-за тёмной среды и обитания Collector Leviathan, хотя изначально это не планировалось. Вокруг Collector Leviathan выстроен именно регион Тар Дельта, где игроки смогут узнать больше о существе, что, возможно, вызовет у них некоторое сочувствие. Тар Дельта состоит из крутых скалистых ущелий, поэтому новый транспорт Frog, являющийся апгрейдом существующего мини-субмарины Tadpole, будет уметь лазать. Обновление также добавит новых существ, ресурсы и возможности для строительства, включая комнаты в стиле первой части."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/wfCmgyWNKmbXxQgNqDdhZU-2560-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-11-29T13:39:35.858743+00:00",
+    "category": "update",
+    "reason": "Первый крупный апдейт Subnautica 2 с новой зоной и мех-костюмом — значимое обновление для одной из заметных survival-игр.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-11-30T11:15:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-11-29T16:38:42.399183+03:00",
+    "updated_at": "2026-11-29T13:40:01.124835+00:00",
     "feedback": "auto"
   }
 ]

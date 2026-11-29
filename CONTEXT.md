@@ -96,6 +96,17 @@ Task Scheduler "GamingNews-Watchdog" (S4U, до входа пользовате�
 
 Осталось только получить сервер (SSH-доступ) и выполнить `bash deploy/vps/install.sh`.
 
+### GitHub Actions (код готов, не включён)
+
+- `scripts/ci_cycle.py` — один цикл: публикация + сбор + слоты, без постоянных процессов.
+- `.github/workflows/publish.yml` — cron каждые 45 минут, `concurrency`, коммит `state/` обратно в репозиторий.
+- `.gitignore` изменён: `state/` отслеживается, `.env`, логи, бэкапы и лок-файлы — нет.
+- Тесты: `tests/test_ci_cycle.py`, всего 132 passed.
+- Локальный git-репозиторий создан, первый коммит `7ffa2f0`.
+- Инструкция: `deploy/github/README.md`.
+- Ограничения: только `auto`, без кнопок; задержка GitHub 5–15 минут; при переключении
+  на live остановить ПК-версию и синхронизировать `state/`, иначе дубли.
+
 **Heartbeat:**
 - `state/heartbeat_scheduler.json` — статус `ok` / `skipped`
 - `state/heartbeat_moderation.json` — статус `ok`
@@ -215,9 +226,13 @@ scripts/
   backup_state.py        # ручной бэкап
   stop_gracefully.py     # мягкая остановка (--component для VPS)
   preflight.py           # проверка готовности к live
+  ci_cycle.py            # один цикл для GitHub Actions
   publish_now.py         # публикация поста вручную
   smoke_*.py             # живые проверки
+.github/
+  workflows/publish.yml  # cron 45 мин + коммит state
 deploy/
+  github/README.md         # подробная инструкция по GitHub Actions
   install_startup_task.ps1   # задача при загрузке S4U — основной автозапуск
   restart_service.ps1        # мягкий рестарт, -Live / -Dry
   uninstall_startup_task.ps1 # снять задачу
@@ -326,20 +341,27 @@ HEALTHCHECK_URL=                  # опционально, healthchecks.io
 
 ## 10. Что делать в следующем чате
 
-**Приоритет 1 — VPS-деплой. ОТЛОЖЕН по решению пользователя (27.11.2026).**
+**Приоритет 1 — включить GitHub Actions (код готов).**
+Пользователь выбрал этот путь вместо VPS: публичный репозиторий, запуск каждые 45 минут.
+Код и workflow готовы, локальный git-коммит `7ffa2f0` есть. Осталось:
+создать публичный репозиторий, `git push`, добавить секреты, `CI_DRY_RUN=1`,
+прогнать dry-run, затем остановить ПК-версию + синхронизировать state и поставить `CI_DRY_RUN=0`.
+Подробно: `deploy/github/README.md`.
+
+**Приоритет 2 — VPS-деплой. ОТЛОЖЕН по решению пользователя (27.11.2026).**
 Работаем на ПК. Комплект `deploy/vps/` готов (3 сервиса, preflight, package.ps1, runbook),
 но сервер не заводим. Не предлагать VPS заново без запроса пользователя.
 
 Когда сервер появится — `deploy/vps/README.md`: `package.ps1 -IncludeState` → `scp`
 → `unzip` → `bash deploy/vps/install.sh`. Перед установкой остановить Windows-версию (409).
 
-**Приоритет 2 — проверить качество на живом трафике.**
-Первый автономный цикл в 08:00. Посмотреть, что публикуется, и при необходимости тюнить промпты Curator/Editor.
+**Приоритет 3 — проверить качество на живом трафике.**
+Посмотреть, что публикуется, и при необходимости тюнить промпты Curator/Editor.
 
-**Приоритет 3 — снизить стоимость.**
+**Приоритет 4 — снизить стоимость.**
 Заменить Editor на `deepseek/deepseek-v4-pro-0813` (дешевле в ~5 раз), если качество устроит.
 
-**Приоритет 4 — кросс-языковой дедуп и сохранение бэклога.**
+**Приоритет 5 — кросс-языковой дедуп и сохранение бэклога.**
 
 ---
 
@@ -359,4 +381,10 @@ HEALTHCHECK_URL=                  # опционально, healthchecks.io
 - При установленной задаче `install_startup.ps1` / `uninstall_startup.ps1` намеренно падают
   с подсказкой — чтобы не поднять второй watchdog и не потерять управление.
 - После правки кода: `.\deploy\restart_service.ps1` (мягко, с бэкапом state).
+- GitHub Actions: `.github/workflows/publish.yml` + `scripts/ci_cycle.py`. Только `auto`,
+  кнопок нет; cron каждые 45 мин, GitHub может задержать на 5–15 мин. `state/` коммитится
+  в репозиторий, поэтому **нельзя** одновременно держать live на ПК и в GitHub — дубли.
+  Переключение: остановить ПК → `git add state && commit && push` → `CI_DRY_RUN=0`.
+- Публичный репозиторий: секреты в GitHub Secrets, `.env` в git отсутствует;
+  в репозитории видны код, очередь и расходы.
 - `package.ps1` собирает zip вручную: `Compress-Archive` пишет `\` в именах и ломает распаковку на Linux.

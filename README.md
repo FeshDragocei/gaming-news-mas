@@ -263,6 +263,17 @@ bash deploy/vps/install.sh
 
 Подробности: `deploy/README.md` и `deploy/vps/README.md`.
 
+GitHub Actions (без своего ПК, публичный репозиторий, запуск каждые 45 минут):
+
+```powershell
+git remote add origin https://github.com/ЛОГИН/gaming-news-mas.git
+git push -u origin main
+```
+
+Дальше — секреты в GitHub, `CI_DRY_RUN=1`, первый dry-run. Полная инструкция:
+`deploy/github/README.md`. Публикует только один источник: перед включением live
+Windows-версию нужно остановить.
+
 ## Статус
 
 - [x] Curator harness

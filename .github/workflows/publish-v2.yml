@@ -66,6 +66,9 @@ jobs:
             MODE="live"
           fi
           ARGS=""
+          if [ "${{ inputs.publish_now }}" = "true" ]; then
+            MODE="live"
+          fi
           if [ "$MODE" = "dry" ]; then
             ARGS="--dry-run"
           fi

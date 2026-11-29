@@ -326,8 +326,8 @@ def main() -> int:
     dry_run = args.dry_run or env_dry in ("1", "true", "yes", "on")
 
     if args.publish_now and dry_run:
-        log.error("--publish-now несовместим с dry-run")
-        return 2
+        log.warning("publish-now принудительно включает live")
+        dry_run = False
 
     settings = load_settings()
     now = datetime.now(ZoneInfo(settings.timezone))

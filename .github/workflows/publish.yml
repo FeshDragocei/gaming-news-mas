@@ -54,15 +54,19 @@ jobs:
       - name: Run one cycle
         run: |
           set -euo pipefail
-          ARGS=""
+          MODE="dry"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            if [ "${{ inputs.dry_run }}" = "true" ]; then
-              ARGS="--dry-run"
+            if [ "${{ inputs.dry_run }}" = "false" ]; then
+              MODE="live"
             fi
-          elif [ "${CI_DRY_RUN}" = "1" ]; then
+          elif [ "${CI_DRY_RUN}" = "0" ]; then
+            MODE="live"
+          fi
+          ARGS=""
+          if [ "$MODE" = "dry" ]; then
             ARGS="--dry-run"
           fi
-          echo "args: ${ARGS:-<live>}"
+          echo "mode: $MODE; args: ${ARGS:-<live>}"
           python scripts/ci_cycle.py $ARGS
 
       - name: Save state

@@ -6,7 +6,7 @@ from core.config import Settings
 from core.images import ImageResult
 from core.publisher import PublishOutcome
 from core.queue import ModerationItem, ModerationQueue
-from core.state import PublishedEntry, StateData, StateStore
+from core.state import PublishedEntry, StateData, StateStore, record_published
 from harness.curator_schema import Candidate
 from harness.editor_schema import EditorOutput
 from harness.writer_schema import WriterOutput
@@ -176,11 +176,10 @@ def test_publish_due_skips_already_published_url(tmp_path):
         [make_item("a", status="scheduled", scheduled_at="2026-11-27T10:00:00+03:00")],
     )
     state = StateData()
-    state.published.append(
-        PublishedEntry(
-            url="https://example.com/a",
-            published_at="2026-11-27T07:00:00+00:00",
-        )
+    record_published(
+        state,
+        ["https://example.com/a"],
+        datetime(2026, 11, 27, 7, 0, tzinfo=TZ),
     )
     store.save(state)
     publisher = FakePublisher()
@@ -203,11 +202,10 @@ def test_publish_first_skips_published_url(tmp_path):
         ],
     )
     state = StateData()
-    state.published.append(
-        PublishedEntry(
-            url="https://example.com/a",
-            published_at="2026-11-27T07:00:00+00:00",
-        )
+    record_published(
+        state,
+        ["https://example.com/a"],
+        datetime(2026, 11, 27, 7, 0, tzinfo=TZ),
     )
     store.save(state)
     publisher = FakeImmediatePublisher()

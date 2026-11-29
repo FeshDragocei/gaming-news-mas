@@ -1,0 +1,6 @@
+{
+  "deepseek/deepseek-v4.1-flash-1017": [0.03, 0.20],
+  "openai/gpt-4o-mini": [0.15, 0.60],
+  "anthropic/claude-sonnet-5.5": [2.00, 10.00],
+  "anthropic/claude-haiku-5.5": [0.10, 0.50]
+}

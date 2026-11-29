@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+logs/
+backups/
+temp/
+data/
+
+# state/ коммитится в репозиторий (история публикаций, очередь),
+# но служебные файлы машины — нет.
+state/*.lock
+state/*.tmp
+state/shutdown*.flag
+state/heartbeat_*.json
+state/moderation_offset.json

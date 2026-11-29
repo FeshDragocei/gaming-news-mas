@@ -1,0 +1,81 @@
+name: publish
+
+# Каждые 45 минут: 00:00, 00:45, 01:30, 02:15, 03:00 ...
+on:
+  schedule:
+    - cron: "0,45 0-23/3 * * *"
+    - cron: "30 1-23/3 * * *"
+    - cron: "15 2-23/3 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Не публиковать, только собрать и показать план"
+        type: boolean
+        default: true
+
+concurrency:
+  group: gaming-news-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  cycle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    env:
+      PYTHONUNBUFFERED: "1"
+      TIMEZONE: Europe/Moscow
+      SCHEDULE_ALLOWED_HOURS: "9-21"
+      MIN_INTERVAL_MINUTES: "15"
+      MAX_POSTS_PER_DAY: "10"
+      POST_INTERVAL_MINUTES: "45"
+      AUTO_PUBLISH: "true"
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      TELEGRAM_MODERATOR_CHAT_ID: ${{ secrets.TELEGRAM_MODERATOR_CHAT_ID }}
+      HEALTHCHECK_URL: ${{ vars.HEALTHCHECK_URL }}
+      CI_DRY_RUN: ${{ vars.CI_DRY_RUN }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run one cycle
+        run: |
+          set -euo pipefail
+          ARGS=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            if [ "${{ inputs.dry_run }}" = "true" ]; then
+              ARGS="--dry-run"
+            fi
+          elif [ "${CI_DRY_RUN}" = "1" ]; then
+            ARGS="--dry-run"
+          fi
+          echo "args: ${ARGS:-<live>}"
+          python scripts/ci_cycle.py $ARGS
+
+      - name: Save state
+        if: always()
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -z "$(git status --porcelain state)" ]; then
+            echo "state unchanged"
+            exit 0
+          fi
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+          git add state
+          git commit -m "state: $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]"
+          git push

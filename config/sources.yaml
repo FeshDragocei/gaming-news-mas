@@ -1,0 +1,114 @@
+# RSS-источники для Hunter.
+# language: en | ru
+# category: general | pc | industry | esports | nintendo | rumors | games
+
+sources:
+  # --- Английские ---
+  - name: IGN
+    url: https://feeds.ign.com/ign/all
+    language: en
+    category: general
+    enabled: true
+
+  - name: GameSpot
+    url: https://www.gamespot.com/feeds/news/
+    language: en
+    category: general
+    enabled: true
+
+  - name: PC Gamer
+    url: https://www.pcgamer.com/rss/
+    language: en
+    category: pc
+    enabled: true
+
+  - name: Eurogamer
+    url: https://www.eurogamer.net/feed
+    language: en
+    category: general
+    enabled: true
+
+  - name: Polygon
+    url: https://www.polygon.com/rss/index.xml
+    language: en
+    category: general
+    enabled: true
+
+  - name: GamesRadar+
+    url: https://www.gamesradar.com/rss/
+    language: en
+    category: general
+    enabled: true
+
+  - name: VGC
+    url: https://www.videogameschronicle.com/feed/
+    language: en
+    category: industry
+    enabled: true
+
+  - name: Game Developer
+    url: https://www.gamedeveloper.com/rss.xml
+    language: en
+    category: industry
+    enabled: true
+
+  - name: GamesIndustry.biz
+    url: https://www.gamesindustry.biz/feed
+    language: en
+    category: industry
+    enabled: true
+
+  - name: Insider Gaming
+    url: https://insider-gaming.com/feed/
+    language: en
+    category: rumors
+    enabled: true
+
+  - name: Dexerto
+    url: https://www.dexerto.com/feed/
+    language: en
+    category: esports
+    enabled: true
+
+  - name: Nintendo Life
+    url: https://www.nintendolife.com/feeds/latest
+    language: en
+    category: nintendo
+    enabled: true
+
+  # --- Русские ---
+  - name: DTF
+    url: https://dtf.ru/rss
+    language: ru
+    category: general
+    enabled: true
+
+  - name: StopGame
+    url: https://rss.stopgame.ru/rss_news.xml
+    language: ru
+    category: general
+    enabled: true
+
+  - name: Игромания
+    url: https://www.igromania.ru/rss/news.xml
+    language: ru
+    category: general
+    enabled: true
+
+  - name: VGTimes
+    url: https://vgtimes.ru/rss.xml
+    language: ru
+    category: general
+    enabled: true
+
+  - name: 3DNews (игры)
+    url: https://3dnews.ru/games/rss/
+    language: ru
+    category: games
+    enabled: true
+
+  - name: Goha
+    url: https://www.goha.ru/rss/news
+    language: ru
+    category: general
+    enabled: true

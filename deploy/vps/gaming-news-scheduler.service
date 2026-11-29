@@ -1,0 +1,25 @@
+[Unit]
+Description=Gaming News Scheduler
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=__SERVICE_USER__
+WorkingDirectory=__APP_DIR__
+ExecStart=__APP_DIR__/.venv/bin/python __APP_DIR__/scripts/run_scheduler.py --interval 30
+Restart=always
+RestartSec=10
+KillSignal=SIGTERM
+TimeoutStopSec=90
+Environment=PYTHONUNBUFFERED=1
+Environment=SHUTDOWN_FLAG=state/shutdown_scheduler.flag
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=full
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+ReadWritePaths=__APP_DIR__
+
+[Install]
+WantedBy=multi-user.target

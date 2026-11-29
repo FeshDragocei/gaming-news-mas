@@ -9,7 +9,8 @@
     "https://insider-gaming.com/simpsons-hit-and-run-canceled/",
     "https://www.videogameschronicle.com/news/ubisoft-denies-requiring-developers-to-use-generative-ai/",
     "https://www.nintendolife.com/news/2026/11/square-enix-says-its-efforts-supporting-switch-2-have-contributed-to-its-strong-financial-results",
-    "https://www.eurogamer.net/ea-removes-live-service-skate-seasons"
+    "https://www.eurogamer.net/ea-removes-live-service-skate-seasons",
+    "https://insider-gaming.com/esports-team-furia-takes-over-top-brazilian-football-club/"
   ],
   "published": [
     {
@@ -43,10 +44,13 @@
     {
       "url": "https://www.eurogamer.net/ea-removes-live-service-skate-seasons",
       "published_at": "2026-11-29T04:43:44.472287+00:00"
+    },
+    {
+      "url": "https://insider-gaming.com/esports-team-furia-takes-over-top-brazilian-football-club/",
+      "published_at": "2026-11-29T12:37:48.486366+00:00"
     }
   ],
   "approved_urls": [
-    "https://insider-gaming.com/esports-team-furia-takes-over-top-brazilian-football-club/",
     "https://www.videogameschronicle.com/news/ubisoft-defends-calling-skull-bones-a-quadruple-a-game-in-lawsuit/",
     "https://www.dexerto.com/gta/gta-6-shatters-streaming-records-with-420m-hours-watched-as-burntpeanut-ishowspeed-dominate-3431545/",
     "https://www.nintendolife.com/news/2026/11/team-cherry-special-presentation-will-share-hollow-knight-silksong-dlc-news-today",
@@ -54,80 +58,76 @@
     "https://www.eurogamer.net/marvelous-developer-volentary-redundancy-amidst-console-business-restructuring",
     "https://www.videogameschronicle.com/news/story-of-seasons-and-rune-factory-developer-marvelous-is-offering-early-retirement-as-it-tries-to-cut-65-jobs/",
     "https://www.videogameschronicle.com/news/the-simpsons-hit-run-remake-may-have-been-cancelled-as-developer-drops-hints-they-were-working-on-it/",
-    "https://www.nintendolife.com/news/2026/11/watch-team-cherrys-cherry-time-special-presentation-live"
+    "https://www.nintendolife.com/news/2026/11/watch-team-cherrys-cherry-time-special-presentation-live",
+    "https://www.gamesradar.com/games/the-elder-scrolls/the-elder-scrolls-6-sentinel-is-progressing-at-a-really-good-clip-todd-howard-says-weve-known-for-a-very-very-very-long-time-that-its-hammerfell/"
   ],
   "rejected": [
     {
-      "url": "https://www.eurogamer.net/the-witcher-3-patch-40-mods-bugs",
-      "rejected_at": "2026-11-27T08:28:15.608081+00:00",
+      "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
+      "rejected_at": "2026-11-29T12:37:52.430475+00:00",
       "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.gamespot.com/articles/rockstar-games-has-a-gta-6-hit-on-its-hands-but-its-union-vote-is-a-loss/",
-      "rejected_at": "2026-11-27T08:58:15.262900+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/rockstar-games-has-a-gta-6-hit-on-its-hands-but-its-union-vote-is-a-loss/"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "ddfc934fec0f",
-        "title": "Story of Seasons studio Marvelous offering voluntary resignations to reduce headcount by 65 roles",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/story-of-seasons-studio-marvelous-offering-voluntary-resignations-to-reduce-headcount-by-65-roles",
-        "published_at": "Fri, 27 Nov 2026 14:39:00 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/story-of-seasons_UP6Fm1B.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Story of Seasons developer Marvelous is offering voluntary resignations to reduce its workforce by 65 positions.</p> <p><a href=\"https://www.gamesindustry.biz/story-of-seas",
-        "image_url": "https://assetsio.gnwcdn.com/story-of-seasons_UP6Fm1B.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "id": "eb48c4723b81",
+        "title": "Rockstar \"completely rewrote the vehicle simulation for every vehicle type\" in GTA 6",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-completely-rewrote-the-vehicle-simulation-for-every-vehicle-type-in-gta-6-all-to-make-things-even-more-realistic/",
+        "published_at": "Sun, 29 Nov 2026 11:03:25 +0000",
+        "snippet": "\"We can get a higher-fidelity experience because of this\"",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/GrtqtSun9vQVcmcsb63nDh-1920-80.jpg"
       },
-      "added_at": "2026-11-27T14:58:30.259435+00:00"
+      "added_at": "2026-11-29T12:37:52.430475+00:00"
     },
     {
       "candidate": {
-        "id": "43a45869a70f",
-        "title": "Ubisoft Denies It Requires Developers to Use Generative AI, But The Full Story is Blurry",
+        "id": "a2bdcc0ac769",
+        "title": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
+        "published_at": "Sun, 29 Nov 2026 01:22:19 +0000",
+        "snippet": "Making the alien despawn by glitching it through a wall doesn't count.",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/yM6Lf4QfCbZ9Mxw4vf84pG-1920-80.jpg"
+      },
+      "added_at": "2026-11-29T12:37:52.430475+00:00"
+    },
+    {
+      "candidate": {
+        "id": "5f8e87a52fc1",
+        "title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+        "published_at": "Sun, 29 Nov 2026 03:38:38 +0000",
+        "snippet": "Make sense?",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/f9SFoKfPoDBbhCkwzYuZWm-1920-80.jpg"
+      },
+      "added_at": "2026-11-29T12:37:52.430475+00:00"
+    },
+    {
+      "candidate": {
+        "id": "d785f57a956c",
+        "title": "Supermassive Games Is Working On An Unannounced “Psychological Horror Adventure” Game",
         "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/ubisoft-generative-ai-denied/",
-        "published_at": "Thu, 26 Nov 2026 20:43:45 +0000",
-        "snippet": "<p>Ubisoft has denied rumors that it is requiring developers to use generative AI during video game development.</p> <p>The post <a href=\"https://insider-gaming.com/ubisoft-generative-ai-denied/\">Ubisoft Denies It Requires Developers to Use Generative AI, But The Full Story is Blurry</a> appeared fi",
+        "url": "https://insider-gaming.com/supermassive-games-unannounced-horror-adventure/",
+        "published_at": "Sun, 29 Nov 2026 09:12:39 +0000",
+        "snippet": "<p>A job listing has recently appeared from Supermassive Games, which is looking for a Design Director to lead the design team for an unannounced psychological horror adventure. Given the studio&#8217;s reputation for interactive, choice-driven horror games, this doesn&#8217;t come as a big surprise",
         "image_url": null
       },
-      "added_at": "2026-11-27T14:58:30.259435+00:00"
+      "added_at": "2026-11-29T12:37:52.430475+00:00"
     },
     {
       "candidate": {
-        "id": "7c272ef0c990",
-        "title": "Valve предоставила Denuvo персональные данные семи аккаунтов Steam — для поиска хакера voices38",
-        "source": "DTF",
-        "url": "https://dtf.ru/gameindustry/5439026-valve-peredala-denuvo-dannye-semi-akkauntov-steam?from=rss",
-        "published_at": "Fri, 27 Nov 2026 12:05:21 +0300",
-        "snippet": "Reddit отказался, а в Discord поделились лишь ID аккаунта. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/e9a9b0dc-29e5-5177-9c33-1c53ab4ad051/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/e9a9b0dc-29e5-5177-9c33-1c53ab4ad051/"
+        "id": "1d51d4f94542",
+        "title": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
+        "published_at": "Sat, 28 Nov 2026 18:02:30 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2026-11-28-at-17.55.34.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Hello Games has confirmed that its procedurally generated space sim, <a href=\"https://www.eurogamer.net/games/no-mans-sky\">No Man's Sky</a>, is getting a major vis",
+        "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-11-28-at-17.55.34.png?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-11-27T14:58:30.259435+00:00"
-    },
-    {
-      "candidate": {
-        "id": "63b24eae0929",
-        "title": "Modern Warfare 4 launch boosts Call of Duty HQ to top of Newzoo's PC revenue charts",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/modern-warfare-4-launch-boosts-call-of-duty-hq-to-top-of-newzoos-pc-charts",
-        "published_at": "Fri, 27 Nov 2026 09:24:20 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/call-of-duty-hq.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>While October saw only a few new releases, the launch of Call of Duty: Modern Warfare 4 significantly increased revenue for game launcher Call of Duty HQ, moving it to first place o",
-        "image_url": "https://assetsio.gnwcdn.com/call-of-duty-hq.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-11-27T14:58:30.259435+00:00"
-    },
-    {
-      "candidate": {
-        "id": "385222cbef29",
-        "title": "СМИ: студия экс-разработчиков The Simpsons: Hit &amp; Run отменила некий неанонсированный проект",
-        "source": "DTF",
-        "url": "https://dtf.ru/gameindustry/5439461-studia-new-radical-games-otmenila-proekt-po-the-simpsons-ili-scarface?from=rss",
-        "published_at": "Fri, 27 Nov 2026 15:21:19 +0300",
-        "snippet": "Среди предположений — ремастер игры по «Симпсонам» или «Лицу со шрамом». <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/ce05a079-aaed-5104-8699-951b704f37cc/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/ce05a079-aaed-5104-8699-951b704f37cc/"
-      },
-      "added_at": "2026-11-27T14:58:30.259435+00:00"
+      "added_at": "2026-11-29T12:37:52.430475+00:00"
     }
   ]
 }

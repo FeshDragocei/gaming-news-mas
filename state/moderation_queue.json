@@ -315,12 +315,12 @@
     "approved_at": "2026-11-27T08:31:17.603164+00:00",
     "category": "esports",
     "reason": "Киберспортивная организация FURIA берёт под управление бренд профессионального футбольного клуба — необычная сделка на стыке esports и спорта.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-11-29T10:15:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-27T11:28:03.238411+03:00",
-    "updated_at": "2026-11-29T02:20:21.103957+00:00",
+    "updated_at": "2026-11-29T12:37:48.487151+00:00",
     "feedback": "auto"
   },
   {
@@ -353,11 +353,11 @@
     "reason": "Ubisoft в суде защищает формулировку «quadruple-A» про Skull & Bones — юридический спор с потенциальными последствиями для маркетинга издателя.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-11-29T11:30:00+03:00",
+    "scheduled_at": "2026-11-29T21:00:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-27T11:28:03.238411+03:00",
-    "updated_at": "2026-11-29T02:20:21.131637+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-11-29T12:37:48.490203+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {
@@ -389,11 +389,11 @@
     "reason": "GTA 6 установила рекорд по просмотрам на стриминговых платформах — 420 млн часов. Это один из самых заметных индустриальных показателей запуска и важная новость для широкой игровой аудитории.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-11-29T12:45:00+03:00",
+    "scheduled_at": "2026-11-29T21:45:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-27T12:28:03.289621+03:00",
-    "updated_at": "2026-11-29T02:20:21.151638+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-11-29T12:37:48.492455+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {
@@ -425,11 +425,11 @@
     "reason": "Анонс новостей по DLC для Hollow Knight: Silksong (Sea of Sorrow) от Team Cherry — одно из самых ожидаемых событий для крупной аудитории, свежая и значимая новость дня.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-11-29T14:00:00+03:00",
+    "scheduled_at": "2026-11-30T09:00:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-27T12:58:03.325761+03:00",
-    "updated_at": "2026-11-29T02:20:21.172640+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-11-29T12:37:48.494684+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {
@@ -461,11 +461,11 @@
     "reason": "Свежий рыночный отчёт: GTA 6 вызвала резкий рост физических продаж в Великобритании, хотя в коробке нет диска. Это заметный индустриальный сдвиг и одна из самых обсуждаемых тем дня.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-11-29T15:15:00+03:00",
+    "scheduled_at": "2026-11-30T09:45:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-27T13:28:03.460669+03:00",
-    "updated_at": "2026-11-29T02:20:21.187707+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-11-29T12:37:48.496982+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {
@@ -609,6 +609,42 @@
     "human_rewrites": 0,
     "created_at": "2026-11-27T17:58:03.913426+03:00",
     "updated_at": "2026-11-29T02:20:21.271883+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "9951aa48999b",
+      "title": "The Elder Scrolls 6: Sentinel is progressing \"at a really good clip,\" Todd Howard says",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/the-elder-scrolls/the-elder-scrolls-6-sentinel-is-progressing-at-a-really-good-clip-todd-howard-says-weve-known-for-a-very-very-very-long-time-that-its-hammerfell/",
+      "published_at": "Sun, 29 Nov 2026 12:09:44 +0000",
+      "snippet": "Slow and steady",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/HnjzxkWV9n6AANqfi3PUn3-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Todd Howard сообщил о прогрессе разработки The Elder Scrolls 6: Sentinel",
+      "body": "Директор Bethesda Game Studios Тодд Ховард подтвердил, что разработка The Elder Scrolls 6: Sentinel идет хорошими темпами. Игра была анонсирована восемь лет назад, и с тех пор студия активно работает над ней. Ховард отметил, что команда довольна тем, как выглядит проект, и что они находятся на запланированном этапе разработки. Он также подтвердил, что действие игры будет происходить в жарких регионах Хаммерфелла. Однако Ховард не стал отвечать на вопросы о функциях, окне релиза и платформах. В слухах упоминается, что релиз игры может состояться в 2029 году, что будет 18 лет спустя после выхода Skyrim, но эта информация не была подтверждена официально."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/HnjzxkWV9n6AANqfi3PUn3-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/the-elder-scrolls/the-elder-scrolls-6-sentinel-is-progressing-at-a-really-good-clip-todd-howard-says-weve-known-for-a-very-very-very-long-time-that-its-hammerfell/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-11-29T12:38:36.180933+00:00",
+    "category": "other",
+    "reason": "Todd Howard подтвердил, что The Elder Scrolls 6: Sentinel продвигается хорошими темпами. Это одна из самых ожидаемых RPG, поэтому любое официальное обновление значимо для индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-11-30T10:30:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-11-29T15:37:48.509897+03:00",
+    "updated_at": "2026-11-29T12:39:11.249570+00:00",
     "feedback": "auto"
   }
 ]

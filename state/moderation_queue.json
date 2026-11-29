@@ -682,5 +682,41 @@
     "created_at": "2026-11-29T16:38:42.399183+03:00",
     "updated_at": "2026-11-29T13:40:01.124835+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "5f8e87a52fc1",
+      "title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+      "published_at": "Sun, 29 Nov 2026 03:38:38 +0000",
+      "snippet": "Make sense?",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/f9SFoKfPoDBbhCkwzYuZWm-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Утечка кадров показывает отменённую игру EA по Star Wars под кодовым названием Orca",
+      "body": "На субреддите Gaming Leaks and Rumours опубликован неофициальный трёхминутный клип, демонстрирующий игровой процесс отменённой игры Star Wars: Orca. В видео представлены серо-белые модели персонажей, которые занимаются стрельбой из-за укрытий от третьего лица и ближним боем. Главный герой напоминает контрабандиста в духе Хана Соло. Orca разрабатывалась EA Vancouver с использованием ресурсов ранее отменённой игры Ragtag от Visceral, которая была закрыта из-за линейности. EA поручила Vancouver создать открытый мир на основе Ragtag, однако проект был отменён в пользу более компактного и быстрого решения к запуску PlayStation 5 и Xbox Series X/S в конце 2020 года. После этого EA Vancouver переключилась на спин-офф Battlefront под кодовым названием Viking, который также был отменён из-за несоответствия срокам запуска консолей."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/f9SFoKfPoDBbhCkwzYuZWm-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-11-29T14:13:28.774282+00:00",
+    "category": "other",
+    "reason": "Утечка кадров отменённой игры EA по Star Wars — заметная история о внутренних отменах, интересна аудитории.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-11-30T12:00:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-11-29T17:11:39.989010+03:00",
+    "updated_at": "2026-11-29T14:13:28.781584+00:00",
+    "feedback": "auto"
   }
 ]

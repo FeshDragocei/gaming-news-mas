@@ -64,7 +64,8 @@
     "https://www.videogameschronicle.com/news/the-simpsons-hit-run-remake-may-have-been-cancelled-as-developer-drops-hints-they-were-working-on-it/",
     "https://www.nintendolife.com/news/2026/11/watch-team-cherrys-cherry-time-special-presentation-live",
     "https://www.gamesradar.com/games/the-elder-scrolls/the-elder-scrolls-6-sentinel-is-progressing-at-a-really-good-clip-todd-howard-says-weve-known-for-a-very-very-very-long-time-that-its-hammerfell/",
-    "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/"
+    "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
+    "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/"
   ],
   "rejected": [
     {
@@ -76,32 +77,12 @@
       "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
       "rejected_at": "2026-11-29T13:38:46.779202+00:00",
       "reason": "editor rejected"
-    }
-  ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "378046c0c702",
-        "title": "As Obsidian works on Fallout again, Bethesda boss says \"nobody's forcing anybody to build anything\"",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/fallout/as-obsidian-works-on-a-fallout-new-vegas-follow-up-bethesda-president-says-nobodys-forcing-anybody-to-make-games-they-dont-want-to/",
-        "published_at": "Sun, 29 Nov 2026 13:02:55 +0000",
-        "snippet": "Big changes",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/5jpb4yrYCZigk5ELXG6ysg-1920-80.jpg"
-      },
-      "added_at": "2026-11-29T13:38:46.779202+00:00"
     },
     {
-      "candidate": {
-        "id": "7a47e13e249c",
-        "title": "YouTuber Says He Will Lose His Home Over “False” Allegations From Build a Rocket Boy",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/build-a-rocket-boy-youtuber/",
-        "published_at": "Sat, 28 Nov 2026 21:46:12 +0000",
-        "snippet": "<p>A YouTuber says he's set to lose his home no matter the outcome following legal proceedings made against him by MindsEye developer, Build a Rocket Boy.</p> <p>The post <a href=\"https://insider-gaming.com/build-a-rocket-boy-youtuber/\">YouTuber Says He Will Lose His Home Over &#8220;False&#8221; Al",
-        "image_url": null
-      },
-      "added_at": "2026-11-29T13:38:46.779202+00:00"
+      "url": "https://www.gamesradar.com/games/fallout/as-obsidian-works-on-a-fallout-new-vegas-follow-up-bethesda-president-says-nobodys-forcing-anybody-to-make-games-they-dont-want-to/",
+      "rejected_at": "2026-11-29T14:11:44.069289+00:00",
+      "reason": "editor rejected"
     }
-  ]
+  ],
+  "backlog": []
 }

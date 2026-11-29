@@ -279,13 +279,13 @@
     "approved_at": "2026-11-27T08:31:01.826657+00:00",
     "category": "update",
     "reason": "EA отказывается от сезонной структуры в Skate и переходит на «гибкие» обновления — заметный разворот в модели live-service игры.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-11-29T09:00:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-27T11:28:03.238411+03:00",
-    "updated_at": "2026-11-29T02:20:21.053434+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-11-29T04:43:44.473375+00:00",
+    "feedback": "publish-now"
   },
   {
     "candidate": {

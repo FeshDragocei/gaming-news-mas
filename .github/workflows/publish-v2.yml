@@ -46,6 +46,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -88,7 +90,15 @@ jobs:
             echo "state unchanged"
             exit 0
           fi
-          git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+          git fetch origin "${GITHUB_REF_NAME}"
+          git reset --soft "origin/${GITHUB_REF_NAME}"
           git add state
           git commit -m "state: $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]"
-          git push
+          if ! git push; then
+            echo "push rejected, retrying on latest base"
+            git fetch origin "${GITHUB_REF_NAME}"
+            git reset --soft "origin/${GITHUB_REF_NAME}"
+            git add state
+            git commit -m "state: $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]"
+            git push
+          fi

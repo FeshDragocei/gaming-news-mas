@@ -152,6 +152,7 @@ def publish_due(
         "published": [],
         "would_publish": [],
         "rescheduled": [],
+        "deduped": [],
         "errors": [],
     }
 
@@ -159,6 +160,18 @@ def publish_due(
         item for item in queue.list(status="scheduled") if _is_due(item, now)
     ]
     for item in due_items:
+        if item.candidate.url in state.published_urls:
+            queue.update(
+                item.candidate.id,
+                status="published",
+                feedback="dedup: уже в истории",
+            )
+            result["deduped"].append(item.candidate.id)
+            log.warning(
+                "Пропускаю дубль %s: URL уже опубликован",
+                item.candidate.id,
+            )
+            continue
         if dry_run:
             result["would_publish"].append(item.candidate.id)
             log.info("dry-run: опубликовал бы %s", item.candidate.id)
@@ -217,8 +230,21 @@ def publish_first(
     ]
     if not items:
         return None
-    item = min(items, key=lambda queued: queued.scheduled_at)
     state = state_store.load()
+    fresh: list[ModerationItem] = []
+    for item in items:
+        if item.candidate.url in state.published_urls:
+            queue.update(
+                item.candidate.id,
+                status="published",
+                feedback="dedup: уже в истории",
+            )
+            log.warning("Пропускаю дубль %s при publish-now", item.candidate.id)
+            continue
+        fresh.append(item)
+    if not fresh:
+        return None
+    item = min(fresh, key=lambda queued: queued.scheduled_at)
     publisher.publish_immediately(item, state)
     state_store.save(state)
     queue.update(

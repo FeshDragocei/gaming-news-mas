@@ -6,7 +6,7 @@ from core.config import Settings
 from core.images import ImageResult
 from core.publisher import PublishOutcome
 from core.queue import ModerationItem, ModerationQueue
-from core.state import StateStore
+from core.state import PublishedEntry, StateData, StateStore
 from harness.curator_schema import Candidate
 from harness.editor_schema import EditorOutput
 from harness.writer_schema import WriterOutput
@@ -168,6 +168,55 @@ def test_schedule_new_keeps_post_interval(tmp_path):
 
     moment = datetime.fromisoformat(queue.get("b").scheduled_at)
     assert moment == datetime(2026, 11, 27, 10, 45, tzinfo=TZ)
+
+
+def test_publish_due_skips_already_published_url(tmp_path):
+    queue, store = setup_queue(
+        tmp_path,
+        [make_item("a", status="scheduled", scheduled_at="2026-11-27T10:00:00+03:00")],
+    )
+    state = StateData()
+    state.published.append(
+        PublishedEntry(
+            url="https://example.com/a",
+            published_at="2026-11-27T07:00:00+00:00",
+        )
+    )
+    store.save(state)
+    publisher = FakePublisher()
+
+    result = ci_cycle.publish_due(
+        queue, store, publisher, make_settings(), NOW
+    )
+
+    assert publisher.calls == []
+    assert result["deduped"] == ["a"]
+    assert queue.get("a").status == "published"
+
+
+def test_publish_first_skips_published_url(tmp_path):
+    queue, store = setup_queue(
+        tmp_path,
+        [
+            make_item("a", status="scheduled", scheduled_at="2026-11-27T10:00:00+03:00"),
+            make_item("b", status="scheduled", scheduled_at="2026-11-27T11:00:00+03:00"),
+        ],
+    )
+    state = StateData()
+    state.published.append(
+        PublishedEntry(
+            url="https://example.com/a",
+            published_at="2026-11-27T07:00:00+00:00",
+        )
+    )
+    store.save(state)
+    publisher = FakeImmediatePublisher()
+
+    published = ci_cycle.publish_first(queue, store, publisher)
+
+    assert published == "b"
+    assert publisher.calls == ["b"]
+    assert queue.get("a").status == "published"
 
 
 class FakeImmediatePublisher:

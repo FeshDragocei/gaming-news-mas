@@ -200,6 +200,30 @@ class Publisher:
             ),
         )
 
+    def publish_immediately(
+        self,
+        post: ApprovedPost,
+        state: StateData | None = None,
+    ) -> PublishedPost:
+        """Опубликовать пост сейчас, без проверки окна и слота.
+
+        Только для ручного теста/первой публикации. Штатный путь — publish_post.
+        """
+        save_after = state is None
+        state = state or self.state_store.load()
+        media = self._prepare_media(post)
+        sent = self._send_to_channel(post, post.draft, media)
+        record_published(state, [post.candidate.url], self.clock())
+        if save_after:
+            self.state_store.save(state)
+        return PublishedPost(
+            candidate=post.candidate,
+            draft=post.draft,
+            message_id=int(sent["message_id"]),
+            published_at=self.clock().isoformat(),
+            image_used=media is not None,
+        )
+
     def reject_post(self, post: ApprovedPost, reason: str) -> None:
         """Зафиксировать отказ и освободить URL для будущих прогонов."""
         state = self.state_store.load()

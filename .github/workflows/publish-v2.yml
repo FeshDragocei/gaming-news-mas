@@ -12,6 +12,10 @@ on:
         description: "Dry run: collect and show plan without publishing"
         type: boolean
         default: true
+      publish_now:
+        description: "Publish the earliest queued post immediately"
+        type: boolean
+        default: false
 
 concurrency:
   group: gaming-news-publish
@@ -64,6 +68,9 @@ jobs:
           ARGS=""
           if [ "$MODE" = "dry" ]; then
             ARGS="--dry-run"
+          fi
+          if [ "${{ inputs.publish_now }}" = "true" ]; then
+            ARGS="$ARGS --publish-now"
           fi
           echo "mode: $MODE; args: ${ARGS:-<live>}"
           python scripts/ci_cycle.py $ARGS

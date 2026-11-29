@@ -168,3 +168,30 @@ def test_schedule_new_keeps_post_interval(tmp_path):
 
     moment = datetime.fromisoformat(queue.get("b").scheduled_at)
     assert moment == datetime(2026, 11, 27, 10, 45, tzinfo=TZ)
+
+
+class FakeImmediatePublisher:
+    def __init__(self) -> None:
+        self.calls: list[str] = []
+
+    def publish_immediately(self, post, state=None):
+        self.calls.append(post.candidate.id)
+        return None
+
+
+def test_publish_first_takes_earliest_and_skips_rest(tmp_path):
+    queue, store = setup_queue(
+        tmp_path,
+        [
+            make_item("b", status="scheduled", scheduled_at="2026-11-27T11:00:00+03:00"),
+            make_item("a", status="scheduled", scheduled_at="2026-11-27T10:00:00+03:00"),
+        ],
+    )
+    publisher = FakeImmediatePublisher()
+
+    published = ci_cycle.publish_first(queue, store, publisher)
+
+    assert published == "a"
+    assert publisher.calls == ["a"]
+    assert queue.get("a").status == "published"
+    assert queue.get("b").status == "scheduled"

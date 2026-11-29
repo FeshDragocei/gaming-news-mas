@@ -204,6 +204,32 @@ def publish_due(
     return result
 
 
+def publish_first(
+    queue: ModerationQueue,
+    state_store: StateStore,
+    publisher: Publisher,
+) -> str | None:
+    """Опубликовать самый ранний запланированный пост, игнорируя слот."""
+    items = [
+        item
+        for item in queue.list(status="scheduled")
+        if item.scheduled_at
+    ]
+    if not items:
+        return None
+    item = min(items, key=lambda queued: queued.scheduled_at)
+    state = state_store.load()
+    publisher.publish_immediately(item, state)
+    state_store.save(state)
+    queue.update(
+        item.candidate.id,
+        status="published",
+        feedback="publish-now",
+    )
+    log.info("Опубликован вне слота: %s", item.candidate.id)
+    return item.candidate.id
+
+
 def collect(queue: ModerationQueue, state_store: StateStore) -> dict:
     """Один прогон сборщика с теми же гейтами, что и на ПК."""
     settings = load_settings()
@@ -281,6 +307,11 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--no-collect", action="store_true")
     parser.add_argument("--no-publish", action="store_true")
+    parser.add_argument(
+        "--publish-now",
+        action="store_true",
+        help="опубликовать самый ранний пост сразу, вне слота",
+    )
     args = parser.parse_args()
 
     logging.basicConfig(
@@ -293,6 +324,10 @@ def main() -> int:
 
     env_dry = os.environ.get("CI_DRY_RUN", "").strip().lower()
     dry_run = args.dry_run or env_dry in ("1", "true", "yes", "on")
+
+    if args.publish_now and dry_run:
+        log.error("--publish-now несовместим с dry-run")
+        return 2
 
     settings = load_settings()
     now = datetime.now(ZoneInfo(settings.timezone))
@@ -343,6 +378,15 @@ def main() -> int:
                 telegram=telegram,
                 state_store=state_store,
             )
+            if args.publish_now:
+                try:
+                    payload["publish_now"] = publish_first(
+                        queue, state_store, publisher
+                    )
+                except Exception as exc:  # noqa: BLE001
+                    log.exception("publish-now failed")
+                    payload["publish_now_error"] = str(exc)
+                    failed = True
             publish_result = publish_due(
                 queue, state_store, publisher, settings, now
             )

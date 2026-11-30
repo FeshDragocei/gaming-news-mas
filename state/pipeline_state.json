@@ -13,7 +13,8 @@
     "https://insider-gaming.com/esports-team-furia-takes-over-top-brazilian-football-club/",
     "https://www.eurogamer.net/marvelous-developer-volentary-redundancy-amidst-console-business-restructuring",
     "https://www.videogameschronicle.com/news/ubisoft-defends-calling-skull-bones-a-quadruple-a-game-in-lawsuit/",
-    "https://www.dexerto.com/gta/gta-6-shatters-streaming-records-with-420m-hours-watched-as-burntpeanut-ishowspeed-dominate-3431545/"
+    "https://www.dexerto.com/gta/gta-6-shatters-streaming-records-with-420m-hours-watched-as-burntpeanut-ishowspeed-dominate-3431545/",
+    "https://www.nintendolife.com/news/2026/11/team-cherry-special-presentation-will-share-hollow-knight-silksong-dlc-news-today"
   ],
   "published": [
     {
@@ -63,34 +64,115 @@
     {
       "url": "https://www.dexerto.com/gta/gta-6-shatters-streaming-records-with-420m-hours-watched-as-burntpeanut-ishowspeed-dominate-3431545/",
       "published_at": "2026-11-30T12:56:21.015023+00:00"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2026/11/team-cherry-special-presentation-will-share-hollow-knight-silksong-dlc-news-today",
+      "published_at": "2026-11-30T16:51:01.023568+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.nintendolife.com/news/2026/11/team-cherry-special-presentation-will-share-hollow-knight-silksong-dlc-news-today",
     "https://www.eurogamer.net/gta-6-boxed-physical-sales-uk",
     "https://www.videogameschronicle.com/news/story-of-seasons-and-rune-factory-developer-marvelous-is-offering-early-retirement-as-it-tries-to-cut-65-jobs/",
     "https://www.videogameschronicle.com/news/the-simpsons-hit-run-remake-may-have-been-cancelled-as-developer-drops-hints-they-were-working-on-it/",
     "https://www.nintendolife.com/news/2026/11/watch-team-cherrys-cherry-time-special-presentation-live",
     "https://www.gamesradar.com/games/the-elder-scrolls/the-elder-scrolls-6-sentinel-is-progressing-at-a-really-good-clip-todd-howard-says-weve-known-for-a-very-very-very-long-time-that-its-hammerfell/",
     "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
-    "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/"
+    "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+    "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map",
+    "https://www.polygon.com/zenimax-bethesda-softworks-name-change-fallout-elder-scrolls/",
+    "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy"
   ],
   "rejected": [
     {
-      "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
-      "rejected_at": "2026-11-29T12:37:52.430475+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
-      "rejected_at": "2026-11-29T13:38:46.779202+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.gamesradar.com/games/fallout/as-obsidian-works-on-a-fallout-new-vegas-follow-up-bethesda-president-says-nobodys-forcing-anybody-to-make-games-they-dont-want-to/",
-      "rejected_at": "2026-11-29T14:11:44.069289+00:00",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
+      "rejected_at": "2026-11-30T16:51:05.660076+00:00",
       "reason": "editor rejected"
     }
   ],
-  "backlog": []
+  "backlog": [
+    {
+      "candidate": {
+        "id": "41bc55a68a59",
+        "title": "GTA 6 The Album tops the Billboard 200, becoming the first video game soundtrack to even reach the top 20",
+        "source": "VGC",
+        "url": "https://www.videogameschronicle.com/news/gta-6-the-album-tops-the-billboard-200-becoming-the-first-video-game-soundtrack-to-even-reach-the-top-20/",
+        "published_at": "Mon, 30 Nov 2026 16:24:41 +0000",
+        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/09/gta-6-album.jpg\" /> The 34-track album was joined by a 57-track Deluxe Edition a few days later",
+        "image_url": null
+      },
+      "added_at": "2026-11-30T16:51:05.660076+00:00"
+    },
+    {
+      "candidate": {
+        "id": "4c479dee717a",
+        "title": "RuneScape Dev Urges Players To Change Passwords After Holiday Data Breach",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/runescape-dev-urges-players-to-change-passwords-after-holiday-data-breach/",
+        "published_at": "Mon, 30 Nov 2026 16:08:03 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">While everyone was full of turkey after the Thanksgiving holiday, developer Jagex was working to contain a data breach that exposed the emails and (potentially) passwords of <a href=\"https://www.gamespot.com/games/runescape/\">RuneScape</a> players. </p> <p class=\"wp-blo",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/rs-image.jpg?w=300"
+      },
+      "added_at": "2026-11-30T16:51:05.660076+00:00"
+    },
+    {
+      "candidate": {
+        "id": "ffd51fb929f6",
+        "title": "UK YouTuber is Being Sued For Nearly $200 Million by Build a Rocket Boy Over MindsEye’s Failure",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/uk-youtuber-is-being-sued-for-nearly-200-million-by-build-a-rocket-boy-over-mindseyes-failure/",
+        "published_at": "Mon, 30 Nov 2026 13:31:34 +0000",
+        "snippet": "<p>A UK YouTuber who goes by the name 'CYBERBOI' has said he's being sued for nearly $200 million by Build a Rocket Boy, the developer of MindsEye.</p> <p>The post <a href=\"https://insider-gaming.com/uk-youtuber-is-being-sued-for-nearly-200-million-by-build-a-rocket-boy-over-mindseyes-failure/\">UK Y",
+        "image_url": null
+      },
+      "added_at": "2026-11-30T16:51:05.660076+00:00"
+    },
+    {
+      "candidate": {
+        "id": "a7efcbbe0967",
+        "title": "CD Projekt Red's Witcher IP experiences 44% revenue growth in Q3",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3",
+        "published_at": "Mon, 30 Nov 2026 13:09:10 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/ffc6d43b9db463986164fd01edf037ee_q90_1280x720.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>While CD Projekt Red saw drops in both sales revenue and net profit during its third quarter, the developer recorded a 44% increase in game revenue for",
+        "image_url": "https://assetsio.gnwcdn.com/ffc6d43b9db463986164fd01edf037ee_q90_1280x720.png?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-11-30T16:51:05.660076+00:00"
+    },
+    {
+      "candidate": {
+        "id": "3c933921eeb9",
+        "title": "Metro's GameCentral shuts down after 23 years",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-years",
+        "published_at": "Mon, 30 Nov 2026 14:49:40 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/metro-gamecentra-1024x542.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Metro's gaming section GameCentral is coming to an end after 23 years.</p> <p><a href=\"https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-years\">Read mo",
+        "image_url": "https://assetsio.gnwcdn.com/metro-gamecentra-1024x542.webp?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-11-30T16:51:05.660076+00:00"
+    },
+    {
+      "candidate": {
+        "id": "95dff2d2fdc3",
+        "title": "Arc Raiders devs reveal \"our first permanent take on PvE,\" a new map condition called Ceasefire",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/third-person-shooter/arc-raiders-devs-reveal-our-first-permanent-take-on-pve-a-new-map-condition-called-ceasefire-that-is-always-live-on-at-least-one-map/",
+        "published_at": "Mon, 30 Nov 2026 16:30:25 +0000",
+        "snippet": "Arc Raiders' PvE mode is here to stay",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/A7XEPGWbDZmaQWcMWk2X7T-1920-80.jpg"
+      },
+      "added_at": "2026-11-30T16:51:05.660076+00:00"
+    },
+    {
+      "candidate": {
+        "id": "45793e81f0e1",
+        "title": "Pokémon Winds and Waves Starters Appear in “Evergreen” New Pokémon Music Video",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/pokemon-winds-and-waves-starters-appear-in-evergreen-new-pokemon-music-video/",
+        "published_at": "Mon, 30 Nov 2026 16:26:41 +0000",
+        "snippet": "<p>Pokémon debuted a special music video, \"Evergreen\" on November 30, 2026 with a special feature of the Winds &#38; Waves starters.</p> <p>The post <a href=\"https://insider-gaming.com/pokemon-winds-and-waves-starters-appear-in-evergreen-new-pokemon-music-video/\">Pokémon Winds and Waves Starters App",
+        "image_url": null
+      },
+      "added_at": "2026-11-30T16:51:05.660076+00:00"
+    }
+  ]
 }

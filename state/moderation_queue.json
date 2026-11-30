@@ -423,12 +423,12 @@
     "approved_at": "2026-11-27T09:58:43.783391+00:00",
     "category": "release",
     "reason": "Анонс новостей по DLC для Hollow Knight: Silksong (Sea of Sorrow) от Team Cherry — одно из самых ожидаемых событий для крупной аудитории, свежая и значимая новость дня.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-11-30T16:30:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-27T12:58:03.325761+03:00",
-    "updated_at": "2026-11-30T10:02:03.817839+00:00",
+    "updated_at": "2026-11-30T16:51:01.024326+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {
@@ -461,10 +461,10 @@
     "reason": "Свежий рыночный отчёт: GTA 6 вызвала резкий рост физических продаж в Великобритании, хотя в коробке нет диска. Это заметный индустриальный сдвиг и одна из самых обсуждаемых тем дня.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-11-30T17:15:00+03:00",
+    "scheduled_at": "2026-12-01T09:00:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-27T13:28:03.460669+03:00",
-    "updated_at": "2026-11-30T10:02:03.820459+00:00",
+    "updated_at": "2026-11-30T16:51:01.026562+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {
@@ -641,10 +641,10 @@
     "reason": "Todd Howard подтвердил, что The Elder Scrolls 6: Sentinel продвигается хорошими темпами. Это одна из самых ожидаемых RPG, поэтому любое официальное обновление значимо для индустрии.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-11-30T18:00:00+03:00",
+    "scheduled_at": "2026-12-01T09:45:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-29T15:37:48.509897+03:00",
-    "updated_at": "2026-11-30T10:02:03.822991+00:00",
+    "updated_at": "2026-11-30T16:51:01.028679+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {
@@ -677,10 +677,10 @@
     "reason": "Первый крупный апдейт Subnautica 2 с новой зоной и мех-костюмом — значимое обновление для одной из заметных survival-игр.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-11-30T18:45:00+03:00",
+    "scheduled_at": "2026-12-01T10:30:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-29T16:38:42.399183+03:00",
-    "updated_at": "2026-11-30T10:02:03.825541+00:00",
+    "updated_at": "2026-11-30T16:51:01.030718+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {
@@ -713,10 +713,118 @@
     "reason": "Утечка кадров отменённой игры EA по Star Wars — заметная история о внутренних отменах, интересна аудитории.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-11-30T19:30:00+03:00",
+    "scheduled_at": "2026-12-01T11:15:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-29T17:11:39.989010+03:00",
-    "updated_at": "2026-11-30T10:02:03.828064+00:00",
+    "updated_at": "2026-11-30T16:51:01.032656+00:00",
     "feedback": "min interval: 0.0 min < 15"
+  },
+  {
+    "candidate": {
+      "id": "1b266462f926",
+      "title": "Todd Howard confirms The Elder Scrolls 6: Sentinel definitely takes place in Hammerfell, insists Bethesda's progress is \"where we planned to be\"",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map",
+      "published_at": "Mon, 30 Nov 2026 12:53:20 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/es-6-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Bethesda boss <a href=\"https://www.eurogamer.net/personas/todd-howard\">Todd Howard</a> has confirmed The Elder Scrolls 6: Sentinel definitely takes place in the region of Hammerfell - a",
+      "image_url": "https://assetsio.gnwcdn.com/es-6-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Todd Howard подтвердил, что The Elder Scrolls 6: Sentinel будет происходить в Хаммерфелле",
+      "body": "Глава Bethesda Тодд Ховард подтвердил, что действие игры The Elder Scrolls 6: Sentinel действительно будет разворачиваться в регионе Хаммерфелл. Это заявление стало важным, так как ранее местоположение было лишь намеком, а теперь официально подтверждено. Ховард отметил, что команда активно работает над проектом и находится на запланированном уровне разработки. Хотя Хаммерфелл будет основным регионом, существует вероятность, что игра также может охватывать часть региона Высокий Рок. Официальная дата выхода игры пока неизвестна, но ожидается, что новые подробности могут быть озвучены на The Game Awards 10 декабря."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/es-6-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-11-30T16:52:02.998606+00:00",
+    "category": "release",
+    "reason": "Официальное подтверждение региона Hammerfell и статуса разработки одной из самых ожидаемых игр — важная новость для аудитории.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-01T12:00:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-11-30T19:51:01.078550+03:00",
+    "updated_at": "2026-11-30T16:53:07.172726+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "0c607c9d2f8f",
+      "title": "It’s the End of an Era for Fallout and Elder Scrolls Publisher Zenimax",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/zenimax-bethesda-softworks-name-change-fallout-elder-scrolls/",
+      "published_at": "Mon, 30 Nov 2026 16:33:19 GMT",
+      "snippet": "Fallout and Elder Scrolls publisher ZeniMax officially changes name to Bethesda Softworks under Xbox ownership",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/fallouts2tbimage3_3000.jpg"
+    },
+    "draft": {
+      "headline": "ZeniMax Media переименована в Bethesda Softworks к 40-летию компании",
+      "body": "В связи с 40-летием Bethesda Softworks стало известно о переименовании ZeniMax Media в Bethesda Softworks. Об этом сообщается в материале Washington Post, где президент компании Джилл Браф объяснила решение желанием стать именем, которое ассоциируется у игроков. Переименование происходит на фоне изменений в структуре компании после покупки ZeniMax Xbox в 2021 году, что создало «матрёшку» из названий. В текущем году Bethesda столкнулась с сокращениями, затронувшими многие её команды, включая id Software и ZeniMax Online Studios. В то же время, Bethesda Game Studios продолжает работу над The Elder Scrolls 6: Sentinel, а Obsidian Entertainment разрабатывает новую игру в серии Fallout. Также в ноябре стало известно, что id Software работает над новым проектом, а глава Xbox Аша Шарма объявила о начале производства Wolfenstein 3."
+    },
+    "image": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/fallouts2tbimage3_3000.jpg?w=1600&h=900&fit=crop",
+      "source": "og",
+      "attribution": "https://www.polygon.com/zenimax-bethesda-softworks-name-change-fallout-elder-scrolls/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-11-30T16:52:22.488777+00:00",
+    "category": "business",
+    "reason": "Переименование ZeniMax в Bethesda Softworks под Xbox — значимое корпоративное изменение для крупного издателя.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-01T12:45:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-11-30T19:51:01.078550+03:00",
+    "updated_at": "2026-11-30T16:53:07.175175+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "0fb27a6efdf2",
+      "title": "Spec Ops The Line dev Yager files for bankruptcy",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy",
+      "published_at": "Mon, 30 Nov 2026 16:43:50 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/yager-new-logo.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Yager Development, the German studio behind acclaimed shooter Spec Ops: The Line, has filed a <a href=\"https://uebernahmeradar.de/unternehmen/yager-development-gmbh-hrb-78261-berlin",
+      "image_url": "https://assetsio.gnwcdn.com/yager-new-logo.webp?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Yager Development подала предварительное уведомление о несостоятельности в немецкие органы",
+      "body": "Немецкая студия Yager Development, известная по игре Spec Ops: The Line, подала предварительное уведомление о несостоятельности в немецкие органы. Студия является одной из крупнейших в Германии и с 2021 года находится под мажоритарным контролем Tencent Games. Yager ранее работала над проектом Dead Island 2, который она вела три года до отстранения от разработки в 2015 году. В 2017 году студия коразработала симулятор боевых самолетов Dreadnought, а также выпустила PvE/PvP шутер The Cycle: Frontier, который был закрыт в 2023 году как финансово нерентабельный. Последним проектом Yager стало Dune: Awakening для Funcom, работа над которым велась с 2022 года."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/yager-new-logo.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-11-30T16:52:41.342482+00:00",
+    "category": "business",
+    "reason": "Банкротство Yager Development, известной по Spec Ops: The Line, — серьёзная бизнес-новость для индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-01T13:30:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-11-30T19:51:01.078550+03:00",
+    "updated_at": "2026-11-30T16:53:07.177421+00:00",
+    "feedback": "auto"
   }
 ]

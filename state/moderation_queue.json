@@ -531,12 +531,12 @@
     "approved_at": "2026-11-27T12:29:11.033846+00:00",
     "category": "business",
     "reason": "Подтверждённая новость о сокращении 65 рабочих мест у Marvelous, разработчика Story of Seasons и Rune Factory. Это важное событие для индустрии, затрагивающее известную японскую студию.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-01T14:15:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-27T15:28:03.748554+03:00",
-    "updated_at": "2026-11-30T23:29:25.339120+00:00",
+    "updated_at": "2026-12-01T17:35:35.350284+00:00",
     "feedback": "hour 2 is outside allowed hours"
   },
   {
@@ -569,11 +569,11 @@
     "reason": "VGC сообщает, что ремейк The Simpsons: Hit & Run мог быть отменён, а разработчик намекает, что работал над ним. Отмена ремейка культовой игры — заметная новость для широкой аудитории, а VGC входит в список авторитетных источников.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-01T15:00:00+03:00",
+    "scheduled_at": "2026-12-01T21:21:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-27T16:28:03.815783+03:00",
-    "updated_at": "2026-11-30T23:29:25.341381+00:00",
-    "feedback": "hour 2 is outside allowed hours"
+    "updated_at": "2026-12-01T17:35:35.352658+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {
@@ -605,11 +605,11 @@
     "reason": "Анонс деталей первого расширения Hollow Knight: Silksong — крупное событие для одной из самых ожидаемых игр, прямой эфир Team Cherry сегодня.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-01T15:45:00+03:00",
+    "scheduled_at": "2026-12-02T09:00:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-27T17:58:03.913426+03:00",
-    "updated_at": "2026-11-30T23:29:25.343566+00:00",
-    "feedback": "hour 2 is outside allowed hours"
+    "updated_at": "2026-12-01T17:35:35.354699+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {
@@ -641,10 +641,10 @@
     "reason": "Todd Howard подтвердил, что The Elder Scrolls 6: Sentinel продвигается хорошими темпами. Это одна из самых ожидаемых RPG, поэтому любое официальное обновление значимо для индустрии.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-01T16:30:00+03:00",
+    "scheduled_at": "2026-12-02T09:45:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-29T15:37:48.509897+03:00",
-    "updated_at": "2026-12-01T07:43:23.502618+00:00",
+    "updated_at": "2026-12-01T17:35:35.356632+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {
@@ -677,10 +677,10 @@
     "reason": "Первый крупный апдейт Subnautica 2 с новой зоной и мех-костюмом — значимое обновление для одной из заметных survival-игр.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-01T17:15:00+03:00",
+    "scheduled_at": "2026-12-02T10:30:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-29T16:38:42.399183+03:00",
-    "updated_at": "2026-12-01T07:43:23.505682+00:00",
+    "updated_at": "2026-12-01T17:35:35.358526+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {
@@ -713,10 +713,10 @@
     "reason": "Утечка кадров отменённой игры EA по Star Wars — заметная история о внутренних отменах, интересна аудитории.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-01T11:15:00+03:00",
+    "scheduled_at": "2026-12-02T11:15:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-29T17:11:39.989010+03:00",
-    "updated_at": "2026-11-30T16:51:01.032656+00:00",
+    "updated_at": "2026-12-01T17:35:35.360325+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {
@@ -749,11 +749,11 @@
     "reason": "Официальное подтверждение региона Hammerfell и статуса разработки одной из самых ожидаемых игр — важная новость для аудитории.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-01T12:00:00+03:00",
+    "scheduled_at": "2026-12-02T12:00:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-30T19:51:01.078550+03:00",
-    "updated_at": "2026-11-30T16:53:07.172726+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-01T17:35:35.362111+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {
@@ -785,11 +785,11 @@
     "reason": "Переименование ZeniMax в Bethesda Softworks под Xbox — значимое корпоративное изменение для крупного издателя.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-01T12:45:00+03:00",
+    "scheduled_at": "2026-12-02T12:45:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-30T19:51:01.078550+03:00",
-    "updated_at": "2026-11-30T16:53:07.175175+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-01T17:35:35.363908+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {
@@ -821,10 +821,190 @@
     "reason": "Банкротство Yager Development, известной по Spec Ops: The Line, — серьёзная бизнес-новость для индустрии.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-01T13:30:00+03:00",
+    "scheduled_at": "2026-12-02T13:30:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-30T19:51:01.078550+03:00",
-    "updated_at": "2026-11-30T16:53:07.177421+00:00",
+    "updated_at": "2026-12-01T17:35:35.365696+00:00",
+    "feedback": "min interval: 0.0 min < 15"
+  },
+  {
+    "candidate": {
+      "id": "3726d075b300",
+      "title": "Valve cancels February 2027's Steam Next Fest to address delays in review and onboarding processes",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes",
+      "published_at": "Tue, 01 Dec 2026 09:20:40 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/steam-cancels-the-february-2027-next-fest-cover6b0df1f410960.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Valve cancelled February 2027's Steam Next Fest due to a \"substantial increase in games and related content\", which has caused delays in",
+      "image_url": "https://assetsio.gnwcdn.com/steam-cancels-the-february-2027-next-fest-cover6b0df1f410960.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Valve отменяет Steam Next Fest в феврале 2027 года из-за задержек в модерации",
+      "body": "Компания Valve приняла решение отменить Steam Next Fest, запланированный на февраль 2027 года, в связи с увеличением количества игр и контента, что привело к задержкам в процессе подачи и модерации. В блоге Valve сообщается о значительном росте числа новых партнеров, что также вызвало задержки в их регистрации. Разработчики инди-игр уже сообщали о переносе своих релизов из-за этих проблем. Valve работает над улучшением процессов, нанимая дополнительный персонал и разрабатывая новые инструменты для упрощения работы. Все разработчики, зарегистрированные на февральский фестиваль, будут автоматически исключены из списка участников. Компания надеется, что улучшения будут готовы к следующему мероприятию в июне 2027 года."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/steam-cancels-the-february-2027-next-fest-cover6b0df1f410960.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-01T17:36:24.807064+00:00",
+    "category": "business",
+    "reason": "Valve отменяет февральский Steam Next Fest из-за перегрузки и задержек модерации — платформенное решение, затрагивающее множество инди-разработчиков.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-02T14:15:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-01T20:35:35.374155+03:00",
+    "updated_at": "2026-12-01T17:38:04.574889+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "a8c7686a7143",
+      "title": "Tencent-owned Yager files for insolvency after over a decade of tumultuous projects",
+      "source": "Game Developer",
+      "url": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century",
+      "published_at": "Mon, 30 Nov 2026 19:15:00 GMT",
+      "snippet": "Despite active work and Tencent majority ownership, the studio filed for insolvency with German authorities.",
+      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt6cd41aacb7b48308/6b0dbf422ccec96996e49534/duneawakening.jpg?width=720&quality=80&disable=upscale"
+    },
+    "draft": {
+      "headline": "Yager, студия Spec Ops: The Line, подала уведомление о неплатёжеспособности в Берлине",
+      "body": "Студия Yager Development, основанная в 1999 году и находящаяся под контролем Tencent с 2021 года, подала предварительное уведомление о неплатёжеспособности в берлинский суд. С момента выхода игры Spec Ops: The Line в 2012 году компания не смогла достичь значительного финансового успеха. В 2023 году был отменен проект Hyenas, над которым студия работала совместно с Sega и Creative Assembly. В настоящее время Yager занимается со-разработкой и поддержкой Dune: Awakening с 2022 года, а также работает над шутером Exoborne в сотрудничестве с Sharkmob, который еще не вышел. Информацию об этом обнаружил GamesIndustry.biz и подтвердил GameDeveloper.com."
+    },
+    "image": {
+      "url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt6cd41aacb7b48308/6b0dbf422ccec96996e49534/duneawakening.jpg?disable=upscale&width=1200&height=630&fit=crop",
+      "source": "og",
+      "attribution": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-01T17:36:50.811321+00:00",
+    "category": "business",
+    "reason": "Студия Yager (Tencent) подала на неплатёжеспособность — значимое событие для рынка, очередной сигнал проблем в индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-02T15:00:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-01T20:35:35.374155+03:00",
+    "updated_at": "2026-12-01T17:38:04.579186+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "da2aa342f217",
+      "title": "Star Wars Eclipse staff reportedly affected by Quantic Dream restructuring",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring",
+      "published_at": "Tue, 01 Dec 2026 12:25:30 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/eclipse_VYeM4uU.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Quantic Dream employees working on Star Wars Eclipse have reportedly been impacted by <a href=\"https://www.gamesindustry.biz/quantic-dream-cancels-first-multiplayer-title-spellcaste",
+      "image_url": "https://assetsio.gnwcdn.com/eclipse_VYeM4uU.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Реструктуризация Quantic Dream затронула сотрудников Star Wars Eclipse",
+      "body": "По данным профсоюза Le Syndicat des Travailleureuses du Jeu Vidéo (STJV), несколько сотрудников, работающих над Star Wars Eclipse, были сокращены в ходе реструктуризации, начавшейся в этом году. В общей сложности около 100 человек из обеих команд подверглись изменениям. В мае Quantic Dream закрыла бесплатную MOBA Spellcasters Chronicles всего через три месяца после запуска, после чего началась реструктуризация и перераспределение сотрудников, включая тех, кто работает над Eclipse. Разработка Star Wars Eclipse, анонсированного в конце 2021 года, продолжается, однако с тех пор не было представлено новых материалов. Студия сообщила через IGN, что у команды есть все необходимые ресурсы для завершения проекта, но дальнейших комментариев по поводу увольнений не будет."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/eclipse_VYeM4uU.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-01T17:37:20.504179+00:00",
+    "category": "business",
+    "reason": "Реструктуризация Quantic Dream затронула сотрудников Star Wars Eclipse — важная новость о судьбе крупного проекта и увольнениях.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-02T15:45:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-01T20:35:35.374155+03:00",
+    "updated_at": "2026-12-01T17:38:04.581668+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "9b4473c5c29a",
+      "title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
+      "published_at": "Tue, 01 Dec 2026 13:37:20 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/GTA6_5nov-(1).jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Everyone knows <a href=\"https://www.eurogamer.net/gta-6-walkthrough\">Grand Theft Auto 6</a> sold incredibly well at launch - it shifted <a href=\"https://www.eurogamer.net/gta-6-bigges",
+      "image_url": "https://assetsio.gnwcdn.com/GTA6_5nov-(1).jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "GTA 6 заняла 40% игрового времени на PS5 и Xbox Series X/S в первую неделю после релиза",
+      "body": "По данным аналитика Матта Пискателлы, игра Grand Theft Auto 6 составила более 40% всего игрового времени на PlayStation 5 в США и на Xbox Series X/S по всему миру в неделю своего запуска, завершившуюся 21 ноября. 58% отслеживаемых игроков PS5 в США и 53% игроков Xbox по всему миру играли в GTA 6 за этот период. Среднее время игры составило 21,1 часа на PS5 и 23,5 часа на Xbox. Ни одна другая игра не заняла более 7% игрового времени за ту же неделю. Кроме того, GTA 6 способствовала росту популярности GTA 5 Enhanced, который поднялся с 41-го на 15-е место в чартах. На данный момент лишь несколько игроков завершили игру на 100%, все они на Xbox."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/GTA6_5nov-(1).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-01T17:37:40.755474+00:00",
+    "category": "business",
+    "reason": "GTA 6 заняла около 40% всего игрового времени на PS5 и Xbox в неделю запуска — яркий показатель масштаба релиза для всей индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-03T09:00:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-01T20:35:35.374155+03:00",
+    "updated_at": "2026-12-01T17:38:04.583982+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "cfedd1cf89bd",
+      "title": "Monster Hunter Wilds' expansion, Ascendance, isn't just adding new stuff: it's also addressing one of my main complaints about the base game",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/monster-hunter-wilds-ascendance-saturation-filter-changes",
+      "published_at": "Tue, 01 Dec 2026 16:22:10 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/MH_Wilds_Ascendance.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Today, Capcom <a href=\"https://x.com/monsterhunter/status/2127432768191664491\">posted an announcement</a> about how it's leveraging community voices in the development of <a hre",
+      "image_url": "https://assetsio.gnwcdn.com/MH_Wilds_Ascendance.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Capcom учитывает отзывы игроков при разработке расширения Ascendance для Monster Hunter Wilds",
+      "body": "Capcom опубликовала информацию о том, как она использует отзывы сообщества в процессе разработки расширения Ascendance для Monster Hunter Wilds. Контент-мейкер Arc Knight, после превью-сессии, отметил, что разработчики работают над улучшением визуального оформления, включая более яркие и интересные локации. В частности, он упомянул, что локация Oilwell Basin, где игроки сражаются с монстром Teostra, стала выглядеть более насыщенно. Это заявление является мнением блогера, а не официальной формулировкой от Capcom. Ранее игроки критиковали «серую» картинку игры при запуске, что привело к созданию модов и видео с рекомендациями по настройкам. Кроме того, новая локация Skybound Eyrie, представленная в расширении, отличается более ярким дизайном. Несмотря на первоначальные продажи в 1 миллион копий за 24 часа, интерес к игре, судя по всему, снизился: Monster Hunter World продалась не менее чем в 30 миллионов копий, в то время как Wilds — только в 11 миллионов."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/MH_Wilds_Ascendance.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/monster-hunter-wilds-ascendance-saturation-filter-changes"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-01T17:38:04.570586+00:00",
+    "category": "update",
+    "reason": "Capcom раскрыла детали расширения Ascendance для Monster Hunter Wilds, включая правки по отзывам сообщества — значимое обновление крупной игры.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-03T09:45:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-01T20:35:35.374155+03:00",
+    "updated_at": "2026-12-01T17:38:04.586257+00:00",
     "feedback": "auto"
   }
 ]

@@ -15,7 +15,8 @@
     "https://www.videogameschronicle.com/news/ubisoft-defends-calling-skull-bones-a-quadruple-a-game-in-lawsuit/",
     "https://www.dexerto.com/gta/gta-6-shatters-streaming-records-with-420m-hours-watched-as-burntpeanut-ishowspeed-dominate-3431545/",
     "https://www.nintendolife.com/news/2026/11/team-cherry-special-presentation-will-share-hollow-knight-silksong-dlc-news-today",
-    "https://www.eurogamer.net/gta-6-boxed-physical-sales-uk"
+    "https://www.eurogamer.net/gta-6-boxed-physical-sales-uk",
+    "https://www.videogameschronicle.com/news/story-of-seasons-and-rune-factory-developer-marvelous-is-offering-early-retirement-as-it-tries-to-cut-65-jobs/"
   ],
   "published": [
     {
@@ -73,10 +74,13 @@
     {
       "url": "https://www.eurogamer.net/gta-6-boxed-physical-sales-uk",
       "published_at": "2026-12-01T07:43:23.498400+00:00"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/news/story-of-seasons-and-rune-factory-developer-marvelous-is-offering-early-retirement-as-it-tries-to-cut-65-jobs/",
+      "published_at": "2026-12-01T17:35:35.349447+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.videogameschronicle.com/news/story-of-seasons-and-rune-factory-developer-marvelous-is-offering-early-retirement-as-it-tries-to-cut-65-jobs/",
     "https://www.videogameschronicle.com/news/the-simpsons-hit-run-remake-may-have-been-cancelled-as-developer-drops-hints-they-were-working-on-it/",
     "https://www.nintendolife.com/news/2026/11/watch-team-cherrys-cherry-time-special-presentation-live",
     "https://www.gamesradar.com/games/the-elder-scrolls/the-elder-scrolls-6-sentinel-is-progressing-at-a-really-good-clip-todd-howard-says-weve-known-for-a-very-very-very-long-time-that-its-hammerfell/",
@@ -84,99 +88,109 @@
     "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
     "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map",
     "https://www.polygon.com/zenimax-bethesda-softworks-name-change-fallout-elder-scrolls/",
-    "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy"
+    "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy",
+    "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes",
+    "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century",
+    "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring",
+    "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
+    "https://www.eurogamer.net/monster-hunter-wilds-ascendance-saturation-filter-changes"
   ],
   "rejected": [
     {
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
-      "rejected_at": "2026-11-30T16:51:05.660076+00:00",
+      "url": "https://www.gamespot.com/articles/kirby-and-the-world-beyond-gets-march-2027-release-date/",
+      "rejected_at": "2026-12-01T17:35:39.212296+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/kirby-and-the-world-beyond-gets-march-2027-release-date/"
+    },
+    {
+      "url": "https://insider-gaming.com/metro-2039-gone-gold-official/",
+      "rejected_at": "2026-12-01T17:35:39.212296+00:00",
       "reason": "editor rejected"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "41bc55a68a59",
-        "title": "GTA 6 The Album tops the Billboard 200, becoming the first video game soundtrack to even reach the top 20",
+        "id": "a7bb7c1e3ad6",
+        "title": "The ninth Professor Layton game has been announced, and will be set in Japan for the first time",
         "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/gta-6-the-album-tops-the-billboard-200-becoming-the-first-video-game-soundtrack-to-even-reach-the-top-20/",
-        "published_at": "Mon, 30 Nov 2026 16:24:41 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/09/gta-6-album.jpg\" /> The 34-track album was joined by a 57-track Deluxe Edition a few days later",
+        "url": "https://www.videogameschronicle.com/news/the-ninth-professor-layton-game-has-been-announced-and-will-be-set-in-japan-for-the-first-time/",
+        "published_at": "Tue, 01 Dec 2026 12:54:45 +0000",
+        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/professor-layton-kaguya.jpg\" /> Professor Layton and Moon Princess Kaguya will be the second title in a planned trilogy",
         "image_url": null
       },
-      "added_at": "2026-11-30T16:51:05.660076+00:00"
+      "added_at": "2026-12-01T17:35:39.212296+00:00"
     },
     {
       "candidate": {
-        "id": "4c479dee717a",
-        "title": "RuneScape Dev Urges Players To Change Passwords After Holiday Data Breach",
-        "source": "GameSpot",
-        "url": "https://www.gamespot.com/articles/runescape-dev-urges-players-to-change-passwords-after-holiday-data-breach/",
-        "published_at": "Mon, 30 Nov 2026 16:08:03 +0000",
-        "snippet": "<p class=\"wp-block-paragraph\">While everyone was full of turkey after the Thanksgiving holiday, developer Jagex was working to contain a data breach that exposed the emails and (potentially) passwords of <a href=\"https://www.gamespot.com/games/runescape/\">RuneScape</a> players. </p> <p class=\"wp-blo",
-        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/rs-image.jpg?w=300"
+        "id": "600b76b7eded",
+        "title": "Skyblivion gets a delay-by-another-name as it announces it's 'officially locked in a release date' for 2027",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-elder-scrolls/skyblivion-gets-a-delay-by-another-name-as-it-announces-its-officially-locked-in-a-release-date-for-2027/",
+        "published_at": "Tue, 01 Dec 2026 15:14:31 +0000",
+        "snippet": "Hey, I'm still excited.",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/W9ozoTDTAMCfESuFHc84bc-1920-80.jpg"
       },
-      "added_at": "2026-11-30T16:51:05.660076+00:00"
+      "added_at": "2026-12-01T17:35:39.212296+00:00"
     },
     {
       "candidate": {
-        "id": "ffd51fb929f6",
-        "title": "UK YouTuber is Being Sued For Nearly $200 Million by Build a Rocket Boy Over MindsEye’s Failure",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/uk-youtuber-is-being-sued-for-nearly-200-million-by-build-a-rocket-boy-over-mindseyes-failure/",
-        "published_at": "Mon, 30 Nov 2026 13:31:34 +0000",
-        "snippet": "<p>A UK YouTuber who goes by the name 'CYBERBOI' has said he's being sued for nearly $200 million by Build a Rocket Boy, the developer of MindsEye.</p> <p>The post <a href=\"https://insider-gaming.com/uk-youtuber-is-being-sued-for-nearly-200-million-by-build-a-rocket-boy-over-mindseyes-failure/\">UK Y",
-        "image_url": null
-      },
-      "added_at": "2026-11-30T16:51:05.660076+00:00"
-    },
-    {
-      "candidate": {
-        "id": "a7efcbbe0967",
-        "title": "CD Projekt Red's Witcher IP experiences 44% revenue growth in Q3",
+        "id": "02a710757cff",
+        "title": "Fenris Creations reduces headcount in Reykjavik, similar plans proposed for London studio",
         "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3",
-        "published_at": "Mon, 30 Nov 2026 13:09:10 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/ffc6d43b9db463986164fd01edf037ee_q90_1280x720.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>While CD Projekt Red saw drops in both sales revenue and net profit during its third quarter, the developer recorded a 44% increase in game revenue for",
-        "image_url": "https://assetsio.gnwcdn.com/ffc6d43b9db463986164fd01edf037ee_q90_1280x720.png?width=690&quality=85&format=jpg&auto=webp"
+        "url": "https://www.gamesindustry.biz/fenris-creations-reduces-headcount-in-reykjavik-similar-plans-proposed-for-london-studio",
+        "published_at": "Tue, 01 Dec 2026 10:48:00 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/fenris-creations.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Eve Online developer Fenris Creations has announced layoffs to put itself on \"sustainable footing\" amidst continued uncertainty in the games industry.</p> <p><a href=\"https://www.",
+        "image_url": "https://assetsio.gnwcdn.com/fenris-creations.webp?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-11-30T16:51:05.660076+00:00"
+      "added_at": "2026-12-01T17:35:39.212296+00:00"
     },
     {
       "candidate": {
-        "id": "3c933921eeb9",
-        "title": "Metro's GameCentral shuts down after 23 years",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-years",
-        "published_at": "Mon, 30 Nov 2026 14:49:40 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/metro-gamecentra-1024x542.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Metro's gaming section GameCentral is coming to an end after 23 years.</p> <p><a href=\"https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-years\">Read mo",
-        "image_url": "https://assetsio.gnwcdn.com/metro-gamecentra-1024x542.webp?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-11-30T16:51:05.660076+00:00"
-    },
-    {
-      "candidate": {
-        "id": "95dff2d2fdc3",
-        "title": "Arc Raiders devs reveal \"our first permanent take on PvE,\" a new map condition called Ceasefire",
+        "id": "3a0a7e376339",
+        "title": "Diablo and StarCraft to receive new \"love\" from Blizzard thanks to team overseeing \"legacy games\"",
         "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/third-person-shooter/arc-raiders-devs-reveal-our-first-permanent-take-on-pve-a-new-map-condition-called-ceasefire-that-is-always-live-on-at-least-one-map/",
-        "published_at": "Mon, 30 Nov 2026 16:30:25 +0000",
-        "snippet": "Arc Raiders' PvE mode is here to stay",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/A7XEPGWbDZmaQWcMWk2X7T-1920-80.jpg"
+        "url": "https://www.gamesradar.com/games/diablo/diablo-and-starcraft-to-receive-new-love-from-blizzard-as-world-of-warcraft-exec-steps-into-role-leading-dedicated-team-overseeing-legacy-games/",
+        "published_at": "Tue, 01 Dec 2026 17:25:50 +0000",
+        "snippet": "\"They deserve all the love they can get\"",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/3YWfuhqbzdkKC9cu23sfSa-1920-80.png"
       },
-      "added_at": "2026-11-30T16:51:05.660076+00:00"
+      "added_at": "2026-12-01T17:35:39.212296+00:00"
     },
     {
       "candidate": {
-        "id": "45793e81f0e1",
-        "title": "Pokémon Winds and Waves Starters Appear in “Evergreen” New Pokémon Music Video",
+        "id": "2299a023bd23",
+        "title": "G2 Continues G2 Gozen Valorant Game Changers Team",
         "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/pokemon-winds-and-waves-starters-appear-in-evergreen-new-pokemon-music-video/",
-        "published_at": "Mon, 30 Nov 2026 16:26:41 +0000",
-        "snippet": "<p>Pokémon debuted a special music video, \"Evergreen\" on November 30, 2026 with a special feature of the Winds &#38; Waves starters.</p> <p>The post <a href=\"https://insider-gaming.com/pokemon-winds-and-waves-starters-appear-in-evergreen-new-pokemon-music-video/\">Pokémon Winds and Waves Starters App",
+        "url": "https://insider-gaming.com/g2-continues-g2-gozen-valorant-game-changers-team/",
+        "published_at": "Tue, 01 Dec 2026 16:57:12 +0000",
+        "snippet": "<p>Despite earlier reports suggesting the team was set to disband, Valorant Game Changers team G2 Gozen will continue in 2027</p> <p>The post <a href=\"https://insider-gaming.com/g2-continues-g2-gozen-valorant-game-changers-team/\">G2 Continues G2 Gozen Valorant Game Changers Team</a> appeared first o",
         "image_url": null
       },
-      "added_at": "2026-11-30T16:51:05.660076+00:00"
+      "added_at": "2026-12-01T17:35:39.212296+00:00"
+    },
+    {
+      "candidate": {
+        "id": "8f299c5873f0",
+        "title": "Classic SNES RPGs Lufia I & II Will Rise On Switch 1 & 2 April 2027",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/classic-snes-rpgs-lufia-i-and-ii-will-rise-on-switch-1-and-2-april-2027",
+        "published_at": "Tue, 01 Dec 2026 15:30:00 GMT",
+        "snippet": "<p><strong>A Sinistral Saga.</strong></p><p><strong>Lufia</strong> is making a comeback in 2027 thanks to Clear River Games and Taito, and we won't have to wait <em>too</em> long into the year to get our hands on the first two games in the series on Switch 1 and 2.</p><p><a href=\"https://www.nintend",
+        "image_url": "https://images.nintendolife.com/f473b1b1d5fc9/large.jpg"
+      },
+      "added_at": "2026-12-01T17:35:39.212296+00:00"
+    },
+    {
+      "candidate": {
+        "id": "a41a025f5509",
+        "title": "GTA 6’s Console Launch Took A Chunk Out Of Steam’s November Revenue, Analyst Says",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/gta-6-console-launch-took-a-chunk-out-of-steams-november-revenue-analyst-says/",
+        "published_at": "Tue, 01 Dec 2026 17:09:37 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">To state the obvious, <a href=\"https://www.gamespot.com/articles/gta-6-guides-hub-how-to-do-everything-in-grand-theft-auto-6/\">Grand Theft Auto 6</a> made bank in just its first few days of release. Coupled with preorders, Rockstar's new console-exclusive caper <a href=",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-11.jpg?w=300"
+      },
+      "added_at": "2026-12-01T17:35:39.212296+00:00"
     }
   ]
 }

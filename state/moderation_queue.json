@@ -459,12 +459,12 @@
     "approved_at": "2026-11-27T10:28:36.726320+00:00",
     "category": "business",
     "reason": "Свежий рыночный отчёт: GTA 6 вызвала резкий рост физических продаж в Великобритании, хотя в коробке нет диска. Это заметный индустриальный сдвиг и одна из самых обсуждаемых тем дня.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-01T09:00:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-27T13:28:03.460669+03:00",
-    "updated_at": "2026-11-30T16:51:01.026562+00:00",
+    "updated_at": "2026-12-01T07:43:23.499361+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {
@@ -641,10 +641,10 @@
     "reason": "Todd Howard подтвердил, что The Elder Scrolls 6: Sentinel продвигается хорошими темпами. Это одна из самых ожидаемых RPG, поэтому любое официальное обновление значимо для индустрии.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-01T09:45:00+03:00",
+    "scheduled_at": "2026-12-01T16:30:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-29T15:37:48.509897+03:00",
-    "updated_at": "2026-11-30T16:51:01.028679+00:00",
+    "updated_at": "2026-12-01T07:43:23.502618+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {
@@ -677,10 +677,10 @@
     "reason": "Первый крупный апдейт Subnautica 2 с новой зоной и мех-костюмом — значимое обновление для одной из заметных survival-игр.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-01T10:30:00+03:00",
+    "scheduled_at": "2026-12-01T17:15:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-29T16:38:42.399183+03:00",
-    "updated_at": "2026-11-30T16:51:01.030718+00:00",
+    "updated_at": "2026-12-01T07:43:23.505682+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {

@@ -14,7 +14,8 @@
     "https://www.eurogamer.net/marvelous-developer-volentary-redundancy-amidst-console-business-restructuring",
     "https://www.videogameschronicle.com/news/ubisoft-defends-calling-skull-bones-a-quadruple-a-game-in-lawsuit/",
     "https://www.dexerto.com/gta/gta-6-shatters-streaming-records-with-420m-hours-watched-as-burntpeanut-ishowspeed-dominate-3431545/",
-    "https://www.nintendolife.com/news/2026/11/team-cherry-special-presentation-will-share-hollow-knight-silksong-dlc-news-today"
+    "https://www.nintendolife.com/news/2026/11/team-cherry-special-presentation-will-share-hollow-knight-silksong-dlc-news-today",
+    "https://www.eurogamer.net/gta-6-boxed-physical-sales-uk"
   ],
   "published": [
     {
@@ -68,10 +69,13 @@
     {
       "url": "https://www.nintendolife.com/news/2026/11/team-cherry-special-presentation-will-share-hollow-knight-silksong-dlc-news-today",
       "published_at": "2026-11-30T16:51:01.023568+00:00"
+    },
+    {
+      "url": "https://www.eurogamer.net/gta-6-boxed-physical-sales-uk",
+      "published_at": "2026-12-01T07:43:23.498400+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.eurogamer.net/gta-6-boxed-physical-sales-uk",
     "https://www.videogameschronicle.com/news/story-of-seasons-and-rune-factory-developer-marvelous-is-offering-early-retirement-as-it-tries-to-cut-65-jobs/",
     "https://www.videogameschronicle.com/news/the-simpsons-hit-run-remake-may-have-been-cancelled-as-developer-drops-hints-they-were-working-on-it/",
     "https://www.nintendolife.com/news/2026/11/watch-team-cherrys-cherry-time-special-presentation-live",

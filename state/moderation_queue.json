@@ -675,12 +675,12 @@
     "approved_at": "2026-11-29T13:39:35.858743+00:00",
     "category": "update",
     "reason": "Первый крупный апдейт Subnautica 2 с новой зоной и мех-костюмом — значимое обновление для одной из заметных survival-игр.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-03T12:00:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-29T16:38:42.399183+03:00",
-    "updated_at": "2026-12-02T15:42:52.580306+00:00",
+    "updated_at": "2026-12-03T09:00:23.592706+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {

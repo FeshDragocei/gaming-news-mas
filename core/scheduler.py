@@ -28,6 +28,8 @@ class SchedulerConfig(BaseModel):
         default_factory=lambda: list(range(8, 23))
     )
     max_posts_per_run: int = 10
+    #: Максимум активных постов в очереди. None = max_posts_per_day.
+    queue_limit: int | None = None
     lock_path: Path = Field(
         default_factory=lambda: ROOT_DIR / "state" / "scheduler.lock"
     )
@@ -104,7 +106,10 @@ class Scheduler:
             for item in self.queue.list()
             if item.status not in ("published", "skipped")
         ]
-        if len(active) >= self.settings.max_posts_per_day:
+        queue_limit = (
+            self.config.queue_limit or self.settings.max_posts_per_day
+        )
+        if len(active) >= queue_limit:
             return CycleResult(
                 skipped=True,
                 reason="queue full",

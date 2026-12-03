@@ -92,6 +92,7 @@ def build_scheduler(
     collect_hours=None,
     clock=None,
     fetcher=None,
+    queue_limit=None,
 ) -> Scheduler:
     return Scheduler(
         settings=make_settings(),
@@ -104,6 +105,7 @@ def build_scheduler(
             interval_minutes=1,
             collect_hours=collect_hours or list(range(8, 23)),
             lock_path=tmp_path / "scheduler.lock",
+            queue_limit=queue_limit,
         ),
         candidate_fetcher=fetcher or (lambda: [make_candidate()]),
         clock=clock or (lambda: NOW),
@@ -262,6 +264,33 @@ def test_run_once_skips_when_queue_full(tmp_path):
     assert result.skipped is True
     assert "queue full" in result.reason
     assert orchestrator.calls == 0
+
+
+def test_run_once_respects_custom_queue_limit(tmp_path):
+    from types import SimpleNamespace
+
+    orchestrator = FakeOrchestrator()
+    queue = FakeQueue()
+    queue.items = [
+        SimpleNamespace(
+            status="scheduled",
+            scheduled_at="2026-11-23T09:00:00+03:00",
+        )
+        for _ in range(12)
+    ]
+    scheduler = build_scheduler(
+        tmp_path,
+        orchestrator=orchestrator,
+        queue=queue,
+        collect_hours=[12],
+        queue_limit=20,
+    )
+
+    result = scheduler.run_once()
+
+    assert result.skipped is False
+    assert "queue full" not in result.reason
+    assert orchestrator.calls == 1
 
 
 class FakeHeartbeat:

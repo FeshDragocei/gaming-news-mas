@@ -276,6 +276,7 @@ def collect(queue: ModerationQueue, state_store: StateStore) -> dict:
             interval_minutes=settings.post_interval_minutes,
             collect_hours=list(range(8, 23)),
             max_posts_per_run=settings.max_posts_per_day,
+            queue_limit=int(os.environ.get("QUEUE_LIMIT", "20")),
             lock_path=ROOT / "state" / "scheduler.lock",
         ),
         candidate_fetcher=lambda: fetch_candidates(

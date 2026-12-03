@@ -6,6 +6,7 @@ from core.config import Settings
 from core.images import ImageResult
 from core.publisher import PublishOutcome
 from core.queue import ModerationItem, ModerationQueue
+from core.scheduler import Scheduler, SchedulerConfig
 from core.state import PublishedEntry, StateData, StateStore, record_published
 from harness.curator_schema import Candidate
 from harness.editor_schema import EditorOutput

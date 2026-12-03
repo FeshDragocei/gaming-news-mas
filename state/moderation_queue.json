@@ -999,12 +999,12 @@
     "approved_at": "2026-12-01T17:38:04.570586+00:00",
     "category": "update",
     "reason": "Capcom раскрыла детали расширения Ascendance для Monster Hunter Wilds, включая правки по отзывам сообщества — значимое обновление крупной игры.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-03T09:45:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-01T20:35:35.374155+03:00",
-    "updated_at": "2026-12-01T17:38:04.586257+00:00",
+    "updated_at": "2026-12-03T06:45:22.639893+00:00",
     "feedback": "auto"
   }
 ]

@@ -18,7 +18,8 @@
     "https://www.eurogamer.net/gta-6-boxed-physical-sales-uk",
     "https://www.videogameschronicle.com/news/story-of-seasons-and-rune-factory-developer-marvelous-is-offering-early-retirement-as-it-tries-to-cut-65-jobs/",
     "https://www.nintendolife.com/news/2026/11/watch-team-cherrys-cherry-time-special-presentation-live",
-    "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s"
+    "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
+    "https://www.eurogamer.net/monster-hunter-wilds-ascendance-saturation-filter-changes"
   ],
   "published": [
     {
@@ -88,6 +89,10 @@
     {
       "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
       "published_at": "2026-12-03T06:00:22.764831+00:00"
+    },
+    {
+      "url": "https://www.eurogamer.net/monster-hunter-wilds-ascendance-saturation-filter-changes",
+      "published_at": "2026-12-03T06:45:22.638855+00:00"
     }
   ],
   "approved_urls": [
@@ -100,8 +105,7 @@
     "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy",
     "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes",
     "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century",
-    "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring",
-    "https://www.eurogamer.net/monster-hunter-wilds-ascendance-saturation-filter-changes"
+    "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring"
   ],
   "rejected": [
     {

@@ -567,12 +567,12 @@
     "approved_at": "2026-11-27T13:28:46.676414+00:00",
     "category": "cancellation",
     "reason": "VGC сообщает, что ремейк The Simpsons: Hit & Run мог быть отменён, а разработчик намекает, что работал над ним. Отмена ремейка культовой игры — заметная новость для широкой аудитории, а VGC входит в список авторитетных источников.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-03T10:30:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-11-27T16:28:03.815783+03:00",
-    "updated_at": "2026-12-02T01:12:08.755409+00:00",
+    "updated_at": "2026-12-03T07:31:09.465281+00:00",
     "feedback": "hour 4 is outside allowed hours"
   },
   {

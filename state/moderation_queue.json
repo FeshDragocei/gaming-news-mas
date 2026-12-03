@@ -963,12 +963,12 @@
     "approved_at": "2026-12-01T17:37:40.755474+00:00",
     "category": "business",
     "reason": "GTA 6 заняла около 40% всего игрового времени на PS5 и Xbox в неделю запуска — яркий показатель масштаба релиза для всей индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-03T09:00:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-01T20:35:35.374155+03:00",
-    "updated_at": "2026-12-01T17:38:04.583982+00:00",
+    "updated_at": "2026-12-03T06:00:22.765869+00:00",
     "feedback": "auto"
   },
   {

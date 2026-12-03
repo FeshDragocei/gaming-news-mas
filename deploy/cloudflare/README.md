@@ -35,11 +35,28 @@
    15 8-18/3 * * *
    ```
 
+   - `GITHUB_TOKEN` = PAT, тип **Secret**
+   - `TEST_KEY` = любая длинная случайная строка, тип **Secret** (для ручной проверки)
+5. Settings → **Triggers** → **Cron Triggers** → добавить три строки:
+   ```
+   0,45 6-18/3 * * *
+   30 7-18/3 * * *
+   15 8-18/3 * * *
+   ```
+
 ## 3. Проверить
 
-- В Worker → Triggers нажми **Test** / **Send test event** для cron.
-- GitHub → Actions → publish-v2: должен появиться прогон `workflow_dispatch` от `FeshDragocei`.
-- В логе шага **Run one cycle** — `mode: live`, затем публикация.
+1. Settings → **Domains & Routes**: включён адрес вида
+   `https://gaming-news-cron.<твой-поддомен>.workers.dev`.
+2. Открой в браузере:
+   `https://gaming-news-cron.<твой-поддомен>.workers.dev/?key=<TEST_KEY>`
+3. Должно ответить `dispatched`.
+4. GitHub → Actions → publish-v2: появится прогон `workflow_dispatch` от `FeshDragocei`.
+   В логе шага **Run one cycle** — `mode: live`, затем публикация.
+
+Если ответ `failed 401` — PAT без права Actions или истёк.
+Если `failed 404` — неверные `GITHUB_REPO`/`WORKFLOW_FILE`.
+Если `404 Not found` в браузере — неверный `key` или `TEST_KEY` не задан.
 
 ## Взаимодействие с GitHub schedule
 

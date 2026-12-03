@@ -855,12 +855,12 @@
     "approved_at": "2026-12-01T17:36:24.807064+00:00",
     "category": "business",
     "reason": "Valve отменяет февральский Steam Next Fest из-за перегрузки и задержек модерации — платформенное решение, затрагивающее множество инди-разработчиков.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-03T15:45:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-01T20:35:35.374155+03:00",
-    "updated_at": "2026-12-02T15:42:52.598911+00:00",
+    "updated_at": "2026-12-03T12:45:22.808049+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {

@@ -23,7 +23,8 @@
     "https://www.videogameschronicle.com/news/the-simpsons-hit-run-remake-may-have-been-cancelled-as-developer-drops-hints-they-were-working-on-it/",
     "https://www.gamesradar.com/games/the-elder-scrolls/the-elder-scrolls-6-sentinel-is-progressing-at-a-really-good-clip-todd-howard-says-weve-known-for-a-very-very-very-long-time-that-its-hammerfell/",
     "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
-    "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/"
+    "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+    "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map"
   ],
   "published": [
     {
@@ -113,10 +114,13 @@
     {
       "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
       "published_at": "2026-12-03T09:45:22.670105+00:00"
+    },
+    {
+      "url": "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map",
+      "published_at": "2026-12-03T10:31:07.117985+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map",
     "https://www.polygon.com/zenimax-bethesda-softworks-name-change-fallout-elder-scrolls/",
     "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy",
     "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes",

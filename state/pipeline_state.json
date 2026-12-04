@@ -35,7 +35,8 @@
     "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal",
     "https://www.polygon.com/pokemon-emerald-crystal-collection-30th-anniversary/",
     "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red",
-    "https://www.nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy"
+    "https://www.nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy",
+    "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title"
   ],
   "published": [
     {
@@ -173,10 +174,13 @@
     {
       "url": "https://www.nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy",
       "published_at": "2026-12-04T11:16:02.326224+00:00"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title",
+      "published_at": "2026-12-04T12:00:24.525087+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title",
     "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/"
   ],
   "rejected": [

@@ -28,7 +28,8 @@
     "https://www.polygon.com/zenimax-bethesda-softworks-name-change-fallout-elder-scrolls/",
     "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy",
     "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes",
-    "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century"
+    "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century",
+    "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring"
   ],
   "published": [
     {
@@ -138,16 +139,21 @@
     {
       "url": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century",
       "published_at": "2026-12-04T06:00:24.245973+00:00"
+    },
+    {
+      "url": "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring",
+      "published_at": "2026-12-04T06:45:26.483169+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring",
     "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
     "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
     "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal",
     "https://www.polygon.com/pokemon-emerald-crystal-collection-30th-anniversary/",
     "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red",
-    "https://www.nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy"
+    "https://www.nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy",
+    "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title",
+    "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/"
   ],
   "rejected": [
     {
@@ -164,30 +170,6 @@
   "backlog": [
     {
       "candidate": {
-        "id": "95b8f4ba68d1",
-        "title": "Xbox outlines new developer initiatives, including an overhauled review process",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process",
-        "published_at": "Thu, 03 Dec 2026 16:33:29 GMT",
-        "snippet": "Xbox is making changes to its developer pipeline that promises major technical and logistical improvements.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blte0b4d3646275cb7b/66a9fdab55af506424d0caf3/Xbox_Header.png?width=720&quality=80&disable=upscale"
-      },
-      "added_at": "2026-12-04T06:00:28.561805+00:00"
-    },
-    {
-      "candidate": {
-        "id": "68898cdccac1",
-        "title": "Twitch’s new CEO is a big gamer and he already wants to find out what needs fixing",
-        "source": "Dexerto",
-        "url": "https://www.dexerto.com/twitch/twitchs-new-ceo-is-a-big-gamer-and-he-already-wants-to-find-out-what-needs-fixing-3433857/",
-        "published_at": "Thu, 03 Dec 2026 20:59:38 GMT",
-        "snippet": "Twitch has announced that Stephen Gillett will take over as CEO of the streaming platform in January 2027, replacing outgoing CEO Dan Clancy.",
-        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2024/08/19/twitchlogo.jpg?width=1080&quality=75&format=auto"
-      },
-      "added_at": "2026-12-04T06:00:28.561805+00:00"
-    },
-    {
-      "candidate": {
         "id": "98f3831cdb8e",
         "title": "Media publisher Future says its gaming brands are \"in transition\" as it posts £202m loss",
         "source": "GamesIndustry.biz",
@@ -196,31 +178,43 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/pc-gaming-show_DpqhYOR.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Future PLC, the publisher of PC Gamer, GamesRadar+, Edge and Retro Gamer, has classified those brands as \"in transition\" as it announced a &pound;202.2m loss in its full-year",
         "image_url": "https://assetsio.gnwcdn.com/pc-gaming-show_DpqhYOR.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-04T06:00:28.561805+00:00"
+      "added_at": "2026-12-04T06:45:28.708613+00:00"
     },
     {
       "candidate": {
-        "id": "bad3c16cb9a1",
-        "title": "Dino Patti: \"Playdead's lawyers were ruthless bulldogs, and I have a notebook full of lies, exaggerations and attempts to confuse the judge\"",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/dino-patti-playdeads-lawyers-were-ruthless-bulldogs-and-i-have-a-notebook-full-of-lies-exaggerations-and-attempts-to-confuse-the-judge",
-        "published_at": "Thu, 03 Dec 2026 14:58:20 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/limbo-game-wallpaper-12-1920x1080-2.jpg.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>After three days in court last week, Playdead co-founder Dino Patti shared his account of the <a href=\"https://www.gamesindustry.biz/playdead-co-founder-sla",
-        "image_url": "https://assetsio.gnwcdn.com/limbo-game-wallpaper-12-1920x1080-2.jpg.webp?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-04T06:00:28.561805+00:00"
-    },
-    {
-      "candidate": {
-        "id": "25f802153dcb",
-        "title": "Google unveils new AI game dev tool called Pillowfort",
+        "id": "95b8f4ba68d1",
+        "title": "Xbox outlines new developer initiatives, including an overhauled review process",
         "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
-        "published_at": "Thu, 03 Dec 2026 15:55:13 GMT",
-        "snippet": "Google's new 'experimental game creation tool,' called Pillowfort, is pitched as allowing developers to 'shape a playable 2D or 3D game within minutes.'",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt848e41c773c340db/6b11b9bfe29fa81af8c31933/maxresdefault.jpg?width=720&quality=80&disable=upscale"
+        "url": "https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process",
+        "published_at": "Thu, 03 Dec 2026 16:33:29 GMT",
+        "snippet": "Xbox is making changes to its developer pipeline that promises major technical and logistical improvements.",
+        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blte0b4d3646275cb7b/66a9fdab55af506424d0caf3/Xbox_Header.png?width=720&quality=80&disable=upscale"
       },
-      "added_at": "2026-12-04T06:00:28.561805+00:00"
+      "added_at": "2026-12-04T06:45:28.708613+00:00"
+    },
+    {
+      "candidate": {
+        "id": "d3a0e94636b9",
+        "title": "Fourteen Years of Flames: New Far-East WWII-Era FPS Revealed",
+        "source": "IGN",
+        "url": "https://www.ign.com/articles/fourteen-years-of-flames-new-far-east-wwii-era-fps-revealed",
+        "published_at": "Fri, 4 Dec 2026 00:00:00 +0000",
+        "snippet": "Developer Flames Studio has announced Fourteen Years of Flames, a new cinematic, linear, narrative-driven single-player first-person shooter set during Japan's invasion of China during the 1930s and '40s. Players will experience 16 battles through the eyes of seven different protagonists. It's in de",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/02/11-1796242029016.png"
+      },
+      "added_at": "2026-12-04T06:45:28.708613+00:00"
+    },
+    {
+      "candidate": {
+        "id": "f9ae35767ee6",
+        "title": "Darkshaper Caesar, a Stealth-Action Game Set in Supernatural Ancient Rome, Announced for PC",
+        "source": "IGN",
+        "url": "https://www.ign.com/articles/darkshaper-caesar-a-stealth-action-game-set-in-supernatural-ancient-rome-announced-for-pc",
+        "published_at": "Thu, 3 Dec 2026 23:00:00 +0000",
+        "snippet": "Developer Stormind Games has announced Darkshaper Caesar, a new stealth-action game set in a supernatural version of ancient Rome, where you play as Caesar's adopted son and designated assassin Artemius, who can draw on various light- and dark-shaping powers to aid in his stealthy quests to hunt and",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/02/darkshaper-caesar-kill-1796244093796.png"
+      },
+      "added_at": "2026-12-04T06:45:28.708613+00:00"
     }
   ]
 }

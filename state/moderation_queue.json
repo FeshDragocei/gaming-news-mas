@@ -927,12 +927,12 @@
     "approved_at": "2026-12-01T17:37:20.504179+00:00",
     "category": "business",
     "reason": "Реструктуризация Quantic Dream затронула сотрудников Star Wars Eclipse — важная новость о судьбе крупного проекта и увольнениях.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-04T09:45:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-01T20:35:35.374155+03:00",
-    "updated_at": "2026-12-02T15:42:52.605776+00:00",
+    "updated_at": "2026-12-04T06:45:26.484342+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {
@@ -1221,6 +1221,78 @@
     "human_rewrites": 0,
     "created_at": "2026-12-04T09:00:24.256761+03:00",
     "updated_at": "2026-12-04T06:03:50.686900+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "5fac252af612",
+      "title": "Activision acquires Methodical Games to develop next Halo title",
+      "source": "Game Developer",
+      "url": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title",
+      "published_at": "Thu, 03 Dec 2026 20:30:00 GMT",
+      "snippet": "Despite numerous layoffs and studio divestitures, Xbox has acquired Methodical Games to lead development on a future Halo game.",
+      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt61f4923ddda4e3c4/6911d07165d9f3475e4cfe89/Halo_Header.png?width=720&quality=80&disable=upscale"
+    },
+    "draft": {
+      "headline": "Activision и Xbox приобрели Methodical Games для разработки следующей Halo",
+      "body": "Activision и Xbox объявили о приобретении студии Methodical Games, расположенной в Северной Каролине, для возглавления разработки следующей игры в серии Halo. Студия состоит из ветеранов индустрии, ранее работавших в Epic Games, Respawn Entertainment и Infinity Ward. Президент Activision Роберт Костич отметил, что Methodical Games «естественно подходит» для этой франшизы. Цена сделки не раскрыта. \n\nСтоит отметить, что Halo Studios, выпустившая ремейк Halo: Campaign Evolved, не была выбрана для разработки новой игры, в то время как Xbox сократил около 3200 сотрудников. В 2023 году Methodical Games привлекла финансирование от компании Bitkraft для создания мультиплеерной PvPvE-игры на выживание, но неясно, была ли начата её разработка и будет ли проект продолжен."
+    },
+    "image": {
+      "url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt61f4923ddda4e3c4/6911d07165d9f3475e4cfe89/Halo_Header.png?disable=upscale&width=1200&height=630&fit=crop",
+      "source": "og",
+      "attribution": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-04T06:46:05.480239+00:00",
+    "category": "business",
+    "reason": "Activision приобретает Methodical Games и ставит студию во главе следующей Halo — крупная бизнес-новость для одной из главных игровых франшиз.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-04T15:00:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-04T09:45:26.493551+03:00",
+    "updated_at": "2026-12-04T06:46:09.116619+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "78e31c6a10ae",
+      "title": "EA officially reveals Marvel’s Iron Man and promises the game ‘fans have always dreamed of’",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/",
+      "published_at": "Thu, 03 Dec 2026 16:12:26 +0000",
+      "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/img-daf45532-8c10-4ce6-8edb-1f4e1ca67906.jpg\" /> EA finally reveals the single-player action-adventure game developed by Motive",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "EA анонсировала игру Marvel’s Iron Man с выходом в 2027 году",
+      "body": "Компания Electronic Arts официально представила игру Marvel’s Iron Man, разрабатываемую студией Motive. Игра, которая будет одиночным экшеном, запланирована к выходу на PS5, Xbox Series X|S и PC в 2027 году. Сюжет игры будет сосредоточен на происхождении Тони Старка и его трансформации в супергероя. Разработчики обещают уникальный игровой опыт, включая инновационную боевую систему и возможность кастомизации доспехов. Более подробная информация будет представлена на специальной презентации ‘Iron Man Direct’ 20 января."
+    },
+    "image": {
+      "url": "https://www.videogameschronicle.com/files/2026/12/img-daf45532-8c10-4ce6-8edb-1f4e1ca67906.jpg",
+      "source": "og",
+      "attribution": "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-04T06:46:09.109540+00:00",
+    "category": "release",
+    "reason": "EA официально анонсировала Marvel’s Iron Man от Motive — значимый релизный анонс крупной игры по популярной лицензии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-04T15:45:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-04T09:45:26.493551+03:00",
+    "updated_at": "2026-12-04T06:46:09.119644+00:00",
     "feedback": "auto"
   }
 ]

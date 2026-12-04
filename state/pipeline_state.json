@@ -36,7 +36,8 @@
     "https://www.polygon.com/pokemon-emerald-crystal-collection-30th-anniversary/",
     "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red",
     "https://www.nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy",
-    "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title"
+    "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title",
+    "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/"
   ],
   "published": [
     {
@@ -178,11 +179,13 @@
     {
       "url": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title",
       "published_at": "2026-12-04T12:00:24.525087+00:00"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/",
+      "published_at": "2026-12-04T12:45:27.663975+00:00"
     }
   ],
-  "approved_urls": [
-    "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/"
-  ],
+  "approved_urls": [],
   "rejected": [
     {
       "url": "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch",

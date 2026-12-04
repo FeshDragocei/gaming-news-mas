@@ -891,12 +891,12 @@
     "approved_at": "2026-12-01T17:36:50.811321+00:00",
     "category": "business",
     "reason": "Студия Yager (Tencent) подала на неплатёжеспособность — значимое событие для рынка, очередной сигнал проблем в индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-04T09:00:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-01T20:35:35.374155+03:00",
-    "updated_at": "2026-12-02T15:42:52.603034+00:00",
+    "updated_at": "2026-12-04T06:00:24.246967+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {
@@ -1005,6 +1005,222 @@
     "human_rewrites": 0,
     "created_at": "2026-12-01T20:35:35.374155+03:00",
     "updated_at": "2026-12-03T06:45:22.639893+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "9142e53c7a6c",
+      "title": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
+      "published_at": "Thu, 03 Dec 2026 18:18:10 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/halo-infinite-master-chief.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Following Microsoft's decision to hand the Halo series to Activision after it seemingly all but closed previous developer Halo Studios as part of Xbox CEO Asha Sharma's d",
+      "image_url": "https://assetsio.gnwcdn.com/halo-infinite-master-chief.png?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Следующую Halo создаст студия Methodical Games, которую приобрела Microsoft",
+      "body": "Microsoft передала разработку серии Halo компании Activision в рамках масштабной перестройки, в результате которой Halo Studios фактически сведена во вспомогательную роль, сосредоточившись на поддержке сообщества и текущих играх. Новую игру Halo будет разрабатывать студия Methodical Games из Северной Каролины, основанная в 2022 году и пока не выпустившая ни одной игры. Руководитель студии Франческо Джильотти ранее работал ведущим программистом в играх Call of Duty, затем в Respawn, разработчике Apex Legends, и Epic Games. Activision подчеркивает, что команда Methodical Games обладает опытом работы над известными франшизами и стремится создать лучшую Halo в истории. В настоящее время проект находится на очень ранней стадии разработки."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/halo-infinite-master-chief.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-04T06:01:25.165588+00:00",
+    "category": "business",
+    "reason": "Следующую Halo будет делать Methodical Games под крылом Activision — крупная перестройка одной из ключевых франшиз Xbox. Это важнейшая бизнес-новость для платформы и индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-04T10:30:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-04T09:00:24.256761+03:00",
+    "updated_at": "2026-12-04T06:03:50.672185+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "9bc0b3d2dc10",
+      "title": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+      "published_at": "Thu, 03 Dec 2026 23:18:34 +0000",
+      "snippet": "Well, there it is.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Take-Two фактически подтвердила коммерческий релиз GTA 6 на PC",
+      "body": "Компания Take-Two отправила DMCA-уведомления против 11 репозиториев на GitHub, что произошло около 1 декабря. Эти уведомления затронули более 7 000 проектов из-за наличия форков, связанных с декомпиляцией и перекомпиляцией утёкших консольных сборок Xbox и PS5 в PC-версию игры. В уведомлениях упоминается, что несанкционированные проекты наносят ущерб «коммерческому релизу» GTA 6 до его выхода на PC, что косвенно подтверждает наличие PC-версии. Дата выхода игры не была названа."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-04T06:01:44.086093+00:00",
+    "category": "release",
+    "reason": "Take-Two в рамках борьбы с неофициальными портами фактически подтвердила коммерческий релиз GTA 6 на PC. Это важнейшая платформенная новость для самой ожидаемой игры.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-04T11:15:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-04T09:00:24.256761+03:00",
+    "updated_at": "2026-12-04T06:03:50.675232+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "02c1c2eb5915",
+      "title": "\"Flight, fight, forge\" - EA Motive is going all-in on Tony Stark as it aims to make \"the definitive Iron Man experience\"",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal",
+      "published_at": "Thu, 03 Dec 2026 16:01:20 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/Iron-man-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>EA has finally given us our first look at Marvel's Iron Man - the Motive-developed game that was first revealed <a href=\"https://www.eurogamer.net/ea-confirms-iron-man-single-player",
+      "image_url": "https://assetsio.gnwcdn.com/Iron-man-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "EA Motive представила Marvel's Iron Man и анонсировала релиз на 2027 год с геймплейным показом 20 января",
+      "body": "EA Motive показала первый полноценный трейлер игры Marvel's Iron Man, который был анонсирован четыре года назад. В трейлере Тони Старк в костюме Iron Man летает по открытому миру Чикаго и взаимодействует с Обадаем Стейном, известным как злодей Железный Монстр. Разработчики акцентируют внимание на механике полета, которая занимает важное место в игровом процессе. Игроки смогут использовать различные атаки, включая ракетные установки и мощные ближние атаки, а также сражаться с врагами, обладающими уникальными способностями. В игре будет доступна широкая кастомизация костюма Тони, позволяющая настраивать различные оружия и улучшения. Ожидается, что игра выйдет в 2027 году, а геймплейный показ состоится 20 января с трансляцией на YouTube и Disney+."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/Iron-man-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-04T06:02:12.516249+00:00",
+    "category": "release",
+    "reason": "EA Motive официально показала Marvel's Iron Man и заявила о цели сделать «эталонный» опыт про Тони Старка. Крупный анонс AAA-игры с большой аудиторией.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-04T12:00:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-04T09:00:24.256761+03:00",
+    "updated_at": "2026-12-04T06:03:50.678133+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "54f6dc3ceaff",
+      "title": "Pokémon Emerald and Crystal Collection Officially Releasing for Series' 30th Anniversary",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/pokemon-emerald-crystal-collection-30th-anniversary/",
+      "published_at": "Fri, 04 Dec 2026 02:00:17 GMT",
+      "snippet": "Gotta cash 'em all!",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/suicune-pokemon-sleep-2023.jpg"
+    },
+    "draft": {
+      "headline": "Nintendo отмечает 30-летие Pokémon переизданиями и новым мерчем",
+      "body": "В честь 30-летия серии Pokémon Nintendo анонсировала переиздание игр FireRed и LeafGreen, выпущенных в 2004 году, а также Pokémon XD: Gale of Darkness, вышедшей в 2005 году. Кроме того, компания представила новые волны мерча, включая товары по играм Emerald (2004) и Crystal (2000). В рамках празднования также доступны карточки из Trading Card Game, брелоки, футболки, сумки, кепки и фигурки. Эти инициативы направлены на поддержание интереса к франшизе и её наследию. Ожидается, что следующая игра Pokémon Winds and Waves выйдет в 2027 году, что также совпадает с окончанием юбилейной коллекции."
+    },
+    "image": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/suicune-pokemon-sleep-2023.jpg?w=1600&h=900&fit=crop",
+      "source": "og",
+      "attribution": "https://www.polygon.com/pokemon-emerald-crystal-collection-30th-anniversary/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-04T06:02:31.529530+00:00",
+    "category": "release",
+    "reason": "Официальный сборник Pokémon Emerald и Crystal к 30-летию серии — значимый релиз для огромной аудитории Nintendo. Это заметное событие для ретро- и основной аудитории поклонников.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-04T12:45:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-04T09:00:24.256761+03:00",
+    "updated_at": "2026-12-04T06:03:50.681110+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "b9b75ee59c35",
+      "title": "CD Projekt Red seems to confirm a Witcher 4 showing at next week's The Game Awards",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red",
+      "published_at": "Thu, 03 Dec 2026 17:13:30 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/ciri-witcher-4-(1).jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>It seems as though we're going to get a new look at <a href=\"https://www.eurogamer.net/games/the-witcher-4\">The Witcher 4</a> during The Game Awards next week.</p> <p><a href=\"ht",
+      "image_url": "https://assetsio.gnwcdn.com/ciri-witcher-4-(1).jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "CD Projekt Red намекает на показ The Witcher 4 на The Game Awards",
+      "body": "CD Projekt Red опубликовала тизер, который может указывать на показ The Witcher 4 на The Game Awards, запланированных на 10 декабря. В посте изображен детализированный механизм часов и сообщение для фанатов: \"Следите за The Game Awards через неделю\". В ответ на это CD Projekt Red разместила видео с главной героиней игры, Цири, что также может свидетельствовать о готовности показать новый контент. Ожидается, что это будет первое демонстрационное видео после техно-презентации 2025 года. Игра имеет дату выхода в 2028 году, а над ней работает команда из 513 разработчиков. Также студия планирует выпустить два новых проекта по вселенной Ведьмака после The Witcher 4."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/ciri-witcher-4-(1).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-04T06:02:39.639536+00:00",
+    "category": "rumor",
+    "reason": "По данным Eurogamer, CD Projekt Red намекает на показ The Witcher 4 на The Game Awards. Это значимая новость для индустрии, хотя официального анонса пока нет.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-04T13:30:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-04T09:00:24.256761+03:00",
+    "updated_at": "2026-12-04T06:03:50.683987+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "49d711f5736a",
+      "title": "Nightdive's Next Remaster Is The Iconic Xenomorph FPS 'Alien Trilogy'",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy",
+      "published_at": "Thu, 03 Dec 2026 21:15:00 GMT",
+      "snippet": "<p><strong>Anytime, anywhere.</strong></p><p>Stop your grinnin' and drop your linen, because remaster specialist Nightdive Studios has announced its next project, and it's a <em>doozy</em>.</p><p><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/alien-trilogy-definitive-edition\">Alien Tr",
+      "image_url": "https://images.nintendolife.com/f6c6b29d2fa1f/large.jpg"
+    },
+    "draft": {
+      "headline": "Nightdive Studios анонсировала ремастер Alien Trilogy для современных платформ",
+      "body": "Nightdive Studios объявила о разработке ремастера игры Alien Trilogy: Definitive Edition, классического шутера от первого лица, выпущенного в 90-х годах. Игра, известная своим атмосферным геймплеем и боями с ксеноморфами, выйдет в 2027 году и будет доступна на платформах Switch 1 и 2. Ремастер предложит улучшенную графику с возможностью переключения на оригинальные визуальные эффекты, новые функции удобства и повышенный уровень сложности. Разработчики обещают сохранить атмосферу оригинала, добавив современные улучшения, что делает этот проект интересным для поклонников как ретро-игр, так и франшизы Alien."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/f6c6b29d2fa1f/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-04T06:03:50.664853+00:00",
+    "category": "release",
+    "reason": "Nightdive Studios анонсировала ремастер Alien Trilogy — заметное возвращение классического FPS для современных платформ. Это интересная новость для поклонников ретро-игр.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-04T14:15:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-04T09:00:24.256761+03:00",
+    "updated_at": "2026-12-04T06:03:50.686900+00:00",
     "feedback": "auto"
   }
 ]

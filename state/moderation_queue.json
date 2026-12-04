@@ -1215,12 +1215,12 @@
     "approved_at": "2026-12-04T06:03:50.664853+00:00",
     "category": "release",
     "reason": "Nightdive Studios анонсировала ремастер Alien Trilogy — заметное возвращение классического FPS для современных платформ. Это интересная новость для поклонников ретро-игр.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-04T14:15:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-04T09:00:24.256761+03:00",
-    "updated_at": "2026-12-04T06:03:50.686900+00:00",
+    "updated_at": "2026-12-04T11:16:02.327730+00:00",
     "feedback": "auto"
   },
   {

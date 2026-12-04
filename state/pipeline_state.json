@@ -29,7 +29,8 @@
     "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy",
     "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes",
     "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century",
-    "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring"
+    "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring",
+    "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games"
   ],
   "published": [
     {
@@ -143,10 +144,13 @@
     {
       "url": "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring",
       "published_at": "2026-12-04T06:45:26.483169+00:00"
+    },
+    {
+      "url": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
+      "published_at": "2026-12-04T07:31:03.779044+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
     "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
     "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal",
     "https://www.polygon.com/pokemon-emerald-crystal-collection-30th-anniversary/",

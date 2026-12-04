@@ -1143,12 +1143,12 @@
     "approved_at": "2026-12-04T06:02:31.529530+00:00",
     "category": "release",
     "reason": "Официальный сборник Pokémon Emerald и Crystal к 30-летию серии — значимый релиз для огромной аудитории Nintendo. Это заметное событие для ретро- и основной аудитории поклонников.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-04T12:45:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-04T09:00:24.256761+03:00",
-    "updated_at": "2026-12-04T06:03:50.681110+00:00",
+    "updated_at": "2026-12-04T09:45:23.182267+00:00",
     "feedback": "auto"
   },
   {

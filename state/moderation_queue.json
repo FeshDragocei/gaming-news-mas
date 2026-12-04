@@ -1107,12 +1107,12 @@
     "approved_at": "2026-12-04T06:02:12.516249+00:00",
     "category": "release",
     "reason": "EA Motive официально показала Marvel's Iron Man и заявила о цели сделать «эталонный» опыт про Тони Старка. Крупный анонс AAA-игры с большой аудиторией.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-04T12:00:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-04T09:00:24.256761+03:00",
-    "updated_at": "2026-12-04T06:03:50.678133+00:00",
+    "updated_at": "2026-12-04T09:00:29.037436+00:00",
     "feedback": "auto"
   },
   {

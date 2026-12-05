@@ -185,7 +185,15 @@
       "published_at": "2026-12-04T12:45:27.663975+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
+    "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
+    "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
+    "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
+    "https://insider-gaming.com/cloud9-leaves-valorant-six-weeks-after-claiming-itd-stay/",
+    "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
+    "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4"
+  ],
   "rejected": [
     {
       "url": "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch",
@@ -196,56 +204,90 @@
       "url": "https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract",
       "rejected_at": "2026-12-04T06:00:28.561805+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/",
+      "rejected_at": "2026-12-05T05:58:54.749939+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/"
+    },
+    {
+      "url": "https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards",
+      "rejected_at": "2026-12-05T05:58:54.749939+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "98f3831cdb8e",
-        "title": "Media publisher Future says its gaming brands are \"in transition\" as it posts £202m loss",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-brands-are-in-transition-as-it-posts-202m-loss",
-        "published_at": "Thu, 03 Dec 2026 16:11:20 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/pc-gaming-show_DpqhYOR.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Future PLC, the publisher of PC Gamer, GamesRadar+, Edge and Retro Gamer, has classified those brands as \"in transition\" as it announced a &pound;202.2m loss in its full-year",
-        "image_url": "https://assetsio.gnwcdn.com/pc-gaming-show_DpqhYOR.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "id": "f345f8dbd538",
+        "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
+        "published_at": "Sat, 05 Dec 2026 00:41:02 +0000",
+        "snippet": "Something called \"Soul\" will supposedly put all of our lives on a new trajectory.",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/DhEnqf9GXJjQe4EvNVtoQj-1920-80.jpg"
       },
-      "added_at": "2026-12-04T06:45:28.708613+00:00"
+      "added_at": "2026-12-05T05:58:54.749939+00:00"
     },
     {
       "candidate": {
-        "id": "95b8f4ba68d1",
-        "title": "Xbox outlines new developer initiatives, including an overhauled review process",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process",
-        "published_at": "Thu, 03 Dec 2026 16:33:29 GMT",
-        "snippet": "Xbox is making changes to its developer pipeline that promises major technical and logistical improvements.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blte0b4d3646275cb7b/66a9fdab55af506424d0caf3/Xbox_Header.png?width=720&quality=80&disable=upscale"
-      },
-      "added_at": "2026-12-04T06:45:28.708613+00:00"
-    },
-    {
-      "candidate": {
-        "id": "d3a0e94636b9",
-        "title": "Fourteen Years of Flames: New Far-East WWII-Era FPS Revealed",
+        "id": "9d0f62ab818b",
+        "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
         "source": "IGN",
-        "url": "https://www.ign.com/articles/fourteen-years-of-flames-new-far-east-wwii-era-fps-revealed",
-        "published_at": "Fri, 4 Dec 2026 00:00:00 +0000",
-        "snippet": "Developer Flames Studio has announced Fourteen Years of Flames, a new cinematic, linear, narrative-driven single-player first-person shooter set during Japan's invasion of China during the 1930s and '40s. Players will experience 16 battles through the eyes of seven different protagonists. It's in de",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/02/11-1796242029016.png"
+        "url": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
+        "published_at": "Sat, 5 Dec 2026 00:06:34 +0000",
+        "snippet": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar’s record-breaking game.",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/05/stephen-root-brian-gta-6-voice-actor-1796429022223.jpg"
       },
-      "added_at": "2026-12-04T06:45:28.708613+00:00"
+      "added_at": "2026-12-05T05:58:54.749939+00:00"
     },
     {
       "candidate": {
-        "id": "f9ae35767ee6",
-        "title": "Darkshaper Caesar, a Stealth-Action Game Set in Supernatural Ancient Rome, Announced for PC",
-        "source": "IGN",
-        "url": "https://www.ign.com/articles/darkshaper-caesar-a-stealth-action-game-set-in-supernatural-ancient-rome-announced-for-pc",
-        "published_at": "Thu, 3 Dec 2026 23:00:00 +0000",
-        "snippet": "Developer Stormind Games has announced Darkshaper Caesar, a new stealth-action game set in a supernatural version of ancient Rome, where you play as Caesar's adopted son and designated assassin Artemius, who can draw on various light- and dark-shaping powers to aid in his stealthy quests to hunt and",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/02/darkshaper-caesar-kill-1796244093796.png"
+        "id": "a13196835f4a",
+        "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+        "published_at": "Fri, 04 Dec 2026 20:08:50 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/games/crusader-kings-iii\">Crusader Kings 3</a>'s Silk and Silver update recently went live with some events that were written using AI, which spa",
+        "image_url": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-04T06:45:28.708613+00:00"
+      "added_at": "2026-12-05T05:58:54.749939+00:00"
+    },
+    {
+      "candidate": {
+        "id": "3f96a314ea46",
+        "title": "Outliving BioWare, Star Wars: The Old Republic is getting another massive content update",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/mmo/outliving-bioware-star-wars-the-old-republic-is-getting-another-massive-content-update-with-a-whole-new-planet-15-years-after-the-mmo-launched/",
+        "published_at": "Fri, 04 Dec 2026 23:51:10 +0000",
+        "snippet": "BioWare is survived by its MMO",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/ezbZCdvzkFGaFVJnyWnPUD-1920-80.jpg"
+      },
+      "added_at": "2026-12-05T05:58:54.749939+00:00"
+    },
+    {
+      "candidate": {
+        "id": "7736694a9b5c",
+        "title": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
+        "published_at": "Fri, 04 Dec 2026 19:00:00 +0000",
+        "snippet": "\"Allies hit by your Neural Whip are gently encouraged.\"",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/tDY8SBMRtGvceFA5BtSCJR-1920-80.jpg"
+      },
+      "added_at": "2026-12-05T05:58:54.749939+00:00"
+    },
+    {
+      "candidate": {
+        "id": "2aa15ddf42a8",
+        "title": "Acclaimed Tabletop Co-Op Card Game Arkham Horror Is Going Digital",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/acclaimed-tabletop-co-op-card-game-arkham-horror-is-going-digital/",
+        "published_at": "Fri, 04 Dec 2026 20:30:00 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">Since its release in 2016, Arkham Horror: The Card Game has brought eldritch horror to board game nights around the world. Today, during the Fantasy Flight panel at PAX Unplugged, Tree Fort Games and publisher Secret Plan revealed Arkham Horror: The Card Game - Digital ",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Arkham-Horror-TCG-DE_Core-Set-Box-Art.png?w=300"
+      },
+      "added_at": "2026-12-05T05:58:54.749939+00:00"
     }
   ]
 }

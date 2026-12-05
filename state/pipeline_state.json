@@ -40,7 +40,8 @@
     "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/",
     "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
     "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
-    "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak"
+    "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
+    "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date"
   ],
   "published": [
     {
@@ -198,10 +199,13 @@
     {
       "url": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
       "published_at": "2026-12-05T07:31:04.573814+00:00"
+    },
+    {
+      "url": "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
+      "published_at": "2026-12-05T08:16:00.182243+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
     "https://insider-gaming.com/cloud9-leaves-valorant-six-weeks-after-claiming-itd-stay/",
     "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
     "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",

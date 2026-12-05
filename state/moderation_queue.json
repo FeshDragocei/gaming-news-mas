@@ -1467,12 +1467,12 @@
     "approved_at": "2026-12-05T06:00:12.727255+00:00",
     "category": "esports",
     "reason": "Cloud9 уходит из Valorant всего через шесть недель после обещания остаться. Заметное событие в киберспорте с финансовым подтекстом.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-05T12:00:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-05T08:58:51.592560+03:00",
-    "updated_at": "2026-12-05T06:01:34.156224+00:00",
+    "updated_at": "2026-12-05T09:00:25.530481+00:00",
     "feedback": "auto"
   },
   {

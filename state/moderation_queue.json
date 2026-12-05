@@ -1359,12 +1359,12 @@
     "approved_at": "2026-12-05T05:59:26.702801+00:00",
     "category": "business",
     "reason": "Студия Брендана Грина PlayerUnknown Productions подала на банкротство и закрылась. Значимое событие для индустрии от создателя PUBG.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-05T09:45:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-05T08:58:51.592560+03:00",
-    "updated_at": "2026-12-05T06:01:34.141337+00:00",
+    "updated_at": "2026-12-05T06:45:19.237620+00:00",
     "feedback": "auto"
   },
   {

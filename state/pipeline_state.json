@@ -39,7 +39,8 @@
     "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title",
     "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/",
     "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
-    "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy"
+    "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
+    "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak"
   ],
   "published": [
     {
@@ -193,16 +194,20 @@
     {
       "url": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
       "published_at": "2026-12-05T06:45:19.236302+00:00"
+    },
+    {
+      "url": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
+      "published_at": "2026-12-05T07:31:04.573814+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
     "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
     "https://insider-gaming.com/cloud9-leaves-valorant-six-weeks-after-claiming-itd-stay/",
     "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
     "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
     "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
-    "https://www.gamesradar.com/games/mmo/outliving-bioware-star-wars-the-old-republic-is-getting-another-massive-content-update-with-a-whole-new-planet-15-years-after-the-mmo-launched/"
+    "https://www.gamesradar.com/games/mmo/outliving-bioware-star-wars-the-old-republic-is-getting-another-massive-content-update-with-a-whole-new-planet-15-years-after-the-mmo-launched/",
+    "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/"
   ],
   "rejected": [
     {
@@ -224,18 +229,6 @@
   "backlog": [
     {
       "candidate": {
-        "id": "17ab749a7761",
-        "title": "Geoff Keighley Promises ‘Future-Changing’ New Tech Premiere at The Game Awards",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/geoff-keighley-game-awards-new-technology-premiere/",
-        "published_at": "Fri, 04 Dec 2026 21:50:23 +0000",
-        "snippet": "<p>Geoff Keighley says The Game Awards will premiere new technology live on stage next Thursday—technology he says will change your future.</p> <p>The post <a href=\"https://insider-gaming.com/geoff-keighley-game-awards-new-technology-premiere/\">Geoff Keighley Promises &#8216;Future-Changing&#8217; N",
-        "image_url": null
-      },
-      "added_at": "2026-12-05T06:45:21.922960+00:00"
-    },
-    {
-      "candidate": {
         "id": "9d0f62ab818b",
         "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
         "source": "IGN",
@@ -244,43 +237,43 @@
         "snippet": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar’s record-breaking game.",
         "image_url": "https://assets-prd.ignimgs.com/2026/12/05/stephen-root-brian-gta-6-voice-actor-1796429022223.jpg"
       },
-      "added_at": "2026-12-05T06:45:21.922960+00:00"
+      "added_at": "2026-12-05T07:31:07.715680+00:00"
     },
     {
       "candidate": {
-        "id": "a13196835f4a",
-        "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
-        "published_at": "Fri, 04 Dec 2026 20:08:50 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/games/crusader-kings-iii\">Crusader Kings 3</a>'s Silk and Silver update recently went live with some events that were written using AI, which spa",
-        "image_url": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=690&quality=85&format=jpg&auto=webp"
+        "id": "7ec4422f4fbb",
+        "title": "Marvel’s Wolverine Adds Permadeath Mode in New Update",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/marvels-wolverine-december-update/",
+        "published_at": "Fri, 04 Dec 2026 23:40:40 +0000",
+        "snippet": "<p>Wolverine gets Permadeath mode, four Nightmare Trials, new combat moves and a Bone Claw Animated suit in the December update to the PS5 exclusive.</p> <p>The post <a href=\"https://insider-gaming.com/marvels-wolverine-december-update/\">Marvel’s Wolverine Adds Permadeath Mode in New Update</a> appe",
+        "image_url": null
       },
-      "added_at": "2026-12-05T06:45:21.922960+00:00"
+      "added_at": "2026-12-05T07:31:07.715680+00:00"
     },
     {
       "candidate": {
-        "id": "922a6e2f76e8",
-        "title": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
-        "published_at": "Sat, 05 Dec 2026 02:30:00 GMT",
-        "snippet": "<p><strong>Here's what the critics had to say.</strong></p><p><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/xenoblade-chronicles-3-nintendo-switch-2-edition\">Xenoblade Chronicles 3</a> officially arrived on the Switch 2 this week, and this paid upgrade comes loaded with a new mythica",
-        "image_url": "https://images.nintendolife.com/39e81fca7318b/large.jpg"
+        "id": "b810c40029d3",
+        "title": "Godot partner firm W4 Games donates commercial console porting technology to Godot Foundation",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation",
+        "published_at": "Fri, 04 Dec 2026 11:14:00 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/godot-foundation-w4-games-consoles.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>W4 Games, a partner of the open-source Godot game engine, has <a href=\"https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-techn",
+        "image_url": "https://assetsio.gnwcdn.com/godot-foundation-w4-games-consoles.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-05T06:45:21.922960+00:00"
+      "added_at": "2026-12-05T07:31:07.715680+00:00"
     },
     {
       "candidate": {
-        "id": "8d6471d49dc2",
-        "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
-        "published_at": "Fri, 04 Dec 2026 19:12:30 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/gta-6-walkthrough\">GTA 6</a> players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've foun",
-        "image_url": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "id": "63889703f965",
+        "title": "The Music of GTA 6 Gets Live Show at The Game Awards",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/music-of-gta-6-live-game-awards/",
+        "published_at": "Fri, 04 Dec 2026 23:13:16 +0000",
+        "snippet": "<p>Geoff Keighley announced The Music of Grand Theft Auto 6, a one-night-only live performance at The Game Awards on Thursday, December 10.</p> <p>The post <a href=\"https://insider-gaming.com/music-of-gta-6-live-game-awards/\">The Music of GTA 6 Gets Live Show at The Game Awards</a> appeared first on",
+        "image_url": null
       },
-      "added_at": "2026-12-05T06:45:21.922960+00:00"
+      "added_at": "2026-12-05T07:31:07.715680+00:00"
     }
   ]
 }

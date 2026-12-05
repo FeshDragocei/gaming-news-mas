@@ -1395,12 +1395,12 @@
     "approved_at": "2026-12-05T05:59:52.710793+00:00",
     "category": "business",
     "reason": "По данным Bloomberg, дебютный трейлер Iron Man от EA сняли с The Game Awards из-за утечки геймплея. Авторитетный источник и связь с главным игровым шоу года.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-05T10:30:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-05T08:58:51.592560+03:00",
-    "updated_at": "2026-12-05T06:01:34.146243+00:00",
+    "updated_at": "2026-12-05T07:31:04.575460+00:00",
     "feedback": "auto"
   },
   {
@@ -1617,6 +1617,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-05T09:01:53.028367+03:00",
     "updated_at": "2026-12-05T06:03:27.512182+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "f345f8dbd538",
+      "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
+      "published_at": "Sat, 05 Dec 2026 00:41:02 +0000",
+      "snippet": "Something called \"Soul\" will supposedly put all of our lives on a new trajectory.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/DhEnqf9GXJjQe4EvNVtoQj-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Джефф Кили анонсировал на The Game Awards новую технологию Soul",
+      "body": "Джефф Кили, ведущий и продюсер The Game Awards, объявил о показе новой технологии на церемонии 10 декабря. По его словам, эта технология «буквально изменит ваше будущее». В графике, сопровождающей анонс, изображён логотип «Soul» на фоне небесного яйца и маленький значок «c», который напоминает логотип Coinbase, однако связь с криптовалютной платформой не подтверждена. Предполагается, что это не игра, а скорее платформа или инструмент, возможно связанный с генеративным ИИ. Однако эти предположения остаются на уровне догадок, и точная природа технологии станет известна только во время мероприятия."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/DhEnqf9GXJjQe4EvNVtoQj-1600-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-05T07:31:57.284080+00:00",
+    "category": "other",
+    "reason": "Официальный тизер The Game Awards: Джефф Кили обещает премьеру технологии, которая может повлиять на индустрию. Это одна из главных тем недели даже без деталей.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-05T15:45:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-05T10:31:04.589314+03:00",
+    "updated_at": "2026-12-05T07:31:57.295941+00:00",
     "feedback": "auto"
   }
 ]

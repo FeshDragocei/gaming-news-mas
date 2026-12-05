@@ -37,7 +37,8 @@
     "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red",
     "https://www.nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy",
     "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title",
-    "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/"
+    "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/",
+    "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title"
   ],
   "published": [
     {
@@ -183,28 +184,23 @@
     {
       "url": "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/",
       "published_at": "2026-12-04T12:45:27.663975+00:00"
+    },
+    {
+      "url": "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
+      "published_at": "2026-12-05T06:01:53.008857+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
     "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
     "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
     "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
     "https://insider-gaming.com/cloud9-leaves-valorant-six-weeks-after-claiming-itd-stay/",
     "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
-    "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4"
+    "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
+    "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
+    "https://www.gamesradar.com/games/mmo/outliving-bioware-star-wars-the-old-republic-is-getting-another-massive-content-update-with-a-whole-new-planet-15-years-after-the-mmo-launched/"
   ],
   "rejected": [
-    {
-      "url": "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch",
-      "rejected_at": "2026-12-04T06:00:28.561805+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract",
-      "rejected_at": "2026-12-04T06:00:28.561805+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/",
       "rejected_at": "2026-12-05T05:58:54.749939+00:00",
@@ -219,18 +215,6 @@
   "backlog": [
     {
       "candidate": {
-        "id": "f345f8dbd538",
-        "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
-        "published_at": "Sat, 05 Dec 2026 00:41:02 +0000",
-        "snippet": "Something called \"Soul\" will supposedly put all of our lives on a new trajectory.",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/DhEnqf9GXJjQe4EvNVtoQj-1920-80.jpg"
-      },
-      "added_at": "2026-12-05T05:58:54.749939+00:00"
-    },
-    {
-      "candidate": {
         "id": "9d0f62ab818b",
         "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
         "source": "IGN",
@@ -239,7 +223,31 @@
         "snippet": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar’s record-breaking game.",
         "image_url": "https://assets-prd.ignimgs.com/2026/12/05/stephen-root-brian-gta-6-voice-actor-1796429022223.jpg"
       },
-      "added_at": "2026-12-05T05:58:54.749939+00:00"
+      "added_at": "2026-12-05T06:01:56.080551+00:00"
+    },
+    {
+      "candidate": {
+        "id": "17ab749a7761",
+        "title": "Geoff Keighley Promises ‘Future-Changing’ New Tech Premiere at The Game Awards",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/geoff-keighley-game-awards-new-technology-premiere/",
+        "published_at": "Fri, 04 Dec 2026 21:50:23 +0000",
+        "snippet": "<p>Geoff Keighley says The Game Awards will premiere new technology live on stage next Thursday—technology he says will change your future.</p> <p>The post <a href=\"https://insider-gaming.com/geoff-keighley-game-awards-new-technology-premiere/\">Geoff Keighley Promises &#8216;Future-Changing&#8217; N",
+        "image_url": null
+      },
+      "added_at": "2026-12-05T06:01:56.080551+00:00"
+    },
+    {
+      "candidate": {
+        "id": "287dbcd696dd",
+        "title": "Diablo 4 players are tracking the season 16 changes Blizzard didn't mention",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/diablo/diablo-4-players-are-tracking-the-season-16-changes-blizzard-didnt-mention-like-mythics-dropping-way-more-consistently/",
+        "published_at": "Fri, 04 Dec 2026 22:31:15 +0000",
+        "snippet": "Watch out for the Butcher the next time you're running the Pit",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/6gs9xWpbm99UuooztWNErh-1920-80.jpg"
+      },
+      "added_at": "2026-12-05T06:01:56.080551+00:00"
     },
     {
       "candidate": {
@@ -251,43 +259,7 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/games/crusader-kings-iii\">Crusader Kings 3</a>'s Silk and Silver update recently went live with some events that were written using AI, which spa",
         "image_url": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-05T05:58:54.749939+00:00"
-    },
-    {
-      "candidate": {
-        "id": "3f96a314ea46",
-        "title": "Outliving BioWare, Star Wars: The Old Republic is getting another massive content update",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/mmo/outliving-bioware-star-wars-the-old-republic-is-getting-another-massive-content-update-with-a-whole-new-planet-15-years-after-the-mmo-launched/",
-        "published_at": "Fri, 04 Dec 2026 23:51:10 +0000",
-        "snippet": "BioWare is survived by its MMO",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/ezbZCdvzkFGaFVJnyWnPUD-1920-80.jpg"
-      },
-      "added_at": "2026-12-05T05:58:54.749939+00:00"
-    },
-    {
-      "candidate": {
-        "id": "7736694a9b5c",
-        "title": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
-        "published_at": "Fri, 04 Dec 2026 19:00:00 +0000",
-        "snippet": "\"Allies hit by your Neural Whip are gently encouraged.\"",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/tDY8SBMRtGvceFA5BtSCJR-1920-80.jpg"
-      },
-      "added_at": "2026-12-05T05:58:54.749939+00:00"
-    },
-    {
-      "candidate": {
-        "id": "2aa15ddf42a8",
-        "title": "Acclaimed Tabletop Co-Op Card Game Arkham Horror Is Going Digital",
-        "source": "GameSpot",
-        "url": "https://www.gamespot.com/articles/acclaimed-tabletop-co-op-card-game-arkham-horror-is-going-digital/",
-        "published_at": "Fri, 04 Dec 2026 20:30:00 +0000",
-        "snippet": "<p class=\"wp-block-paragraph\">Since its release in 2016, Arkham Horror: The Card Game has brought eldritch horror to board game nights around the world. Today, during the Fantasy Flight panel at PAX Unplugged, Tree Fort Games and publisher Secret Plan revealed Arkham Horror: The Card Game - Digital ",
-        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Arkham-Horror-TCG-DE_Core-Set-Box-Art.png?w=300"
-      },
-      "added_at": "2026-12-05T05:58:54.749939+00:00"
+      "added_at": "2026-12-05T06:01:56.080551+00:00"
     }
   ]
 }

@@ -1323,12 +1323,12 @@
     "approved_at": "2026-12-05T05:59:14.196492+00:00",
     "category": "business",
     "reason": "Activision покупает Methodical Games, которая возглавит разработку следующей Halo. Крупнейшая бизнес-новость дня, затрагивающая одну из главных франшиз индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-05T09:00:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-05T08:58:51.592560+03:00",
-    "updated_at": "2026-12-05T06:01:34.135781+00:00",
+    "updated_at": "2026-12-05T06:01:53.011354+00:00",
     "feedback": "auto"
   },
   {
@@ -1545,6 +1545,78 @@
     "human_rewrites": 0,
     "created_at": "2026-12-05T08:58:51.592560+03:00",
     "updated_at": "2026-12-05T06:01:34.166043+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "f906d1c142ad",
+      "title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
+      "published_at": "Fri, 04 Dec 2026 22:13:26 +0000",
+      "snippet": "A government filing says PlayerUnknown Productions had been looking for new financial backers since early 2025, but had come up empty.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/vjmTQpWCeYZQM25d8J6P7C-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Студия PlayerUnknown Productions, основанная создателем PUBG, обанкротилась",
+      "body": "Студия PlayerUnknown Productions, основанная Бренданом Гриином в 2021 году, объявила о банкротстве 18 августа. Согласно документам, поданным в голландское правительство, до этого момента бизнес-операции уже фактически прекратились. Студия работала над проектом Artemis, который предполагал создание цифрового мира размером с планету, однако не смогла найти новые источники финансирования с начала 2025 года. На момент банкротства в компании работало 25 сотрудников, а проект Artemis был завершён лишь на 30%. Игры Preface: Undiscovered World и Prologue: Go Wayback остаются доступны на Steam и являются бесплатными."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/vjmTQpWCeYZQM25d8J6P7C-1464-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-05T06:02:36.184813+00:00",
+    "category": "business",
+    "reason": "Студия создателя PUBG обанкротилась и прекратила работу — значимая бизнес-новость, показывающая проблемы даже у известных разработчиков.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-05T14:15:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-05T09:01:53.028367+03:00",
+    "updated_at": "2026-12-05T06:03:27.507066+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "3f96a314ea46",
+      "title": "Outliving BioWare, Star Wars: The Old Republic is getting another massive content update",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/mmo/outliving-bioware-star-wars-the-old-republic-is-getting-another-massive-content-update-with-a-whole-new-planet-15-years-after-the-mmo-launched/",
+      "published_at": "Fri, 04 Dec 2026 23:51:10 +0000",
+      "snippet": "BioWare is survived by its MMO",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ezbZCdvzkFGaFVJnyWnPUD-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Star Wars: The Old Republic получит масштабное обновление Masters of the Force 15 декабря",
+      "body": "Star Wars: The Old Republic, несмотря на закрытие BioWare, продолжает получать обновления. 15 декабря выйдет крупное обновление 8.0 под названием Masters of the Force. Разработчики из Broadsword Online Games, которые занимаются игрой с 2023 года, анонсировали повышение максимального уровня, серьезное обновление снаряжения и новые уровни сложности для инстанс-контента. Основные новшества включают новый сюжет, который перенесёт игроков на родину тви'леков, Рилот, где три зоны и опасный Хаттский небесный дворец. Это первое обновление после того, как Broadsword взял игру под своё крыло. Предыдущее обновление, Legacy of the Sith, вышло в 2022 году, вскоре после десятой годовщины игры."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/ezbZCdvzkFGaFVJnyWnPUD-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/mmo/outliving-bioware-star-wars-the-old-republic-is-getting-another-massive-content-update-with-a-whole-new-planet-15-years-after-the-mmo-launched/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-05T06:03:27.493370+00:00",
+    "category": "update",
+    "reason": "Star Wars: The Old Republic получает масштабное обновление с новой планетой спустя 15 лет после запуска — важное событие для MMO-аудитории.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-05T15:00:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-05T09:01:53.028367+03:00",
+    "updated_at": "2026-12-05T06:03:27.512182+00:00",
     "feedback": "auto"
   }
 ]

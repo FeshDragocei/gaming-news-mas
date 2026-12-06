@@ -49,7 +49,8 @@
     "https://www.gamesradar.com/games/mmo/outliving-bioware-star-wars-the-old-republic-is-getting-another-massive-content-update-with-a-whole-new-planet-15-years-after-the-mmo-launched/",
     "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
     "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert",
-    "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/"
+    "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/",
+    "https://www.polygon.com/overwatch-hudson-preview/"
   ],
   "published": [
     {
@@ -243,10 +244,13 @@
     {
       "url": "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/",
       "published_at": "2026-12-06T06:45:21.176412+00:00"
+    },
+    {
+      "url": "https://www.polygon.com/overwatch-hudson-preview/",
+      "published_at": "2026-12-06T07:31:02.151169+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.polygon.com/overwatch-hudson-preview/",
     "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
     "https://www.gamesradar.com/games/fortnite/fortnite-infinite-makes-major-changes-with-first-person-battle-royale-mode-and-endless-run-system-that-rewards-consecutive-wins/",
     "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",

@@ -48,7 +48,8 @@
     "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
     "https://www.gamesradar.com/games/mmo/outliving-bioware-star-wars-the-old-republic-is-getting-another-massive-content-update-with-a-whole-new-planet-15-years-after-the-mmo-launched/",
     "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
-    "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert"
+    "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert",
+    "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/"
   ],
   "published": [
     {
@@ -238,24 +239,23 @@
     {
       "url": "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert",
       "published_at": "2026-12-06T06:00:27.907515+00:00"
+    },
+    {
+      "url": "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/",
+      "published_at": "2026-12-06T06:45:21.176412+00:00"
     }
   ],
   "approved_urls": [
-    "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/",
     "https://www.polygon.com/overwatch-hudson-preview/",
     "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
     "https://www.gamesradar.com/games/fortnite/fortnite-infinite-makes-major-changes-with-first-person-battle-royale-mode-and-endless-run-system-that-rewards-consecutive-wins/",
     "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
     "https://www.nintendolife.com/news/2026/12/mouse-p-i-for-hire-unveils-the-invincible-trio-dlc-out-february-2027",
     "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/",
-    "https://www.gamesradar.com/games/the-witcher/warsaw-is-set-to-name-a-street-after-geralt-of-rivia-in-honor-of-polands-the-witcher-series/"
+    "https://www.gamesradar.com/games/the-witcher/warsaw-is-set-to-name-a-street-after-geralt-of-rivia-in-honor-of-polands-the-witcher-series/",
+    "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards"
   ],
   "rejected": [
-    {
-      "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
-      "rejected_at": "2026-12-05T06:45:21.922960+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.ign.com/articles/fortnite-infinite-everything-announced-out-of-time-reveals-new-map-patch-notes-and-more",
       "rejected_at": "2026-12-06T05:47:43.644341+00:00",
@@ -267,5 +267,18 @@
       "reason": "editor rejected"
     }
   ],
-  "backlog": []
+  "backlog": [
+    {
+      "candidate": {
+        "id": "0f6f72081aec",
+        "title": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
+        "source": "IGN",
+        "url": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
+        "published_at": "Sun, 6 Dec 2026 06:06:25 +0000",
+        "snippet": "Mortal Kombat co-creator Ed Boon has shut down rumors that the next installment in the brutal fighting game franchise will be yet another reboot.",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/06/mortal-kombat-reboot-1796536993563.png"
+      },
+      "added_at": "2026-12-06T06:45:24.510222+00:00"
+    }
+  ]
 }

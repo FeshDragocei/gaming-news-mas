@@ -1719,12 +1719,12 @@
     "approved_at": "2026-12-06T05:49:11.242470+00:00",
     "category": "rumor",
     "reason": "Утечка геймплея снежной погоды в GTA 6 от Insider Gaming — вокруг самой ожидаемой игры индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-06T09:45:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-06T08:47:40.919464+03:00",
-    "updated_at": "2026-12-06T05:49:32.661015+00:00",
+    "updated_at": "2026-12-06T06:45:21.178239+00:00",
     "feedback": "auto"
   },
   {
@@ -1977,6 +1977,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-06T09:00:27.923731+03:00",
     "updated_at": "2026-12-06T06:02:26.068652+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "d09d7ce4eb8e",
+      "title": "Resident Evil Veronica Teased For The Game Awards",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards",
+      "published_at": "Sun, 06 Dec 2026 06:00:00 GMT",
+      "snippet": "<p><strong>Take a trip to Rockfort Island.</strong></p><p></p><p>The Game Awards is almost here, and in the leadup to the annual show, there have been multiple teasers about what to expect.</p><p>Read the <a href=\"https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-a",
+      "image_url": "https://images.nintendolife.com/53d8ea95f5e2f/large.jpg"
+    },
+    "draft": {
+      "headline": "Resident Evil Veronica покажут на The Game Awards 10 декабря 2026 года",
+      "body": "На предстоящих The Game Awards, которые состоятся 10 декабря 2026 года, ожидается показ ремейка Resident Evil Veronica. Создатель и ведущий шоу Джефф Кили подтвердил это в своем сообщении, пригласив зрителей на остров Рокфорт. Ремейк был анонсирован в июне этого года на шоу Summer Game Fest, однако с тех пор Capcom не делал официальных заявлений. Ожидается, что игра выйдет в 2027 году на Switch 2 и других платформах."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/53d8ea95f5e2f/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-06T06:45:53.952454+00:00",
+    "category": "rumor",
+    "reason": "Свежий тизер возможного анонса Resident Evil Veronica на The Game Awards — крупная франшиза и высокий интерес аудитории. Пока это слух/тизер, но тема значимая для индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-06T15:45:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-06T09:45:21.192470+03:00",
+    "updated_at": "2026-12-06T06:45:53.964116+00:00",
     "feedback": "auto"
   }
 ]

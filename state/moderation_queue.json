@@ -1827,12 +1827,12 @@
     "approved_at": "2026-12-06T06:01:30.714781+00:00",
     "category": "update",
     "reason": "Крупное обновление Fortnite Infinite добавляет режим от первого лица и систему серийных побед — заметное изменение для одной из самых популярных игр.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-06T12:00:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-06T09:00:27.923731+03:00",
-    "updated_at": "2026-12-06T06:02:26.046450+00:00",
+    "updated_at": "2026-12-06T09:00:23.784630+00:00",
     "feedback": "auto"
   },
   {

@@ -1683,12 +1683,12 @@
     "approved_at": "2026-12-06T05:49:00.912084+00:00",
     "category": "other",
     "reason": "Концерт Дрейка в Fortnite собрал рекордные 19 млн игроков — заметное культурное событие в индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-06T09:00:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-06T08:47:40.919464+03:00",
-    "updated_at": "2026-12-06T05:49:32.657930+00:00",
+    "updated_at": "2026-12-06T06:00:27.909389+00:00",
     "feedback": "auto"
   },
   {
@@ -1797,6 +1797,186 @@
     "human_rewrites": 0,
     "created_at": "2026-12-06T08:47:40.919464+03:00",
     "updated_at": "2026-12-06T05:49:32.667044+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "e84e5a2a1d5b",
+      "title": "Fortnite Infinite makes major changes with first-person Battle Royale mode and endless \"run\" system",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/fortnite/fortnite-infinite-makes-major-changes-with-first-person-battle-royale-mode-and-endless-run-system-that-rewards-consecutive-wins/",
+      "published_at": "Sat, 05 Dec 2026 20:00:00 +0000",
+      "snippet": "Plus changes to healing items, Sprites returning, and more",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/VoFcyfv8Bjen5vYWqqWeqD-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Fortnite Infinite запускает режим от первого лица и систему бесконечных побед",
+      "body": "В Fortnite Infinite введены значительные изменения в игровой процесс, включая новый ограниченный режим от первого лица и систему бесконечных побед. При выигрыше в матче игрок начинает \"Run\", что повышает его \"Infinite Level\" и позволяет продолжать игру с выигрышной экипировкой. Также на карте появятся новые элементы, такие как запертые хранилища и улучшенные предметы, в зависимости от уровня игрока.\n\nРежим от первого лица доступен только в формате Zero Build и предлагает 100-игроковые матчи с привычными механиками. В дополнение к этому, изменения коснулись восстановления здоровья и щитов, которые теперь не имеют ограничения, а также нового механизма получения Victory Crowns, восстанавливающего здоровье и щиты при сборе. Fortnite также добавляет новые оружия и локации, а коллекционные существа возвращаются в игру."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/VoFcyfv8Bjen5vYWqqWeqD-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/fortnite/fortnite-infinite-makes-major-changes-with-first-person-battle-royale-mode-and-endless-run-system-that-rewards-consecutive-wins/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-06T06:01:30.714781+00:00",
+    "category": "update",
+    "reason": "Крупное обновление Fortnite Infinite добавляет режим от первого лица и систему серийных побед — заметное изменение для одной из самых популярных игр.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-06T12:00:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-06T09:00:27.923731+03:00",
+    "updated_at": "2026-12-06T06:02:26.046450+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "494b11cc8600",
+      "title": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
+      "published_at": "Sat, 05 Dec 2026 06:05:00 GMT",
+      "snippet": "<p><strong>Its online services shut down later this month.</strong></p><p>After more than seven years of battles, the fighting game <a href=\"https://www.nintendolife.com/games/switch-eshop/power_rangers_battle_for_the_grid\">Power Rangers: Battle for the Grid</a> is getting delisted from the Switch e",
+      "image_url": "https://images.nintendolife.com/9de88e194254e/large.jpg"
+    },
+    "draft": {
+      "headline": "Игра Power Rangers: Battle for the Grid удаляется из eShop и цифровых магазинов сегодня",
+      "body": "Игра Power Rangers: Battle for the Grid удаляется из Nintendo Switch eShop и всех других цифровых магазинов сегодня. Время удаления может отличаться в зависимости от платформы, вместе с игрой будут убраны все дополнения. Онлайн-сервисы игры закроются 31 декабря 2026 года, что приведет к исчезновению рейтинговых и обычных матчей, лобби, кроссплея и таблиц лидеров. Владельцы игры смогут продолжать играть в офлайн-режимах, таких как аркада, сюжет, тренировка и локальный versus. Дополнительные бойцы останутся доступными в офлайн-режимах, а игру можно будет повторно скачать из библиотеки своей платформы."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/9de88e194254e/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-06T06:01:46.806251+00:00",
+    "category": "business",
+    "reason": "Delisting из eShop и скорое закрытие онлайн-сервисов делают игру недоступной для новых игроков — важное платформенное изменение.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-06T12:45:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-06T09:00:27.923731+03:00",
+    "updated_at": "2026-12-06T06:02:26.052217+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "ec898a114f78",
+      "title": "Mouse: P.I. For Hire Unveils 'The Invincible Trio' DLC, Out February 2027",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/mouse-p-i-for-hire-unveils-the-invincible-trio-dlc-out-february-2027",
+      "published_at": "Sun, 06 Dec 2026 05:30:00 GMT",
+      "snippet": "<p><strong>\"Jack Pepper and his war buddies return\".</strong></p><p>A lot of developers have decided to tease announcements in the lead up to certain end-of-year events and celebrations, and the latest one comes from the <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/mouse-p-i-for-hir",
+      "image_url": "https://images.nintendolife.com/2b11b4f6c67cd/large.jpg"
+    },
+    "draft": {
+      "headline": "Анонс DLC The Invincible Trio для Mouse: P.I. For Hire с датой выхода в феврале 2027",
+      "body": "Разработчики Mouse: P.I. For Hire анонсировали DLC под названием The Invincible Trio, который является приквелом к основной игре. Релиз дополнения состоится 10 февраля 2027 года по цене $12,99. Действие DLC разворачивается в 1917 году на фоне глобального конфликта между союзами грызунов. Игрокам предстоит управлять вторым лейтенантом Корнелиусом Стилтоном и рядовыми Джеком Пеппером и Стивом Банделем, которые должны проникнуть в Fort Gertrude и украсть вражескую разведывательную информацию. Игра предлагает возможность проходить за всех троих героев, используя кулаки, огнестрельное оружие и шпионские приемы, а также новое оружие и усиления. Основная игра вышла на Switch 2 в апреле 2026 года и с тех пор привлекла более миллиона игроков."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/2b11b4f6c67cd/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/mouse-p-i-for-hire-unveils-the-invincible-trio-dlc-out-february-2027"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-06T06:02:04.159667+00:00",
+    "category": "release",
+    "reason": "Анонс DLC The Invincible Trio с датой выхода в феврале 2027 — продолжение заметной инди-игры, полезно для аудитории канала.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-06T13:30:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-06T09:00:27.923731+03:00",
+    "updated_at": "2026-12-06T06:02:26.057668+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "17071f1f17d4",
+      "title": "Emmy-winning GTA 6 actor Stephen Root says he recorded 15,000 voice lines for Brian",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/",
+      "published_at": "Sat, 05 Dec 2026 14:46:05 +0000",
+      "snippet": "\"It's lots of different scenarios\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/hDEpCpbkvXZtvrswTnCNom-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Стивен Рут: для роли Брайана Хедера в GTA 6 записал около 15 000 реплик",
+      "body": "Актер Стивен Рут, озвучивающий персонажа Брайана Хедера в GTA 6, сообщил, что записал около 15 000 реплик для игры. По словам актера, такое количество диалогов связано с ветвящимися сценариями, где игрок может взаимодействовать с Брайаном по-разному. Например, можно выпить с ним в баре или отказаться от встречи, что требует различных вариантов записи. Брайан Хедер — мелкий наркоторговец и арендодатель, который появляется в начале игры и периодически возвращается в последующих главах. Рут также отметил, что еще не играл в GTA 6, но планирует сделать это вместе с ребенком после завершения своего медиатура."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/hDEpCpbkvXZtvrswTnCNom-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-06T06:02:18.771818+00:00",
+    "category": "other",
+    "reason": "Актер озвучки GTA 6 раскрыл масштаб работы — 15 000 реплик для персонажа, редкая деталь о производстве самой ожидаемой игры.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-06T14:15:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-06T09:00:27.923731+03:00",
+    "updated_at": "2026-12-06T06:02:26.063280+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "3d1a224f57a2",
+      "title": "Warsaw is set to name a street after Geralt of Rivia in honor of Poland's The Witcher series",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/the-witcher/warsaw-is-set-to-name-a-street-after-geralt-of-rivia-in-honor-of-polands-the-witcher-series/",
+      "published_at": "Sat, 05 Dec 2026 13:48:22 +0000",
+      "snippet": "Toss a coin.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/99ZWxQe29sBrMQAvHa8Pfb-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Варшава планирует назвать улицу в честь Геральта из Ривии",
+      "body": "В столице Польши, Варшаве, планируется назвать улицу в честь Геральта из Ривии, главного героя серии книг и видеоигр The Witcher. 3 декабря советники района Прага-Пулноц поддержали данное предложение, за него проголосовали 10 человек, двое воздержались. Изначально улицу хотели назвать просто Геральт, но затем решили уточнить название до Геральт из Ривии, что связывает его с произведениями Анджея Сапковского и играми CD Projekt Red. Эта инициатива также является данью уважения охраняемому дубу с тем же именем, который находится рядом с главным офисом CD Projekt Red в Варшаве."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/99ZWxQe29sBrMQAvHa8Pfb-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/the-witcher/warsaw-is-set-to-name-a-street-after-geralt-of-rivia-in-honor-of-polands-the-witcher-series/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-06T06:02:26.034864+00:00",
+    "category": "other",
+    "reason": "Варшава назовет улицу в честь Геральта из Рививы — заметный культурный жест вокруг The Witcher, интересный игровому сообществу.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-06T15:00:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-06T09:00:27.923731+03:00",
+    "updated_at": "2026-12-06T06:02:26.068652+00:00",
     "feedback": "auto"
   }
 ]

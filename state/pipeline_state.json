@@ -47,7 +47,8 @@
     "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
     "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
     "https://www.gamesradar.com/games/mmo/outliving-bioware-star-wars-the-old-republic-is-getting-another-massive-content-update-with-a-whole-new-planet-15-years-after-the-mmo-launched/",
-    "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/"
+    "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
+    "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert"
   ],
   "published": [
     {
@@ -233,25 +234,23 @@
     {
       "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
       "published_at": "2026-12-05T12:45:27.096881+00:00"
+    },
+    {
+      "url": "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert",
+      "published_at": "2026-12-06T06:00:27.907515+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert",
     "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/",
     "https://www.polygon.com/overwatch-hudson-preview/",
-    "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6"
+    "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
+    "https://www.gamesradar.com/games/fortnite/fortnite-infinite-makes-major-changes-with-first-person-battle-royale-mode-and-endless-run-system-that-rewards-consecutive-wins/",
+    "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
+    "https://www.nintendolife.com/news/2026/12/mouse-p-i-for-hire-unveils-the-invincible-trio-dlc-out-february-2027",
+    "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/",
+    "https://www.gamesradar.com/games/the-witcher/warsaw-is-set-to-name-a-street-after-geralt-of-rivia-in-honor-of-polands-the-witcher-series/"
   ],
   "rejected": [
-    {
-      "url": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/",
-      "rejected_at": "2026-12-05T05:58:54.749939+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/"
-    },
-    {
-      "url": "https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards",
-      "rejected_at": "2026-12-05T05:58:54.749939+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
       "rejected_at": "2026-12-05T06:45:21.922960+00:00",
@@ -268,54 +267,5 @@
       "reason": "editor rejected"
     }
   ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "ec898a114f78",
-        "title": "Mouse: P.I. For Hire Unveils 'The Invincible Trio' DLC, Out February 2027",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/mouse-p-i-for-hire-unveils-the-invincible-trio-dlc-out-february-2027",
-        "published_at": "Sun, 06 Dec 2026 05:30:00 GMT",
-        "snippet": "<p><strong>\"Jack Pepper and his war buddies return\".</strong></p><p>A lot of developers have decided to tease announcements in the lead up to certain end-of-year events and celebrations, and the latest one comes from the <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/mouse-p-i-for-hir",
-        "image_url": "https://images.nintendolife.com/2b11b4f6c67cd/large.jpg"
-      },
-      "added_at": "2026-12-06T05:47:43.644341+00:00"
-    },
-    {
-      "candidate": {
-        "id": "494b11cc8600",
-        "title": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
-        "published_at": "Sat, 05 Dec 2026 06:05:00 GMT",
-        "snippet": "<p><strong>Its online services shut down later this month.</strong></p><p>After more than seven years of battles, the fighting game <a href=\"https://www.nintendolife.com/games/switch-eshop/power_rangers_battle_for_the_grid\">Power Rangers: Battle for the Grid</a> is getting delisted from the Switch e",
-        "image_url": "https://images.nintendolife.com/9de88e194254e/large.jpg"
-      },
-      "added_at": "2026-12-06T05:47:43.644341+00:00"
-    },
-    {
-      "candidate": {
-        "id": "3d1a224f57a2",
-        "title": "Warsaw is set to name a street after Geralt of Rivia in honor of Poland's The Witcher series",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/the-witcher/warsaw-is-set-to-name-a-street-after-geralt-of-rivia-in-honor-of-polands-the-witcher-series/",
-        "published_at": "Sat, 05 Dec 2026 13:48:22 +0000",
-        "snippet": "Toss a coin.",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/99ZWxQe29sBrMQAvHa8Pfb-1920-80.jpg"
-      },
-      "added_at": "2026-12-06T05:47:43.644341+00:00"
-    },
-    {
-      "candidate": {
-        "id": "088928c95100",
-        "title": "GTA 6 Developers: Quiet Missions Were Hardest to Make",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/gta-6-quiet-missions-hardest-to-make/",
-        "published_at": "Sat, 05 Dec 2026 22:20:24 +0000",
-        "snippet": "<p>Developers reveal that GTA 6’s quiet, nonviolent missions were the hardest to build. However, they're also some of their favorites to create.</p> <p>The post <a href=\"https://insider-gaming.com/gta-6-quiet-missions-hardest-to-make/\">GTA 6 Developers: Quiet Missions Were Hardest to Make</a> appear",
-        "image_url": null
-      },
-      "added_at": "2026-12-06T05:47:43.644341+00:00"
-    }
-  ]
+  "backlog": []
 }

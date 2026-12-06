@@ -1863,12 +1863,12 @@
     "approved_at": "2026-12-06T06:01:46.806251+00:00",
     "category": "business",
     "reason": "Delisting из eShop и скорое закрытие онлайн-сервисов делают игру недоступной для новых игроков — важное платформенное изменение.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-06T12:45:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-06T09:00:27.923731+03:00",
-    "updated_at": "2026-12-06T06:02:26.052217+00:00",
+    "updated_at": "2026-12-06T09:45:20.297027+00:00",
     "feedback": "auto"
   },
   {

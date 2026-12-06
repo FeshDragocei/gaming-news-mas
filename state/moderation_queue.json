@@ -2007,12 +2007,12 @@
     "approved_at": "2026-12-06T06:45:53.952454+00:00",
     "category": "rumor",
     "reason": "Свежий тизер возможного анонса Resident Evil Veronica на The Game Awards — крупная франшиза и высокий интерес аудитории. Пока это слух/тизер, но тема значимая для индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-06T15:45:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-06T09:45:21.192470+03:00",
-    "updated_at": "2026-12-06T06:45:53.964116+00:00",
+    "updated_at": "2026-12-06T12:45:20.270128+00:00",
     "feedback": "auto"
   }
 ]

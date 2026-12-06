@@ -56,7 +56,8 @@
     "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
     "https://www.nintendolife.com/news/2026/12/mouse-p-i-for-hire-unveils-the-invincible-trio-dlc-out-february-2027",
     "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/",
-    "https://www.gamesradar.com/games/the-witcher/warsaw-is-set-to-name-a-street-after-geralt-of-rivia-in-honor-of-polands-the-witcher-series/"
+    "https://www.gamesradar.com/games/the-witcher/warsaw-is-set-to-name-a-street-after-geralt-of-rivia-in-honor-of-polands-the-witcher-series/",
+    "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards"
   ],
   "published": [
     {
@@ -278,11 +279,13 @@
     {
       "url": "https://www.gamesradar.com/games/the-witcher/warsaw-is-set-to-name-a-street-after-geralt-of-rivia-in-honor-of-polands-the-witcher-series/",
       "published_at": "2026-12-06T12:00:23.387459+00:00"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards",
+      "published_at": "2026-12-06T12:45:20.267930+00:00"
     }
   ],
-  "approved_urls": [
-    "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards"
-  ],
+  "approved_urls": [],
   "rejected": [
     {
       "url": "https://www.ign.com/articles/fortnite-infinite-everything-announced-out-of-time-reveals-new-map-patch-notes-and-more",

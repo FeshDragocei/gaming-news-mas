@@ -2079,12 +2079,12 @@
     "approved_at": "2026-12-07T06:01:47.787967+00:00",
     "category": "other",
     "reason": "Эд Бун опроверг слухи о новом ребуте Mortal Kombat — важное заявление по одной из ключевых файтинг-франшиз.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-07T09:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-07T09:00:23.904616+03:00",
-    "updated_at": "2026-12-07T06:03:09.059725+00:00",
+    "updated_at": "2026-12-07T07:31:07.165172+00:00",
     "feedback": "auto"
   },
   {
@@ -2117,11 +2117,11 @@
     "reason": "Соавтор Halo готов помочь с новой частью франшизы — заметная новость вокруг следующей игры серии от Methodical Games.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-07T10:31:00+03:00",
+    "scheduled_at": "2026-12-07T16:31:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-07T09:00:23.904616+03:00",
-    "updated_at": "2026-12-07T06:03:09.064680+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-07T07:31:07.170633+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {

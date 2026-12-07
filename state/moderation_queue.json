@@ -2223,12 +2223,12 @@
     "approved_at": "2026-12-07T06:03:08.989184+00:00",
     "category": "business",
     "reason": "Аналитика по Steam: слабый ноябрь на фоне GTA 6 и провал большинства новинок по онлайну — показательный срез состояния PC-рынка.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-07T12:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-07T09:00:23.904616+03:00",
-    "updated_at": "2026-12-07T06:03:09.078917+00:00",
+    "updated_at": "2026-12-07T10:01:08.338500+00:00",
     "feedback": "auto"
   },
   {

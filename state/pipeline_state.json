@@ -64,7 +64,8 @@
     "https://insider-gaming.com/power-rangers-battle-for-the-grid-delisted/",
     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
     "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch",
-    "https://insider-gaming.com/gta-6-still-gta-higher-stakes/"
+    "https://insider-gaming.com/gta-6-still-gta-higher-stakes/",
+    "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/"
   ],
   "published": [
     {
@@ -318,11 +319,14 @@
     {
       "url": "https://insider-gaming.com/gta-6-still-gta-higher-stakes/",
       "published_at": "2026-12-07T11:16:03.997163+00:00"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
+      "published_at": "2026-12-07T12:45:24.509956+00:00"
     }
   ],
   "approved_urls": [
     "https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
-    "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
     "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/"
   ],
   "rejected": [

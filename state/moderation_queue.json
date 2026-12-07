@@ -2043,12 +2043,12 @@
     "approved_at": "2026-12-07T06:01:38.982145+00:00",
     "category": "release",
     "reason": "Официальный тизер ремейка Resident Evil: Code Veronica к The Game Awards — громкий анонс от Capcom, интересный широкой аудитории.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-07T09:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-07T09:00:23.904616+03:00",
-    "updated_at": "2026-12-07T06:03:09.000525+00:00",
+    "updated_at": "2026-12-07T06:11:40.219548+00:00",
     "feedback": "auto"
   },
   {
@@ -2229,6 +2229,114 @@
     "human_rewrites": 0,
     "created_at": "2026-12-07T09:00:23.904616+03:00",
     "updated_at": "2026-12-07T06:03:09.078917+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "a081c3725022",
+      "title": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch",
+      "published_at": "Sun, 6 Dec 2026 22:14:21 +0000",
+      "snippet": "A terminally ill Skyrim fan was worried they wouldn't make it to the launch of The Elder Scrolls 6: Sentinel, so Bethesda flew them out to play it early.",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/06/bethesda-helps-terminally-ill-fan-1796595102179.png"
+    },
+    "draft": {
+      "headline": "Bethesda пригласила тяжелобольного фаната поиграть в The Elder Scrolls 6 до релиза",
+      "body": "Компания Bethesda организовала поездку для фаната серии The Elder Scrolls, который страдает от терминальной стадии рака, чтобы он смог поиграть в новую часть игры, The Elder Scrolls 6: Sentinel, до её официального выхода. Пользователь Reddit, известный под ником kingvince1512, поделился своими переживаниями о том, что не доживёт до релиза игры из-за болезни. После обращения к сообществу, Bethesda предложила ему возможность посетить студию и протестировать раннюю версию игры. Фанат отметил, что получил огромное удовольствие от встречи с командой разработчиков и игры, которая, по его мнению, оправдает ожидания поклонников. Он также выразил благодарность Bethesda за предоставленную возможность."
+    },
+    "image": {
+      "url": "https://assets-prd.ignimgs.com/2026/12/06/bethesda-helps-terminally-ill-fan-1796595102179.png?width=1280&format=jpg&auto=webp&quality=80",
+      "source": "og",
+      "attribution": "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-07T06:12:17.176412+00:00",
+    "category": "other",
+    "reason": "Трогательная и широко освещаемая история: Bethesda дала тяжелобольному фанату сыграть в The Elder Scrolls 6 до релиза. Материал подтверждён несколькими авторитетными изданиями и вызывает большой отклик аудитории.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-07T13:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-07T09:11:40.231274+03:00",
+    "updated_at": "2026-12-07T06:12:51.267121+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "c28de8119349",
+      "title": "GTA 6 Is Still GTA, With Higher Stakes, Rockstar Says",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/gta-6-still-gta-higher-stakes/",
+      "published_at": "Sun, 06 Dec 2026 20:00:41 +0000",
+      "snippet": "<p>Writer Elizabeth Gauvey-Kern says GTA 6 is still very much GTA but built around persistent stakes.</p> <p>The post <a href=\"https://insider-gaming.com/gta-6-still-gta-higher-stakes/\">GTA 6 Is Still GTA, With Higher Stakes, Rockstar Says</a> appeared first on <a href=\"https://insider-gaming.com\">I",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Rockstar о GTA 6: игра остается верна серии, но с новыми ставками",
+      "body": "Сценарист Rockstar Элизабет Гауи-Керн заявила, что GTA 6 сохраняет дух серии, но с акцентом на постоянные ставки в сюжете. Разработчики стремятся отличить новую игру от предыдущих частей, создавая более глубокую связь между персонажами и игроками. В интервью она отметила, что история Джейсона и Люсии будет полна значительных поворотов, но их цель останется неизменной. Глава разработки Роб Нельсон добавил, что игра сохраняет элементы фантазии о власти, но также включает в себя внутренние конфликты и жертвы, которые могут потребоваться от игроков. GTA 6 уже стала самой успешной медийной премьерой в истории и получила несколько номинаций на The Game Awards."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/does-lucia-die-in-gta-6-1024x576.png",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/gta-6-still-gta-higher-stakes/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-07T06:12:24.340039+00:00",
+    "category": "other",
+    "reason": "Редкий официальный комментарий сценариста Rockstar о том, что GTA 6 остаётся GTA, но с более высокими ставками. Значимо для самой ожидаемой игры индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-07T14:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-07T09:11:40.231274+03:00",
+    "updated_at": "2026-12-07T06:12:51.272443+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "11cc03d30c80",
+      "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
+      "published_at": "Sun, 06 Dec 2026 18:27:58 +0000",
+      "snippet": "Neat.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Моддер запустил карту зомби-мини-игры из GTA 6 с управлением Джейсоном и Лусией",
+      "body": "Моддер Speclizer смог загрузить карту зомби-мини-игры из GTA 6, известной как Street Trash 3, с управлением персонажами Джейсоном и Лусией. Это дало возможность подробнее изучить пародийный город Freedom City, который является аналогом Liberty City, с использованием стандартной камеры GTA 6. Speclizer опубликовал два видео: одно демонстрирует игру на выживание против зомби в ночное время, а другое — исследование карты днём без зомби. Автор статьи отмечает высокий уровень детализации окружающей среды, который может соперничать с другими играми. Сходство Freedom City с Нью-Йорком отмечают как автор, так и комментаторы. В статье также выражается мнение, что данный опыт может быть полезен для художников Rockstar, но это не обязательно указывает на будущие планы по DLC для Liberty City."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-07T06:12:51.255275+00:00",
+    "category": "other",
+    "reason": "Моддеры вскрыли скрытую зомби-мини-игру и детализированный город в GTA 6 — заметная находка сообщества, раскрывающая неанонсированный контент игры.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-07T15:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-07T09:11:40.231274+03:00",
+    "updated_at": "2026-12-07T06:12:51.277641+00:00",
     "feedback": "auto"
   }
 ]

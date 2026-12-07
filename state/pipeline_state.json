@@ -57,7 +57,8 @@
     "https://www.nintendolife.com/news/2026/12/mouse-p-i-for-hire-unveils-the-invincible-trio-dlc-out-february-2027",
     "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/",
     "https://www.gamesradar.com/games/the-witcher/warsaw-is-set-to-name-a-street-after-geralt-of-rivia-in-honor-of-polands-the-witcher-series/",
-    "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards"
+    "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards",
+    "https://www.gamesradar.com/games/resident-evil/resident-evil-code-veronica-remake-officially-teased-for-the-game-awards-show-ahead-of-the-horror-games-2027-release/"
   ],
   "published": [
     {
@@ -283,15 +284,21 @@
     {
       "url": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards",
       "published_at": "2026-12-06T12:45:20.267930+00:00"
+    },
+    {
+      "url": "https://www.gamesradar.com/games/resident-evil/resident-evil-code-veronica-remake-officially-teased-for-the-game-awards-show-ahead-of-the-horror-games-2027-release/",
+      "published_at": "2026-12-07T06:11:40.217952+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.gamesradar.com/games/resident-evil/resident-evil-code-veronica-remake-officially-teased-for-the-game-awards-show-ahead-of-the-horror-games-2027-release/",
     "https://www.gamesradar.com/games/mortal-kombat/mortal-kombat-co-creator-ed-boon-shoots-down-rumors-says-the-next-game-in-the-fighting-series-wont-be-another-reboot/",
     "https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
     "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
     "https://insider-gaming.com/power-rangers-battle-for-the-grid-delisted/",
-    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/"
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
+    "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch",
+    "https://insider-gaming.com/gta-6-still-gta-higher-stakes/",
+    "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/"
   ],
   "rejected": [
     {
@@ -308,6 +315,18 @@
   "backlog": [
     {
       "candidate": {
+        "id": "f74e4314705f",
+        "title": "GTA 6 is still a \"power fantasy,\" but Rockstar also asked \"what if there's something else?\"",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-still-meant-to-be-a-power-fantasy-but-rockstar-also-wanted-to-give-players-an-objective-that-is-larger-than-yourself/",
+        "published_at": "Sun, 06 Dec 2026 13:41:46 +0000",
+        "snippet": "Lucia and Jason have something else on their mind",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg"
+      },
+      "added_at": "2026-12-07T06:11:43.824543+00:00"
+    },
+    {
+      "candidate": {
         "id": "6741bf5defdd",
         "title": "Pokémon TCG Explores Uncharted Territory with First Official Valentine's Day Set",
         "source": "Polygon",
@@ -316,7 +335,7 @@
         "snippet": "A new Valentine's Day-themed Pokémon trading card game set is coming in 2027, according to a new report.",
         "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/55-sylveon.jpg"
       },
-      "added_at": "2026-12-07T06:00:27.488502+00:00"
+      "added_at": "2026-12-07T06:11:43.824543+00:00"
     }
   ]
 }

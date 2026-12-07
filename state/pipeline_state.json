@@ -298,7 +298,8 @@
     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
     "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch",
     "https://insider-gaming.com/gta-6-still-gta-higher-stakes/",
-    "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/"
+    "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
+    "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/"
   ],
   "rejected": [
     {
@@ -312,30 +313,5 @@
       "reason": "editor rejected"
     }
   ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "f74e4314705f",
-        "title": "GTA 6 is still a \"power fantasy,\" but Rockstar also asked \"what if there's something else?\"",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-still-meant-to-be-a-power-fantasy-but-rockstar-also-wanted-to-give-players-an-objective-that-is-larger-than-yourself/",
-        "published_at": "Sun, 06 Dec 2026 13:41:46 +0000",
-        "snippet": "Lucia and Jason have something else on their mind",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg"
-      },
-      "added_at": "2026-12-07T06:11:43.824543+00:00"
-    },
-    {
-      "candidate": {
-        "id": "6741bf5defdd",
-        "title": "Pokémon TCG Explores Uncharted Territory with First Official Valentine's Day Set",
-        "source": "Polygon",
-        "url": "https://www.polygon.com/pokemon-tcg-valentines-day-set-2027-cards/",
-        "published_at": "Mon, 07 Dec 2026 02:15:17 GMT",
-        "snippet": "A new Valentine's Day-themed Pokémon trading card game set is coming in 2027, according to a new report.",
-        "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/55-sylveon.jpg"
-      },
-      "added_at": "2026-12-07T06:11:43.824543+00:00"
-    }
-  ]
+  "backlog": []
 }

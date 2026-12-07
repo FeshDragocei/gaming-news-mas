@@ -2338,5 +2338,41 @@
     "created_at": "2026-12-07T09:11:40.231274+03:00",
     "updated_at": "2026-12-07T06:12:51.277641+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "d0e92b91f5d7",
+      "title": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
+      "published_at": "Sun, 06 Dec 2026 23:17:36 +0000",
+      "snippet": "\"I know a lot of the complaints have been that 'Maybe they don't care about the game' but this team of people really take pride in and love the stuff they're making.\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/Tvs3inu4TfiWKkqjFdZc4Q-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Bethesda организовала встречу с фанатом Elder Scrolls, больным раком, для тестирования игры",
+      "body": "Фанат серии The Elder Scrolls, известный под ником kingvince1512, страдает от саркомы Юинга и выразил опасения, что не доживет до выхода игры The Elder Scrolls 6: Sentinel. Bethesda решила исполнить его мечту и пригласила его в Мэриленд, где он смог протестировать раннюю версию игры и встретиться с командой разработчиков, включая Тодда Ховарда. Винни поделился положительными впечатлениями от игрового процесса и отметил, что все его пожелания уже были учтены в разработке. Его жена также отметила доброту и профессионализм команды Bethesda, выразив благодарность за предоставленную возможность."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/Tvs3inu4TfiWKkqjFdZc4Q-2560-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-07T06:45:42.041661+00:00",
+    "category": "other",
+    "reason": "Bethesda вывезла тяжелобольного фаната The Elder Scrolls, чтобы он первым сыграл в раннюю сборку Sentinel — это и трогательная человеческая история, и фактическое подтверждение подзаголовка и играбельности долгожданной RPG. Новость растиражирована крупными изданиями (PC Gamer, GamesRadar+, Dexerto) и вызывает большой отклик аудитории.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-07T15:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-07T09:45:21.043239+03:00",
+    "updated_at": "2026-12-07T06:45:42.051046+00:00",
+    "feedback": "auto"
   }
 ]

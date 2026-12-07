@@ -2151,12 +2151,12 @@
     "approved_at": "2026-12-07T06:02:08.183606+00:00",
     "category": "release",
     "reason": "Настольная Arkham Horror: The Card Game получает цифровую версию с полным переносом правил — анонс для фанатов настолок и ККИ.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-07T11:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-07T09:00:23.904616+03:00",
-    "updated_at": "2026-12-07T06:03:09.069444+00:00",
+    "updated_at": "2026-12-07T08:16:03.084878+00:00",
     "feedback": "auto"
   },
   {

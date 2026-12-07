@@ -2295,12 +2295,12 @@
     "approved_at": "2026-12-07T06:12:24.340039+00:00",
     "category": "other",
     "reason": "Редкий официальный комментарий сценариста Rockstar о том, что GTA 6 остаётся GTA, но с более высокими ставками. Значимо для самой ожидаемой игры индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-07T14:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-07T09:11:40.231274+03:00",
-    "updated_at": "2026-12-07T06:12:51.272443+00:00",
+    "updated_at": "2026-12-07T11:16:03.999284+00:00",
     "feedback": "auto"
   },
   {

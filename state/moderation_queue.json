@@ -2115,12 +2115,12 @@
     "approved_at": "2026-12-07T06:02:01.153736+00:00",
     "category": "other",
     "reason": "Соавтор Halo готов помочь с новой частью франшизы — заметная новость вокруг следующей игры серии от Methodical Games.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-07T16:31:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-07T09:00:23.904616+03:00",
-    "updated_at": "2026-12-07T07:31:07.170633+00:00",
+    "updated_at": "2026-12-07T13:31:01.347114+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {
@@ -2369,10 +2369,10 @@
     "reason": "Bethesda вывезла тяжелобольного фаната The Elder Scrolls, чтобы он первым сыграл в раннюю сборку Sentinel — это и трогательная человеческая история, и фактическое подтверждение подзаголовка и играбельности долгожданной RPG. Новость растиражирована крупными изданиями (PC Gamer, GamesRadar+, Dexerto) и вызывает большой отклик аудитории.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-07T15:46:00+03:00",
+    "scheduled_at": "2026-12-07T17:17:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-07T09:45:21.043239+03:00",
-    "updated_at": "2026-12-07T06:45:42.051046+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-07T13:31:01.351463+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   }
 ]

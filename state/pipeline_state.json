@@ -285,31 +285,38 @@
       "published_at": "2026-12-06T12:45:20.267930+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.gamesradar.com/games/resident-evil/resident-evil-code-veronica-remake-officially-teased-for-the-game-awards-show-ahead-of-the-horror-games-2027-release/",
+    "https://www.gamesradar.com/games/mortal-kombat/mortal-kombat-co-creator-ed-boon-shoots-down-rumors-says-the-next-game-in-the-fighting-series-wont-be-another-reboot/",
+    "https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
+    "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
+    "https://insider-gaming.com/power-rangers-battle-for-the-grid-delisted/",
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/"
+  ],
   "rejected": [
     {
-      "url": "https://www.ign.com/articles/fortnite-infinite-everything-announced-out-of-time-reveals-new-map-patch-notes-and-more",
-      "rejected_at": "2026-12-06T05:47:43.644341+00:00",
+      "url": "https://www.polygon.com/final-fantasy-7-revelation-midgar-2027/",
+      "rejected_at": "2026-12-07T06:00:27.488502+00:00",
       "reason": "editor rejected"
     },
     {
-      "url": "https://insider-gaming.com/resident-evil-veronica-game-awards-tease/",
-      "rejected_at": "2026-12-06T05:47:43.644341+00:00",
+      "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week",
+      "rejected_at": "2026-12-07T06:00:27.488502+00:00",
       "reason": "editor rejected"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "0f6f72081aec",
-        "title": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
-        "source": "IGN",
-        "url": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
-        "published_at": "Sun, 6 Dec 2026 06:06:25 +0000",
-        "snippet": "Mortal Kombat co-creator Ed Boon has shut down rumors that the next installment in the brutal fighting game franchise will be yet another reboot.",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/06/mortal-kombat-reboot-1796536993563.png"
+        "id": "6741bf5defdd",
+        "title": "Pokémon TCG Explores Uncharted Territory with First Official Valentine's Day Set",
+        "source": "Polygon",
+        "url": "https://www.polygon.com/pokemon-tcg-valentines-day-set-2027-cards/",
+        "published_at": "Mon, 07 Dec 2026 02:15:17 GMT",
+        "snippet": "A new Valentine's Day-themed Pokémon trading card game set is coming in 2027, according to a new report.",
+        "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/55-sylveon.jpg"
       },
-      "added_at": "2026-12-06T06:45:24.510222+00:00"
+      "added_at": "2026-12-07T06:00:27.488502+00:00"
     }
   ]
 }

@@ -2014,5 +2014,221 @@
     "created_at": "2026-12-06T09:45:21.192470+03:00",
     "updated_at": "2026-12-06T12:45:20.270128+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "cac0de21378b",
+      "title": "Resident Evil: Code Veronica remake officially teased for next week's The Game Awards 2026 show",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/resident-evil/resident-evil-code-veronica-remake-officially-teased-for-the-game-awards-show-ahead-of-the-horror-games-2027-release/",
+      "published_at": "Sun, 06 Dec 2026 12:27:10 +0000",
+      "snippet": "\"You're cordially invited to Rockfort Island.\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/DwdwkTiXZjcUwNJbn4FA7D-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "The Game Awards анонсируют ремейк Resident Evil: Code Veronica с приглашением на Rockfort Island",
+      "body": "В социальных сетях The Game Awards опубликовано намёк-приглашение на Rockfort Island на 10 декабря, которое практически подтверждает появление ремейка Resident Evil: Code Veronica, теперь названного Resident Evil Veronica. В посте также размещены логотип игры и изображение главной героини Клэр Редфилд. Rockfort Island является ключевым местом действия оригинала, где Клэр пытается выжить после заражения Т-вирусом. Ремейк был впервые представлен на Gamescom Opening Night Live этим летом, а его выход запланирован на 2027 год для PC, PS5 и Xbox Series X|S."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/DwdwkTiXZjcUwNJbn4FA7D-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/resident-evil/resident-evil-code-veronica-remake-officially-teased-for-the-game-awards-show-ahead-of-the-horror-games-2027-release/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-07T06:01:38.982145+00:00",
+    "category": "release",
+    "reason": "Официальный тизер ремейка Resident Evil: Code Veronica к The Game Awards — громкий анонс от Capcom, интересный широкой аудитории.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-07T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-07T09:00:23.904616+03:00",
+    "updated_at": "2026-12-07T06:03:09.000525+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "6886f3c3f175",
+      "title": "Mortal Kombat co-creator Ed Boon says the next game in the fighting series won't be another reboot",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/mortal-kombat/mortal-kombat-co-creator-ed-boon-shoots-down-rumors-says-the-next-game-in-the-fighting-series-wont-be-another-reboot/",
+      "published_at": "Sun, 06 Dec 2026 20:09:28 +0000",
+      "snippet": "As Mortal Kombat 1 nears 9.5 million in sales",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/22hXNmctiQbSnUM3Dz2ez9-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Эд Бун опроверг слухи о новом ребуте Mortal Kombat",
+      "body": "Эд Бун, один из создателей Mortal Kombat, подтвердил, что следующая игра в серии не будет ребутом. Это заявление было сделано на фоне слухов о возможном перезапуске франшизы, которые возникли после недавней сделки Paramount Skydance по приобретению Warner Bros Discovery. Бун отметил, что следующая игра не будет изменять временную линию, хотя подробности о ее разработке остаются неясными. Также он упомянул, что Mortal Kombat 1 достиг почти 9,5 миллионов продаж, что подтверждает популярность серии."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/22hXNmctiQbSnUM3Dz2ez9-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/mortal-kombat/mortal-kombat-co-creator-ed-boon-shoots-down-rumors-says-the-next-game-in-the-fighting-series-wont-be-another-reboot/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-07T06:01:47.787967+00:00",
+    "category": "other",
+    "reason": "Эд Бун опроверг слухи о новом ребуте Mortal Kombat — важное заявление по одной из ключевых файтинг-франшиз.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-07T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-07T09:00:23.904616+03:00",
+    "updated_at": "2026-12-07T06:03:09.059725+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "1b4a66ea605c",
+      "title": "Halo Co-Creator Marcus Lehto Says He's Open to Helping Methodical Games With the Franchise's Next Chapter",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
+      "published_at": "Mon, 7 Dec 2026 03:51:13 +0000",
+      "snippet": "The next Halo game is being overseen by Xbox and Activision's Methodical Games, and franchise co-creator Marcus Lehto said he's willing to lend a hand if it wants the help.",
+      "image_url": "https://assets-prd.ignimgs.com/2026/09/29/assets-2026-06-1780857686-3b-hce-energy-sword-no-logo-3840x2180-1790710842204.png"
+    },
+    "draft": {
+      "headline": "Соавтор Halo Маркус Лехто готов помочь Methodical Games с новой игрой серии",
+      "body": "Маркус Лехто, один из создателей Halo, выразил готовность помочь студии Methodical Games, которая будет разрабатывать следующую игру франшизы. Управление Halo перешло к Activision в сентябре, и на прошлой неделе было объявлено о покупке Methodical Games, которая теперь курируется Xbox и Activision. Лехто, который сейчас работает консультантом, поздравил команду с новым проектом и отметил, что будет рад обсудить возможность сотрудничества, если его опыт окажется полезным. На данный момент он не общался с Activision или Microsoft, и неизвестно, примет ли Methodical его предложение. Студия активно набирает сотрудников, включая арт-директора, и фанаты в социальных сетях призывают нанять Лехто на эту должность."
+    },
+    "image": {
+      "url": "https://assets-prd.ignimgs.com/2026/09/29/assets-2026-06-1780857686-3b-hce-energy-sword-no-logo-3840x2180-1790710842204.png?width=1280&format=jpg&auto=webp&quality=80",
+      "source": "og",
+      "attribution": "https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-07T06:02:01.153736+00:00",
+    "category": "other",
+    "reason": "Соавтор Halo готов помочь с новой частью франшизы — заметная новость вокруг следующей игры серии от Methodical Games.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-07T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-07T09:00:23.904616+03:00",
+    "updated_at": "2026-12-07T06:03:09.064680+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "7fe71b36abcf",
+      "title": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
+      "published_at": "Mon, 07 Dec 2026 01:41:42 +0000",
+      "snippet": "Yep, you can play it solo too.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/4KwAaLtU2NfV6UySFU8eLf-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Цифровая версия настольной игры Arkham Horror: The Card Game выйдет в 2027 году",
+      "body": "Настольная игра Arkham Horror: The Card Game получит цифровую адаптацию, которая будет полностью соответствовать оригинальным правилам. Разработчик Tree Fort Games анонсировал, что игра будет включать все карты и правила настольной версии, оптимизированные для онлайн-взаимодействия. На старте цифровое издание предложит Revised Core Set и расширение Dunwich Legacy, с возможностью добавления новых дополнений в будущем. Игра запланирована к выходу в 2027 году, а также будет доступен список ожидания для участия в тестировании на официальном сайте."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/4KwAaLtU2NfV6UySFU8eLf-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-07T06:02:08.183606+00:00",
+    "category": "release",
+    "reason": "Настольная Arkham Horror: The Card Game получает цифровую версию с полным переносом правил — анонс для фанатов настолок и ККИ.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-07T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-07T09:00:23.904616+03:00",
+    "updated_at": "2026-12-07T06:03:09.069444+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "bd0d478aaf9e",
+      "title": "Power Rangers: Battle for the Grid Delisted After 7 Years",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/power-rangers-battle-for-the-grid-delisted/",
+      "published_at": "Sun, 06 Dec 2026 19:36:46 +0000",
+      "snippet": "<p>Power Rangers: Battle for the Grid was delisted on December 4, and online services will end on December 31, 2026. Offline modes stay playable.</p> <p>The post <a href=\"https://insider-gaming.com/power-rangers-battle-for-the-grid-delisted/\">Power Rangers: Battle for the Grid Delisted After 7 Years",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Power Rangers: Battle for the Grid делистят и отключат онлайн-сервисы",
+      "body": "4 декабря игра Power Rangers: Battle for the Grid была удалена из цифровых магазинов, а онлайн-сервисы прекратят работу 31 декабря 2026 года. После этой даты игроки не смогут участвовать в матчах и видеть себя в таблицах лидеров. Игра, выпущенная в 2019 году, предлагает бои с участием персонажей из разных серий франшизы. Несмотря на делистинг, владельцы смогут продолжать играть в офлайн-режимы, такие как Arcade, Story и Training, а также повторно загружать игру из своих библиотек. Возврат средств возможен в соответствии с политиками платформ, но конкретных причин для отключения сервисов не было озвучено."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/Power-Rangers-Battle-for-the-Grid.jpg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/power-rangers-battle-for-the-grid-delisted/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-07T06:02:51.373389+00:00",
+    "category": "other",
+    "reason": "Power Rangers: Battle for the Grid делистят после 7 лет, а онлайн отключат в конце года — важная новость для владельцев игры.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-07T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-07T09:00:23.904616+03:00",
+    "updated_at": "2026-12-07T06:03:09.074158+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "b90f95afd1a8",
+      "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
+      "published_at": "Sun, 06 Dec 2026 19:39:10 +0000",
+      "snippet": "It's a weird time for enjoying games on the personal computer.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/LYQ9euGgaqKzBnya6b3R4b-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Выручка Steam в ноябре впервые снизилась по сравнению с прошлым годом на фоне выхода GTA 6",
+      "body": "Согласно данным Alinea Insight, выручка Steam в ноябре впервые в истории упала по сравнению с аналогичным периодом предыдущего года. Это связывают с выходом консольной версии GTA 6 от Rockstar, что оказало заметное влияние на продажи платформы. Тем не менее, к концу ноября Steam почти достиг уровня выручки всего 2025 года, составив 19,86 миллиарда долларов против 19,93 миллиарда. Несмотря на это, среди разработчиков существует недовольство, связанное с 30% комиссией на продажи, проблемами с модерацией контента и наплывом низкокачественных игр, что также затрагивает такие мероприятия, как Next Fest. Тем не менее, Steam продолжает двигаться к рекордному году по выручке."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/LYQ9euGgaqKzBnya6b3R4b-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-07T06:03:08.989184+00:00",
+    "category": "business",
+    "reason": "Аналитика по Steam: слабый ноябрь на фоне GTA 6 и провал большинства новинок по онлайну — показательный срез состояния PC-рынка.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-07T12:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-07T09:00:23.904616+03:00",
+    "updated_at": "2026-12-07T06:03:09.078917+00:00",
+    "feedback": "auto"
   }
 ]

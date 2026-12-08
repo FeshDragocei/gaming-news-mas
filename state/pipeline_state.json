@@ -67,7 +67,8 @@
     "https://insider-gaming.com/gta-6-still-gta-higher-stakes/",
     "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
     "https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
-    "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/"
+    "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
+    "https://insider-gaming.com/arkheron-shutting-down-bonfire-studios-closes/"
   ],
   "published": [
     {
@@ -333,10 +334,13 @@
     {
       "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
       "published_at": "2026-12-07T15:00:28.419832+00:00"
+    },
+    {
+      "url": "https://insider-gaming.com/arkheron-shutting-down-bonfire-studios-closes/",
+      "published_at": "2026-12-08T06:45:28.325223+00:00"
     }
   ],
   "approved_urls": [
-    "https://insider-gaming.com/arkheron-shutting-down-bonfire-studios-closes/",
     "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe",
     "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
     "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard",
@@ -351,20 +355,25 @@
       "url": "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio",
       "rejected_at": "2026-12-08T06:00:34.804202+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://insider-gaming.com/ea-deletes-ai-iron-man-info/",
+      "rejected_at": "2026-12-08T06:45:31.249644+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "5d04aa00f906",
-        "title": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
-        "published_at": "Tue, 08 Dec 2026 00:39:07 +0000",
-        "snippet": "The hidden message is unlocked with a complex cheat code and delivered via the text-to-speech accessibility feature.",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/CzoG3wkqr536KiAhiRAUAR-1920-80.png"
+        "id": "a00908d1e5dd",
+        "title": "BlizzCon Skipping 2027, Blizzard Announces",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/blizzcon-skipping-2027/",
+        "published_at": "Mon, 07 Dec 2026 20:27:22 +0000",
+        "snippet": "<p>BlizzCon 2026 wrapped up in September. Now Blizzard has announced that the next event will be held in November 2028, skipping 2027.</p> <p>The post <a href=\"https://insider-gaming.com/blizzcon-skipping-2027/\">BlizzCon Skipping 2027, Blizzard Announces</a> appeared first on <a href=\"https://inside",
+        "image_url": null
       },
-      "added_at": "2026-12-08T06:00:34.804202+00:00"
+      "added_at": "2026-12-08T06:45:31.249644+00:00"
     },
     {
       "candidate": {
@@ -376,19 +385,19 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/gta6-3_jBREOTl.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Rockstar has donated a collection of documents, sketches, music, and development-related materials from Grand Theft Auto 6 to the National Library of France.</p> <p><a href=\"https://",
         "image_url": "https://assetsio.gnwcdn.com/gta6-3_jBREOTl.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-08T06:00:34.804202+00:00"
+      "added_at": "2026-12-08T06:45:31.249644+00:00"
     },
     {
       "candidate": {
-        "id": "a5fce62c54a4",
-        "title": "Starfinder: Afterlight выйдет в раннем доступе 21 января 2027 года — трейлер",
+        "id": "82ed79bf78d4",
+        "title": "Продажи Onimusha: Way of the Sword достигли двух миллионов копий",
         "source": "DTF",
-        "url": "https://dtf.ru/games/5459567-starfinder-afterlight-ranni-dostup?from=rss",
-        "published_at": "Mon, 07 Dec 2026 22:24:52 +0300",
-        "snippet": "Игрокам будет доступен первый акт кампании длительностью 10 часов. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/f32ab338-e8ad-569e-87f5-8043ca24d205/-/resize/1300/\" width=\"1280\" />",
-        "image_url": null
+        "url": "https://dtf.ru/gameindustry/5460165-prodazhi-onimusha-way-of-the-sword?from=rss",
+        "published_at": "Tue, 08 Dec 2026 09:22:21 +0300",
+        "snippet": "За три месяца с релиза. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/6eef62a8-6966-5ca0-85de-1e7394aae8f3/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/6eef62a8-6966-5ca0-85de-1e7394aae8f3/"
       },
-      "added_at": "2026-12-08T06:00:34.804202+00:00"
+      "added_at": "2026-12-08T06:45:31.249644+00:00"
     }
   ]
 }

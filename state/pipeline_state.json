@@ -335,18 +335,60 @@
       "published_at": "2026-12-07T15:00:28.419832+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://insider-gaming.com/arkheron-shutting-down-bonfire-studios-closes/",
+    "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe",
+    "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
+    "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard",
+    "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
+    "https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted-over-19m-concurrent-users-becoming-largest-event-in-games-history",
+    "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
+    "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry",
+    "https://www.nintendolife.com/news/2026/12/onimusha-way-of-the-sword-slices-past-two-million-sales-worldwide"
+  ],
   "rejected": [
     {
-      "url": "https://www.polygon.com/final-fantasy-7-revelation-midgar-2027/",
-      "rejected_at": "2026-12-07T06:00:27.488502+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week",
-      "rejected_at": "2026-12-07T06:00:27.488502+00:00",
+      "url": "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio",
+      "rejected_at": "2026-12-08T06:00:34.804202+00:00",
       "reason": "editor rejected"
     }
   ],
-  "backlog": []
+  "backlog": [
+    {
+      "candidate": {
+        "id": "5d04aa00f906",
+        "title": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
+        "published_at": "Tue, 08 Dec 2026 00:39:07 +0000",
+        "snippet": "The hidden message is unlocked with a complex cheat code and delivered via the text-to-speech accessibility feature.",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/CzoG3wkqr536KiAhiRAUAR-1920-80.png"
+      },
+      "added_at": "2026-12-08T06:00:34.804202+00:00"
+    },
+    {
+      "candidate": {
+        "id": "26cec56aa53b",
+        "title": "Rockstar donates \"unique body\" of GTA 6 development archive to National Library of France",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france",
+        "published_at": "Mon, 07 Dec 2026 09:28:20 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/gta6-3_jBREOTl.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Rockstar has donated a collection of documents, sketches, music, and development-related materials from Grand Theft Auto 6 to the National Library of France.</p> <p><a href=\"https://",
+        "image_url": "https://assetsio.gnwcdn.com/gta6-3_jBREOTl.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-08T06:00:34.804202+00:00"
+    },
+    {
+      "candidate": {
+        "id": "a5fce62c54a4",
+        "title": "Starfinder: Afterlight выйдет в раннем доступе 21 января 2027 года — трейлер",
+        "source": "DTF",
+        "url": "https://dtf.ru/games/5459567-starfinder-afterlight-ranni-dostup?from=rss",
+        "published_at": "Mon, 07 Dec 2026 22:24:52 +0300",
+        "snippet": "Игрокам будет доступен первый акт кампании длительностью 10 часов. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/f32ab338-e8ad-569e-87f5-8043ca24d205/-/resize/1300/\" width=\"1280\" />",
+        "image_url": null
+      },
+      "added_at": "2026-12-08T06:00:34.804202+00:00"
+    }
+  ]
 }

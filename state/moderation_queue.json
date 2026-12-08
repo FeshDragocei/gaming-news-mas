@@ -2374,5 +2374,329 @@
     "created_at": "2026-12-07T09:45:21.043239+03:00",
     "updated_at": "2026-12-07T15:00:28.421817+00:00",
     "feedback": "min interval: 0.0 min < 15"
+  },
+  {
+    "candidate": {
+      "id": "613f0c1050f9",
+      "title": "Arkheron Shuts Down December 31 as Bonfire Studios Closes",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/arkheron-shutting-down-bonfire-studios-closes/",
+      "published_at": "Tue, 08 Dec 2026 01:44:57 +0000",
+      "snippet": "<p>Rob Pardo says Bonfire Studios will close after funding ran out, and Arkheron servers shut down on December 31. Refunds are planned.</p> <p>The post <a href=\"https://insider-gaming.com/arkheron-shutting-down-bonfire-studios-closes/\">Arkheron Shuts Down December 31 as Bonfire Studios Closes</a> ap",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Bonfire Studios закрывается, Arkheron отключат 31 декабря 2026 года",
+      "body": "Bonfire Studios объявила о закрытии после того, как запуск Arkheron в режиме раннего доступа не оправдал ожиданий. Серверы игры будут отключены 31 декабря 2026 года. Основатель студии Роб Пардо сообщил, что закрытие связано с исчерпанием финансирования. В последнем обновлении, запланированном на 9 декабря, будут добавлены два новых персонажа, косметические предметы и поддержка мыши и клавиатуры для консолей. Все игроки получат полные возвраты за покупки игры и дополнительный контент. Arkheron будет доступен до момента отключения серверов."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2025/09/ARKHERON_1-scaled.jpg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/arkheron-shutting-down-bonfire-studios-closes/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-08T06:00:56.552503+00:00",
+    "category": "business",
+    "reason": "Закрытие Bonfire Studios и отключение Arkheron 31 декабря — крупная потеря для индустрии и заметная история от ветерана Rob Pardo.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-08T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-08T09:00:31.452817+03:00",
+    "updated_at": "2026-12-08T06:03:03.864647+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "662b65d47b18",
+      "title": "More than 200 game studios have closed in the past four years, with 89% in North America and Europe",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe",
+      "published_at": "Mon, 07 Dec 2026 15:04:50 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/bernd-dittrich-pYlBAu3de0w-unsplash.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>More than 200 studios have closed in the past four years, with 89% of those located in North America and Europe. By comparison, only 58 studios shuttered between",
+      "image_url": "https://assetsio.gnwcdn.com/bernd-dittrich-pYlBAu3de0w-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "За последние четыре года закрылись более 200 игровых студий, 89% из них в Северной Америке и Европе",
+      "body": "За последние четыре года закрылось более 200 игровых студий, при этом 89% из них расположены в Северной Америке и Европе. Для сравнения, в период с 2017 по 2021 годы закрылось всего 58 студий. По данным Амира Сатвата, большинство закрытий произошло в США (33%) и Канаде (12%). В Азии за аналогичный период закрылись 20 студий, что составляет 10% от общего числа.\n\nСредний срок существования закрывшихся студий составил 11 лет, при этом половина из них проработала 9 лет или меньше. В среднем в закрывшихся студиях работало 58 человек. Сатват отметил, что это означает потерю более 2 200 лет существования игровых студий, что подчеркивает утрату коллективного опыта и творческой зрелости. В сентябре он пересмотрел свой предыдущий прогноз о 7 500 увольнениях в индустрии на 2026 год до 14 666. Сатват подчеркивает важность выбора, который сделает индустрия в этот критический момент."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/bernd-dittrich-pYlBAu3de0w-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-08T06:01:18.696358+00:00",
+    "category": "business",
+    "reason": "Статистика о более чем 200 закрытых студиях за четыре года показывает масштаб кризиса в игровой индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-08T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-08T09:00:31.452817+03:00",
+    "updated_at": "2026-12-08T06:03:03.871562+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "3a37a9ecc4fd",
+      "title": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
+      "published_at": "Mon, 07 Dec 2026 11:38:50 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/refurb-ps5.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>In what's no doubt a sign of the time, Sony has seemingly run out of PlayStation 5 consoles to sell - new ones that is. The company's own, <a href=\"https://direct.playstation.com/en-us/h",
+      "image_url": "https://assetsio.gnwcdn.com/refurb-ps5.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Sony начинает предзаказы на восстановленные PS5 из-за нехватки новых консолей",
+      "body": "Sony объявила о начале предзаказов на восстановленные консоли PlayStation 5, так как новые устройства недоступны для продажи. В официальном магазине компании все новые консоли помечены как 'временно недоступны'. Предлагаются две модели восстановленных PS5: цифровая версия с контроллером Cosmic Red за $499 и версия с дисководом Midnight Black за $549. Ожидается, что они будут выпущены 18 декабря. Причиной нехватки новых консолей является высокий спрос и дефицит компонентов, вызванный потребностями AI-компаний. Аналитики прогнозируют, что проблемы с поставками могут продолжаться до 2028 года и привести к росту цен на новые консоли."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/refurb-ps5.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-08T06:01:28.527613+00:00",
+    "category": "hardware",
+    "reason": "Sony начала предзаказы на восстановленные PS5 из-за нехватки новых консолей — важный сигнал о проблемах с поставками.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-08T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-08T09:00:31.452817+03:00",
+    "updated_at": "2026-12-08T06:03:03.876972+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "94fe82f5e7f9",
+      "title": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard",
+      "published_at": "Mon, 07 Dec 2026 18:00:00 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/blizzcon2026-hearthstone-blizzard.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>There'll be no BlizzCon event in 2027, Blizzard has revealed. The next Blizzard fan convention will skip a year and return in 2028 on the weekend of 18th-19th Nove",
+      "image_url": "https://assetsio.gnwcdn.com/blizzcon2026-hearthstone-blizzard.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Blizzard пропускает BlizzCon в 2027 году, следующий пройдет в ноябре 2028 года",
+      "body": "Blizzard объявила, что в 2027 году BlizzCon не состоится. Следующий фестиваль пройдет 18–19 ноября 2028 года. Компания не объяснила причину пропуска, однако представитель сослался на интервью президента Blizzard Джоанны Фарис, в котором она отметила, что фиксированной периодичности для проведения BlizzCon нет. Подготовка к мероприятию каждый год выматывает команду, и каждый BlizzCon должен быть насыщен контентом. Автор статьи предполагает, что в 2027 году может быть немного анонсов. На BlizzCon 2026 были представлены шутер по StarCraft, который выйдет в 2030 году, Diablo 5, запланированный на 2029 год, и World of Warcraft: Forever. В 2027 году также ожидаются Overwatch Spotlight, платный набор с классом Amazon для Diablo 4 и расширение The Last Titan для World of Warcraft."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/blizzcon2026-hearthstone-blizzard.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-08T06:01:46.431077+00:00",
+    "category": "other",
+    "reason": "Blizzard пропускает BlizzCon 2027 и переносит фестиваль на 2028 год — значимое событие для фанатов и индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-08T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-08T09:00:31.452817+03:00",
+    "updated_at": "2026-12-08T06:03:03.882263+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "ecc66d7a8b95",
+      "title": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
+      "published_at": "Mon, 07 Dec 2026 17:57:40 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/Iron-man-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><strong>UPDATE 07/12/2026 18:40pm:</strong> EA has seemingly scrubbed any mention of generative AI from Iron Man's Steam page. <p><strong>Original Story:</strong> EA appears to be u",
+      "image_url": "https://assetsio.gnwcdn.com/Iron-man-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "EA убрала упоминание о генеративном ИИ из страницы Iron Man на Steam",
+      "body": "Компания EA сначала указала на возможность использования генеративного ИИ в разработке игры Marvel's Iron Man, однако вскоре удалила это упоминание со своей страницы на Steam. В первоначальном заявлении говорилось, что \"генеративный ИИ мог быть использован\" для создания контента, но при этом подчеркивалось, что весь контент является результатом человеческого художественного процесса. Valve требует от разработчиков раскрывать информацию о применении ИИ для создания игровых активов, так как это важно для информирования покупателей. Несмотря на неоднозначные реакции на использование ИИ в играх, по данным недавнего отчета GDC, около 40% активных разработчиков применяют генеративный ИИ в своих проектах."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/Iron-man-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-08T06:01:54.031109+00:00",
+    "category": "other",
+    "reason": "EA указала использование генеративного ИИ в Iron Man, а затем удалила упоминание — тема AI в разработке игр остаётся горячей.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-08T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-08T09:00:31.452817+03:00",
+    "updated_at": "2026-12-08T06:03:03.922362+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "43a76408f655",
+      "title": "Epic says Drake's Fortnite concert attracted over 19m concurrent users, becoming largest event in game's history",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted-over-19m-concurrent-users-becoming-largest-event-in-games-history",
+      "published_at": "Mon, 07 Dec 2026 12:26:00 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/image001_aCDrhfW.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Fortnite set new records over the weekend, drawing more than 19 million concurrent users to <a href=\"https://youtu.be/fK9Yatl18Rk\">its Out of Time event</a>, which concluded with a",
+      "image_url": "https://assetsio.gnwcdn.com/image001_aCDrhfW.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Концерт Дрейка в Fortnite собрал более 19 миллионов одновременных пользователей",
+      "body": "В выходные Fortnite установил новый рекорд, привлекая более 19 миллионов одновременных пользователей на событии Out of Time, завершившемся цифровым концертом Дрейка. Epic Games заявила, что это выступление стало крупнейшим событием в истории игры и установило новый глобальный рекорд для цифровых концертов. Ранее рекорд по количеству одновременных пользователей принадлежал событию Remix: The Finale, собравшему 14,3 миллиона игроков. Концерт Дрейка превзошел выступления таких исполнителей, как Трэвис Скотт и Ариана Гранде, а также конкурирующие мероприятия, такие как концерт Бруно Марса в Roblox, который привлек 12,8 миллиона зрителей. Выступление использовало технологию MetaHuman от Epic и включало кастомизированные вокалы, записанные в режиме реального времени."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/image001_aCDrhfW.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted-over-19m-concurrent-users-becoming-largest-event-in-games-history"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-08T06:02:01.242886+00:00",
+    "category": "other",
+    "reason": "Концерт Дрейка в Fortnite собрал более 19 млн одновременных игроков и стал крупнейшим событием в истории игры.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-08T12:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-08T09:00:31.452817+03:00",
+    "updated_at": "2026-12-08T06:03:03.927627+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "09de28a7b788",
+      "title": "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
+      "published_at": "Mon, 07 Dec 2026 20:18:10 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/Overwatch-Hudson.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/games/overwatch\">Overwatch</a> is continuing its hot streak of unexpected collaborations, this time with an upcoming Fallout crossover that shoul",
+      "image_url": "https://assetsio.gnwcdn.com/Overwatch-Hudson.png?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Overwatch тизерит кроссовер с Fallout в трейлере 6 сезона",
+      "body": "В трейлере 6 сезона Overwatch под названием «Chasing Shadows» Blizzard тизерила кроссовер с серией Fallout. В конце видео на экране появилась надпись «Please stand by for something SPECIAL», после чего был показан Pip-Boy. Ожидается, что событие пройдет в рамках текущего сезона, однако детали его содержания пока не раскрыты.\n\nВ новом сезоне также представлен 55-й герой игры — омник-детектив по имени Хадсон, который будет доступен со следующего дня. Он относится к классу урона и использует пистолет, а также зонт, который выполняет функции щита и крюка. Кроме того, в игре появится новая очередь 6v6, что добавит разнообразия в игровой процесс."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/Overwatch-Hudson.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-08T06:02:20.883062+00:00",
+    "category": "update",
+    "reason": "Официальный кроссовер Overwatch и Fallout — заметное событие для аудитории обеих франшиз.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-08T13:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-08T09:00:31.452817+03:00",
+    "updated_at": "2026-12-08T06:03:03.932985+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "9726d7e14cf3",
+      "title": "UK Government launches enquiry into the state of the games industry",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry",
+      "published_at": "Mon, 07 Dec 2026 17:52:20 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/james-newcombe-Ro7Rfs4Tb_I-unsplash.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>The UK Government&rsquo;s Digital, Culture, Media and Sport (DMCS) Select Committee, which monitors the work of the government department of the same name, has <",
+      "image_url": "https://assetsio.gnwcdn.com/james-newcombe-Ro7Rfs4Tb_I-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Британский парламент начал расследование состояния игровой индустрии",
+      "body": "Комитет по цифровым технологиям, культуре, медиа и спорту Великобритании запустил расследование, целью которого является изучение состояния игровой индустрии и поиск путей её поддержки. В рамках расследования депутаты намерены выяснить, как правительство может помочь производителям видеоигр, включая небольшие и независимые студии, а также как укрепить позиции сектора на международной арене и привлечь таланты. Это решение последовало за визитом членов комитета к разработчикам игр в Эдинбурге и Данди, где они обсудили как возможности, так и проблемы, с которыми сталкивается индустрия. Комитет также планирует рассмотреть вопросы защиты игроков в интернете и необходимость дополнительных мер со стороны правительства и регуляторов."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/james-newcombe-Ro7Rfs4Tb_I-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-08T06:02:57.022920+00:00",
+    "category": "business",
+    "reason": "Британский парламентский комитет запускает расследование состояния игровой индустрии — значимая бизнес-новость.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-08T14:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-08T09:00:31.452817+03:00",
+    "updated_at": "2026-12-08T06:03:03.938212+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "0894364c6fbb",
+      "title": "Onimusha: Way Of The Sword Slices Past Two Million Sales Worldwide",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/onimusha-way-of-the-sword-slices-past-two-million-sales-worldwide",
+      "published_at": "Tue, 08 Dec 2026 02:55:00 GMT",
+      "snippet": "<p><strong>Capcom is on a roll.</strong></p><p>Capcom has arguably been the standout publisher and developer of 2026, and if <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/resident-evil-requiem\">Resident Evil Requiem</a>, <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/p",
+      "image_url": "https://images.nintendolife.com/ce90dfadf574a/large.jpg"
+    },
+    "draft": {
+      "headline": "Onimusha: Way of the Sword преодолела отметку в два миллиона продаж по всему миру",
+      "body": "Компания Capcom сообщила о том, что игра Onimusha: Way of the Sword, выпущенная в сентябре на Switch 2 и других платформах, достигла отметки в два миллиона продаж. Игра продемонстрировала успешный старт, продав более одного миллиона копий в первый день. На данный момент серия Onimusha в целом продала более 10 миллионов копий с момента своего появления. Для игроков доступна расширенная демоверсия, которую можно скачать из eShop, предлагающая бонус за сохранение данных."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/ce90dfadf574a/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/onimusha-way-of-the-sword-slices-past-two-million-sales-worldwide"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-08T06:03:03.854197+00:00",
+    "category": "business",
+    "reason": "Onimusha: Way of the Sword превысила 2 млн продаж — успех возрождённой серии Capcom.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-08T15:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-08T09:00:31.452817+03:00",
+    "updated_at": "2026-12-08T06:03:03.943411+00:00",
+    "feedback": "auto"
   }
 ]

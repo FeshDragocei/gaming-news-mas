@@ -348,7 +348,8 @@
     "https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted-over-19m-concurrent-users-becoming-largest-event-in-games-history",
     "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
     "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry",
-    "https://www.nintendolife.com/news/2026/12/onimusha-way-of-the-sword-slices-past-two-million-sales-worldwide"
+    "https://www.nintendolife.com/news/2026/12/onimusha-way-of-the-sword-slices-past-two-million-sales-worldwide",
+    "https://stopgame.ru/newsdata/73787/blizzcon_proydet_v_kalifornii_v_noyabre_2028_goda_v_2027_m_vystavki_ne_budet"
   ],
   "rejected": [
     {
@@ -365,15 +366,27 @@
   "backlog": [
     {
       "candidate": {
-        "id": "a00908d1e5dd",
-        "title": "BlizzCon Skipping 2027, Blizzard Announces",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/blizzcon-skipping-2027/",
-        "published_at": "Mon, 07 Dec 2026 20:27:22 +0000",
-        "snippet": "<p>BlizzCon 2026 wrapped up in September. Now Blizzard has announced that the next event will be held in November 2028, skipping 2027.</p> <p>The post <a href=\"https://insider-gaming.com/blizzcon-skipping-2027/\">BlizzCon Skipping 2027, Blizzard Announces</a> appeared first on <a href=\"https://inside",
-        "image_url": null
+        "id": "82ed79bf78d4",
+        "title": "Продажи Onimusha: Way of the Sword достигли двух миллионов копий",
+        "source": "DTF",
+        "url": "https://dtf.ru/gameindustry/5460165-prodazhi-onimusha-way-of-the-sword?from=rss",
+        "published_at": "Tue, 08 Dec 2026 09:22:21 +0300",
+        "snippet": "За три месяца с релиза. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/6eef62a8-6966-5ca0-85de-1e7394aae8f3/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/6eef62a8-6966-5ca0-85de-1e7394aae8f3/"
       },
-      "added_at": "2026-12-08T06:45:31.249644+00:00"
+      "added_at": "2026-12-08T06:59:06.557710+00:00"
+    },
+    {
+      "candidate": {
+        "id": "0845c35c97b7",
+        "title": "Bungie chief says \"when Destiny 2 went end of service\" it was a\" life mission to try to restore it\"",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/destiny/bungie-chief-says-when-destiny-2-went-end-of-service-i-will-say-it-was-a-life-mission-to-try-to-restore-it/",
+        "published_at": "Mon, 07 Dec 2026 21:57:56 +0000",
+        "snippet": "Josh Deane speaks \"frustration\" over Marathon and that Bungie had \"gotten to the point where we were\"",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/gXQniMea8bmZwYiRZPV9mG-1920-80.jpg"
+      },
+      "added_at": "2026-12-08T06:59:06.557710+00:00"
     },
     {
       "candidate": {
@@ -385,19 +398,55 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/gta6-3_jBREOTl.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Rockstar has donated a collection of documents, sketches, music, and development-related materials from Grand Theft Auto 6 to the National Library of France.</p> <p><a href=\"https://",
         "image_url": "https://assetsio.gnwcdn.com/gta6-3_jBREOTl.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-08T06:45:31.249644+00:00"
+      "added_at": "2026-12-08T06:59:06.557710+00:00"
     },
     {
       "candidate": {
-        "id": "82ed79bf78d4",
-        "title": "Продажи Onimusha: Way of the Sword достигли двух миллионов копий",
-        "source": "DTF",
-        "url": "https://dtf.ru/gameindustry/5460165-prodazhi-onimusha-way-of-the-sword?from=rss",
-        "published_at": "Tue, 08 Dec 2026 09:22:21 +0300",
-        "snippet": "За три месяца с релиза. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/6eef62a8-6966-5ca0-85de-1e7394aae8f3/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/6eef62a8-6966-5ca0-85de-1e7394aae8f3/"
+        "id": "f2236d8b5b96",
+        "title": "EA’s Iron Man “May Have” Used Generative AI",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/eas-iron-man-may-have-used-generative-ai/",
+        "published_at": "Mon, 07 Dec 2026 17:58:53 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">EA's upcoming <a href=\"https://www.gamespot.com/articles/marvel-iron-man-trailer/\">Iron Man game</a> from Motive Studio \"may have\" been developed in part using generative AI technologies.</p> <p class=\"wp-block-paragraph\">A <a href=\"https://store.steampowered.com/app/24",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/ironmangame.png?w=300"
       },
-      "added_at": "2026-12-08T06:45:31.249644+00:00"
+      "added_at": "2026-12-08T06:59:06.557710+00:00"
+    },
+    {
+      "candidate": {
+        "id": "1aeeb942e859",
+        "title": "Тим Суини продолжает поддерживать использование ИИ в разработке игр",
+        "source": "StopGame",
+        "url": "https://stopgame.ru/newsdata/73786/tim_suini_prodolzhaet_podderzhivat_ispolzovanie_ii_v_razrabotke_igr",
+        "published_at": "Mon, 07 Dec 2026 22:01:23 +0300",
+        "snippet": "Фанаты королевской битвы от Epic Games заподозрили компанию в использовании искусственного интеллекта при создании ассетов для Fortnite Infinite. Геймеры такому раскладу не обрадовались и обрушились на студию с критикой. Однако генеральный директор компании Тим Суини (Tim Sweeney) дал понять, что Ep",
+        "image_url": "https://images.stopgame.ru/news/2026/12/07/IyNS4twMp.jpg"
+      },
+      "added_at": "2026-12-08T06:59:06.557710+00:00"
+    },
+    {
+      "candidate": {
+        "id": "c5483888c938",
+        "title": "Fallout Seems to Be Coming to Overwatch in Season 6",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/fallout-overwatch-season-6/",
+        "published_at": "Mon, 07 Dec 2026 22:48:52 +0000",
+        "snippet": "<p>In Overwatch's latest Season 6 update trailer, there's some extreme teasing going on regarding an upcoming Fallout crossover. </p> <p>The post <a href=\"https://insider-gaming.com/fallout-overwatch-season-6/\">Fallout Seems to Be Coming to Overwatch in Season 6</a> appeared first on <a href=\"https:",
+        "image_url": null
+      },
+      "added_at": "2026-12-08T06:59:06.557710+00:00"
+    },
+    {
+      "candidate": {
+        "id": "047c8361ae94",
+        "title": "Rayman Legends Retold Cheat Code Unlocks \"Hidden Anti-AI\" Message",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/rayman-legends-retold-cheat-code-unlocks-hidden-anti-ai-message",
+        "published_at": "Tue, 08 Dec 2026 00:30:00 GMT",
+        "snippet": "<p><strong>\"Devs are people, and without devs, there are no games\".</strong></p><p>Rayman returned last week with a remake of <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/rayman-legends-retold\">Rayman Legends Retold</a> and it's been discovered there's a \"hidden anti-AI\" message in ",
+        "image_url": "https://images.nintendolife.com/d237b0fdcd638/large.jpg"
+      },
+      "added_at": "2026-12-08T06:59:06.557710+00:00"
     }
   ]
 }

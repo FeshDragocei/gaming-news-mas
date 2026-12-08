@@ -2441,11 +2441,11 @@
     "reason": "Статистика о более чем 200 закрытых студиях за четыре года показывает масштаб кризиса в игровой индустрии.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-08T09:46:00+03:00",
+    "scheduled_at": "2026-12-08T15:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-08T09:00:31.452817+03:00",
-    "updated_at": "2026-12-08T06:03:03.871562+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-08T06:59:00.584047+00:00",
+    "feedback": "min interval: 13.5 min < 15"
   },
   {
     "candidate": {
@@ -2697,6 +2697,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-08T09:00:31.452817+03:00",
     "updated_at": "2026-12-08T06:03:03.943411+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "e7b589a1b560",
+      "title": "BlizzCon пройдёт в Калифорнии в ноябре 2028 года. В 2027-м выставки не будет",
+      "source": "StopGame",
+      "url": "https://stopgame.ru/newsdata/73787/blizzcon_proydet_v_kalifornii_v_noyabre_2028_goda_v_2027_m_vystavki_ne_budet",
+      "published_at": "Tue, 08 Dec 2026 00:00:06 +0300",
+      "snippet": "Blizzard подтвердила, что следующая BlizzCon пройдёт 18-го и 19 ноября 2028 года в выставочном центре Анахайма, штат Калифорния. В 2027 году компания пропустит полноценную выставку, но вместо неё проведёт более компактное мероприятие Blizzard Showcase.… […]",
+      "image_url": "https://images.stopgame.ru/news/2026/12/07/B3mRcZP7O.jpg"
+    },
+    "draft": {
+      "headline": "BlizzCon пройдет в ноябре 2028 года, выставка в 2027-м не состоится",
+      "body": "Blizzard официально подтвердила, что следующая BlizzCon пройдет 18 и 19 ноября 2028 года в Анахайме, штат Калифорния. В 2027 году компания пропустит полноценную выставку, вместо которой проведет компактное мероприятие Blizzard Showcase. На этом событии разработчики поделятся новостями и обновлениями о текущих проектах. Глава Blizzard Джоанна Фэрис в интервью Bloomberg объяснила, что ранний анонс крупных игр, которые выйдут ближе к концу десятилетия, демонстрирует уверенность компании в своих будущих проектах. На BlizzCon 2026 были анонсированы шутер с открытым миром во вселенной StarCraft и пятая часть Diablo."
+    },
+    "image": {
+      "url": "https://images.stopgame.ru/news/2026/12/07/hj22vw10G.jpg",
+      "source": "og",
+      "attribution": "https://stopgame.ru/newsdata/73787/blizzcon_proydet_v_kalifornii_v_noyabre_2028_goda_v_2027_m_vystavki_ne_budet"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-08T06:59:41.580661+00:00",
+    "category": "other",
+    "reason": "Blizzard официально подтвердила, что пропустит полноценную BlizzCon в 2027 году и вернётся только в ноябре 2028-го — значимое событие для фанатов World of Warcraft, Diablo и Overwatch, подтверждённое сразу несколькими источниками.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-08T16:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-08T09:59:00.599413+03:00",
+    "updated_at": "2026-12-08T06:59:41.598282+00:00",
     "feedback": "auto"
   }
 ]

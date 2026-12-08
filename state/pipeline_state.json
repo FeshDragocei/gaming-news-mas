@@ -75,7 +75,8 @@
     "https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted-over-19m-concurrent-users-becoming-largest-event-in-games-history",
     "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry",
     "https://www.nintendolife.com/news/2026/12/onimusha-way-of-the-sword-slices-past-two-million-sales-worldwide",
-    "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe"
+    "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe",
+    "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration"
   ],
   "published": [
     {
@@ -373,10 +374,13 @@
     {
       "url": "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe",
       "published_at": "2026-12-08T13:31:06.032767+00:00"
+    },
+    {
+      "url": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
+      "published_at": "2026-12-08T15:00:23.158154+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
     "https://stopgame.ru/newsdata/73787/blizzcon_proydet_v_kalifornii_v_noyabre_2028_goda_v_2027_m_vystavki_ne_budet"
   ],
   "rejected": [

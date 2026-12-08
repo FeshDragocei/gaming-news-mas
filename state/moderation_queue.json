@@ -2619,12 +2619,12 @@
     "approved_at": "2026-12-08T06:02:20.883062+00:00",
     "category": "update",
     "reason": "Официальный кроссовер Overwatch и Fallout — заметное событие для аудитории обеих франшиз.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-08T17:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-08T09:00:31.452817+03:00",
-    "updated_at": "2026-12-08T10:31:09.238409+00:00",
+    "updated_at": "2026-12-08T15:00:23.160590+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {

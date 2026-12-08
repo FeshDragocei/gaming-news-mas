@@ -2511,12 +2511,12 @@
     "approved_at": "2026-12-08T06:01:46.431077+00:00",
     "category": "other",
     "reason": "Blizzard пропускает BlizzCon 2027 и переносит фестиваль на 2028 год — значимое событие для фанатов и индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-08T11:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-08T09:00:31.452817+03:00",
-    "updated_at": "2026-12-08T06:03:03.882263+00:00",
+    "updated_at": "2026-12-08T08:16:02.686543+00:00",
     "feedback": "auto"
   },
   {

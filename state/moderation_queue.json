@@ -2734,5 +2734,221 @@
     "created_at": "2026-12-08T09:59:00.599413+03:00",
     "updated_at": "2026-12-08T15:45:20.642180+00:00",
     "feedback": "min interval: 0.0 min < 15"
+  },
+  {
+    "candidate": {
+      "id": "d60cc07b6fd3",
+      "title": "PlayStation Officially Sets Final Deadline for Physical Game Discs",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/",
+      "published_at": "Tue, 08 Dec 2026 21:55:21 GMT",
+      "snippet": "Sony has set a cutoff date for physical game discs production, cementing a digital-only future for 2028 and beyond.",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/playstation-5.jpg"
+    },
+    "draft": {
+      "headline": "Sony назвала крайний срок заказа дисков для игр PlayStation — 1 декабря 2027 года",
+      "body": "Sony Interactive Entertainment ранее объявила о прекращении производства физических дисков для игр PlayStation с 2028 года. Теперь, согласно данным Game File, издатели могут подавать заказы на диски до 1 декабря 2027 года. Игры, заказы на которые будут сделаны до этой даты, смогут выйти на дисках в 2028 году. Также будет возможна подача повторных заказов на диски для уже существующих игр.\n\nПо отчету Sony, доля физических продаж программного обеспечения составила всего 3% от всех продаж PlayStation в 2024 году. В условиях отказа от дисков Sony рассматривает возможное решение, такое как code-in-box, для обеспечения продаж игр в магазинах. Несмотря на снижение спроса на физические копии, некоторые пользователи продолжают выражать недовольство переходом на цифровые версии."
+    },
+    "image": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/playstation-5.jpg?w=1600&h=900&fit=crop",
+      "source": "og",
+      "attribution": "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-09T06:11:47.052916+00:00",
+    "category": "hardware",
+    "reason": "Sony официально зафиксировала крайний срок производства физических дисков — это меняет будущее всей консольной платформы и рынка.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-09T09:11:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-09T09:10:45.103161+03:00",
+    "updated_at": "2026-12-09T06:14:35.259589+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "3cea249769a5",
+      "title": "Blizzard vet Rob Pardo's studio announces shutdown eleven days after game launch",
+      "source": "Game Developer",
+      "url": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
+      "published_at": "Tue, 08 Dec 2026 16:23:45 GMT",
+      "snippet": "Bonfire Studios has shut down after its debut game failed to make a splash, ending a 10-year run that started when Pardo left Blizzard to found the company.",
+      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt660e0bd01d6022d6/6b182fc51bb25a006324eee4/arkheronfeatured.jpg?width=720&quality=80&disable=upscale"
+    },
+    "draft": {
+      "headline": "Закрытие студии Bonfire: дебютная игра Arkheron провалилась через 11 дней после релиза",
+      "body": "Bonfire Studios, основанная бывшим chief creative officer Blizzard Робом Пардо, закрылась всего через 11 дней после релиза своей дебютной игры Arkheron. Игра, выпущенная в ранний доступ на Steam, а также доступная в Xbox Game Pass и на PlayStation 5, не смогла привлечь достаточную выручку для поддержания студии. Запуск состоялся раньше готовности проекта и при низкой известности. В блоге студии сообщается, что они лучше справляются с разработкой игр, чем с их продвижением. Серверы Arkheron планируют закрыть к 31 декабря 2026 года, а финальное обновление, выходящее 9 декабря, станет лишь малой частью запланированного контента на первый год."
+    },
+    "image": {
+      "url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt660e0bd01d6022d6/6b182fc51bb25a006324eee4/arkheronfeatured.jpg?disable=upscale&width=1200&height=630&fit=crop",
+      "source": "og",
+      "attribution": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-09T06:12:34.395535+00:00",
+    "category": "business",
+    "reason": "Студия Роба Пардо Bonfire Studios закрылась через 11 дней после релиза дебютной игры — громкий провал и конец 10-летней истории.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-09T09:56:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-09T09:10:45.103161+03:00",
+    "updated_at": "2026-12-09T06:14:35.265966+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "d30db3c35e9e",
+      "title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
+      "published_at": "Tue, 08 Dec 2026 13:04:40 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/p4r-rise-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/games/persona-4\">Persona 4</a> Revival lands on Xbox, PlayStation and PC early next year, but <a href=\"https://www.eurogamer.net/platforms/switch-",
+      "image_url": "https://assetsio.gnwcdn.com/p4r-rise-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Версия Persona 4 Revival для Switch 2 задерживается на три месяца из-за оптимизации",
+      "body": "Запуск Persona 4 Revival на Nintendo Switch 2 перенесен на 20 мая 2026 года. Причиной задержки стало необходимость оптимизации игры под новое оборудование, о спецификациях которого разработчики не имели информации на начальном этапе работы. Продюсер Казухиса Вада и директор Дайсукэ Ядима отметили, что использование множества функций Unreal Engine, включая эффекты тумана, также повлияло на сроки разработки. Игра выйдет на других платформах, таких как Xbox и PlayStation, 18 февраля 2026 года."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/p4r-rise-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-09T06:12:42.028978+00:00",
+    "category": "delay",
+    "reason": "Версия Persona 4 Revival для Switch 2 задерживается на три месяца — важный перенос для владельцев новой консоли Nintendo.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-09T10:41:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-09T09:10:45.103161+03:00",
+    "updated_at": "2026-12-09T06:14:35.272260+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "f299829969b9",
+      "title": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
+      "published_at": "Tue, 08 Dec 2026 12:19:50 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/kotor-remake-trailer-revan.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Screenshots allegedly from the <a href=\"https://www.eurogamer.net/games/star-wars-knights-of-the-old-republic\">Star Wars: Knights of the Old Republic</a> remake have appe",
+      "image_url": "https://assetsio.gnwcdn.com/kotor-remake-trailer-revan.png?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Неофициальные скриншоты ремейка KOTOR появились перед The Game Awards",
+      "body": "В сети появились неофициальные скриншоты ремейка Star Wars: Knights of the Old Republic, которые, по утверждению источников, относятся к сборке 2022–2023 годов от студии Aspyr. Напомним, что в 2022 году разработку игры забрала студия Saber, и в недавних разговорах упоминался релиз в 2028 году. На скриншотах изображена сцена на Татуине, где отряд пытается проникнуть в лагерь Песчаных людей; в кадре можно заметить центральных персонажей Бастилу Шан и дроида HK-47. Также стоит отметить, что Кейси Хадсон, руководивший оригинальной игрой, разрабатывает RPG Star Wars: Fate of the Old Republic в студии Arcanaut, которая пока не имеет даты выхода, но Хадсон выразил желание выпустить её до 2030 года."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/kotor-remake-trailer-revan.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-09T06:13:00.645289+00:00",
+    "category": "rumor",
+    "reason": "Утечка скриншотов ремейка KOTOR перед The Game Awards от авторитетного Eurogamer — потенциально крупный анонс.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-09T11:26:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-09T09:10:45.103161+03:00",
+    "updated_at": "2026-12-09T06:14:35.278453+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "ed22b94f7c15",
+      "title": "New Report Sheds Light On Nintendo's 'NDSR' Upscaler For Switch 2",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/new-report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
+      "published_at": "Wed, 09 Dec 2026 03:55:00 GMT",
+      "snippet": "<p><strong>Here are the games utilising it.</strong></p><p></p><p>A <a class=\"external\" href=\"https://oatmealdome.me/blog/ndsr-nintendos-in-house-upscaling-technology-for-switch-2/\">new report</a> by software developer and Nintendo dataminer 'OatmealDome' has seemingly shed light on Nintendo's in-ho",
+      "image_url": "https://images.nintendolife.com/afd301ead0237/large.jpg"
+    },
+    "draft": {
+      "headline": "Дата-майнер описал внутренний апскейлер NDSR в Switch 2",
+      "body": "Согласно отчету дата-майнера OatmealDome, Nintendo разработала собственный пространственный апскейлер NDSR для Switch 2. Эта технология основывается на нейросети и включает два этапа: применение SMAA (сглаживание) и нейросетевой апскейл с использованием Tensor-ядр. NDSR не имеет временной составляющей и по качеству ближе к FSR 1, чем к DLSS.\n\nNDSR используется в нескольких играх: в Mario Kart World — только в режиме фото в док-режиме для апскейла изображения с 1440p до 4K; в Star Fox — для динамических 864p–1080p с 2x апскейлом и билинейным увеличением до 4K, также в катсценах; в The Legend of Zelda: Breath of the Wild и Tears of the Kingdom — для пререндеренных видео.\n\nПо данным отчета, Ocarina of Time на Switch 2 имеет три варианта NDSR: Normal, VR и VR Light. В Digital Foundry отмечается, что в Xenoblade Chronicles 3 NDSR используется как финальный пространственный апскейл после DLSS, что позволяет экономить ресурсы GPU."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/afd301ead0237/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/new-report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-09T06:13:51.019946+00:00",
+    "category": "hardware",
+    "reason": "Отчёт о собственной технологии апскейлинга Nintendo (NDSR) для Switch 2 — важная деталь о железе платформы.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-09T12:11:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-09T09:10:45.103161+03:00",
+    "updated_at": "2026-12-09T06:14:35.284576+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "4d8fc8d2c47f",
+      "title": "UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s",
+      "published_at": "Tue, 08 Dec 2026 12:55:50 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/jonas-leupe-o0A5BpHxziU-unsplash.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>The UK's social media ban will take effect on May 26, 2027. While gaming is excluded, under-16s will not be able to access Twitch, Discord, or YouTube.</p> <p><a hr",
+      "image_url": "https://assetsio.gnwcdn.com/jonas-leupe-o0A5BpHxziU-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "В Великобритании с 26 мая 2027 года запретят соцсети для детей младше 16 лет",
+      "body": "С 26 мая 2027 года в Великобритании вступит в силу запрет на доступ к социальным сетям для детей младше 16 лет. Под ограничения попадут платформы Twitch, Discord и YouTube, в то время как игровые сервисы останутся доступными. Полный список запрещённых сервисов будет опубликован регулятором Ofcom в мае 2027 года. Ofcom получит £20 миллионов для реализации новых правил за счёт отраслевых сборов, а штрафы за несоответствие могут достигать £18 миллионов или 10% мирового дохода. Новые правила будут касаться вопросов безопасности, включая общение с незнакомцами и отключение автозапуска для подростков. Ожидается, что дополнительные меры будут внедрены до мая 2027 года."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/jonas-leupe-o0A5BpHxziU-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-09T06:14:35.195542+00:00",
+    "category": "other",
+    "reason": "Британский запрет соцсетей лишит подростков до 16 лет доступа к Twitch, Discord и YouTube — серьёзное влияние на игровое сообщество.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-09T12:56:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-09T09:10:45.103161+03:00",
+    "updated_at": "2026-12-09T06:14:35.290753+00:00",
+    "feedback": "auto"
   }
 ]

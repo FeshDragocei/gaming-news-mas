@@ -385,103 +385,161 @@
       "published_at": "2026-12-08T15:45:20.639831+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/",
+    "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
+    "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
+    "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
+    "https://www.nintendolife.com/news/2026/12/new-report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
+    "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s"
+  ],
   "rejected": [
-    {
-      "url": "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio",
-      "rejected_at": "2026-12-08T06:00:34.804202+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://insider-gaming.com/ea-deletes-ai-iron-man-info/",
       "rejected_at": "2026-12-08T06:45:31.249644+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/star-wars-is-magic-the-gatherings-next-universes-beyond-expansion/",
+      "rejected_at": "2026-12-09T06:10:51.039727+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/star-wars-is-magic-the-gatherings-next-universes-beyond-expansion/"
+    },
+    {
+      "url": "https://www.gamesradar.com/games/valve-is-officially-going-to-court-monopoly-lawsuit-against-steam-maker-gets-trial-date/",
+      "rejected_at": "2026-12-09T06:10:51.039727+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.eurogamer.net/despite-being-mostly-overlooked-at-the-game-awards-capcom-has-just-announced-onimusha-way-of-the-sword-has-passed-2-million-sales",
+      "rejected_at": "2026-12-09T06:10:51.039727+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.dexerto.com/gta/xbox-makes-gta-6-playable-without-a-console-or-game-pass-subscription-3435074/",
+      "rejected_at": "2026-12-09T06:10:51.039727+00:00",
       "reason": "editor rejected"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "82ed79bf78d4",
-        "title": "Продажи Onimusha: Way of the Sword достигли двух миллионов копий",
+        "id": "b10393b284c5",
+        "title": "Nvidia is being sued for rehiring Jensen Huang as CEO",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/",
+        "published_at": "Tue, 08 Dec 2026 23:51:19 +0000",
+        "snippet": "The suit says Huang and the Nvidia board breached their fiduciary duty by lying about his affair with a suspected Chinese intelligence asset, and then hiring him back without a proper investigation.",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/uGEZDfc6uNttbCcRJXCYQ4-1920-80.jpg"
+      },
+      "added_at": "2026-12-09T06:10:51.039727+00:00"
+    },
+    {
+      "candidate": {
+        "id": "3103d09ac0c9",
+        "title": "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
+        "published_at": "Tue, 08 Dec 2026 11:11:20 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/back-4-blood-crossplay-how-to-invite-friends-create-matches-8035-1634177260300.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>A sequel to <a href=\"https://www.eurogamer.net/games/back-4-blood\">Back 4 Blood</a>, neatly titled Back 4 Blood 2, app",
+        "image_url": "https://assetsio.gnwcdn.com/back-4-blood-crossplay-how-to-invite-friends-create-matches-8035-1634177260300.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-09T06:10:51.039727+00:00"
+    },
+    {
+      "candidate": {
+        "id": "3a4726952702",
+        "title": "Работа над ремейком первого «Ведьмака» возобновится не раньше конца разработки четвёртой части",
         "source": "DTF",
-        "url": "https://dtf.ru/gameindustry/5460165-prodazhi-onimusha-way-of-the-sword?from=rss",
-        "published_at": "Tue, 08 Dec 2026 09:22:21 +0300",
-        "snippet": "За три месяца с релиза. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/6eef62a8-6966-5ca0-85de-1e7394aae8f3/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/6eef62a8-6966-5ca0-85de-1e7394aae8f3/"
+        "url": "https://dtf.ru/gameindustry/5461772-vozobnovlenie-rabot-nad-remeikom-vedmaka?from=rss",
+        "published_at": "Tue, 08 Dec 2026 23:36:50 +0300",
+        "snippet": "CD Projekt RED также рассматривает приобретение других IP, но они «должны вписываться в портфолио». <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/c729f60e-1694-5ff0-8ee9-b5df6b63908f/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/c729f60e-1694-5ff0-8ee9-b5df6b63908f/"
       },
-      "added_at": "2026-12-08T06:59:06.557710+00:00"
+      "added_at": "2026-12-09T06:10:51.039727+00:00"
     },
     {
       "candidate": {
-        "id": "0845c35c97b7",
-        "title": "Bungie chief says \"when Destiny 2 went end of service\" it was a\" life mission to try to restore it\"",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/destiny/bungie-chief-says-when-destiny-2-went-end-of-service-i-will-say-it-was-a-life-mission-to-try-to-restore-it/",
-        "published_at": "Mon, 07 Dec 2026 21:57:56 +0000",
-        "snippet": "Josh Deane speaks \"frustration\" over Marathon and that Bungie had \"gotten to the point where we were\"",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/gXQniMea8bmZwYiRZPV9mG-1920-80.jpg"
-      },
-      "added_at": "2026-12-08T06:59:06.557710+00:00"
-    },
-    {
-      "candidate": {
-        "id": "26cec56aa53b",
-        "title": "Rockstar donates \"unique body\" of GTA 6 development archive to National Library of France",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france",
-        "published_at": "Mon, 07 Dec 2026 09:28:20 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/gta6-3_jBREOTl.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Rockstar has donated a collection of documents, sketches, music, and development-related materials from Grand Theft Auto 6 to the National Library of France.</p> <p><a href=\"https://",
-        "image_url": "https://assetsio.gnwcdn.com/gta6-3_jBREOTl.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-08T06:59:06.557710+00:00"
-    },
-    {
-      "candidate": {
-        "id": "f2236d8b5b96",
-        "title": "EA’s Iron Man “May Have” Used Generative AI",
-        "source": "GameSpot",
-        "url": "https://www.gamespot.com/articles/eas-iron-man-may-have-used-generative-ai/",
-        "published_at": "Mon, 07 Dec 2026 17:58:53 +0000",
-        "snippet": "<p class=\"wp-block-paragraph\">EA's upcoming <a href=\"https://www.gamespot.com/articles/marvel-iron-man-trailer/\">Iron Man game</a> from Motive Studio \"may have\" been developed in part using generative AI technologies.</p> <p class=\"wp-block-paragraph\">A <a href=\"https://store.steampowered.com/app/24",
-        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/ironmangame.png?w=300"
-      },
-      "added_at": "2026-12-08T06:59:06.557710+00:00"
-    },
-    {
-      "candidate": {
-        "id": "1aeeb942e859",
-        "title": "Тим Суини продолжает поддерживать использование ИИ в разработке игр",
-        "source": "StopGame",
-        "url": "https://stopgame.ru/newsdata/73786/tim_suini_prodolzhaet_podderzhivat_ispolzovanie_ii_v_razrabotke_igr",
-        "published_at": "Mon, 07 Dec 2026 22:01:23 +0300",
-        "snippet": "Фанаты королевской битвы от Epic Games заподозрили компанию в использовании искусственного интеллекта при создании ассетов для Fortnite Infinite. Геймеры такому раскладу не обрадовались и обрушились на студию с критикой. Однако генеральный директор компании Тим Суини (Tim Sweeney) дал понять, что Ep",
-        "image_url": "https://images.stopgame.ru/news/2026/12/07/IyNS4twMp.jpg"
-      },
-      "added_at": "2026-12-08T06:59:06.557710+00:00"
-    },
-    {
-      "candidate": {
-        "id": "c5483888c938",
-        "title": "Fallout Seems to Be Coming to Overwatch in Season 6",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/fallout-overwatch-season-6/",
-        "published_at": "Mon, 07 Dec 2026 22:48:52 +0000",
-        "snippet": "<p>In Overwatch's latest Season 6 update trailer, there's some extreme teasing going on regarding an upcoming Fallout crossover. </p> <p>The post <a href=\"https://insider-gaming.com/fallout-overwatch-season-6/\">Fallout Seems to Be Coming to Overwatch in Season 6</a> appeared first on <a href=\"https:",
+        "id": "cf1809fb6ddf",
+        "title": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations",
+        "source": "VGC",
+        "url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/",
+        "published_at": "Tue, 08 Dec 2026 17:10:10 +0000",
+        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/11/gta-grand-theft-auto-6-pic09.jpg\" /> The winners will be announced in April",
         "image_url": null
       },
-      "added_at": "2026-12-08T06:59:06.557710+00:00"
+      "added_at": "2026-12-09T06:10:51.039727+00:00"
     },
     {
       "candidate": {
-        "id": "047c8361ae94",
-        "title": "Rayman Legends Retold Cheat Code Unlocks \"Hidden Anti-AI\" Message",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/rayman-legends-retold-cheat-code-unlocks-hidden-anti-ai-message",
-        "published_at": "Tue, 08 Dec 2026 00:30:00 GMT",
-        "snippet": "<p><strong>\"Devs are people, and without devs, there are no games\".</strong></p><p>Rayman returned last week with a remake of <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/rayman-legends-retold\">Rayman Legends Retold</a> and it's been discovered there's a \"hidden anti-AI\" message in ",
-        "image_url": "https://images.nintendolife.com/d237b0fdcd638/large.jpg"
+        "id": "77c6da75ce0c",
+        "title": "South Of Midnight TV Show Announced, Obamas Producing Via Higher Ground",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/south-of-midnight-tv-show-announced-obamas-producing-via-higher-ground/",
+        "published_at": "Tue, 08 Dec 2026 21:01:55 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">Compulsion Games has announced that its well-regarded action-adventure game South of Midnight has secured a transmedia deal for a TV version of the game. </p> <p class=\"wp-block-paragraph\">The Canadian studio <a href=\"https://x.com/CompulsionGames/status/213033827245483",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/South.jpg?w=300"
       },
-      "added_at": "2026-12-08T06:59:06.557710+00:00"
+      "added_at": "2026-12-09T06:10:51.039727+00:00"
+    },
+    {
+      "candidate": {
+        "id": "54880dd295e8",
+        "title": "Ghost of Tsushima anime reveals first trailer, from same studio that kicked off Star Wars: Visions",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/entertainment/anime-shows/ghost-of-tsushima-anime-reveals-first-trailer-from-the-same-studio-that-kicked-off-star-wars-visions/",
+        "published_at": "Tue, 08 Dec 2026 21:42:27 +0000",
+        "snippet": "The anime is set to hit Crunchyroll",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/jKyZh7AmtzFheyg3GWUn3k-1920-80.jpg"
+      },
+      "added_at": "2026-12-09T06:10:51.039727+00:00"
+    },
+    {
+      "candidate": {
+        "id": "75087dc28ee3",
+        "title": "Camouflaj rises from the ashes after near-shutdown at Meta",
+        "source": "Game Developer",
+        "url": "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta",
+        "published_at": "Tue, 08 Dec 2026 19:25:48 GMT",
+        "snippet": "'I just felt like we had unfinished business.'",
+        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blta0b621bcaa1ab069/6968f26c43f6fbd76ed89eee/batman_arkham_shadow.jpg?width=720&quality=80&disable=upscale"
+      },
+      "added_at": "2026-12-09T06:10:51.039727+00:00"
+    },
+    {
+      "candidate": {
+        "id": "2789fa0ca6ab",
+        "title": "Square Enix Collective returns to \"work with content originating beyond Japan\"",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan",
+        "published_at": "Tue, 08 Dec 2026 11:26:30 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/SECollective_NewLogoandWebsite-g73qlzlev.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Square Enix has relaunched Square Enix Collective, its publishing and investment label for A to AA games, to \"work with content originating beyond Japan.\"</",
+        "image_url": "https://assetsio.gnwcdn.com/SECollective_NewLogoandWebsite-g73qlzlev.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-09T06:10:51.039727+00:00"
+    },
+    {
+      "candidate": {
+        "id": "8532c3086add",
+        "title": "Ubisoft developers sneak anti-AI message into new Rayman title",
+        "source": "Game Developer",
+        "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+        "published_at": "Tue, 08 Dec 2026 19:16:10 GMT",
+        "snippet": "Rayman Legends: Retold features a hidden code to activate some lines of text that protest the use of AI in games over human developers.",
+        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt41902b81da0887d4/6b183bb7b4fd7e1f542a7bdb/raymanlegendsretold.jpg?width=720&quality=80&disable=upscale"
+      },
+      "added_at": "2026-12-09T06:10:51.039727+00:00"
+    },
+    {
+      "candidate": {
+        "id": "788af486d034",
+        "title": "Roblox players targeted with YouTube videos to steal passwords and credit cards",
+        "source": "Dexerto",
+        "url": "https://www.dexerto.com/roblox/roblox-players-targeted-with-youtube-videos-to-steal-passwords-and-credit-cards-3435086/",
+        "published_at": "Tue, 08 Dec 2026 20:55:30 GMT",
+        "snippet": "Roblox players are being targeted by a massive malware campaign with hackers using YouTube videos to steal passwords and credit card details.",
+        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/08/22/roblox-lawsuit.jpg?width=1080&quality=75&format=auto"
+      },
+      "added_at": "2026-12-09T06:10:51.039727+00:00"
     }
   ]
 }

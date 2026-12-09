@@ -85,7 +85,8 @@
     "https://www.nintendolife.com/news/2026/12/new-report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
     "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s",
     "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
-    "https://dtf.ru/gameindustry/5461772-vozobnovlenie-rabot-nad-remeikom-vedmaka?from=rss"
+    "https://dtf.ru/gameindustry/5461772-vozobnovlenie-rabot-nad-remeikom-vedmaka?from=rss",
+    "https://www.nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2"
   ],
   "published": [
     {
@@ -423,10 +424,13 @@
     {
       "url": "https://dtf.ru/gameindustry/5461772-vozobnovlenie-rabot-nad-remeikom-vedmaka?from=rss",
       "published_at": "2026-12-09T12:00:24.425680+00:00"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
+      "published_at": "2026-12-09T12:45:20.120381+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
     "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes"
   ],
   "rejected": [

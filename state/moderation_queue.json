@@ -2871,12 +2871,12 @@
     "approved_at": "2026-12-09T06:13:00.645289+00:00",
     "category": "rumor",
     "reason": "Утечка скриншотов ремейка KOTOR перед The Game Awards от авторитетного Eurogamer — потенциально крупный анонс.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-09T11:26:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-09T09:10:45.103161+03:00",
-    "updated_at": "2026-12-09T06:14:35.278453+00:00",
+    "updated_at": "2026-12-09T09:00:22.500051+00:00",
     "feedback": "auto"
   },
   {

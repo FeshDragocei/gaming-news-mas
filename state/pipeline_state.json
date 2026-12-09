@@ -81,7 +81,8 @@
     "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/",
     "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
     "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
-    "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr"
+    "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
+    "https://www.nintendolife.com/news/2026/12/new-report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2"
   ],
   "published": [
     {
@@ -403,10 +404,13 @@
     {
       "url": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
       "published_at": "2026-12-09T09:00:22.497406+00:00"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2026/12/new-report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
+      "published_at": "2026-12-09T09:45:21.891338+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.nintendolife.com/news/2026/12/new-report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
     "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s",
     "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
     "https://dtf.ru/gameindustry/5461772-vozobnovlenie-rabot-nad-remeikom-vedmaka?from=rss",

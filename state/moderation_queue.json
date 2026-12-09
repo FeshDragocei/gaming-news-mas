@@ -2763,12 +2763,12 @@
     "approved_at": "2026-12-09T06:11:47.052916+00:00",
     "category": "hardware",
     "reason": "Sony официально зафиксировала крайний срок производства физических дисков — это меняет будущее всей консольной платформы и рынка.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-09T09:11:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-09T09:10:45.103161+03:00",
-    "updated_at": "2026-12-09T06:14:35.259589+00:00",
+    "updated_at": "2026-12-09T06:45:18.686809+00:00",
     "feedback": "auto"
   },
   {
@@ -2949,6 +2949,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-09T09:10:45.103161+03:00",
     "updated_at": "2026-12-09T06:14:35.290753+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "3103d09ac0c9",
+      "title": "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
+      "published_at": "Tue, 08 Dec 2026 11:11:20 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/back-4-blood-crossplay-how-to-invite-friends-create-matches-8035-1634177260300.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>A sequel to <a href=\"https://www.eurogamer.net/games/back-4-blood\">Back 4 Blood</a>, neatly titled Back 4 Blood 2, app",
+      "image_url": "https://assetsio.gnwcdn.com/back-4-blood-crossplay-how-to-invite-friends-create-matches-8035-1634177260300.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "В Steam утекла запись о закрытой бете Back 4 Blood 2",
+      "body": "Согласно утечке, в Steam появилась запись о закрытой бете игры Back 4 Blood 2. Запись была добавлена 7 декабря и замечена пользователем Knoebel в Bluesky. Метаданные, доступные на SteamDB, подтверждают наличие идентификатора приложения для Back 4 Blood 2, однако страница в магазине ещё не запущена. Арт, связанный с бетой, показывает четырех новых героев, спускающихся с вертолета к толпе зомби Ridden, а также подтверждает возвращение одного из особых противников — Tallboy. Предполагается, что анонс игры может состояться на The Game Awards в четверг, хотя это лишь догадка. Закрытая бета может стартовать внезапно в ночь шоу. Напомним, что с 2023 года разработчик Turtle Rock не выпускает новый контент для Back 4 Blood, а в 2024 году утекло кодовое имя Gobi 2, что указывает на сиквел оригинальной игры, у которой также было кодовое имя Gobi."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/back-4-blood-crossplay-how-to-invite-friends-create-matches-8035-1634177260300.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-09T06:47:12.680821+00:00",
+    "category": "rumor",
+    "reason": "Eurogamer нашёл свидетельства закрытой беты в Steam; авторитетный источник, потенциально крупный анонс сиквела.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-09T13:41:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-09T09:45:18.695593+03:00",
+    "updated_at": "2026-12-09T06:47:12.693843+00:00",
     "feedback": "auto"
   }
 ]

@@ -77,7 +77,8 @@
     "https://www.nintendolife.com/news/2026/12/onimusha-way-of-the-sword-slices-past-two-million-sales-worldwide",
     "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe",
     "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
-    "https://stopgame.ru/newsdata/73787/blizzcon_proydet_v_kalifornii_v_noyabre_2028_goda_v_2027_m_vystavki_ne_budet"
+    "https://stopgame.ru/newsdata/73787/blizzcon_proydet_v_kalifornii_v_noyabre_2028_goda_v_2027_m_vystavki_ne_budet",
+    "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/"
   ],
   "published": [
     {
@@ -383,15 +384,19 @@
     {
       "url": "https://stopgame.ru/newsdata/73787/blizzcon_proydet_v_kalifornii_v_noyabre_2028_goda_v_2027_m_vystavki_ne_budet",
       "published_at": "2026-12-08T15:45:20.639831+00:00"
+    },
+    {
+      "url": "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/",
+      "published_at": "2026-12-09T06:45:18.685244+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/",
     "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
     "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
     "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
     "https://www.nintendolife.com/news/2026/12/new-report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
-    "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s"
+    "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s",
+    "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak"
   ],
   "rejected": [
     {
@@ -418,33 +423,24 @@
       "url": "https://www.dexerto.com/gta/xbox-makes-gta-6-playable-without-a-console-or-game-pass-subscription-3435074/",
       "rejected_at": "2026-12-09T06:10:51.039727+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/sonys-all-digital-playstation-future-appears-irreversible-now-report/",
+      "rejected_at": "2026-12-09T06:45:22.780694+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/sonys-all-digital-playstation-future-appears-irreversible-now-report/"
+    },
+    {
+      "url": "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
+      "rejected_at": "2026-12-09T06:45:22.780694+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/",
+      "rejected_at": "2026-12-09T06:45:22.780694+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
-    {
-      "candidate": {
-        "id": "b10393b284c5",
-        "title": "Nvidia is being sued for rehiring Jensen Huang as CEO",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/",
-        "published_at": "Tue, 08 Dec 2026 23:51:19 +0000",
-        "snippet": "The suit says Huang and the Nvidia board breached their fiduciary duty by lying about his affair with a suspected Chinese intelligence asset, and then hiring him back without a proper investigation.",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/uGEZDfc6uNttbCcRJXCYQ4-1920-80.jpg"
-      },
-      "added_at": "2026-12-09T06:10:51.039727+00:00"
-    },
-    {
-      "candidate": {
-        "id": "3103d09ac0c9",
-        "title": "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
-        "published_at": "Tue, 08 Dec 2026 11:11:20 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/back-4-blood-crossplay-how-to-invite-friends-create-matches-8035-1634177260300.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>A sequel to <a href=\"https://www.eurogamer.net/games/back-4-blood\">Back 4 Blood</a>, neatly titled Back 4 Blood 2, app",
-        "image_url": "https://assetsio.gnwcdn.com/back-4-blood-crossplay-how-to-invite-friends-create-matches-8035-1634177260300.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-09T06:10:51.039727+00:00"
-    },
     {
       "candidate": {
         "id": "3a4726952702",
@@ -455,19 +451,7 @@
         "snippet": "CD Projekt RED также рассматривает приобретение других IP, но они «должны вписываться в портфолио». <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/c729f60e-1694-5ff0-8ee9-b5df6b63908f/-/resize/1300/\" width=\"1280\" />",
         "image_url": "https://leonardo.osnova.io/c729f60e-1694-5ff0-8ee9-b5df6b63908f/"
       },
-      "added_at": "2026-12-09T06:10:51.039727+00:00"
-    },
-    {
-      "candidate": {
-        "id": "cf1809fb6ddf",
-        "title": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/",
-        "published_at": "Tue, 08 Dec 2026 17:10:10 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/11/gta-grand-theft-auto-6-pic09.jpg\" /> The winners will be announced in April",
-        "image_url": null
-      },
-      "added_at": "2026-12-09T06:10:51.039727+00:00"
+      "added_at": "2026-12-09T06:45:22.780694+00:00"
     },
     {
       "candidate": {
@@ -479,67 +463,19 @@
         "snippet": "<p class=\"wp-block-paragraph\">Compulsion Games has announced that its well-regarded action-adventure game South of Midnight has secured a transmedia deal for a TV version of the game. </p> <p class=\"wp-block-paragraph\">The Canadian studio <a href=\"https://x.com/CompulsionGames/status/213033827245483",
         "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/South.jpg?w=300"
       },
-      "added_at": "2026-12-09T06:10:51.039727+00:00"
+      "added_at": "2026-12-09T06:45:22.780694+00:00"
     },
     {
       "candidate": {
-        "id": "54880dd295e8",
-        "title": "Ghost of Tsushima anime reveals first trailer, from same studio that kicked off Star Wars: Visions",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/entertainment/anime-shows/ghost-of-tsushima-anime-reveals-first-trailer-from-the-same-studio-that-kicked-off-star-wars-visions/",
-        "published_at": "Tue, 08 Dec 2026 21:42:27 +0000",
-        "snippet": "The anime is set to hit Crunchyroll",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/jKyZh7AmtzFheyg3GWUn3k-1920-80.jpg"
+        "id": "3c64992ec1ba",
+        "title": "Два города и женская версия протагониста — для Ananta выпустили восьмиминутный геймплейный трейлер",
+        "source": "DTF",
+        "url": "https://dtf.ru/games/5461165-geympleynyy-treyler-ananta-dva-goroda-i-zhenskaya-versiya-geroya?from=rss",
+        "published_at": "Tue, 08 Dec 2026 18:42:24 +0300",
+        "snippet": "Игра выйдет 15 января 2027 года на ПК, PS5, iOS и Android. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/99c3f79e-d6e7-5426-9711-0c23a56f2825/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/74bc64a9-17e6-5182-b345-019f57ab16a7/"
       },
-      "added_at": "2026-12-09T06:10:51.039727+00:00"
-    },
-    {
-      "candidate": {
-        "id": "75087dc28ee3",
-        "title": "Camouflaj rises from the ashes after near-shutdown at Meta",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta",
-        "published_at": "Tue, 08 Dec 2026 19:25:48 GMT",
-        "snippet": "'I just felt like we had unfinished business.'",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blta0b621bcaa1ab069/6968f26c43f6fbd76ed89eee/batman_arkham_shadow.jpg?width=720&quality=80&disable=upscale"
-      },
-      "added_at": "2026-12-09T06:10:51.039727+00:00"
-    },
-    {
-      "candidate": {
-        "id": "2789fa0ca6ab",
-        "title": "Square Enix Collective returns to \"work with content originating beyond Japan\"",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan",
-        "published_at": "Tue, 08 Dec 2026 11:26:30 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/SECollective_NewLogoandWebsite-g73qlzlev.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Square Enix has relaunched Square Enix Collective, its publishing and investment label for A to AA games, to \"work with content originating beyond Japan.\"</",
-        "image_url": "https://assetsio.gnwcdn.com/SECollective_NewLogoandWebsite-g73qlzlev.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-09T06:10:51.039727+00:00"
-    },
-    {
-      "candidate": {
-        "id": "8532c3086add",
-        "title": "Ubisoft developers sneak anti-AI message into new Rayman title",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
-        "published_at": "Tue, 08 Dec 2026 19:16:10 GMT",
-        "snippet": "Rayman Legends: Retold features a hidden code to activate some lines of text that protest the use of AI in games over human developers.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt41902b81da0887d4/6b183bb7b4fd7e1f542a7bdb/raymanlegendsretold.jpg?width=720&quality=80&disable=upscale"
-      },
-      "added_at": "2026-12-09T06:10:51.039727+00:00"
-    },
-    {
-      "candidate": {
-        "id": "788af486d034",
-        "title": "Roblox players targeted with YouTube videos to steal passwords and credit cards",
-        "source": "Dexerto",
-        "url": "https://www.dexerto.com/roblox/roblox-players-targeted-with-youtube-videos-to-steal-passwords-and-credit-cards-3435086/",
-        "published_at": "Tue, 08 Dec 2026 20:55:30 GMT",
-        "snippet": "Roblox players are being targeted by a massive malware campaign with hackers using YouTube videos to steal passwords and credit card details.",
-        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/08/22/roblox-lawsuit.jpg?width=1080&quality=75&format=auto"
-      },
-      "added_at": "2026-12-09T06:10:51.039727+00:00"
+      "added_at": "2026-12-09T06:45:22.780694+00:00"
     }
   ]
 }

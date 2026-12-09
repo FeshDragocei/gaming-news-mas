@@ -3015,12 +3015,12 @@
     "approved_at": "2026-12-09T07:32:12.376488+00:00",
     "category": "other",
     "reason": "CD Projekt RED подтвердила, что ремейк первого «Ведьмака» не возобновят до завершения «Ведьмака 4» — это влияет на планы студии и ожидания фанатов.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-09T14:26:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-09T10:31:06.451270+03:00",
-    "updated_at": "2026-12-09T07:32:47.903633+00:00",
+    "updated_at": "2026-12-09T12:00:24.428420+00:00",
     "feedback": "auto"
   },
   {

@@ -2835,12 +2835,12 @@
     "approved_at": "2026-12-09T06:12:42.028978+00:00",
     "category": "delay",
     "reason": "Версия Persona 4 Revival для Switch 2 задерживается на три месяца — важный перенос для владельцев новой консоли Nintendo.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-09T10:41:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-09T09:10:45.103161+03:00",
-    "updated_at": "2026-12-09T06:14:35.272260+00:00",
+    "updated_at": "2026-12-09T08:16:05.590994+00:00",
     "feedback": "auto"
   },
   {

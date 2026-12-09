@@ -79,7 +79,8 @@
     "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
     "https://stopgame.ru/newsdata/73787/blizzcon_proydet_v_kalifornii_v_noyabre_2028_goda_v_2027_m_vystavki_ne_budet",
     "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/",
-    "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch"
+    "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
+    "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal"
   ],
   "published": [
     {
@@ -393,10 +394,13 @@
     {
       "url": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
       "published_at": "2026-12-09T07:31:06.436512+00:00"
+    },
+    {
+      "url": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
+      "published_at": "2026-12-09T08:16:05.587572+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
     "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
     "https://www.nintendolife.com/news/2026/12/new-report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
     "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s",

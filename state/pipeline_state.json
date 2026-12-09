@@ -78,7 +78,8 @@
     "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe",
     "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
     "https://stopgame.ru/newsdata/73787/blizzcon_proydet_v_kalifornii_v_noyabre_2028_goda_v_2027_m_vystavki_ne_budet",
-    "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/"
+    "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/",
+    "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch"
   ],
   "published": [
     {
@@ -388,22 +389,23 @@
     {
       "url": "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/",
       "published_at": "2026-12-09T06:45:18.685244+00:00"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
+      "published_at": "2026-12-09T07:31:06.436512+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
     "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
     "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
     "https://www.nintendolife.com/news/2026/12/new-report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
     "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s",
-    "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak"
+    "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
+    "https://dtf.ru/gameindustry/5461772-vozobnovlenie-rabot-nad-remeikom-vedmaka?from=rss",
+    "https://www.nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
+    "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes"
   ],
   "rejected": [
-    {
-      "url": "https://insider-gaming.com/ea-deletes-ai-iron-man-info/",
-      "rejected_at": "2026-12-08T06:45:31.249644+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.gamespot.com/articles/star-wars-is-magic-the-gatherings-next-universes-beyond-expansion/",
       "rejected_at": "2026-12-09T06:10:51.039727+00:00",
@@ -443,18 +445,6 @@
   "backlog": [
     {
       "candidate": {
-        "id": "3a4726952702",
-        "title": "Работа над ремейком первого «Ведьмака» возобновится не раньше конца разработки четвёртой части",
-        "source": "DTF",
-        "url": "https://dtf.ru/gameindustry/5461772-vozobnovlenie-rabot-nad-remeikom-vedmaka?from=rss",
-        "published_at": "Tue, 08 Dec 2026 23:36:50 +0300",
-        "snippet": "CD Projekt RED также рассматривает приобретение других IP, но они «должны вписываться в портфолио». <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/c729f60e-1694-5ff0-8ee9-b5df6b63908f/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/c729f60e-1694-5ff0-8ee9-b5df6b63908f/"
-      },
-      "added_at": "2026-12-09T06:45:22.780694+00:00"
-    },
-    {
-      "candidate": {
         "id": "77c6da75ce0c",
         "title": "South Of Midnight TV Show Announced, Obamas Producing Via Higher Ground",
         "source": "GameSpot",
@@ -463,7 +453,55 @@
         "snippet": "<p class=\"wp-block-paragraph\">Compulsion Games has announced that its well-regarded action-adventure game South of Midnight has secured a transmedia deal for a TV version of the game. </p> <p class=\"wp-block-paragraph\">The Canadian studio <a href=\"https://x.com/CompulsionGames/status/213033827245483",
         "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/South.jpg?w=300"
       },
-      "added_at": "2026-12-09T06:45:22.780694+00:00"
+      "added_at": "2026-12-09T07:31:11.333069+00:00"
+    },
+    {
+      "candidate": {
+        "id": "52a6fe1b5421",
+        "title": "BAFTA Awards says games that use AI won’t be banned, but ‘the emphasis really is on the human contribution’",
+        "source": "VGC",
+        "url": "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/",
+        "published_at": "Tue, 08 Dec 2026 17:10:13 +0000",
+        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2020/03/BAFTA-games-2020-scaled.jpg\" /> \"BAFTA’s criteria is excellence,\" it tells VGC",
+        "image_url": null
+      },
+      "added_at": "2026-12-09T07:31:11.333069+00:00"
+    },
+    {
+      "candidate": {
+        "id": "75087dc28ee3",
+        "title": "Camouflaj rises from the ashes after near-shutdown at Meta",
+        "source": "Game Developer",
+        "url": "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta",
+        "published_at": "Tue, 08 Dec 2026 19:25:48 GMT",
+        "snippet": "'I just felt like we had unfinished business.'",
+        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blta0b621bcaa1ab069/6968f26c43f6fbd76ed89eee/batman_arkham_shadow.jpg?width=720&quality=80&disable=upscale"
+      },
+      "added_at": "2026-12-09T07:31:11.333069+00:00"
+    },
+    {
+      "candidate": {
+        "id": "2789fa0ca6ab",
+        "title": "Square Enix Collective returns to \"work with content originating beyond Japan\"",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan",
+        "published_at": "Tue, 08 Dec 2026 11:26:30 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/SECollective_NewLogoandWebsite-g73qlzlev.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Square Enix has relaunched Square Enix Collective, its publishing and investment label for A to AA games, to \"work with content originating beyond Japan.\"</",
+        "image_url": "https://assetsio.gnwcdn.com/SECollective_NewLogoandWebsite-g73qlzlev.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-09T07:31:11.333069+00:00"
+    },
+    {
+      "candidate": {
+        "id": "788af486d034",
+        "title": "Roblox players targeted with YouTube videos to steal passwords and credit cards",
+        "source": "Dexerto",
+        "url": "https://www.dexerto.com/roblox/roblox-players-targeted-with-youtube-videos-to-steal-passwords-and-credit-cards-3435086/",
+        "published_at": "Tue, 08 Dec 2026 20:55:30 GMT",
+        "snippet": "Roblox players are being targeted by a massive malware campaign with hackers using YouTube videos to steal passwords and credit card details.",
+        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/08/22/roblox-lawsuit.jpg?width=1080&quality=75&format=auto"
+      },
+      "added_at": "2026-12-09T07:31:11.333069+00:00"
     },
     {
       "candidate": {
@@ -475,7 +513,7 @@
         "snippet": "Игра выйдет 15 января 2027 года на ПК, PS5, iOS и Android. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/99c3f79e-d6e7-5426-9711-0c23a56f2825/-/resize/1300/\" width=\"1280\" />",
         "image_url": "https://leonardo.osnova.io/74bc64a9-17e6-5182-b345-019f57ab16a7/"
       },
-      "added_at": "2026-12-09T06:45:22.780694+00:00"
+      "added_at": "2026-12-09T07:31:11.333069+00:00"
     }
   ]
 }

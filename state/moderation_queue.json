@@ -2799,12 +2799,12 @@
     "approved_at": "2026-12-09T06:12:34.395535+00:00",
     "category": "business",
     "reason": "Студия Роба Пардо Bonfire Studios закрылась через 11 дней после релиза дебютной игры — громкий провал и конец 10-летней истории.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-09T09:56:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-09T09:10:45.103161+03:00",
-    "updated_at": "2026-12-09T06:14:35.265966+00:00",
+    "updated_at": "2026-12-09T07:31:06.439308+00:00",
     "feedback": "auto"
   },
   {
@@ -2985,6 +2985,114 @@
     "human_rewrites": 0,
     "created_at": "2026-12-09T09:45:18.695593+03:00",
     "updated_at": "2026-12-09T06:47:12.693843+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "3a4726952702",
+      "title": "Работа над ремейком первого «Ведьмака» возобновится не раньше конца разработки четвёртой части",
+      "source": "DTF",
+      "url": "https://dtf.ru/gameindustry/5461772-vozobnovlenie-rabot-nad-remeikom-vedmaka?from=rss",
+      "published_at": "Tue, 08 Dec 2026 23:36:50 +0300",
+      "snippet": "CD Projekt RED также рассматривает приобретение других IP, но они «должны вписываться в портфолио». <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/c729f60e-1694-5ff0-8ee9-b5df6b63908f/-/resize/1300/\" width=\"1280\" />",
+      "image_url": "https://leonardo.osnova.io/c729f60e-1694-5ff0-8ee9-b5df6b63908f/"
+    },
+    "draft": {
+      "headline": "CD Projekt RED рассматривает покупку новых IP и не хочет быть целью для приобретения",
+      "body": "CD Projekt RED рассматривает возможность приобретения других интеллектуальных свойств, однако они должны соответствовать портфолио студии. Представители компании отметили: \"Мы определённо не хотим стать целью для покупки. Мы считаем, что у нас есть всё, чтобы покорить мир, и мы хотим сделать это самостоятельно\". Таким образом, студия подчеркивает свою независимость и стремление развиваться без внешних влияний."
+    },
+    "image": {
+      "url": "https://api.dtf.ru/v2.9/cover/fb/c/5461772/1796801506/cover.jpg",
+      "source": "og",
+      "attribution": "https://dtf.ru/gameindustry/5461772-vozobnovlenie-rabot-nad-remeikom-vedmaka?from=rss"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-09T07:32:12.376488+00:00",
+    "category": "other",
+    "reason": "CD Projekt RED подтвердила, что ремейк первого «Ведьмака» не возобновят до завершения «Ведьмака 4» — это влияет на планы студии и ожидания фанатов.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-09T14:26:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-09T10:31:06.451270+03:00",
+    "updated_at": "2026-12-09T07:32:47.903633+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "1b9c3dada010",
+      "title": "Report Sheds Light On Nintendo's 'NDSR' Upscaler For Switch 2",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
+      "published_at": "Wed, 09 Dec 2026 03:55:00 GMT",
+      "snippet": "<p><strong>Here are the games utilising it.</strong></p><p></p><p>A <a class=\"external\" href=\"https://oatmealdome.me/blog/ndsr-nintendos-in-house-upscaling-technology-for-switch-2/\">new report</a> by software developer and Nintendo dataminer 'OatmealDome' has seemingly shed light on Nintendo's in-ho",
+      "image_url": "https://images.nintendolife.com/afd301ead0237/large.jpg"
+    },
+    "draft": {
+      "headline": "По данным датамайнера OatmealDome, Nintendo разрабатывает технологию апскейлинга NDSR для Switch 2",
+      "body": "По информации датамайнера OatmealDome, Nintendo разрабатывает собственную технологию апскейлинга NDSR для Switch 2. Это пространственный апскейлер, который использует комбинацию SMAA и нейросети на Tensor Cores, не имеющий временной составляющей. Качество изображения NDSR ближе к FSR 1 и не конкурирует с DLSS. В Mario Kart World NDSR применяется только в Photo Mode в докированном режиме, апскейл происходит с 1440p до 4K. В Star Fox технология используется в докированном режиме и катсценах для повышения разрешения до 4K. В играх Breath of the Wild и Tears of the Kingdom NDSR отвечает за апскейл пререндеренных видео. Предположительно, в ремейке Ocarina of Time используется вариант VR Light, который адаптирует изображение под заданное разрешение."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/afd301ead0237/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-09T07:32:34.586365+00:00",
+    "category": "hardware",
+    "reason": "Отчёт датамайнера раскрывает внутреннюю технологию апскейлинга NDSR для Switch 2 и игры, где она применяется — важная деталь о производительности платформы.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-09T15:11:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-09T10:31:06.451270+03:00",
+    "updated_at": "2026-12-09T07:32:47.911368+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "49e00ab9a6be",
+      "title": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
+      "published_at": "Tue, 08 Dec 2026 12:21:30 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Rockstar just released a new <a href=\"https://www.eurogamer.net/gta-6-walkthrough\">Grand Theft Auto 6</a> patch to address even more auto save bugs, and crucially, ",
+      "image_url": "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Вышел патч 930.087.001 для GTA 6, исправляющий блокировки прогресса в миссиях",
+      "body": "Rockstar выпустила новый патч для Grand Theft Auto 6, версия 930.087.001, который стал доступен на PlayStation 5 и Xbox Series X/S. Обновление вышло чуть более чем через неделю после самого большого патча от 30 ноября. В этом небольшом патче основное внимание уделено исправлению блокировок прогресса в миссиях Fully Catered, Power Play и The Cartel Heist. Также обновление решает проблему с автосохранением, которое не срабатывало, когда должно. Rockstar продолжает работать над этой проблемой, и предыдущие патчи также включали соответствующие исправления."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-09T07:32:47.889249+00:00",
+    "category": "update",
+    "reason": "Третий крупный патч GTA 6 исправляет автосохранения и критические миссии — для самой ожидаемой игры это заметное обновление с большим охватом.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-09T15:56:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-09T10:31:06.451270+03:00",
+    "updated_at": "2026-12-09T07:32:47.918076+00:00",
     "feedback": "auto"
   }
 ]

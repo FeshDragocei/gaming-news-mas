@@ -3411,12 +3411,12 @@
     "approved_at": "2026-12-10T06:47:47.117498+00:00",
     "category": "update",
     "reason": "Новый PvE-режим Marathon привёл 45 тыс. игроков в Steam за ночь и сравнивается с Elden Ring Nightreign — крупное обновление для живого сервиса.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-10T15:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-10T09:45:25.533775+03:00",
-    "updated_at": "2026-12-10T06:47:47.160660+00:00",
+    "updated_at": "2026-12-10T12:45:23.032720+00:00",
     "feedback": "auto"
   },
   {

@@ -3123,12 +3123,12 @@
     "approved_at": "2026-12-10T06:01:53.601870+00:00",
     "category": "business",
     "reason": "Tencent вкладывает около $500 млн в Vantage Studios Ubisoft в рамках рефинансирования — крупная финансовая сделка в индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-10T09:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-10T09:00:23.620764+03:00",
-    "updated_at": "2026-12-10T06:03:53.935391+00:00",
+    "updated_at": "2026-12-10T06:45:25.521951+00:00",
     "feedback": "auto"
   },
   {
@@ -3273,6 +3273,150 @@
     "human_rewrites": 0,
     "created_at": "2026-12-10T09:00:23.620764+03:00",
     "updated_at": "2026-12-10T06:03:53.962552+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "92c1d137e21d",
+      "title": "GTA 6 Online Reportedly Won’t Release Until At Least Summer 2027",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/gta-6-online-reportedly-wont-release-until-at-least-summer-2027/",
+      "published_at": "Wed, 09 Dec 2026 20:17:18 +0000",
+      "snippet": "<p>GTA 6 Online is highly anticipated, but reports state that it may not release until the summer of 2027, six months after the game released.</p> <p>The post <a href=\"https://insider-gaming.com/gta-6-online-reportedly-wont-release-until-at-least-summer-2027/\">GTA 6 Online Reportedly Won&#8217;t Rel",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "GTA 6 Online, по слухам, не выйдет до лета 2027 года",
+      "body": "Согласно информации от инсайдеров из Kotaku, многопользовательский режим GTA 6 может не появиться до лета 2027 года. Rockstar официально не анонсировала онлайн-режим, но в документах иска IWGB упоминаются 32-игроковые лобби. Это значительное отличие от предыдущих частей: GTA Online вышла всего через две недели после релиза GTA 5, а в GTA 4 мультиплеер был доступен с самого старта. Источники сообщают, что Rockstar не спешит с запуском нового онлайн-режима, так как в игре много контента, а окно запуска в лето 2027 года даст разработчикам шесть месяцев после релиза для его подготовки."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/11/gta-6-how-to-enter-cheats.jpg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/gta-6-online-reportedly-wont-release-until-at-least-summer-2027/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-10T06:46:11.826552+00:00",
+    "category": "release",
+    "reason": "Инсайдерский отчёт о том, что GTA 6 Online не выйдет раньше лета 2027, касается самой ожидаемой игры и задаёт ожидания по мультиплееру. Источник — Insider Gaming.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-10T12:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-10T09:45:25.533775+03:00",
+    "updated_at": "2026-12-10T06:47:47.129778+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "80ac05e98287",
+      "title": "An official Twin Peaks video game is in development for PC and consoles",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/",
+      "published_at": "Wed, 09 Dec 2026 17:18:01 +0000",
+      "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/twin-peaks-the-game.jpg\" /> Twin Peaks the Game will be set between Season 2 and 3 of David Lynch's iconic TV show",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Анонсирована игра по «Твин Пиксу», которая выйдет на PC и консолях",
+      "body": "Разработка официальной игры по «Твин Пиксу» была анонсирована на мероприятии Day of the Devs. Действие игры будет происходить между финалом второго сезона в 1991 году и началом третьего сезона в 2017 году. Игроки возьмут на себя роль агента Дейла Купера, который застрял в Чёрной Ложе и пытается восстановить события, связанные с ним и Лорой Палмер. Игра будет разработана студией Observer Interactive и издана Paramount Games Studio и PM Studios для PS5, Xbox Series X/S, Switch 2 и PC. Визуальный стиль будет выполнен в псевдо-PS1 формате с намеренно пикселизированной графикой, вдохновлённой играми Resident Evil и Dino Crisis. Игроки смогут исследовать знакомые локации, такие как Double R Diner, а также столкнуться с сегментами Red Rooms внутри Чёрной Ложи, которые добавят элементы сюрреализма в игровой процесс."
+    },
+    "image": {
+      "url": "https://www.videogameschronicle.com/files/2026/12/twin-peaks-the-game.jpg",
+      "source": "og",
+      "attribution": "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-10T06:46:40.236500+00:00",
+    "category": "release",
+    "reason": "Официальный анонс игры по «Твин Пиксу» для PC и консолей — заметное расширение известной IP на игровой рынок.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-10T13:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-10T09:45:25.533775+03:00",
+    "updated_at": "2026-12-10T06:47:47.137991+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "07054c75db96",
+      "title": "The Duskbloods Switch 2 Release Has Been Rated In Brazil",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/the-duskbloods-switch-2-release-has-been-rated-in-brazil",
+      "published_at": "Thu, 10 Dec 2026 01:30:00 GMT",
+      "snippet": "<p><strong>The Nintendo exclusive was recently delayed.</strong></p><p>In October, the at talented Japanese developer FromSoftware announced it was shifting the release of its Switch 2 exclusive <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/duskbloods\">The Duskbloods</a> from this ye",
+      "image_url": "https://images.nintendolife.com/b9ebd41f3ac7c/large.jpg"
+    },
+    "draft": {
+      "headline": "The Duskbloods для Switch 2 получил новый рейтинг в Бразилии",
+      "body": "В октябре компания FromSoftware перенесла релиз своей игры The Duskbloods на 2027 год и сообщила, что проект находится на этапе финальной настройки. На этой неделе в Бразилии был замечен новый рейтинг игры, о чем сообщил ресурс Gematsu. Официальных заявлений по поводу релиза пока нет, и хотя рейтинг не гарантирует скорого выхода, он может свидетельствовать о том, что ждать осталось недолго. Ранее в этом году состоялся сетевой тест The Duskbloods, который, несмотря на некоторые проблемы, оставил положительное впечатление. В финальные правки входят изменения правил и баланса игры."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/b9ebd41f3ac7c/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/the-duskbloods-switch-2-release-has-been-rated-in-brazil"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-10T06:46:58.246298+00:00",
+    "category": "release",
+    "reason": "Рейтинг The Duskbloods в Бразилии указывает на скорое объявление даты релиза эксклюзива FromSoftware для Switch 2, который ранее перенесли.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-10T14:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-10T09:45:25.533775+03:00",
+    "updated_at": "2026-12-10T06:47:47.145058+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "70cbb8108b48",
+      "title": "Marathon gains 45,000 Steam players overnight, new PvE mode draws Elden Ring Nightreign comparisons",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/fps/marathon-gains-45-000-steam-players-overnight-as-its-new-pve-mode-draws-elden-ring-nightreign-comparisons/",
+      "published_at": "Wed, 09 Dec 2026 21:05:37 +0000",
+      "snippet": "Marathon's new Expedition mode is more of a second game",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/xP4EAMUkipAimaX6BVNYGZ-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Marathon после обновления Symbiosis и бесплатной недели достиг пика в 50 538 игроков в Steam",
+      "body": "Обновление Symbiosis для Marathon, выпущенное 8 декабря, представило новый PvE-режим Expedition и запустило бесплатную неделю игры. В результате, игра достигла пика одновременного онлайна в 50 538 игроков за 24 часа, что является значительным увеличением по сравнению с обычными 2 800–4 000 игроками. Приблизительно 45 000 новых игроков присоединились к игре в этот период.\n\nРежим Expedition, который предлагает игрокам возможность завершать контракты в более безопасной обстановке, получил положительные отзывы. Некоторые игроки сравнили его с Elden Ring Nightreign, что также отметил боевой директор Marathon. Несмотря на это, часть сообщества PvP выразила недовольство изменениями в игре, так как акцент был смещён на PvE."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/xP4EAMUkipAimaX6BVNYGZ-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/fps/marathon-gains-45-000-steam-players-overnight-as-its-new-pve-mode-draws-elden-ring-nightreign-comparisons/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-10T06:47:47.117498+00:00",
+    "category": "update",
+    "reason": "Новый PvE-режим Marathon привёл 45 тыс. игроков в Steam за ночь и сравнивается с Elden Ring Nightreign — крупное обновление для живого сервиса.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-10T15:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-10T09:45:25.533775+03:00",
+    "updated_at": "2026-12-10T06:47:47.160660+00:00",
     "feedback": "auto"
   }
 ]

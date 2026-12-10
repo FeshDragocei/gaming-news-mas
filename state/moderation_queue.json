@@ -3447,12 +3447,12 @@
     "approved_at": "2026-12-10T08:16:27.700818+00:00",
     "category": "rumor",
     "reason": "Утечка трейлера ремейка Knights of the Old Republic от Saber с информацией о запуске в Game Pass — крупная новость для RPG-сообщества и Xbox. Источник Insider Gaming заслуживает доверия.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-10T17:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-10T11:16:02.976803+03:00",
-    "updated_at": "2026-12-10T08:16:27.711646+00:00",
+    "updated_at": "2026-12-10T14:16:11.955647+00:00",
     "feedback": "auto"
   }
 ]

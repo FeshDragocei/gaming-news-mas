@@ -94,7 +94,8 @@
     "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/",
     "https://www.nintendolife.com/news/2026/12/the-duskbloods-switch-2-release-has-been-rated-in-brazil",
     "https://www.gamesradar.com/games/fps/marathon-gains-45-000-steam-players-overnight-as-its-new-pve-mode-draws-elden-ring-nightreign-comparisons/",
-    "https://www.eurogamer.net/twin-peaks-the-game-announced"
+    "https://www.eurogamer.net/twin-peaks-the-game-announced",
+    "https://insider-gaming.com/kotor-remake-trailer-leaks-online-day-one-game-pass/"
   ],
   "published": [
     {
@@ -468,12 +469,15 @@
     {
       "url": "https://www.eurogamer.net/twin-peaks-the-game-announced",
       "published_at": "2026-12-10T13:31:07.765182+00:00"
+    },
+    {
+      "url": "https://insider-gaming.com/kotor-remake-trailer-leaks-online-day-one-game-pass/",
+      "published_at": "2026-12-10T14:16:11.952718+00:00"
     }
   ],
   "approved_urls": [
     "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
-    "https://insider-gaming.com/gta-6-online-reportedly-wont-release-until-at-least-summer-2027/",
-    "https://insider-gaming.com/kotor-remake-trailer-leaks-online-day-one-game-pass/"
+    "https://insider-gaming.com/gta-6-online-reportedly-wont-release-until-at-least-summer-2027/"
   ],
   "rejected": [
     {

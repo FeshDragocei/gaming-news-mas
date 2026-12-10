@@ -3231,12 +3231,12 @@
     "approved_at": "2026-12-10T06:03:35.296696+00:00",
     "category": "other",
     "reason": "Ушёл из жизни ветеран Lucasfilm Games Хэл Барвуд, создатель Indiana Jones and the Fate of Atlantis — важная веха для истории индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-10T18:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-10T09:00:23.620764+03:00",
-    "updated_at": "2026-12-10T13:31:07.781069+00:00",
+    "updated_at": "2026-12-10T16:31:03.031925+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {

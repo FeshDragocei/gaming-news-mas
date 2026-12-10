@@ -96,7 +96,8 @@
     "https://www.gamesradar.com/games/fps/marathon-gains-45-000-steam-players-overnight-as-its-new-pve-mode-draws-elden-ring-nightreign-comparisons/",
     "https://www.eurogamer.net/twin-peaks-the-game-announced",
     "https://insider-gaming.com/kotor-remake-trailer-leaks-online-day-one-game-pass/",
-    "https://insider-gaming.com/gta-6-online-reportedly-wont-release-until-at-least-summer-2027/"
+    "https://insider-gaming.com/gta-6-online-reportedly-wont-release-until-at-least-summer-2027/",
+    "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/"
   ],
   "published": [
     {
@@ -478,11 +479,13 @@
     {
       "url": "https://insider-gaming.com/gta-6-online-reportedly-wont-release-until-at-least-summer-2027/",
       "published_at": "2026-12-10T15:45:22.418102+00:00"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
+      "published_at": "2026-12-10T16:31:03.029989+00:00"
     }
   ],
-  "approved_urls": [
-    "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/"
-  ],
+  "approved_urls": [],
   "rejected": [
     {
       "url": "https://www.gamespot.com/articles/cyberpunk-2077-wont-get-another-expansion-dev-says-but-the-studio-also-said-that-about-witcher-3/",

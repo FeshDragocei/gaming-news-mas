@@ -3094,5 +3094,185 @@
     "created_at": "2026-12-09T10:31:06.451270+03:00",
     "updated_at": "2026-12-09T14:16:01.805892+00:00",
     "feedback": "min interval: 14.6 min < 15"
+  },
+  {
+    "candidate": {
+      "id": "7f18a201032a",
+      "title": "Tencent to Invest Nearly $500M More in Ubisoft’s Vantage Studios",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/tencent-to-invest-nearly-500m-more-in-ubisofts-vantage-studios/",
+      "published_at": "Wed, 09 Dec 2026 21:07:41 +0000",
+      "snippet": "<p>Ubisoft signed a binding agreement for €448 million (about $487 million) from Tencent, the first part of its refinancing, per a new report.</p> <p>The post <a href=\"https://insider-gaming.com/tencent-to-invest-nearly-500m-more-in-ubisofts-vantage-studios/\">Tencent to Invest Nearly $500M More in U",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Tencent инвестирует около $500 млн в Vantage Studios Ubisoft",
+      "body": "Tencent подписал обязательное соглашение о вложении €448 миллионов (примерно $487 миллионов) в Ubisoft, что увеличивает его долю в Vantage Studios до 29,56%. Это инвестиция следует за предыдущим вложением в $1,25 миллиарда в 2025 году и направлена на укрепление финансовой ликвидности Ubisoft и решение вопросов с погашением долгов. Генеральный директор Ubisoft Ив Гийемо отметил, что новое финансирование поможет компании в реализации амбициозных изменений и поддержит выпуск новых игр. Также президент Tencent Мартин Лау подчеркнул, что инвестиции углубят сотрудничество между компаниями в Китае и поддержат выход новых игр в популярных франшизах."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2025/07/ubisoft-tencent.jpg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/tencent-to-invest-nearly-500m-more-in-ubisofts-vantage-studios/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-10T06:01:53.601870+00:00",
+    "category": "business",
+    "reason": "Tencent вкладывает около $500 млн в Vantage Studios Ubisoft в рамках рефинансирования — крупная финансовая сделка в индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-10T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-10T09:00:23.620764+03:00",
+    "updated_at": "2026-12-10T06:03:53.935391+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "8f2a6b043b45",
+      "title": "Sony issues deadline for publishers to order discs for new PlayStation games",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
+      "published_at": "Wed, 09 Dec 2026 14:20:20 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/PS5-rafal-jedrzejek-unsplash.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Publishers have until December 1, 2027 to order discs for new PlayStation games, as Sony still <a href=\"https://www.gamesindustry.biz/sony-to-discontinue-physical-discs",
+      "image_url": "https://assetsio.gnwcdn.com/PS5-rafal-jedrzejek-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Sony установила дедлайн для заказа дисков новых игр PlayStation до 1 декабря 2027 года",
+      "body": "Издатели должны разместить заказы на диски для новых игр PlayStation до 1 декабря 2027 года, так как Sony планирует прекратить физическое производство к январю 2028 года. В случае размещения заказа до указанного срока, игры могут быть выпущены после января 2028 года. Sony также подтвердила, что издатели смогут дозаказывать существующие диски даже после окончания производства. В качестве примера, компания упомянула о продаже кодов в коробках, как это было с Grand Theft Auto 6, которая, хотя и не имела диска, стала лидером по физическим продажам в Великобритании. Некоторые игровые компании и издатели выразили недовольство решением Sony, утверждая, что физические игры важны для сохранения и выбора потребителей. Причиной изменений Sony назвала сдвиг потребительских предпочтений в сторону цифровых носителей."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/PS5-rafal-jedrzejek-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-10T06:02:09.095077+00:00",
+    "category": "hardware",
+    "reason": "Sony устанавливает дедлайн для заказа дисков новых игр PlayStation — важный шаг к отказу от физических носителей, затрагивающий всю платформу.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-10T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-10T09:00:23.620764+03:00",
+    "updated_at": "2026-12-10T06:03:53.942322+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "0ad0b83d832a",
+      "title": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/twin-peaks-the-game-announced",
+      "published_at": "Wed, 09 Dec 2026 19:12:10 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/twin-peaks-header-2.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Almost ten years after Twin Peaks: The Return gave us perhaps the most extraordinary 18 hours of television ever made, Mark Frost and David Lynch's seminal TV series is being tu",
+      "image_url": "https://assetsio.gnwcdn.com/twin-peaks-header-2.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Анонсирована игра по «Твин Пиксу», вдохновленная Dino Crisis и Resident Evil",
+      "body": "Разработчик Radical Forge анонсировал игру по культовому сериалу «Твин Пикс», которая создается в сотрудничестве с PM Studios, Paramount и поместьем Дэвида Линча. Игра, названная Twin Peaks: The Game, будет происходить между событиями второго и третьего сезонов и расскажет о ФБР-агенте Дейле Купере, который пытается разобраться в своем положении в Черной хижине. В игре обещаны знакомые локации, такие как Big Ed's Gas Farm, One Eyed Jacks и Double R Diner, а также, по заявлению разработчиков, «полный состав» персонажей из сериала. Геймплей пока не раскрыт, но заявлены элементы исследования, детективной работы, головоломок, боев и сцены в Красной комнате. Игра была представлена на мероприятии Day of the Devs. Соавтор сериала Марк Фрост отметил, что следил за проектом на протяжении нескольких лет и дал ему «печать одобрения». Дата выхода игры пока не известна, но она будет доступна на PC, PlayStation 5, Xbox Series X/S и Switch 2."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/twin-peaks-header-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/twin-peaks-the-game-announced"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-10T06:02:38.607507+00:00",
+    "category": "release",
+    "reason": "Анонс официальной игры по «Твин Пиксу» в духе Dino Crisis и Resident Evil — заметный релизный анонс с культовой лицензией.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-10T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-10T09:00:23.620764+03:00",
+    "updated_at": "2026-12-10T06:03:53.949145+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "c31616e7e7ed",
+      "title": "Lucasfilm Games veteran Hal Barwood has died",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
+      "published_at": "Wed, 09 Dec 2026 21:52:13 +0000",
+      "snippet": "After helping George Lucas launch his film career, Barwood made the move to Lucasfilm Games where he headed up Indiana Jones and the Fate of Atlantis.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/VctWDwbJ9ehEkkpJCx72gH-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Сценарист, режиссёр и продюсер Хэл Барвуд ушёл из жизни",
+      "body": "Хэл Барвуд, сценарист, режиссёр и продюсер, который в начале 1990-х перешёл в игровую индустрию, работая в Lucasfilm Games, скончался. Об этом сообщила его невестка Эрин в Facebook. Барвуд известен своими работами в кино, включая THX-1138, Corvette Summer и Dragonslayer, как отмечает International House of Mojo. Он также был проектным руководителем игр по индиане Джонсу, таких как Fate of Atlantis и Infernal Machine. Тим Шафер, глава Double Fine Productions, назвал Барвуда умным и вдохновляющим наставником для молодых сотрудников, у которого многие учились писать, снимать и многому другому."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/VctWDwbJ9ehEkkpJCx72gH-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-10T06:03:35.296696+00:00",
+    "category": "other",
+    "reason": "Ушёл из жизни ветеран Lucasfilm Games Хэл Барвуд, создатель Indiana Jones and the Fate of Atlantis — важная веха для истории индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-10T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-10T09:00:23.620764+03:00",
+    "updated_at": "2026-12-10T06:03:53.955831+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "d4f013932f16",
+      "title": "Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027/",
+      "published_at": "Wed, 09 Dec 2026 23:20:41 GMT",
+      "snippet": "Inscryption creator Daniel Mullins reveals new details on spiritual sequel Pony Island 2: Panda Circus at Day of the Devs.",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/baphomet_memory_3-1.png"
+    },
+    "draft": {
+      "headline": "Анонсирован релиз Pony Island 2: Panda Circus на Steam в апреле 2027 года",
+      "body": "Дэниел Маллинс анонсировал выход своей новой игры Pony Island 2: Panda Circus, которая запланирована на 27 апреля 2027 года. Игра является продолжением Pony Island и духовным наследником Inscryption. В новом проекте автор заменяет элементы христианской демонологии на мотивы восточной мифологии, сохраняя при этом эстетику и дизайн, знакомые поклонникам Inscryption.\n\nPony Island 2 представляет собой жанровую смесь, в которой игроки будут сталкиваться с разнообразными механиками и визуальными стилями. В игре используется уникальная система блоков, которые функционируют как ключи, карты, оружие и тюрьмы для врагов. Игроки также смогут взаимодействовать с живым божеством через 2D-окно, напоминающее видеочат. Новый проект обещает быть амбициозным и многоуровневым, предлагая игрокам погрузиться в необычный игровой опыт."
+    },
+    "image": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/baphomet_memory_3-1.png?w=1600&h=900&fit=crop",
+      "source": "og",
+      "attribution": "https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-10T06:03:53.864155+00:00",
+    "category": "release",
+    "reason": "Создатель Inscryption Дэниел Маллинс анонсировал духовного наследника Pony Island 2 с релизом в апреле 2027 — заметный инди-анонс.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-10T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-10T09:00:23.620764+03:00",
+    "updated_at": "2026-12-10T06:03:53.962552+00:00",
+    "feedback": "auto"
   }
 ]

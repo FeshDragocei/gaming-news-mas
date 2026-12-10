@@ -435,7 +435,13 @@
       "published_at": "2026-12-09T14:16:01.803432+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://insider-gaming.com/tencent-to-invest-nearly-500m-more-in-ubisofts-vantage-studios/",
+    "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
+    "https://www.eurogamer.net/twin-peaks-the-game-announced",
+    "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
+    "https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027/"
+  ],
   "rejected": [
     {
       "url": "https://www.gamespot.com/articles/star-wars-is-magic-the-gatherings-next-universes-beyond-expansion/",
@@ -471,80 +477,57 @@
       "url": "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/",
       "rejected_at": "2026-12-09T06:45:22.780694+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/cyberpunk-2077-wont-get-another-expansion-dev-says-but-the-studio-also-said-that-about-witcher-3/",
+      "rejected_at": "2026-12-10T06:00:28.068595+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/cyberpunk-2077-wont-get-another-expansion-dev-says-but-the-studio-also-said-that-about-witcher-3/"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/black-friday-2026-console-sales-which-platform-did-the-best/",
+      "rejected_at": "2026-12-10T06:00:28.068595+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/black-friday-2026-console-sales-which-platform-did-the-best/"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/business/report-saudi-private-investment-fund-seeks-to-merge-electronic-arts-with-savvy-games-group",
+      "rejected_at": "2026-12-10T06:00:28.068595+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.eurogamer.net/gta-6-online-summer-2027",
+      "rejected_at": "2026-12-10T06:00:28.068595+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
+      "rejected_at": "2026-12-10T06:00:28.068595+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "77c6da75ce0c",
-        "title": "South Of Midnight TV Show Announced, Obamas Producing Via Higher Ground",
-        "source": "GameSpot",
-        "url": "https://www.gamespot.com/articles/south-of-midnight-tv-show-announced-obamas-producing-via-higher-ground/",
-        "published_at": "Tue, 08 Dec 2026 21:01:55 +0000",
-        "snippet": "<p class=\"wp-block-paragraph\">Compulsion Games has announced that its well-regarded action-adventure game South of Midnight has secured a transmedia deal for a TV version of the game. </p> <p class=\"wp-block-paragraph\">The Canadian studio <a href=\"https://x.com/CompulsionGames/status/213033827245483",
-        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/South.jpg?w=300"
+        "id": "70cbb8108b48",
+        "title": "Marathon gains 45,000 Steam players overnight, new PvE mode draws Elden Ring Nightreign comparisons",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/fps/marathon-gains-45-000-steam-players-overnight-as-its-new-pve-mode-draws-elden-ring-nightreign-comparisons/",
+        "published_at": "Wed, 09 Dec 2026 21:05:37 +0000",
+        "snippet": "Marathon's new Expedition mode is more of a second game",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/xP4EAMUkipAimaX6BVNYGZ-1920-80.jpg"
       },
-      "added_at": "2026-12-09T07:31:11.333069+00:00"
+      "added_at": "2026-12-10T06:00:28.068595+00:00"
     },
     {
       "candidate": {
-        "id": "52a6fe1b5421",
-        "title": "BAFTA Awards says games that use AI won’t be banned, but ‘the emphasis really is on the human contribution’",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/",
-        "published_at": "Tue, 08 Dec 2026 17:10:13 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2020/03/BAFTA-games-2020-scaled.jpg\" /> \"BAFTA’s criteria is excellence,\" it tells VGC",
-        "image_url": null
+        "id": "d8cde9320aad",
+        "title": "The Witcher 4 and Cyberpunk 2 are made \"by people\" for \"everything the player sees and experiences\"",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/rpg/cd-projekt-red-embraces-ai-for-efficiency-but-the-witcher-4-and-cyberpunk-2-are-made-by-people-for-everything-the-player-sees-and-experiences/",
+        "published_at": "Wed, 09 Dec 2026 22:34:42 +0000",
+        "snippet": "\"The ⁠storyline, graphics, animations and music\" will all be human-made",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/HPgP38Qg9EhcgopyPh9gXS-1920-80.jpg"
       },
-      "added_at": "2026-12-09T07:31:11.333069+00:00"
-    },
-    {
-      "candidate": {
-        "id": "75087dc28ee3",
-        "title": "Camouflaj rises from the ashes after near-shutdown at Meta",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta",
-        "published_at": "Tue, 08 Dec 2026 19:25:48 GMT",
-        "snippet": "'I just felt like we had unfinished business.'",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blta0b621bcaa1ab069/6968f26c43f6fbd76ed89eee/batman_arkham_shadow.jpg?width=720&quality=80&disable=upscale"
-      },
-      "added_at": "2026-12-09T07:31:11.333069+00:00"
-    },
-    {
-      "candidate": {
-        "id": "2789fa0ca6ab",
-        "title": "Square Enix Collective returns to \"work with content originating beyond Japan\"",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan",
-        "published_at": "Tue, 08 Dec 2026 11:26:30 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/SECollective_NewLogoandWebsite-g73qlzlev.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Square Enix has relaunched Square Enix Collective, its publishing and investment label for A to AA games, to \"work with content originating beyond Japan.\"</",
-        "image_url": "https://assetsio.gnwcdn.com/SECollective_NewLogoandWebsite-g73qlzlev.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-09T07:31:11.333069+00:00"
-    },
-    {
-      "candidate": {
-        "id": "788af486d034",
-        "title": "Roblox players targeted with YouTube videos to steal passwords and credit cards",
-        "source": "Dexerto",
-        "url": "https://www.dexerto.com/roblox/roblox-players-targeted-with-youtube-videos-to-steal-passwords-and-credit-cards-3435086/",
-        "published_at": "Tue, 08 Dec 2026 20:55:30 GMT",
-        "snippet": "Roblox players are being targeted by a massive malware campaign with hackers using YouTube videos to steal passwords and credit card details.",
-        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/08/22/roblox-lawsuit.jpg?width=1080&quality=75&format=auto"
-      },
-      "added_at": "2026-12-09T07:31:11.333069+00:00"
-    },
-    {
-      "candidate": {
-        "id": "3c64992ec1ba",
-        "title": "Два города и женская версия протагониста — для Ananta выпустили восьмиминутный геймплейный трейлер",
-        "source": "DTF",
-        "url": "https://dtf.ru/games/5461165-geympleynyy-treyler-ananta-dva-goroda-i-zhenskaya-versiya-geroya?from=rss",
-        "published_at": "Tue, 08 Dec 2026 18:42:24 +0300",
-        "snippet": "Игра выйдет 15 января 2027 года на ПК, PS5, iOS и Android. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/99c3f79e-d6e7-5426-9711-0c23a56f2825/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/74bc64a9-17e6-5182-b345-019f57ab16a7/"
-      },
-      "added_at": "2026-12-09T07:31:11.333069+00:00"
+      "added_at": "2026-12-10T06:00:28.068595+00:00"
     }
   ]
 }

@@ -3159,12 +3159,12 @@
     "approved_at": "2026-12-10T06:02:09.095077+00:00",
     "category": "hardware",
     "reason": "Sony устанавливает дедлайн для заказа дисков новых игр PlayStation — важный шаг к отказу от физических носителей, затрагивающий всю платформу.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-10T09:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-10T09:00:23.620764+03:00",
-    "updated_at": "2026-12-10T06:03:53.942322+00:00",
+    "updated_at": "2026-12-10T08:16:02.956073+00:00",
     "feedback": "auto"
   },
   {
@@ -3197,11 +3197,11 @@
     "reason": "Анонс официальной игры по «Твин Пиксу» в духе Dino Crisis и Resident Evil — заметный релизный анонс с культовой лицензией.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-10T10:31:00+03:00",
+    "scheduled_at": "2026-12-10T15:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-10T09:00:23.620764+03:00",
-    "updated_at": "2026-12-10T06:03:53.949145+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-10T08:16:02.962001+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {
@@ -3233,11 +3233,11 @@
     "reason": "Ушёл из жизни ветеран Lucasfilm Games Хэл Барвуд, создатель Indiana Jones and the Fate of Atlantis — важная веха для истории индустрии.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-10T11:16:00+03:00",
+    "scheduled_at": "2026-12-10T16:31:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-10T09:00:23.620764+03:00",
-    "updated_at": "2026-12-10T06:03:53.955831+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-10T08:16:02.967516+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {
@@ -3417,6 +3417,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-10T09:45:25.533775+03:00",
     "updated_at": "2026-12-10T06:47:47.160660+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "0a1c8361b14a",
+      "title": "KOTOR Remake Trailer Leaks Online, Reveals Day One Game Pass Launch",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/kotor-remake-trailer-leaks-online-day-one-game-pass/",
+      "published_at": "Thu, 10 Dec 2026 08:10:05 +0000",
+      "snippet": "<p>The Knights of the Old Republic Remake trailer has leaked online, reportedly from XBOX. It reveals a stunning fact about the game.</p> <p>The post <a href=\"https://insider-gaming.com/kotor-remake-trailer-leaks-online-day-one-game-pass/\">KOTOR Remake Trailer Leaks Online, Reveals Day One Game Pass",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Утечка трейлера ремейка KOTOR с информацией о запуске в Game Pass",
+      "body": "В сети появился трейлер ремейка Knights of the Old Republic, который, по всей видимости, был опубликован слишком рано на официальном аккаунте Xbox. Длительность трейлера составляет почти две минуты, в нем показаны высококачественные визуальные эффекты и точная переработка оригинальной игры от BioWare. Также сообщается, что игра будет доступна в Xbox Game Pass с первого дня, однако дата выхода пока не раскрыта. Утечка произошла накануне The Game Awards, что может свидетельствовать о том, что Xbox случайно опубликовал трейлер заранее. Ожидается, что информация будет уточнена в ближайшее время."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/kotor-remake.jpg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/kotor-remake-trailer-leaks-online-day-one-game-pass/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-10T08:16:27.700818+00:00",
+    "category": "rumor",
+    "reason": "Утечка трейлера ремейка Knights of the Old Republic от Saber с информацией о запуске в Game Pass — крупная новость для RPG-сообщества и Xbox. Источник Insider Gaming заслуживает доверия.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-10T17:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-10T11:16:02.976803+03:00",
+    "updated_at": "2026-12-10T08:16:27.711646+00:00",
     "feedback": "auto"
   }
 ]

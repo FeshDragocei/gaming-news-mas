@@ -88,7 +88,8 @@
     "https://dtf.ru/gameindustry/5461772-vozobnovlenie-rabot-nad-remeikom-vedmaka?from=rss",
     "https://www.nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
     "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
-    "https://insider-gaming.com/tencent-to-invest-nearly-500m-more-in-ubisofts-vantage-studios/"
+    "https://insider-gaming.com/tencent-to-invest-nearly-500m-more-in-ubisofts-vantage-studios/",
+    "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games"
   ],
   "published": [
     {
@@ -438,17 +439,21 @@
     {
       "url": "https://insider-gaming.com/tencent-to-invest-nearly-500m-more-in-ubisofts-vantage-studios/",
       "published_at": "2026-12-10T06:45:25.519065+00:00"
+    },
+    {
+      "url": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
+      "published_at": "2026-12-10T08:16:02.953268+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
     "https://www.eurogamer.net/twin-peaks-the-game-announced",
     "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
     "https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027/",
     "https://insider-gaming.com/gta-6-online-reportedly-wont-release-until-at-least-summer-2027/",
     "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/",
     "https://www.nintendolife.com/news/2026/12/the-duskbloods-switch-2-release-has-been-rated-in-brazil",
-    "https://www.gamesradar.com/games/fps/marathon-gains-45-000-steam-players-overnight-as-its-new-pve-mode-draws-elden-ring-nightreign-comparisons/"
+    "https://www.gamesradar.com/games/fps/marathon-gains-45-000-steam-players-overnight-as-its-new-pve-mode-draws-elden-ring-nightreign-comparisons/",
+    "https://insider-gaming.com/kotor-remake-trailer-leaks-online-day-one-game-pass/"
   ],
   "rejected": [
     {
@@ -485,6 +490,18 @@
   "backlog": [
     {
       "candidate": {
+        "id": "57d2cc74d620",
+        "title": "The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/",
+        "published_at": "Thu, 10 Dec 2026 02:00:00 +0000",
+        "snippet": "Trailers, more trailers, and some trophies too.",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/d3GDWQw79MfNTGgYBGiFA9-1920-80.jpg"
+      },
+      "added_at": "2026-12-10T08:16:07.427982+00:00"
+    },
+    {
+      "candidate": {
         "id": "558159ad38d5",
         "title": "Here’s everything announced at Day of the Devs: The Game Awards 2026 Edition",
         "source": "VGC",
@@ -493,7 +510,7 @@
         "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/day-of-the-devs.jpg\" /> 21 games (including seven world premieres) were shown during the latest presentation",
         "image_url": null
       },
-      "added_at": "2026-12-10T06:45:30.222309+00:00"
+      "added_at": "2026-12-10T08:16:07.427982+00:00"
     },
     {
       "candidate": {
@@ -505,7 +522,7 @@
         "snippet": "<img src=\"https://www.videogameschronicle.com/files/2024/10/Astro-Bot-5.jpg\" /> Astro Bot joins PS Plus in time for Christmas",
         "image_url": null
       },
-      "added_at": "2026-12-10T06:45:30.222309+00:00"
+      "added_at": "2026-12-10T08:16:07.427982+00:00"
     },
     {
       "candidate": {
@@ -517,7 +534,7 @@
         "snippet": "A legendary filmmaker that took his wealth of knowledge to make enduring video game classics at LucasArts and as a consultant, Barwood has passed away.",
         "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt392a2cf3db926345/6b19899aac89dc2933a2d04b/halbarwoodfeatured.jpg?width=720&quality=80&disable=upscale"
       },
-      "added_at": "2026-12-10T06:45:30.222309+00:00"
+      "added_at": "2026-12-10T08:16:07.427982+00:00"
     },
     {
       "candidate": {
@@ -529,31 +546,19 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/witcher-4_h8FtoST.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>CD Projekt Red is developing internal AI tools to streamline production, but \"everything the player sees and experiences\" will remain created by humans.</p> <p><a href=\"https://ww",
         "image_url": "https://assetsio.gnwcdn.com/witcher-4_h8FtoST.png?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-10T06:45:30.222309+00:00"
+      "added_at": "2026-12-10T08:16:07.427982+00:00"
     },
     {
       "candidate": {
-        "id": "04e62e86f6cc",
-        "title": "Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash",
-        "published_at": "Wed, 09 Dec 2026 12:09:20 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-release-date-01.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Several leads at Paradox Interactive have outlined how AI is used as a tool during development following backlash over its use in DLC for Crusader ",
-        "image_url": "https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-release-date-01.webp?width=690&quality=85&format=jpg&auto=webp"
+        "id": "96a14a6b69b5",
+        "title": "Продажи Street Fighter 6 достигли восьми миллионов копий",
+        "source": "DTF",
+        "url": "https://dtf.ru/gameindustry/5464444-prodazhi-street-fighter-6-dostigli-uspeha?from=rss",
+        "published_at": "Thu, 10 Dec 2026 10:21:49 +0300",
+        "snippet": "Успехи Capcom продолжаются. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/01f2ec40-1fea-5b60-85e5-df20940e540d/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/01f2ec40-1fea-5b60-85e5-df20940e540d/"
       },
-      "added_at": "2026-12-10T06:45:30.222309+00:00"
-    },
-    {
-      "candidate": {
-        "id": "fee31883d305",
-        "title": "Star Fox Switch 2 Studio Reportedly Working On \"At Least Three Unannounced Games\"",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/star-fox-switch-2-studio-reportedly-working-on-at-least-three-unannounced-games",
-        "published_at": "Thu, 10 Dec 2026 04:55:00 GMT",
-        "snippet": "<p><strong>Including a fantasy ARPG, shooter and racing title.</strong></p><p>The US developer Velan Studios has only been around for 10 years, but it's already made quite a name for itself in the Nintendo community. It first released <a href=\"https://www.nintendolife.com/games/nintendo-switch/mario",
-        "image_url": "https://images.nintendolife.com/d43bdb31b31e9/large.jpg"
-      },
-      "added_at": "2026-12-10T06:45:30.222309+00:00"
+      "added_at": "2026-12-10T08:16:07.427982+00:00"
     },
     {
       "candidate": {
@@ -565,7 +570,19 @@
         "snippet": "Большое влияние на «соулслайк» оказала первая игра разработчиков Salt and Sanctuary. <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/c4e05cd8-0ae9-5f88-8f6e-5e84d170971a/-/resize/1300/\" width=\"1280\" />",
         "image_url": "https://leonardo.osnova.io/ab0b5531-b0fb-5a11-ba24-08e0351f21f6/"
       },
-      "added_at": "2026-12-10T06:45:30.222309+00:00"
+      "added_at": "2026-12-10T08:16:07.427982+00:00"
+    },
+    {
+      "candidate": {
+        "id": "04e62e86f6cc",
+        "title": "Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash",
+        "published_at": "Wed, 09 Dec 2026 12:09:20 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-release-date-01.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Several leads at Paradox Interactive have outlined how AI is used as a tool during development following backlash over its use in DLC for Crusader ",
+        "image_url": "https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-release-date-01.webp?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-10T08:16:07.427982+00:00"
     }
   ]
 }

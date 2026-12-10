@@ -3305,11 +3305,11 @@
     "reason": "Инсайдерский отчёт о том, что GTA 6 Online не выйдет раньше лета 2027, касается самой ожидаемой игры и задаёт ожидания по мультиплееру. Источник — Insider Gaming.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-10T12:46:00+03:00",
+    "scheduled_at": "2026-12-10T18:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-10T09:45:25.533775+03:00",
-    "updated_at": "2026-12-10T06:47:47.129778+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-10T09:59:28.010881+00:00",
+    "feedback": "min interval: 14.1 min < 15"
   },
   {
     "candidate": {

@@ -97,7 +97,8 @@
     "https://www.eurogamer.net/twin-peaks-the-game-announced",
     "https://insider-gaming.com/kotor-remake-trailer-leaks-online-day-one-game-pass/",
     "https://insider-gaming.com/gta-6-online-reportedly-wont-release-until-at-least-summer-2027/",
-    "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/"
+    "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
+    "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026"
   ],
   "published": [
     {
@@ -483,43 +484,22 @@
     {
       "url": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
       "published_at": "2026-12-10T16:31:03.029989+00:00"
+    },
+    {
+      "url": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026",
+      "published_at": "2026-12-11T06:00:24.596942+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026",
     "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026",
     "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/",
     "https://www.gamesradar.com/games/fps/judas-the-next-game-from-bioshock-mastermind-ken-levine-is-coming-in-2027-and-has-a-new-trailer-after-nearly-3-quiet-years/",
     "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/",
     "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
-    "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group"
+    "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group",
+    "https://insider-gaming.com/kotor-remake-trailer-the-game-awards/"
   ],
   "rejected": [
-    {
-      "url": "https://www.gamespot.com/articles/cyberpunk-2077-wont-get-another-expansion-dev-says-but-the-studio-also-said-that-about-witcher-3/",
-      "rejected_at": "2026-12-10T06:00:28.068595+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/cyberpunk-2077-wont-get-another-expansion-dev-says-but-the-studio-also-said-that-about-witcher-3/"
-    },
-    {
-      "url": "https://www.gamespot.com/articles/black-friday-2026-console-sales-which-platform-did-the-best/",
-      "rejected_at": "2026-12-10T06:00:28.068595+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/black-friday-2026-console-sales-which-platform-did-the-best/"
-    },
-    {
-      "url": "https://www.gamedeveloper.com/business/report-saudi-private-investment-fund-seeks-to-merge-electronic-arts-with-savvy-games-group",
-      "rejected_at": "2026-12-10T06:00:28.068595+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.eurogamer.net/gta-6-online-summer-2027",
-      "rejected_at": "2026-12-10T06:00:28.068595+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
-      "rejected_at": "2026-12-10T06:00:28.068595+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.nintendolife.com/news/2026/12/mortal-kombat-devs-next-fighting-game-seemingly-revealed",
       "rejected_at": "2026-12-10T06:45:30.222309+00:00",
@@ -539,20 +519,66 @@
       "url": "https://insider-gaming.com/game-of-the-year-game-awards-revealed/",
       "rejected_at": "2026-12-11T05:16:43.135822+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/",
+      "rejected_at": "2026-12-11T06:00:29.070240+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million",
+      "rejected_at": "2026-12-11T06:00:29.070240+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "a4ffea4dcc11",
-        "title": "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/persona-6-game-awards-2026",
-        "published_at": "Fri, 11 Dec 2026 03:54:10 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Persona-6-split.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Today, at The Game Awards 2026, Atlus revealed a tiny bit more information about Persona 6. During the show, we saw the in-house musicians for the event perform some of the first mu",
-        "image_url": "https://assetsio.gnwcdn.com/Persona-6-split.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "id": "c56b614d7d9b",
+        "title": "Injustice 3 announced, coming in 2027 with fan-favorite characters like Static Shock and Beast Boy",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/fighting/injustice-3-announced-coming-in-2027-with-fan-favorite-characters-like-static-shock-and-beast-boy/",
+        "published_at": "Fri, 11 Dec 2026 04:56:01 +0000",
+        "snippet": "Things are still not right in the DC universe",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/pPAAYYKiDL9RrZsPcEJ3Rg-1920-80.jpg"
       },
-      "added_at": "2026-12-11T05:16:43.135822+00:00"
+      "added_at": "2026-12-11T06:00:29.070240+00:00"
+    },
+    {
+      "candidate": {
+        "id": "f46dbfac5300",
+        "title": "Ace Attorney 7 Is Real, and It Just Got a Teaser Trailer at The Game Awards",
+        "source": "Polygon",
+        "url": "https://www.polygon.com/ace-attorney-7-next-chapter-trailer-game-awards/",
+        "published_at": "Fri, 11 Dec 2026 04:34:13 GMT",
+        "snippet": "Capcom's legal-eagle adventure series will return after a very long absence with Ace Attorney: Next Chapter",
+        "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-10-at-11-14-03-pm.jpg"
+      },
+      "added_at": "2026-12-11T06:00:29.070240+00:00"
+    },
+    {
+      "candidate": {
+        "id": "18303c78504f",
+        "title": "Resident Evil: Veronica is coming fall 2027",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
+        "published_at": "Fri, 11 Dec 2026 04:17:40 +0000",
+        "snippet": "One of the weirder Resis is finally getting some love.",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/2cC8qvNvG4R82eCGMx6iqZ-1920-80.png"
+      },
+      "added_at": "2026-12-11T06:00:29.070240+00:00"
+    },
+    {
+      "candidate": {
+        "id": "26db9737eab4",
+        "title": "Judas Кена Левина выйдет в 2027 году — трейлер",
+        "source": "DTF",
+        "url": "https://dtf.ru/games/5455580-judas-ot-kena-levina-treiler-i-novosti-ob-igre?from=rss",
+        "published_at": "Fri, 11 Dec 2026 06:30:36 +0300",
+        "snippet": "«Технология» Soul действительно оказалась тизером игры. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/ac01a7a0-805a-5cfe-b651-b92770ff351e/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/ac01a7a0-805a-5cfe-b651-b92770ff351e/"
+      },
+      "added_at": "2026-12-11T06:00:29.070240+00:00"
     },
     {
       "candidate": {
@@ -564,7 +590,19 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Following its <a href=\"https://www.eurogamer.net/until-dawn-2-announced-ps5\">big Summer Game Fest unveiling</a> earlier this year, Sony's sun-kissed horror sequel Until Dawn",
         "image_url": "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-11T05:16:43.135822+00:00"
+      "added_at": "2026-12-11T06:00:29.070240+00:00"
+    },
+    {
+      "candidate": {
+        "id": "a4ffea4dcc11",
+        "title": "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/persona-6-game-awards-2026",
+        "published_at": "Fri, 11 Dec 2026 03:54:10 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Persona-6-split.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Today, at The Game Awards 2026, Atlus revealed a tiny bit more information about Persona 6. During the show, we saw the in-house musicians for the event perform some of the first mu",
+        "image_url": "https://assetsio.gnwcdn.com/Persona-6-split.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-11T06:00:29.070240+00:00"
     },
     {
       "candidate": {
@@ -576,7 +614,7 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/HZOiLsBbUAAbhAB.jpeg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>If you're a fan of CD Projekt Red's Cyberpunk series you're in for a treat. A new Cyberpunk TV project called Night City Stories has been revealed at The Game Awards 2026.</p> <p><",
         "image_url": "https://assetsio.gnwcdn.com/HZOiLsBbUAAbhAB.jpeg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-11T05:16:43.135822+00:00"
+      "added_at": "2026-12-11T06:00:29.070240+00:00"
     },
     {
       "candidate": {
@@ -588,55 +626,7 @@
         "snippet": "The ESA has published an open letter extolling the virtues of video games in a bid to convince Congress to consider a game industry tax credit alongside a proposed one for Hollywood.",
         "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltb8019aac68dd16a5/6a43ad7bf0b32d5b352ef44b/Super_Mario_Galaxy_Movie.png?width=720&quality=80&disable=upscale"
       },
-      "added_at": "2026-12-11T05:16:43.135822+00:00"
-    },
-    {
-      "candidate": {
-        "id": "42de45bbcd44",
-        "title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
-        "published_at": "Thu, 10 Dec 2026 14:03:00 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/GTA-6-gaming-1200x675.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>More than 350,000 PlayStation 4 owners upgraded to PlayStation 5 <a href=\"https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far\"",
-        "image_url": "https://assetsio.gnwcdn.com/GTA-6-gaming-1200x675.webp?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-11T05:16:43.135822+00:00"
-    },
-    {
-      "candidate": {
-        "id": "96a14a6b69b5",
-        "title": "Продажи Street Fighter 6 достигли восьми миллионов копий",
-        "source": "DTF",
-        "url": "https://dtf.ru/gameindustry/5464444-prodazhi-street-fighter-6-dostigli-uspeha?from=rss",
-        "published_at": "Thu, 10 Dec 2026 10:21:49 +0300",
-        "snippet": "Успехи Capcom продолжаются. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/01f2ec40-1fea-5b60-85e5-df20940e540d/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/01f2ec40-1fea-5b60-85e5-df20940e540d/"
-      },
-      "added_at": "2026-12-11T05:16:43.135822+00:00"
-    },
-    {
-      "candidate": {
-        "id": "4f7e6979b2ef",
-        "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
-        "published_at": "Thu, 10 Dec 2026 15:00:00 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>PlayStation's CTO Luis Villegas has said it is utilising AI tools in development to improve efficiency, \"not as a tool to replace people.\"</p> <p><a href=\"",
-        "image_url": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-11T05:16:43.135822+00:00"
-    },
-    {
-      "candidate": {
-        "id": "ebed002296e5",
-        "title": "Dawnfire, a New Action-Adventure RPG, Revealed During The Game Awards",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/dawnfire-action-adventure-rpg-reveal-game-awards/",
-        "published_at": "Fri, 11 Dec 2026 03:44:13 +0000",
-        "snippet": "<p>ProbablyMonsters and Games From Beyond have revealed Dawnfire, a new action-adventure RPG, during The Game Awards showcase.</p> <p>The post <a href=\"https://insider-gaming.com/dawnfire-action-adventure-rpg-reveal-game-awards/\">Dawnfire, a New Action-Adventure RPG, Revealed During The Game Awards<",
-        "image_url": null
-      },
-      "added_at": "2026-12-11T05:16:43.135822+00:00"
+      "added_at": "2026-12-11T06:00:29.070240+00:00"
     }
   ]
 }

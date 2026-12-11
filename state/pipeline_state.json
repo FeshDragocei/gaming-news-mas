@@ -106,7 +106,8 @@
     "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
     "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group",
     "https://insider-gaming.com/kotor-remake-trailer-the-game-awards/",
-    "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6"
+    "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6",
+    "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/"
   ],
   "published": [
     {
@@ -528,11 +529,13 @@
     {
       "url": "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6",
       "published_at": "2026-12-11T12:00:23.480568+00:00"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
+      "published_at": "2026-12-11T12:45:27.019111+00:00"
     }
   ],
-  "approved_urls": [
-    "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/"
-  ],
+  "approved_urls": [],
   "rejected": [
     {
       "url": "https://www.gamespot.com/articles/star-wars-knights-of-the-old-republic-remake-is-real-and-looks-fantastic/",

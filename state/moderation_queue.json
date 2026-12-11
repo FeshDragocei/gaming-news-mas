@@ -3807,12 +3807,12 @@
     "approved_at": "2026-12-11T07:31:56.629865+00:00",
     "category": "release",
     "reason": "Официально объявлена дата выхода Resident Evil: Veronica — крупный релиз известной хоррор-франшизы, важный для широкой аудитории.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-11T15:45:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-11T10:31:03.651941+03:00",
-    "updated_at": "2026-12-11T07:31:56.652534+00:00",
+    "updated_at": "2026-12-11T12:45:27.022445+00:00",
     "feedback": "auto"
   }
 ]

@@ -3627,12 +3627,12 @@
     "approved_at": "2026-12-11T05:18:34.461548+00:00",
     "category": "release",
     "reason": "Activision официально подтвердила ремейк The Simpsons: Hit & Run с релизом летом 2027 — крупная ностальгическая новость.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-11T12:00:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-11T08:16:38.825606+03:00",
-    "updated_at": "2026-12-11T05:19:13.706000+00:00",
+    "updated_at": "2026-12-11T09:00:24.345799+00:00",
     "feedback": "auto"
   },
   {

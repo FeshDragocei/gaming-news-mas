@@ -100,7 +100,8 @@
     "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
     "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026",
     "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026",
-    "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/"
+    "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/",
+    "https://www.gamesradar.com/games/fps/judas-the-next-game-from-bioshock-mastermind-ken-levine-is-coming-in-2027-and-has-a-new-trailer-after-nearly-3-quiet-years/"
   ],
   "published": [
     {
@@ -498,10 +499,13 @@
     {
       "url": "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/",
       "published_at": "2026-12-11T07:31:03.639310+00:00"
+    },
+    {
+      "url": "https://www.gamesradar.com/games/fps/judas-the-next-game-from-bioshock-mastermind-ken-levine-is-coming-in-2027-and-has-a-new-trailer-after-nearly-3-quiet-years/",
+      "published_at": "2026-12-11T08:16:07.884159+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.gamesradar.com/games/fps/judas-the-next-game-from-bioshock-mastermind-ken-levine-is-coming-in-2027-and-has-a-new-trailer-after-nearly-3-quiet-years/",
     "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/",
     "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
     "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group",

@@ -3454,5 +3454,257 @@
     "created_at": "2026-12-10T11:16:02.976803+03:00",
     "updated_at": "2026-12-10T14:16:11.955647+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "63264bea1b0e",
+      "title": "Injustice 3 is real and it's coming April 2027",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026",
+      "published_at": "Fri, 11 Dec 2026 03:58:10 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>NetherRealm has officially unveiled Injustice 3 to the world at The Game Awards 2026 showcase. The DC superhero fighting game is a direct sequel to 2017's <a href=\"https://www.euro",
+      "image_url": "https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "NetherRealm анонсировала Injustice 3 с датой выхода в апреле 2027 года",
+      "body": "На The Game Awards 2026 компания NetherRealm официально представила Injustice 3, продолжение истории о Супермене, который стал злодеем. Игра выйдет 27 апреля 2027 года на PC, PS5, Xbox Series X/S и Switch 2, спустя десять лет после релиза Injustice 2. В трейлере показаны бои между Бэтменом и Суперменом, а также новые персонажи, такие как Статик, Зверобой и Джон Константин. Предзаказ игры предоставляет доступ к бета-версии и персонажу Харли Квинн. Ранее существовали слухи о разработке игры, включая утечки о Батвумен, которая впервые появится в серии."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-11T05:17:44.514175+00:00",
+    "category": "release",
+    "reason": "NetherRealm официально анонсировала Injustice 3 с датой выхода в апреле 2027 — крупный релиз для фанатов DC и файтингов.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-11T09:00:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-11T08:16:38.825606+03:00",
+    "updated_at": "2026-12-11T05:19:13.682118+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "a4099214eef6",
+      "title": "Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026",
+      "published_at": "Fri, 11 Dec 2026 03:45:30 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/HZOn39fbgAAQgzZ.jpeg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>We've been looking forward to Resident Evil Veronica's appearance on The Game Awards 2026 stage after the game was confirmed to be part of the show's line-up, and our expectations ",
+      "image_url": "https://assetsio.gnwcdn.com/HZOn39fbgAAQgzZ.jpeg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Capcom анонсировала релиз Resident Evil Veronica осенью 2027 года на The Game Awards 2026",
+      "body": "На The Game Awards 2026 компания Capcom представила новый трейлер ремейка Resident Evil Veronica и подтвердила, что игра выйдет осенью 2027 года. Это будет ремейк спин-оффа 2000 года, который будет доступен на PC, PS5, Xbox Series X/S и Switch 2. В отличие от экшен-ориентированного ремейка Resident Evil 4, Veronica будет полностью от третьего лица и заимствует больше элементов из ремейка Resident Evil 2.\n\nСюжет игры будет скорректирован, чтобы лучше вписаться в общую историю современных игр серии. Кроме того, из названия убрали слово «Code», чтобы избежать путаницы с форматом названий Resident Evil. После анонса ремейк уже собрал более 2 миллионов вишлистов на различных платформах."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/HZOn39fbgAAQgzZ.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-11T05:18:00.537021+00:00",
+    "category": "release",
+    "reason": "Capcom подтвердила осенний релиз Resident Evil Veronica в 2027 году и показала новый трейлер — значимое возвращение классической части серии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-11T09:45:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-11T08:16:38.825606+03:00",
+    "updated_at": "2026-12-11T05:19:13.688991+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "c932594073bd",
+      "title": "A new Phoenix Wright game is in development, Capcom has confirmed",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/",
+      "published_at": "Fri, 11 Dec 2026 04:15:17 +0000",
+      "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/phoenix-wright.jpg\" /> Series creator Shu Takumi is working on the next instalment in the series",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Capcom подтвердила разработку новой игры Phoenix Wright: Ace Attorney",
+      "body": "Компания Capcom официально подтвердила, что в разработке находится новая игра серии Phoenix Wright: Ace Attorney. Разработку возглавляет создатель серии Сю Такуми, однако дата выхода пока не объявлена. Игра была анонсирована на The Game Awards, где был показан тизер, в котором, по-видимому, представлена внутриигровая графика с Фениксом Райтом в баре. Также стало известно, что Стивен Фу озвучит Феникса Райта. Последней полностью новой игрой в серии была The Great Ace Attorney 2: Resolve, выпущенная в 2017 году. В последние годы Capcom в основном сосредоточилась на переизданиях предыдущих частей, включая локализации игр, которые ранее были доступны только в Японии."
+    },
+    "image": {
+      "url": "https://www.videogameschronicle.com/files/2026/12/phoenix-wright.jpg",
+      "source": "og",
+      "attribution": "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-11T05:18:14.786532+00:00",
+    "category": "release",
+    "reason": "Capcom официально подтвердила новую Ace Attorney с возвращением Phoenix Wright — первый крупный релиз серии за долгое время.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-11T10:30:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-11T08:16:38.825606+03:00",
+    "updated_at": "2026-12-11T05:19:13.694804+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "9751bd9221b4",
+      "title": "Judas, the next game from BioShock mastermind Ken Levine, is coming in 2027",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/fps/judas-the-next-game-from-bioshock-mastermind-ken-levine-is-coming-in-2027-and-has-a-new-trailer-after-nearly-3-quiet-years/",
+      "published_at": "Fri, 11 Dec 2026 04:43:18 +0000",
+      "snippet": "Judas is, by some miracle, almost here",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/MN3hFtBpD5J6P89JuJRgqj-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Игра Judas от Кена Левина выйдет в 2027 году, представлен новый трейлер",
+      "body": "Игра Judas, разрабатываемая студией Ghost Story под руководством Кена Левина, получит релиз в 2027 году. На церемонии The Game Awards 2026 был представлен новый трейлер, который стал третьим по счету — предыдущий вышел в январе 2024 года. В трейлере показаны элементы геймплея от первого лица, где игрок управляет персонажем, обладающим способностями, позволяющими манипулировать окружением и контролировать врагов. Например, с помощью левой руки можно заставить робота открыть дверь, в то время как в правой руке находится оружие. Игроку предстоит сделать выбор между двумя персонажами — Tom и Hope, что откроет разные награды и возможности в ходе игры. Judas обещает предложить уникальный опыт с акцентом на взаимодействие с игровым миром и персонажами."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/MN3hFtBpD5J6P89JuJRgqj-2560-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/fps/judas-the-next-game-from-bioshock-mastermind-ken-levine-is-coming-in-2027-and-has-a-new-trailer-after-nearly-3-quiet-years/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-11T05:18:28.569536+00:00",
+    "category": "release",
+    "reason": "Judas от Кена Левина получила окно выхода в 2027 году и новый трейлер после почти трёх лет тишины — значимый релиз для индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-11T11:15:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-11T08:16:38.825606+03:00",
+    "updated_at": "2026-12-11T05:19:13.700417+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "9b9eb33ce921",
+      "title": "Activision confirms The Simpsons: Hit & Run remake developer and shares before-and-after screenshots",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/",
+      "published_at": "Fri, 11 Dec 2026 04:32:17 +0000",
+      "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/simps-side.jpg\" /> The game is set for release on PC and consoles in Summer 2027",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Activision анонсировала ремейк The Simpsons: Hit & Run с релизом летом 2027 года",
+      "body": "Activision официально подтвердила разработку ремейка игры The Simpsons: Hit & Run, который выйдет летом 2027 года. Разработкой занимается студия Beenox, известная по таким проектам, как Crash Team Racing Nitro-Fueled. Ремейк обещает сохранить элементы оригинала, включая открытый мир и юмор, характерный для сериала. Игра будет доступна на платформах Xbox Series X/S, Switch 2, PS5 и PC. Activision также планирует поделиться дополнительной информацией в день Всемирного дня Симпсонов 19 апреля 2027 года."
+    },
+    "image": {
+      "url": "https://www.videogameschronicle.com/files/2026/12/simps-side.jpg",
+      "source": "og",
+      "attribution": "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-11T05:18:34.461548+00:00",
+    "category": "release",
+    "reason": "Activision официально подтвердила ремейк The Simpsons: Hit & Run с релизом летом 2027 — крупная ностальгическая новость.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-11T12:00:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-11T08:16:38.825606+03:00",
+    "updated_at": "2026-12-11T05:19:13.706000+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "9587e03c3a1f",
+      "title": "Tencent invests additional €448m in Ubisoft, of which €350m is in subsidiary Vantage Studios",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
+      "published_at": "Thu, 10 Dec 2026 11:03:10 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2025-03-27-at-18.58.35.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Tencent has invested <a href=\"https://staticctf.ubisoft.com/8aefmxkxpxwl/1YxqsD2lzGGP0kvbkOhAzN/d50e4d1b5347d4c5ad87302aa3204a34/PR_09_12_2026_EN_-_vF.pdf\">an addi",
+      "image_url": "https://assetsio.gnwcdn.com/Screenshot-2025-03-27-at-18.58.35.png?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Tencent инвестирует €448 млн в Ubisoft, включая €350 млн в Vantage Studios",
+      "body": "Tencent объявила о дополнительной инвестиции в размере €448 миллионов в Ubisoft, из которых €350 миллионов направлены в дочернюю компанию Vantage Studios. Ubisoft отметила, что эти средства помогут укрепить финансовую основу компании и справиться с предстоящими сроками погашения долгов. Инвестиции будут разделены на три транша, которые будут завершены одновременно с закрытием сделки. Tencent уже ранее инвестировала €1,16 миллиарда в Vantage Studios, который занимается крупными франшизами Ubisoft, такими как Assassin's Creed и Far Cry. Эта инвестиция также подчеркивает уверенность Tencent в долгосрочном развитии брендов Ubisoft."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/Screenshot-2025-03-27-at-18.58.35.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-11T05:18:40.998383+00:00",
+    "category": "business",
+    "reason": "Tencent дополнительно инвестирует около €448 млн в Ubisoft, включая €350 млн в Vantage Studios, что важно для студии на фоне реструктуризации.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-11T12:45:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-11T08:16:38.825606+03:00",
+    "updated_at": "2026-12-11T05:19:13.711536+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "b28494129e8e",
+      "title": "Report: Saudi Arabia's PIF nearing deal to merge EA and Savvy Games",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group",
+      "published_at": "Thu, 10 Dec 2026 12:10:30 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/electronic-arts-logo.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Saudi Arabia's Public Investment Fund (PIF) is reportedly nearing a deal to merge Electronic Arts and Savvy Games Group.</p> <p><a href=\"https://www.gamesindustry.biz/report-sa",
+      "image_url": "https://assetsio.gnwcdn.com/electronic-arts-logo.png?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "PIF Саудовской Аравии близок к сделке по слиянию EA и Savvy Games",
+      "body": "Согласно информации Financial Times, Государственный инвестиционный фонд Саудовской Аравии (PIF) близок к заключению сделки о слиянии компаний Electronic Arts и Savvy Games Group. Ожидается, что сделка может быть завершена в ближайшие недели, а CEO EA Эндрю Уилсон возглавит объединённую компанию. В то же время источники сообщают, что окончательные решения о сделке ещё не приняты, и акционеры EA, включая Silver Lake и Affinity Partners, останутся вне изменений. Слухи о слиянии начали появляться в сентябре, когда стало известно, что оно позволит улучшить координацию между активами. В августе PIF стал мажоритарным владельцем EA, завершив сделку по выкупу за 55 миллиардов долларов."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/electronic-arts-logo.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-11T05:18:49.348649+00:00",
+    "category": "business",
+    "reason": "Сообщается, что PIF Саудовской Аравии близок к сделке по слиянию EA и Savvy Games — потенциально крупнейшая перестановка на рынке, пока на уровне отраслевого отчёта.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-11T13:30:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-11T08:16:38.825606+03:00",
+    "updated_at": "2026-12-11T05:19:13.717119+00:00",
+    "feedback": "auto"
   }
 ]

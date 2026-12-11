@@ -485,7 +485,15 @@
       "published_at": "2026-12-10T16:31:03.029989+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026",
+    "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026",
+    "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/",
+    "https://www.gamesradar.com/games/fps/judas-the-next-game-from-bioshock-mastermind-ken-levine-is-coming-in-2027-and-has-a-new-trailer-after-nearly-3-quiet-years/",
+    "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/",
+    "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
+    "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group"
+  ],
   "rejected": [
     {
       "url": "https://www.gamespot.com/articles/cyberpunk-2077-wont-get-another-expansion-dev-says-but-the-studio-also-said-that-about-witcher-3/",
@@ -516,68 +524,83 @@
       "url": "https://www.nintendolife.com/news/2026/12/mortal-kombat-devs-next-fighting-game-seemingly-revealed",
       "rejected_at": "2026-12-10T06:45:30.222309+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/star-wars-knights-of-the-old-republic-remake-is-real-and-looks-fantastic/",
+      "rejected_at": "2026-12-11T05:16:43.135822+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/star-wars-knights-of-the-old-republic-remake-is-real-and-looks-fantastic/"
+    },
+    {
+      "url": "https://dtf.ru/games/5455583-ledi-gaga-i-trevis-fimmel-v-treilere-vedmaka-4?from=rss",
+      "rejected_at": "2026-12-11T05:16:43.135822+00:00",
+      "reason": "article too short"
+    },
+    {
+      "url": "https://insider-gaming.com/game-of-the-year-game-awards-revealed/",
+      "rejected_at": "2026-12-11T05:16:43.135822+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "57d2cc74d620",
-        "title": "The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/",
-        "published_at": "Thu, 10 Dec 2026 02:00:00 +0000",
-        "snippet": "Trailers, more trailers, and some trophies too.",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/d3GDWQw79MfNTGgYBGiFA9-1920-80.jpg"
+        "id": "a4ffea4dcc11",
+        "title": "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/persona-6-game-awards-2026",
+        "published_at": "Fri, 11 Dec 2026 03:54:10 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Persona-6-split.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Today, at The Game Awards 2026, Atlus revealed a tiny bit more information about Persona 6. During the show, we saw the in-house musicians for the event perform some of the first mu",
+        "image_url": "https://assetsio.gnwcdn.com/Persona-6-split.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-10T08:16:07.427982+00:00"
+      "added_at": "2026-12-11T05:16:43.135822+00:00"
     },
     {
       "candidate": {
-        "id": "558159ad38d5",
-        "title": "Here’s everything announced at Day of the Devs: The Game Awards 2026 Edition",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-day-of-the-devs-the-game-awards-2026-edition/",
-        "published_at": "Wed, 09 Dec 2026 17:58:09 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/day-of-the-devs.jpg\" /> 21 games (including seven world premieres) were shown during the latest presentation",
-        "image_url": null
+        "id": "8811d3a49e9a",
+        "title": "Until Dawn 2's tropical horror makes a fresh splash with new trailer ahead of January's arrival",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026",
+        "published_at": "Fri, 11 Dec 2026 03:43:40 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Following its <a href=\"https://www.eurogamer.net/until-dawn-2-announced-ps5\">big Summer Game Fest unveiling</a> earlier this year, Sony's sun-kissed horror sequel Until Dawn",
+        "image_url": "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-10T08:16:07.427982+00:00"
+      "added_at": "2026-12-11T05:16:43.135822+00:00"
     },
     {
       "candidate": {
-        "id": "826ca9f7cf90",
-        "title": "PlayStation’s Game of the Year winner is coming to PlayStation Plus",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/playstations-game-of-the-year-winner-is-coming-to-playstation-plus/",
-        "published_at": "Wed, 09 Dec 2026 16:31:51 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2024/10/Astro-Bot-5.jpg\" /> Astro Bot joins PS Plus in time for Christmas",
-        "image_url": null
+        "id": "b77c719fc1cc",
+        "title": "CD Projekt Red reveals another Cyberpunk TV show, Night City Stories",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/cyberpunk-night-city-stories-reveal-cd-projekt-red-the-game-awards-2026",
+        "published_at": "Fri, 11 Dec 2026 03:36:00 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/HZOiLsBbUAAbhAB.jpeg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>If you're a fan of CD Projekt Red's Cyberpunk series you're in for a treat. A new Cyberpunk TV project called Night City Stories has been revealed at The Game Awards 2026.</p> <p><",
+        "image_url": "https://assetsio.gnwcdn.com/HZOiLsBbUAAbhAB.jpeg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-10T08:16:07.427982+00:00"
+      "added_at": "2026-12-11T05:16:43.135822+00:00"
     },
     {
       "candidate": {
-        "id": "943156834759",
-        "title": "Obituary: LucasArts veteran Hal Barwood has passed away at 86",
+        "id": "6deed1e4c842",
+        "title": "The ESA calls for a US video game tax credit",
         "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/design/obituary-lucasarts-veteran-hal-barwood-has-passed-away-at-86",
-        "published_at": "Wed, 09 Dec 2026 15:29:36 GMT",
-        "snippet": "A legendary filmmaker that took his wealth of knowledge to make enduring video game classics at LucasArts and as a consultant, Barwood has passed away.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt392a2cf3db926345/6b19899aac89dc2933a2d04b/halbarwoodfeatured.jpg?width=720&quality=80&disable=upscale"
+        "url": "https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit",
+        "published_at": "Thu, 10 Dec 2026 20:03:24 GMT",
+        "snippet": "The ESA has published an open letter extolling the virtues of video games in a bid to convince Congress to consider a game industry tax credit alongside a proposed one for Hollywood.",
+        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltb8019aac68dd16a5/6a43ad7bf0b32d5b352ef44b/Super_Mario_Galaxy_Movie.png?width=720&quality=80&disable=upscale"
       },
-      "added_at": "2026-12-10T08:16:07.427982+00:00"
+      "added_at": "2026-12-11T05:16:43.135822+00:00"
     },
     {
       "candidate": {
-        "id": "af87c0319bf0",
-        "title": "CDPR developing internal AI tools for efficiency, \"everything the player sees and experiences is created by people for people\"",
+        "id": "42de45bbcd44",
+        "title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
         "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/cdpr-developing-internal-ai-tools-for-efficiency-everything-the-player-sees-and-experiences-is-created-by-people-for-people",
-        "published_at": "Wed, 09 Dec 2026 09:59:40 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/witcher-4_h8FtoST.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>CD Projekt Red is developing internal AI tools to streamline production, but \"everything the player sees and experiences\" will remain created by humans.</p> <p><a href=\"https://ww",
-        "image_url": "https://assetsio.gnwcdn.com/witcher-4_h8FtoST.png?width=690&quality=85&format=jpg&auto=webp"
+        "url": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
+        "published_at": "Thu, 10 Dec 2026 14:03:00 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/GTA-6-gaming-1200x675.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>More than 350,000 PlayStation 4 owners upgraded to PlayStation 5 <a href=\"https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far\"",
+        "image_url": "https://assetsio.gnwcdn.com/GTA-6-gaming-1200x675.webp?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-10T08:16:07.427982+00:00"
+      "added_at": "2026-12-11T05:16:43.135822+00:00"
     },
     {
       "candidate": {
@@ -589,31 +612,31 @@
         "snippet": "Успехи Capcom продолжаются. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/01f2ec40-1fea-5b60-85e5-df20940e540d/-/resize/1300/\" width=\"1280\" />",
         "image_url": "https://leonardo.osnova.io/01f2ec40-1fea-5b60-85e5-df20940e540d/"
       },
-      "added_at": "2026-12-10T08:16:07.427982+00:00"
+      "added_at": "2026-12-11T05:16:43.135822+00:00"
     },
     {
       "candidate": {
-        "id": "88d974cf7a57",
-        "title": "Ska Studios анонсировала Salt and Sacrilege — трейлер, скриншоты и детали",
-        "source": "DTF",
-        "url": "https://dtf.ru/games/5463829-salt-i-sakrilege-ot-ska-studios?from=rss",
-        "published_at": "Wed, 09 Dec 2026 22:50:25 +0300",
-        "snippet": "Большое влияние на «соулслайк» оказала первая игра разработчиков Salt and Sanctuary. <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/c4e05cd8-0ae9-5f88-8f6e-5e84d170971a/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/ab0b5531-b0fb-5a11-ba24-08e0351f21f6/"
-      },
-      "added_at": "2026-12-10T08:16:07.427982+00:00"
-    },
-    {
-      "candidate": {
-        "id": "04e62e86f6cc",
-        "title": "Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash",
+        "id": "4f7e6979b2ef",
+        "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
         "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash",
-        "published_at": "Wed, 09 Dec 2026 12:09:20 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-release-date-01.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Several leads at Paradox Interactive have outlined how AI is used as a tool during development following backlash over its use in DLC for Crusader ",
-        "image_url": "https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-release-date-01.webp?width=690&quality=85&format=jpg&auto=webp"
+        "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
+        "published_at": "Thu, 10 Dec 2026 15:00:00 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>PlayStation's CTO Luis Villegas has said it is utilising AI tools in development to improve efficiency, \"not as a tool to replace people.\"</p> <p><a href=\"",
+        "image_url": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-10T08:16:07.427982+00:00"
+      "added_at": "2026-12-11T05:16:43.135822+00:00"
+    },
+    {
+      "candidate": {
+        "id": "ebed002296e5",
+        "title": "Dawnfire, a New Action-Adventure RPG, Revealed During The Game Awards",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/dawnfire-action-adventure-rpg-reveal-game-awards/",
+        "published_at": "Fri, 11 Dec 2026 03:44:13 +0000",
+        "snippet": "<p>ProbablyMonsters and Games From Beyond have revealed Dawnfire, a new action-adventure RPG, during The Game Awards showcase.</p> <p>The post <a href=\"https://insider-gaming.com/dawnfire-action-adventure-rpg-reveal-game-awards/\">Dawnfire, a New Action-Adventure RPG, Revealed During The Game Awards<",
+        "image_url": null
+      },
+      "added_at": "2026-12-11T05:16:43.135822+00:00"
     }
   ]
 }

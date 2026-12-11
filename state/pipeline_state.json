@@ -99,7 +99,8 @@
     "https://insider-gaming.com/gta-6-online-reportedly-wont-release-until-at-least-summer-2027/",
     "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
     "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026",
-    "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026"
+    "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026",
+    "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/"
   ],
   "published": [
     {
@@ -493,22 +494,22 @@
     {
       "url": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026",
       "published_at": "2026-12-11T06:45:20.641262+00:00"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/",
+      "published_at": "2026-12-11T07:31:03.639310+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/",
     "https://www.gamesradar.com/games/fps/judas-the-next-game-from-bioshock-mastermind-ken-levine-is-coming-in-2027-and-has-a-new-trailer-after-nearly-3-quiet-years/",
     "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/",
     "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
     "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group",
-    "https://insider-gaming.com/kotor-remake-trailer-the-game-awards/"
+    "https://insider-gaming.com/kotor-remake-trailer-the-game-awards/",
+    "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6",
+    "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/"
   ],
   "rejected": [
-    {
-      "url": "https://www.nintendolife.com/news/2026/12/mortal-kombat-devs-next-fighting-game-seemingly-revealed",
-      "rejected_at": "2026-12-10T06:45:30.222309+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.gamespot.com/articles/star-wars-knights-of-the-old-republic-remake-is-real-and-looks-fantastic/",
       "rejected_at": "2026-12-11T05:16:43.135822+00:00",
@@ -548,6 +549,18 @@
   "backlog": [
     {
       "candidate": {
+        "id": "f46dbfac5300",
+        "title": "Ace Attorney 7 Is Real, and It Just Got a Teaser Trailer at The Game Awards",
+        "source": "Polygon",
+        "url": "https://www.polygon.com/ace-attorney-7-next-chapter-trailer-game-awards/",
+        "published_at": "Fri, 11 Dec 2026 04:34:13 GMT",
+        "snippet": "Capcom's legal-eagle adventure series will return after a very long absence with Ace Attorney: Next Chapter",
+        "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-10-at-11-14-03-pm.jpg"
+      },
+      "added_at": "2026-12-11T07:31:08.822607+00:00"
+    },
+    {
+      "candidate": {
         "id": "13dab930bce5",
         "title": "Injustice 3 Release Date Officially Unveiled At The Game Awards",
         "source": "Insider Gaming",
@@ -556,31 +569,7 @@
         "snippet": "<p>After a short flurry of leaks ahead of the event, Injustice 3's release date has been officially unveiled at The Game Awards 2026.</p> <p>The post <a href=\"https://insider-gaming.com/injustice-3-release-date-officially-unveiled-at-the-game-awards/\">Injustice 3 Release Date Officially Unveiled At ",
         "image_url": null
       },
-      "added_at": "2026-12-11T06:45:24.680759+00:00"
-    },
-    {
-      "candidate": {
-        "id": "e22803c523b8",
-        "title": "Phoenix Wright Is Back! Capcom Announces Ace Attorney: Next Chapter For Switch 2",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/phoenix-wright-is-back-capcom-announces-ace-attorney-next-chapter-for-switch-2",
-        "published_at": "Fri, 11 Dec 2026 04:10:00 GMT",
-        "snippet": "<p><strong>It's \"nothing short of a miracle\".</strong></p><p>If you've missed the ace attorney <a href=\"https://www.nintendolife.com/games/switch-eshop/phoenix_wright_ace_attorney_trilogy\">Phoenix Wright</a>, the good news is he will be returning in <strong>Ace Attorney: Next Chapter</strong>.</p><p",
-        "image_url": "https://images.nintendolife.com/7e7a20a1dc2c9/large.jpg"
-      },
-      "added_at": "2026-12-11T06:45:24.680759+00:00"
-    },
-    {
-      "candidate": {
-        "id": "833b3615ccc3",
-        "title": "Resident Evil Veronica Locks In Fall Release, Requiem 'Echoes Of Spencer' DLC Out March",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-locks-in-fall-release-requiem-echoes-of-spencer-dlc-out-march",
-        "published_at": "Fri, 11 Dec 2026 03:35:00 GMT",
-        "snippet": "<p><strong>A familiar face returns.</strong></p><p>The Game Awards this year dished out updates about <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/resident-evil-veronica\">Resident Evil Veronica</a> and <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/resident-evil-requi",
-        "image_url": "https://images.nintendolife.com/91dee63606255/large.jpg"
-      },
-      "added_at": "2026-12-11T06:45:24.680759+00:00"
+      "added_at": "2026-12-11T07:31:08.822607+00:00"
     },
     {
       "candidate": {
@@ -589,46 +578,10 @@
         "source": "Nintendo Life",
         "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-revitalises-classic-rpg-for-switch-2",
         "published_at": "Fri, 11 Dec 2026 04:05:00 GMT",
-        "snippet": "<p><strong>The Force is strong with this one.</strong></p><p>This one leaked yesterday and it's now been officially confirmed for the Switch 2 at The Game Awards.</p><p><strong>Star Wars: Knights of the Old Republic: Remake</strong> is based on BioWare's classic RPG of the same name. It gives new an",
+        "snippet": "<p><strong>The Force is strong with this one.</strong></p><p>This one leaked yesterday and it's now been officially confirmed for the Switch 2 at The Game Awards.</p><p><strong><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/star-wars-knights-of-the-old-republic-remake\">Star Wars: Knig",
         "image_url": "https://images.nintendolife.com/23834612cced5/large.jpg"
       },
-      "added_at": "2026-12-11T06:45:24.680759+00:00"
-    },
-    {
-      "candidate": {
-        "id": "a4ffea4dcc11",
-        "title": "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/persona-6-game-awards-2026",
-        "published_at": "Fri, 11 Dec 2026 03:54:10 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Persona-6-split.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Today, at The Game Awards 2026, Atlus revealed a tiny bit more information about Persona 6. During the show, we saw the in-house musicians for the event perform some of the first mu",
-        "image_url": "https://assetsio.gnwcdn.com/Persona-6-split.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-11T06:45:24.680759+00:00"
-    },
-    {
-      "candidate": {
-        "id": "b77c719fc1cc",
-        "title": "CD Projekt Red reveals another Cyberpunk TV show, Night City Stories",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/cyberpunk-night-city-stories-reveal-cd-projekt-red-the-game-awards-2026",
-        "published_at": "Fri, 11 Dec 2026 03:36:00 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/HZOiLsBbUAAbhAB.jpeg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>If you're a fan of CD Projekt Red's Cyberpunk series you're in for a treat. A new Cyberpunk TV project called Night City Stories has been revealed at The Game Awards 2026.</p> <p><",
-        "image_url": "https://assetsio.gnwcdn.com/HZOiLsBbUAAbhAB.jpeg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-11T06:45:24.680759+00:00"
-    },
-    {
-      "candidate": {
-        "id": "26db9737eab4",
-        "title": "Judas Кена Левина выйдет в 2027 году — трейлер",
-        "source": "DTF",
-        "url": "https://dtf.ru/games/5455580-judas-ot-kena-levina-treiler-i-novosti-ob-igre?from=rss",
-        "published_at": "Fri, 11 Dec 2026 06:30:36 +0300",
-        "snippet": "«Технология» Soul действительно оказалась тизером игры. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/ac01a7a0-805a-5cfe-b651-b92770ff351e/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/ac01a7a0-805a-5cfe-b651-b92770ff351e/"
-      },
-      "added_at": "2026-12-11T06:45:24.680759+00:00"
+      "added_at": "2026-12-11T07:31:08.822607+00:00"
     },
     {
       "candidate": {
@@ -640,7 +593,43 @@
         "snippet": "The ESA has published an open letter extolling the virtues of video games in a bid to convince Congress to consider a game industry tax credit alongside a proposed one for Hollywood.",
         "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltb8019aac68dd16a5/6a43ad7bf0b32d5b352ef44b/Super_Mario_Galaxy_Movie.png?width=720&quality=80&disable=upscale"
       },
-      "added_at": "2026-12-11T06:45:24.680759+00:00"
+      "added_at": "2026-12-11T07:31:08.822607+00:00"
+    },
+    {
+      "candidate": {
+        "id": "4f7e6979b2ef",
+        "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
+        "published_at": "Thu, 10 Dec 2026 15:00:00 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>PlayStation's CTO Luis Villegas has said it is utilising AI tools in development to improve efficiency, \"not as a tool to replace people.\"</p> <p><a href=\"",
+        "image_url": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-11T07:31:08.822607+00:00"
+    },
+    {
+      "candidate": {
+        "id": "42de45bbcd44",
+        "title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
+        "published_at": "Thu, 10 Dec 2026 14:03:00 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/GTA-6-gaming-1200x675.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>More than 350,000 PlayStation 4 owners upgraded to PlayStation 5 <a href=\"https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far\"",
+        "image_url": "https://assetsio.gnwcdn.com/GTA-6-gaming-1200x675.webp?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-11T07:31:08.822607+00:00"
+    },
+    {
+      "candidate": {
+        "id": "26db9737eab4",
+        "title": "Judas Кена Левина выйдет в 2027 году — трейлер",
+        "source": "DTF",
+        "url": "https://dtf.ru/games/5455580-judas-ot-kena-levina-treiler-i-novosti-ob-igre?from=rss",
+        "published_at": "Fri, 11 Dec 2026 06:30:36 +0300",
+        "snippet": "«Технология» Soul действительно оказалась тизером игры. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/ac01a7a0-805a-5cfe-b651-b92770ff351e/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/ac01a7a0-805a-5cfe-b651-b92770ff351e/"
+      },
+      "added_at": "2026-12-11T07:31:08.822607+00:00"
     }
   ]
 }

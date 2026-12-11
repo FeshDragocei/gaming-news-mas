@@ -3555,12 +3555,12 @@
     "approved_at": "2026-12-11T05:18:14.786532+00:00",
     "category": "release",
     "reason": "Capcom официально подтвердила новую Ace Attorney с возвращением Phoenix Wright — первый крупный релиз серии за долгое время.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-11T10:30:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-11T08:16:38.825606+03:00",
-    "updated_at": "2026-12-11T05:19:13.694804+00:00",
+    "updated_at": "2026-12-11T07:31:03.641410+00:00",
     "feedback": "auto"
   },
   {
@@ -3741,6 +3741,78 @@
     "human_rewrites": 0,
     "created_at": "2026-12-11T09:00:24.615446+03:00",
     "updated_at": "2026-12-11T06:01:49.214345+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "374d121848a0",
+      "title": "The Game Awards GOTY For 2026 Is Grand Theft Auto 6",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6",
+      "published_at": "Fri, 11 Dec 2026 04:15:00 GMT",
+      "snippet": "<p><strong>Nintendo also picked up multiple awards.</strong></p><p>The Game Awards has wrapped for another year, and unsurprisingly, <strong>Grand Theft Auto 6</strong> by Rockstar Games has been crowned '<strong>Game of the Year</strong>'.</p><p>Apart from GTA6, the nominees in the running for this",
+      "image_url": "https://images.nintendolife.com/dc55af86abea6/large.jpg"
+    },
+    "draft": {
+      "headline": "Grand Theft Auto 6 названа Игрой года на The Game Awards 2026",
+      "body": "На церемонии The Game Awards 2026 игра Grand Theft Auto 6 от Rockstar Games была удостоена звания 'Игра года'. В числе других номинантов на эту награду были 007 First Light, Control Resonant, Phantom Blade 0, Resident Evil Requiem и Zelda: Ocarina of Time. Также Zelda: Ocarina of Time получила награду за лучшее художественное оформление, а Pokemon Pokopia была признана лучшей симуляцией/стратегией и лучшей семейной игрой. Полный список победителей доступен в источниках."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/dc55af86abea6/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-11T07:31:41.845978+00:00",
+    "category": "other",
+    "reason": "Grand Theft Auto 6 получила главную награду The Game Awards 2026 — это центральный итог церемонии и один из самых обсуждаемых инфоповодов дня.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-11T15:00:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-11T10:31:03.651941+03:00",
+    "updated_at": "2026-12-11T07:31:56.643820+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "18303c78504f",
+      "title": "Resident Evil: Veronica is coming fall 2027",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
+      "published_at": "Fri, 11 Dec 2026 04:17:40 +0000",
+      "snippet": "One of the weirder Resis is finally getting some love.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/2cC8qvNvG4R82eCGMx6iqZ-1920-80.png"
+    },
+    "draft": {
+      "headline": "Capcom объявила окно релиза Resident Evil: Veronica — осень 2027 года",
+      "body": "На The Game Awards компания Capcom представила расширенный трейлер ремейка Resident Evil: Veronica, который был анонсирован ранее на Summer Game Fest. В трейлере показаны ключевые моменты, включая Альфреда Ашфорда, начало побега из тюрьмы и первый взгляд на нового персонажа — Стива Бёрнсайда. Также демонстрируются возможности графического движка RE Engine, который продолжает впечатлять зрителей. Оригинальная игра вышла на консоли Dreamcast, а позже была портирована на PlayStation 2. Релиз ремейка запланирован на осень 2027 года."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/2cC8qvNvG4R82eCGMx6iqZ-1600-80.png",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-11T07:31:56.629865+00:00",
+    "category": "release",
+    "reason": "Официально объявлена дата выхода Resident Evil: Veronica — крупный релиз известной хоррор-франшизы, важный для широкой аудитории.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-11T15:45:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-11T10:31:03.651941+03:00",
+    "updated_at": "2026-12-11T07:31:56.652534+00:00",
     "feedback": "auto"
   }
 ]

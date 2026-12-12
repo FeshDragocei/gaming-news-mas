@@ -3814,5 +3814,329 @@
     "created_at": "2026-12-11T10:31:03.651941+03:00",
     "updated_at": "2026-12-11T12:45:27.022445+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "7b786ffe00c0",
+      "title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
+      "published_at": "Fri, 11 Dec 2026 15:09:20 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>More specifically, Rockstar's billion dollar crime caper secured the top spot across eight categories: <a href=\"https://www.eurogamer.net/gta-6-walkthrough\">GTA 6</a> won Game of the Year, ",
+      "image_url": "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "GTA 6 стала главным победителем The Game Awards, завоевав восемь наград",
+      "body": "На церемонии The Game Awards 2026 игра GTA 6 от Rockstar получила восемь наград, включая «Игру года», «Лучший сюжет» и «Лучшую музыкальную композицию». Несмотря на то, что этот результат не побил рекорд за один вечер — 9 наград у Clair Obscur: Expedition 33 на прошлой церемонии, GTA 6 стала самой награждаемой игрой в истории TGA с учётом двух предыдущих призов за «Самую ожидаемую игру», что в итоге даёт ей 10 наград. Также Big Walk завоевал две награды: «Лучшая многопользовательская игра» и «Игры с социальным воздействием», а Pokémon Pokopia получила «Лучшую семейную игру» и «Лучший симулятор/стратегию». Кроме того, The Witcher 4 была названа «Самой ожидаемой игрой»."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-12T06:00:59.962593+00:00",
+    "category": "other",
+    "reason": "GTA 6 взяла восемь наград на The Game Awards, включая «Игру года», и стала главным триумфатором церемонии. Ключевое событие индустрии, определяющее повестку.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-12T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-12T09:00:23.120206+03:00",
+    "updated_at": "2026-12-12T06:02:41.645253+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "f46dbfac5300",
+      "title": "Ace Attorney 7 Is Real, and It Just Got a Teaser Trailer at The Game Awards",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/ace-attorney-7-next-chapter-trailer-game-awards/",
+      "published_at": "Fri, 11 Dec 2026 04:34:13 GMT",
+      "snippet": "Capcom's legal-eagle adventure series will return after a very long absence with Ace Attorney: Next Chapter",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-10-at-11-14-03-pm.jpg"
+    },
+    "draft": {
+      "headline": "Анонсирована новая игра Ace Attorney: Next Chapter с тизер-трейлером на The Game Awards",
+      "body": "На The Game Awards был представлен тизер-трейлер новой игры Ace Attorney: Next Chapter от Capcom. Это первый новый проект в серии с 2016 года, когда вышла игра Spirit of Justice. Главным героем вновь станет Phoenix Wright, хотя изначально его можно принять за сына. Личность мужчины за барной стойкой пока неясна, но он напоминает Miles Edgeworth. Проект возглавляет создатель серии Shu Takumi."
+    },
+    "image": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-10-at-11-14-03-pm.jpg?w=1600&h=900&fit=crop",
+      "source": "og",
+      "attribution": "https://www.polygon.com/ace-attorney-7-next-chapter-trailer-game-awards/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-12T06:01:14.907389+00:00",
+    "category": "release",
+    "reason": "Capcom официально анонсировала Ace Attorney 7 с тизер-трейлером на The Game Awards — возвращение серии после долгого перерыва. Крупный анонс для широкой аудитории.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-12T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-12T09:00:23.120206+03:00",
+    "updated_at": "2026-12-12T06:02:41.656194+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "13dab930bce5",
+      "title": "Injustice 3 Release Date Officially Unveiled At The Game Awards",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/injustice-3-release-date-officially-unveiled-at-the-game-awards/",
+      "published_at": "Fri, 11 Dec 2026 03:53:40 +0000",
+      "snippet": "<p>After a short flurry of leaks ahead of the event, Injustice 3's release date has been officially unveiled at The Game Awards 2026.</p> <p>The post <a href=\"https://insider-gaming.com/injustice-3-release-date-officially-unveiled-at-the-game-awards/\">Injustice 3 Release Date Officially Unveiled At ",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Injustice 3 официально анонсирована на The Game Awards 2026, релиз назначен на 27 апреля 2027 года.",
+      "body": "На The Game Awards 2026 состоялся официальный анонс Injustice 3, нового проекта от NetherRealm Studios. Игра выйдет 27 апреля 2027 года. Перед анонсом в сети появились скриншоты из игры, а Insider Gaming раскрыл синопсис сюжета. Утечки подтвердились с выходом первого трейлера, в котором показаны как новые, так и возвращающиеся персонажи. Это событие стало одним из многих анонсов на мероприятии."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/Injustice-3.jpg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/injustice-3-release-date-officially-unveiled-at-the-game-awards/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-12T06:01:23.654166+00:00",
+    "category": "release",
+    "reason": "Официально раскрыта дата выхода Injustice 3 на The Game Awards. Крупный файтинг от NetherRealm с подтверждённым релизом.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-12T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-12T09:00:23.120206+03:00",
+    "updated_at": "2026-12-12T06:02:41.666537+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "1afe9f7bc5a6",
+      "title": "Path of Exile 2 вышла из раннего доступа и стала F2Р",
+      "source": "DTF",
+      "url": "https://dtf.ru/games/5468124-path-of-exile-2-vyshla-iz-rannego-dostupa?from=rss",
+      "published_at": "Fri, 11 Dec 2026 22:00:48 +0300",
+      "snippet": "В игре появились завершенный основной сюжет и два класса, а также лига с механикой создания своей армии и уйма другого контента. <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/1280e33c-fa49-5720-904f-090129c3ab69/-/resize/1300/\" width=\"1280\" />",
+      "image_url": "https://leonardo.osnova.io/2016754a-0f49-511a-b2d0-eb1d0dbc374d/"
+    },
+    "draft": {
+      "headline": "Path of Exile 2 вышла из раннего доступа и стала условно-бесплатной",
+      "body": "Студия GGG выпустила полноценную версию Path of Exile 2, завершив основной сюжет и добавив два класса. Игра вышла из раннего доступа спустя два года и стала условно-бесплатной с релизом билда 1.0. В новой версии появилась лига с механикой создания своей армии, а также множество нового контента. К релизу приурочены геймплейный и кинематографичный трейлеры. Ранее студия показала ролик, посвящённый наградам Twitch Drops."
+    },
+    "image": {
+      "url": "https://api.dtf.ru/v2.9/cover/fb/c/5468124/1797055287/cover.jpg",
+      "source": "og",
+      "attribution": "https://dtf.ru/games/5468124-path-of-exile-2-vyshla-iz-rannego-dostupa?from=rss"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-12T06:01:41.008052+00:00",
+    "category": "release",
+    "reason": "Path of Exile 2 вышла из раннего доступа и стала бесплатной, получив завершённый сюжет и новые классы. Крупный релиз с большим охватом аудитории.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-12T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-12T09:00:23.120206+03:00",
+    "updated_at": "2026-12-12T06:02:41.676992+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "3130752d6e02",
+      "title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
+      "published_at": "Fri, 11 Dec 2026 09:00:00 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/exodus-bioware-mass-effect.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/bioware-closing-down-mass-effect-5-cancelled\">The closure of BioWare and cancellation of Mass Effect 5</a> is bittersweet for the maker",
+      "image_url": "https://assetsio.gnwcdn.com/exodus-bioware-mass-effect.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Бывшие разработчики BioWare комментируют закрытие студии и создание игры Exodus",
+      "body": "Закрытие студии BioWare и отмена Mass Effect 5 вызвали смешанные чувства у разработчиков игры Exodus, которые ранее работали в BioWare. Они выразили сожаление по поводу судьбы студии, но также отметили, что это создает возможность для их проекта. Exodus, который сравнивают с Mass Effect, представляет собой научно-фантастическую ролевую игру с уникальными механиками, включая систему временной дилатации. Разработчики надеются, что их игра сможет заполнить образовавшуюся нишу на рынке, особенно с учетом отсутствия новых проектов от BioWare. Exodus запланирован к выходу 7 апреля 2027 года на PC, PS5 и Xbox Series S/X."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/exodus-bioware-mass-effect.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-12T06:01:44.079777+00:00",
+    "category": "business",
+    "reason": "Бывшие разработчики BioWare комментируют закрытие студии и отмену Mass Effect 5. Значимая бизнес-история о судьбе легендарной студии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-12T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-12T09:00:23.120206+03:00",
+    "updated_at": "2026-12-12T06:02:41.688506+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "fd5f0fa4d268",
+      "title": "PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
+      "published_at": "Fri, 11 Dec 2026 14:14:00 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/network-n_93dnx7U.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Network N, the media publisher which operates consumer editorial brands PCGamesN and Pocket Tactics, is in the process of making widespread layoffs including the bulk of its edito",
+      "image_url": "https://assetsio.gnwcdn.com/network-n_93dnx7U.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Издатель Network N увольняет большинство редакционных сотрудников PCGamesN и Pocket Tactics",
+      "body": "Издатель Network N, управляющий сайтами PCGamesN и Pocket Tactics, проводит массовые увольнения, затрагивающие большинство редакционных сотрудников. По информации источников, причиной сокращений стали падение трафика и рекламных доходов, что делает нынешнюю модель сайтов нежизнеспособной. Сами сотрудники, включая редактора Pocket Tactics Ruby Spiers-Unwin и новостного редактора PCGamesN Lauren Bergin, сообщили о своих увольнениях в LinkedIn, однако компания пока не дала официальных комментариев. Оба сайта продолжат работу с сильно сокращённым штатом, как сообщает GamesIndustry.biz. Сокращения происходят на фоне общего падения аудитории медиа из-за AI-сводок Google, а также убытков у других компаний, таких как Future, который зафиксировал убыток в £202 млн."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/network-n_93dnx7U.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-12T06:01:57.845413+00:00",
+    "category": "business",
+    "reason": "Издатель Network N (PCGamesN, Pocket Tactics) увольняет большинство редакционных сотрудников. Заметное событие о кризисе игровых медиа.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-12T12:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-12T09:00:23.120206+03:00",
+    "updated_at": "2026-12-12T06:02:41.698653+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "a26e78a49584",
+      "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
+      "published_at": "Fri, 11 Dec 2026 09:39:20 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>A limited edition <a href=\"https://www.eurogamer.net/platforms/switch-2\">Nintendo Switch 2</a> themed after The Duskbloo",
+      "image_url": "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "The Duskbloods получит лимитированную Nintendo Switch 2 и коллекционное издание",
+      "body": "18 марта состоится релиз игры The Duskbloods от FromSoftware, приуроченный к выходу лимитированной версии Nintendo Switch 2. Консоль будет оформлена в тематике игры, с символами крови и красными Joy-Con 2. Стоимость устройства составит 519,99 долларов. Также открыты предзаказы на коллекционное издание за 189,99 долларов, которое включает стальной кейс, виниловую пластинку, артбук и фигурку. Кроме того, анонсирован amiibo персонажа Pteromus, цена которого составит 24,99 долларов, однако дата его выхода пока не известна."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-12T06:02:03.734922+00:00",
+    "category": "hardware",
+    "reason": "The Duskbloods получит лимитированную Nintendo Switch 2 за $520, amiibo и коллекционное издание. Заметный анонс железа и мерча для крупного эксклюзива.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-12T13:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-12T09:00:23.120206+03:00",
+    "updated_at": "2026-12-12T06:02:41.708899+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "2d5cb9ce33f2",
+      "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
+      "published_at": "Fri, 11 Dec 2026 20:56:18 +0000",
+      "snippet": "The only thing better than bugs is bugs at sea—especially when they're free.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/inSHUPok7bizf6z55GfDGW-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Обновление Sea of Sorrow вернуло Silksong в топ Steam с более 250 тысяч игроков",
+      "body": "Студия Team Cherry выпустила бесплатное обновление Sea of Sorrow для Hollow Knight: Silksong, которое привлекло более 250,000 одновременных игроков на Steam в день релиза. Это обновление отправляет главную героиню, Hornet, в морское приключение и добавляет множество нового контента, включая квесты, инструменты и врагов. После выхода обновления Silksong вернулся в топ-10 самых популярных игр на платформе, что свидетельствует о высоком интересе к проекту спустя более года после его релиза. Пользователи активно обсуждают обновление на Reddit, делясь впечатлениями и находками."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/inSHUPok7bizf6z55GfDGW-1920-80.jpg",
+      "source": "rss",
+      "attribution": null
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-12T06:02:19.369326+00:00",
+    "category": "update",
+    "reason": "DLC Sea of Sorrow вернуло Silksong в топ Steam с более 250 тысяч одновременных игроков. Крупное обновление с большим охватом.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-12T14:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-12T09:00:23.120206+03:00",
+    "updated_at": "2026-12-12T06:02:41.718973+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "b795b6e88cbc",
+      "title": "007 First Light Unveils Free DLC, First '00 Mission' And Surpasses Five Million Sales",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
+      "published_at": "Sat, 12 Dec 2026 04:30:00 GMT",
+      "snippet": "<p><strong>Bond's mission gets underway on Switch 2 next March.</strong></p><p>IO Interactive hasn't slowed down since the launch of the <em>excellent</em> <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/007-first-light\">007 First Light</a>, with regular game updates and free content.<",
+      "image_url": "https://images.nintendolife.com/2ab92b6b145bb/large.jpg"
+    },
+    "draft": {
+      "headline": "IO Interactive сообщила о более чем 5 млн проданных копий 007 First Light и новых DLC",
+      "body": "IO Interactive сообщила о том, что продажи игры 007 First Light превысили 5 миллионов копий. Вышло бесплатное DLC 'You Only Live Once', которое добавляет два новых режима, гаджет G2 Glasses и новые скины в TacSim. В феврале 2027 года ожидается выход DLC 'Crown of the Aleph', в котором будет представлена миссия '00' с участием музыкантки Doja Cat. Версия игры для Switch 2 запланирована на 18 марта 2027 года, что может дать дополнительный импульс продажам."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/2ab92b6b145bb/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-12T06:02:41.622175+00:00",
+    "category": "business",
+    "reason": "007 First Light преодолела пять миллионов продаж и получила бесплатное DLC с первой миссией «00». Заметный коммерческий успех и контентное обновление.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-12T15:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-12T09:00:23.120206+03:00",
+    "updated_at": "2026-12-12T06:02:41.729028+00:00",
+    "feedback": "auto"
   }
 ]

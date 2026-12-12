@@ -4131,12 +4131,12 @@
     "approved_at": "2026-12-12T06:02:41.622175+00:00",
     "category": "business",
     "reason": "007 First Light преодолела пять миллионов продаж и получила бесплатное DLC с первой миссией «00». Заметный коммерческий успех и контентное обновление.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-12T15:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-12T09:00:23.120206+03:00",
-    "updated_at": "2026-12-12T06:02:41.729028+00:00",
+    "updated_at": "2026-12-12T12:18:40.669169+00:00",
     "feedback": "auto"
   },
   {

@@ -3951,12 +3951,12 @@
     "approved_at": "2026-12-12T06:01:41.008052+00:00",
     "category": "release",
     "reason": "Path of Exile 2 вышла из раннего доступа и стала бесплатной, получив завершённый сюжет и новые классы. Крупный релиз с большим охватом аудитории.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-12T11:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-12T09:00:23.120206+03:00",
-    "updated_at": "2026-12-12T06:02:41.676992+00:00",
+    "updated_at": "2026-12-12T08:16:17.541443+00:00",
     "feedback": "auto"
   },
   {

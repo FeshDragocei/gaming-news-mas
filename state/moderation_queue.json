@@ -4023,12 +4023,12 @@
     "approved_at": "2026-12-12T06:01:57.845413+00:00",
     "category": "business",
     "reason": "Издатель Network N (PCGamesN, Pocket Tactics) увольняет большинство редакционных сотрудников. Заметное событие о кризисе игровых медиа.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-12T12:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-12T09:00:23.120206+03:00",
-    "updated_at": "2026-12-12T06:02:41.698653+00:00",
+    "updated_at": "2026-12-12T10:31:04.081221+00:00",
     "feedback": "auto"
   },
   {
@@ -4061,11 +4061,11 @@
     "reason": "The Duskbloods получит лимитированную Nintendo Switch 2 за $520, amiibo и коллекционное издание. Заметный анонс железа и мерча для крупного эксклюзива.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-12T13:31:00+03:00",
+    "scheduled_at": "2026-12-12T17:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-12T09:00:23.120206+03:00",
-    "updated_at": "2026-12-12T06:02:41.708899+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-12T10:31:04.092426+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {

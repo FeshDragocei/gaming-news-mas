@@ -110,7 +110,8 @@
     "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
     "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
     "https://www.polygon.com/ace-attorney-7-next-chapter-trailer-game-awards/",
-    "https://dtf.ru/games/5468124-path-of-exile-2-vyshla-iz-rannego-dostupa?from=rss"
+    "https://dtf.ru/games/5468124-path-of-exile-2-vyshla-iz-rannego-dostupa?from=rss",
+    "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype"
   ],
   "published": [
     {
@@ -548,11 +549,14 @@
     {
       "url": "https://dtf.ru/games/5468124-path-of-exile-2-vyshla-iz-rannego-dostupa?from=rss",
       "published_at": "2026-12-12T08:16:17.538579+00:00"
+    },
+    {
+      "url": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
+      "published_at": "2026-12-12T09:45:20.443242+00:00"
     }
   ],
   "approved_urls": [
     "https://insider-gaming.com/injustice-3-release-date-officially-unveiled-at-the-game-awards/",
-    "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
     "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
     "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
     "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",

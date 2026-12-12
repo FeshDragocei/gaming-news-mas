@@ -3987,12 +3987,12 @@
     "approved_at": "2026-12-12T06:01:44.079777+00:00",
     "category": "business",
     "reason": "Бывшие разработчики BioWare комментируют закрытие студии и отмену Mass Effect 5. Значимая бизнес-история о судьбе легендарной студии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-12T12:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-12T09:00:23.120206+03:00",
-    "updated_at": "2026-12-12T06:02:41.688506+00:00",
+    "updated_at": "2026-12-12T09:45:20.446734+00:00",
     "feedback": "auto"
   },
   {

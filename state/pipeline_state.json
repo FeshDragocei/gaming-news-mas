@@ -114,7 +114,8 @@
     "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
     "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
     "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
-    "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales"
+    "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
+    "https://insider-gaming.com/injustice-3-release-date-officially-unveiled-at-the-game-awards/"
   ],
   "published": [
     {
@@ -568,10 +569,13 @@
     {
       "url": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
       "published_at": "2026-12-12T12:18:40.665820+00:00"
+    },
+    {
+      "url": "https://insider-gaming.com/injustice-3-release-date-officially-unveiled-at-the-game-awards/",
+      "published_at": "2026-12-12T13:31:06.505937+00:00"
     }
   ],
   "approved_urls": [
-    "https://insider-gaming.com/injustice-3-release-date-officially-unveiled-at-the-game-awards/",
     "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
     "https://www.gamedeveloper.com/console/untitled"
   ],

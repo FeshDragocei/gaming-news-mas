@@ -4095,12 +4095,12 @@
     "approved_at": "2026-12-12T06:02:19.369326+00:00",
     "category": "update",
     "reason": "DLC Sea of Sorrow вернуло Silksong в топ Steam с более 250 тысяч одновременных игроков. Крупное обновление с большим охватом.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-12T14:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-12T09:00:23.120206+03:00",
-    "updated_at": "2026-12-12T06:02:41.718973+00:00",
+    "updated_at": "2026-12-12T11:16:03.402114+00:00",
     "feedback": "auto"
   },
   {

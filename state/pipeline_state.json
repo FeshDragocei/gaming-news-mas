@@ -112,7 +112,8 @@
     "https://www.polygon.com/ace-attorney-7-next-chapter-trailer-game-awards/",
     "https://dtf.ru/games/5468124-path-of-exile-2-vyshla-iz-rannego-dostupa?from=rss",
     "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
-    "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff"
+    "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
+    "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/"
   ],
   "published": [
     {
@@ -558,12 +559,15 @@
     {
       "url": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
       "published_at": "2026-12-12T10:31:04.077985+00:00"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
+      "published_at": "2026-12-12T11:16:03.398470+00:00"
     }
   ],
   "approved_urls": [
     "https://insider-gaming.com/injustice-3-release-date-officially-unveiled-at-the-game-awards/",
     "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
-    "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
     "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
     "https://www.gamedeveloper.com/console/untitled"
   ],

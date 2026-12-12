@@ -3879,12 +3879,12 @@
     "approved_at": "2026-12-12T06:01:14.907389+00:00",
     "category": "release",
     "reason": "Capcom официально анонсировала Ace Attorney 7 с тизер-трейлером на The Game Awards — возвращение серии после долгого перерыва. Крупный анонс для широкой аудитории.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-12T09:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-12T09:00:23.120206+03:00",
-    "updated_at": "2026-12-12T06:02:41.656194+00:00",
+    "updated_at": "2026-12-12T07:31:03.430945+00:00",
     "feedback": "auto"
   },
   {
@@ -3917,11 +3917,11 @@
     "reason": "Официально раскрыта дата выхода Injustice 3 на The Game Awards. Крупный файтинг от NetherRealm с подтверждённым релизом.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-12T10:31:00+03:00",
+    "scheduled_at": "2026-12-12T16:31:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-12T09:00:23.120206+03:00",
-    "updated_at": "2026-12-12T06:02:41.666537+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-12T07:31:03.437922+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {

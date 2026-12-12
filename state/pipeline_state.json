@@ -107,7 +107,8 @@
     "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group",
     "https://insider-gaming.com/kotor-remake-trailer-the-game-awards/",
     "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6",
-    "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/"
+    "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
+    "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners"
   ],
   "published": [
     {
@@ -533,10 +534,13 @@
     {
       "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
       "published_at": "2026-12-11T12:45:27.019111+00:00"
+    },
+    {
+      "url": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
+      "published_at": "2026-12-12T06:39:28.109243+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
     "https://www.polygon.com/ace-attorney-7-next-chapter-trailer-game-awards/",
     "https://insider-gaming.com/injustice-3-release-date-officially-unveiled-at-the-game-awards/",
     "https://dtf.ru/games/5468124-path-of-exile-2-vyshla-iz-rannego-dostupa?from=rss",
@@ -544,19 +548,10 @@
     "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
     "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
     "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
-    "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales"
+    "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
+    "https://www.gamedeveloper.com/console/untitled"
   ],
   "rejected": [
-    {
-      "url": "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/",
-      "rejected_at": "2026-12-11T06:00:29.070240+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million",
-      "rejected_at": "2026-12-11T06:00:29.070240+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
       "rejected_at": "2026-12-11T06:45:24.680759+00:00",
@@ -576,87 +571,15 @@
   "backlog": [
     {
       "candidate": {
-        "id": "091b84a75267",
-        "title": "Star Wars: Knights Of The Old Republic Remake Revitalises Classic RPG For Switch 2",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-revitalises-classic-rpg-for-switch-2",
-        "published_at": "Fri, 11 Dec 2026 04:05:00 GMT",
-        "snippet": "<p><strong>The Force is strong with this one.</strong></p><p>This one leaked yesterday and it's now been officially confirmed for the Switch 2 at The Game Awards.</p><p><strong><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/star-wars-knights-of-the-old-republic-remake\">Star Wars: Knig",
-        "image_url": "https://images.nintendolife.com/23834612cced5/large.jpg"
-      },
-      "added_at": "2026-12-12T06:00:27.145317+00:00"
-    },
-    {
-      "candidate": {
-        "id": "bb32f61bb9ec",
-        "title": "Witcher 4 director reveals Lady Gaga’s character is a monster you’ve never seen before",
-        "source": "Dexerto",
-        "url": "https://www.dexerto.com/gaming/witcher-4-director-reveals-lady-gagas-character-is-a-monster-youve-never-seen-before-3436094/",
-        "published_at": "Fri, 11 Dec 2026 19:03:40 GMT",
-        "snippet": "Lady Gaga’s Aurelia isn’t a vampire, as The Witcher 4’s director confirms she’s a creature new to the series.",
-        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/11/Lady-Gaga-Witcher-4.jpg?width=1080&quality=75&format=auto"
-      },
-      "added_at": "2026-12-12T06:00:27.145317+00:00"
-    },
-    {
-      "candidate": {
-        "id": "2fb9f090d1a4",
-        "title": "PlayStation exec thinks AI could be the cure to the games industry's budget problem",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/playstation-exec-thinks-ai-could-be-the-cure-to-the-games-industrys-budget-problem/",
-        "published_at": "Sat, 12 Dec 2026 01:04:48 +0000",
-        "snippet": "The CTO also believes future games could be scoped down",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/fNUCmWqgp2ruCe3AxC9HqE-1920-80.jpg"
-      },
-      "added_at": "2026-12-12T06:00:27.145317+00:00"
-    },
-    {
-      "candidate": {
-        "id": "5a218e43b6e4",
-        "title": "State of Decay 3 head says surviving Xbox departure was \"like catching falling knives every day\"",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/survival/state-of-decay-3-head-says-surviving-xbox-departure-was-like-catching-falling-knives-every-day/",
-        "published_at": "Fri, 11 Dec 2026 22:14:59 +0000",
-        "snippet": "Undead Labs had a rougher summer than most, but lives to tell the tale",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/7jEQKJCKcfQLgrom3hQjX3-1920-80.jpg"
-      },
-      "added_at": "2026-12-12T06:00:27.145317+00:00"
-    },
-    {
-      "candidate": {
-        "id": "71a57b5e3ce7",
-        "title": "Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold",
-        "published_at": "Fri, 11 Dec 2026 13:51:40 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/gameblur-world-of-assassination-title.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Hitman World of Assassination has reached 88 million players and surpassed 28 million lifetime units sold.</p> <p><a href=\"https://www.gamesindustry.biz/hitman",
-        "image_url": "https://assetsio.gnwcdn.com/gameblur-world-of-assassination-title.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-12T06:00:27.145317+00:00"
-    },
-    {
-      "candidate": {
-        "id": "3d991aee2ea4",
-        "title": "Vejrgang Deducted All Points in FC Pro Open 27 Group Stages",
+        "id": "e2cdc12da48f",
+        "title": "Roger Craig Smith Is Batman in Injustice 3, Succeeding Kevin Conroy",
         "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/vejrgang-deducted-all-points-in-fc-pro-open-27-group-stages/",
-        "published_at": "Fri, 11 Dec 2026 21:07:24 +0000",
-        "snippet": "<p>EA Sports has deducted all of Vejrgang's points from the first round of the FC Pro Open Group Stages for violating official rules</p> <p>The post <a href=\"https://insider-gaming.com/vejrgang-deducted-all-points-in-fc-pro-open-27-group-stages/\">Vejrgang Deducted All Points in FC Pro Open 27 Group ",
+        "url": "https://insider-gaming.com/roger-craig-smith-batman-injustice-3-april-27/",
+        "published_at": "Sat, 12 Dec 2026 00:21:54 +0000",
+        "snippet": "<p>Roger Craig Smith voices Batman in Injustice 3, taking over from Kevin Conroy, he confirmed. The DC fighting game launches April 27, 2027.</p> <p>The post <a href=\"https://insider-gaming.com/roger-craig-smith-batman-injustice-3-april-27/\">Roger Craig Smith Is Batman in Injustice 3, Succeeding Kev",
         "image_url": null
       },
-      "added_at": "2026-12-12T06:00:27.145317+00:00"
-    },
-    {
-      "candidate": {
-        "id": "3f2bb31e19a6",
-        "title": "Dplus KIA and JD Gaming Top PMGC and PGC Standings After Day 1",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/dplus-kia-and-jd-gaming-top-pmgc-and-pgc-standings-after-day-1/",
-        "published_at": "Fri, 11 Dec 2026 20:46:40 +0000",
-        "snippet": "<p>Insider Gaming has the full rundown of Day 1 results at the PUBG Mobile Global Championship and PGC Grand Finals in Istanbul, Türkiye.</p> <p>The post <a href=\"https://insider-gaming.com/dplus-kia-and-jd-gaming-top-pmgc-and-pgc-standings-after-day-1/\">Dplus KIA and JD Gaming Top PMGC and PGC Stan",
-        "image_url": null
-      },
-      "added_at": "2026-12-12T06:00:27.145317+00:00"
+      "added_at": "2026-12-12T06:39:32.421598+00:00"
     },
     {
       "candidate": {
@@ -668,7 +591,103 @@
         "snippet": "In case you've forgotten, it's been almost 20 years since the first BioShock, and technology has come a long way since then.",
         "image_url": "https://cdn.mos.cms.futurecdn.net/EoA6aXVDkq2KzRBv9Pkqcj-1920-80.jpg"
       },
-      "added_at": "2026-12-12T06:00:27.145317+00:00"
+      "added_at": "2026-12-12T06:39:32.421598+00:00"
+    },
+    {
+      "candidate": {
+        "id": "7f605b1f2eb8",
+        "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 console, Collector’s Edition and amiibo",
+        "source": "VGC",
+        "url": "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/",
+        "published_at": "Fri, 11 Dec 2026 11:53:42 +0000",
+        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/NS2_TheDuskbloods_LimitedEditionSystem_01.jpg\" /> FromSoftware's multiplayer game is released in March 2027",
+        "image_url": null
+      },
+      "added_at": "2026-12-12T06:39:32.421598+00:00"
+    },
+    {
+      "candidate": {
+        "id": "a76f2a90943e",
+        "title": "Hollow Knight: Silksong player counts explode on PC to celebrate the launch of Sea of Sorrow DLC",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/action/hollow-knight-silksong-player-counts-explode-on-steam-to-celebrate-the-launch-of-sea-of-sorrow-dlc/",
+        "published_at": "Sat, 12 Dec 2026 00:11:54 +0000",
+        "snippet": "That's a lot of folks under the sea",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/dMHK7T7ccjFjyV5QbRHtCf-1920-80.jpg"
+      },
+      "added_at": "2026-12-12T06:39:32.421598+00:00"
+    },
+    {
+      "candidate": {
+        "id": "5a218e43b6e4",
+        "title": "State of Decay 3 head says surviving Xbox departure was \"like catching falling knives every day\"",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/survival/state-of-decay-3-head-says-surviving-xbox-departure-was-like-catching-falling-knives-every-day/",
+        "published_at": "Fri, 11 Dec 2026 22:14:59 +0000",
+        "snippet": "Undead Labs had a rougher summer than most, but lives to tell the tale",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/7jEQKJCKcfQLgrom3hQjX3-1920-80.jpg"
+      },
+      "added_at": "2026-12-12T06:39:32.421598+00:00"
+    },
+    {
+      "candidate": {
+        "id": "2fb9f090d1a4",
+        "title": "PlayStation exec thinks AI could be the cure to the games industry's budget problem",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/playstation-exec-thinks-ai-could-be-the-cure-to-the-games-industrys-budget-problem/",
+        "published_at": "Sat, 12 Dec 2026 01:04:48 +0000",
+        "snippet": "The CTO also believes future games could be scoped down",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/fNUCmWqgp2ruCe3AxC9HqE-1920-80.jpg"
+      },
+      "added_at": "2026-12-12T06:39:32.421598+00:00"
+    },
+    {
+      "candidate": {
+        "id": "51c76c3dd4af",
+        "title": "Продажи 007 First Light достигли пяти миллионов копий",
+        "source": "DTF",
+        "url": "https://dtf.ru/gameindustry/5468031-prodazhi-007-first-light?from=rss",
+        "published_at": "Fri, 11 Dec 2026 19:35:42 +0300",
+        "snippet": "В феврале 2027-го шпионский экшен получит миссию с певицей Doja Cat. <img alt=\"alt\" height=\"540\" src=\"https://leonardo.osnova.io/a98aab61-0092-58e9-84a4-1a2b14952d86/-/resize/1300/\" width=\"960\" />",
+        "image_url": "https://leonardo.osnova.io/a98aab61-0092-58e9-84a4-1a2b14952d86/"
+      },
+      "added_at": "2026-12-12T06:39:32.421598+00:00"
+    },
+    {
+      "candidate": {
+        "id": "71a57b5e3ce7",
+        "title": "Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold",
+        "published_at": "Fri, 11 Dec 2026 13:51:40 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/gameblur-world-of-assassination-title.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Hitman World of Assassination has reached 88 million players and surpassed 28 million lifetime units sold.</p> <p><a href=\"https://www.gamesindustry.biz/hitman",
+        "image_url": "https://assetsio.gnwcdn.com/gameblur-world-of-assassination-title.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-12T06:39:32.421598+00:00"
+    },
+    {
+      "candidate": {
+        "id": "3d991aee2ea4",
+        "title": "Vejrgang Deducted All Points in FC Pro Open 27 Group Stages",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/vejrgang-deducted-all-points-in-fc-pro-open-27-group-stages/",
+        "published_at": "Fri, 11 Dec 2026 21:07:24 +0000",
+        "snippet": "<p>EA Sports has deducted all of Vejrgang's points from the first round of the FC Pro Open Group Stages for violating official rules</p> <p>The post <a href=\"https://insider-gaming.com/vejrgang-deducted-all-points-in-fc-pro-open-27-group-stages/\">Vejrgang Deducted All Points in FC Pro Open 27 Group ",
+        "image_url": null
+      },
+      "added_at": "2026-12-12T06:39:32.421598+00:00"
+    },
+    {
+      "candidate": {
+        "id": "bb32f61bb9ec",
+        "title": "Witcher 4 director reveals Lady Gaga’s character is a monster you’ve never seen before",
+        "source": "Dexerto",
+        "url": "https://www.dexerto.com/gaming/witcher-4-director-reveals-lady-gagas-character-is-a-monster-youve-never-seen-before-3436094/",
+        "published_at": "Fri, 11 Dec 2026 19:03:40 GMT",
+        "snippet": "Lady Gaga’s Aurelia isn’t a vampire, as The Witcher 4’s director confirms she’s a creature new to the series.",
+        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/11/Lady-Gaga-Witcher-4.jpg?width=1080&quality=75&format=auto"
+      },
+      "added_at": "2026-12-12T06:39:32.421598+00:00"
     }
   ]
 }

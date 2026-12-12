@@ -4059,12 +4059,12 @@
     "approved_at": "2026-12-12T06:02:03.734922+00:00",
     "category": "hardware",
     "reason": "The Duskbloods получит лимитированную Nintendo Switch 2 за $520, amiibo и коллекционное издание. Заметный анонс железа и мерча для крупного эксклюзива.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-12T17:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-12T09:00:23.120206+03:00",
-    "updated_at": "2026-12-12T10:31:04.092426+00:00",
+    "updated_at": "2026-12-12T14:16:04.443346+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {

@@ -4203,12 +4203,12 @@
     "approved_at": "2026-12-13T05:37:36.684748+00:00",
     "category": "business",
     "reason": "Утечка внутреннего опроса показывает падение доверия сотрудников к руководству Xbox — важный индикатор проблем платформы.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-13T09:00:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-13T08:36:50.545344+03:00",
-    "updated_at": "2026-12-13T05:40:20.636937+00:00",
+    "updated_at": "2026-12-13T06:00:21.956199+00:00",
     "feedback": "auto"
   },
   {
@@ -4497,6 +4497,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-13T08:49:20.676330+03:00",
     "updated_at": "2026-12-13T05:50:55.399207+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "a44246c0e36b",
+      "title": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
+      "published_at": "Sat, 12 Dec 2026 23:15:23 +0000",
+      "snippet": "New school witchering.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/D6fcS3BVEv8tL3xkLXtkeP-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Разработчики The Witcher 4 переносят из Cyberpunk 2077 вариативность прокачки и интерактивные сцены",
+      "body": "На The Game Awards нарративный директор The Witcher 4 Филипп Вебер сообщил, что команда заимствует из Cyberpunk 2077 идеи вариативного прокачивания и интерактивных сцен. Цири обладает широким набором способностей, включая фехтование и магию, близкую к силам чародейки, что позволяет игрокам подходить к игре по-разному и может влиять на прохождение квестов. Вебер отметил, что команда хочет учитывать поведение игрока в геймплее при выборах и последствиях в сюжете. Также студия возвращается к классическим кинематографичным катсценам, но при этом сохранит уроки из Cyberpunk, включая интерактивные сцены и плавные переходы между геймплеем и кинематографом."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/D6fcS3BVEv8tL3xkLXtkeP-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-13T06:01:02.451146+00:00",
+    "category": "other",
+    "reason": "Свежие официальные детали по The Witcher 4 — одной из самых ожидаемых игр: влияние Cyberpunk 2077 на прокачку и интерактивные катсцены, вариативность игры за Цири. Это содержательная новость об игровом дизайне крупного релиза, а не мнение или слух.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-13T15:45:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-13T09:00:21.969336+03:00",
+    "updated_at": "2026-12-13T06:01:02.468537+00:00",
     "feedback": "auto"
   }
 ]

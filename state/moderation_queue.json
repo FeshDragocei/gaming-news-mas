@@ -4491,12 +4491,12 @@
     "approved_at": "2026-12-13T05:50:55.373480+00:00",
     "category": "esports",
     "reason": "Крупный турнир PUBG United 2026 вышел на финальную стадию, Team Falcons и Dplus лидируют перед решающим днём.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-13T15:00:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-13T08:49:20.676330+03:00",
-    "updated_at": "2026-12-13T05:50:55.399207+00:00",
+    "updated_at": "2026-12-13T12:00:31.248883+00:00",
     "feedback": "auto"
   },
   {

@@ -585,61 +585,38 @@
       "published_at": "2026-12-12T15:45:24.466127+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+    "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
+    "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
+    "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
+    "https://insider-gaming.com/witcher-4-million-wishlists-lady-gaga-reveal/",
+    "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
+    "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/"
+  ],
   "rejected": [
-    {
-      "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
-      "rejected_at": "2026-12-11T06:45:24.680759+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.gamesradar.com/games/fighting/injustice-3-announced-coming-in-2027-with-fan-favorite-characters-like-static-shock-and-beast-boy/",
-      "rejected_at": "2026-12-11T06:45:24.680759+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://dtf.ru/games/5455580-judas-ot-kena-levina-treiler-i-novosti-ob-igre?from=rss",
       "rejected_at": "2026-12-12T06:00:27.145317+00:00",
       "reason": "article too short"
+    },
+    {
+      "url": "https://dtf.ru/gameindustry/5469600-predzakazy-lords-of-the-fallen-ii?from=rss",
+      "rejected_at": "2026-12-13T05:36:56.198535+00:00",
+      "reason": "article too short"
+    },
+    {
+      "url": "https://dtf.ru/games/5469209-remeik-bioshock-novye-vragi-i-uluchshennyj-gejmplej?from=rss",
+      "rejected_at": "2026-12-13T05:36:56.198535+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://insider-gaming.com/navi-furia-pgl-singapore-major-grand-final/",
+      "rejected_at": "2026-12-13T05:36:56.198535+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
-    {
-      "candidate": {
-        "id": "e2cdc12da48f",
-        "title": "Roger Craig Smith Is Batman in Injustice 3, Succeeding Kevin Conroy",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/roger-craig-smith-batman-injustice-3-april-27/",
-        "published_at": "Sat, 12 Dec 2026 00:21:54 +0000",
-        "snippet": "<p>Roger Craig Smith voices Batman in Injustice 3, taking over from Kevin Conroy, he confirmed. The DC fighting game launches April 27, 2027.</p> <p>The post <a href=\"https://insider-gaming.com/roger-craig-smith-batman-injustice-3-april-27/\">Roger Craig Smith Is Batman in Injustice 3, Succeeding Kev",
-        "image_url": null
-      },
-      "added_at": "2026-12-12T06:39:32.421598+00:00"
-    },
-    {
-      "candidate": {
-        "id": "09f0d9e5f57f",
-        "title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
-        "published_at": "Fri, 11 Dec 2026 22:48:52 +0000",
-        "snippet": "In case you've forgotten, it's been almost 20 years since the first BioShock, and technology has come a long way since then.",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/EoA6aXVDkq2KzRBv9Pkqcj-1920-80.jpg"
-      },
-      "added_at": "2026-12-12T06:39:32.421598+00:00"
-    },
-    {
-      "candidate": {
-        "id": "7f605b1f2eb8",
-        "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 console, Collector’s Edition and amiibo",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/",
-        "published_at": "Fri, 11 Dec 2026 11:53:42 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/NS2_TheDuskbloods_LimitedEditionSystem_01.jpg\" /> FromSoftware's multiplayer game is released in March 2027",
-        "image_url": null
-      },
-      "added_at": "2026-12-12T06:39:32.421598+00:00"
-    },
     {
       "candidate": {
         "id": "a76f2a90943e",
@@ -650,19 +627,7 @@
         "snippet": "That's a lot of folks under the sea",
         "image_url": "https://cdn.mos.cms.futurecdn.net/dMHK7T7ccjFjyV5QbRHtCf-1920-80.jpg"
       },
-      "added_at": "2026-12-12T06:39:32.421598+00:00"
-    },
-    {
-      "candidate": {
-        "id": "5a218e43b6e4",
-        "title": "State of Decay 3 head says surviving Xbox departure was \"like catching falling knives every day\"",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/survival/state-of-decay-3-head-says-surviving-xbox-departure-was-like-catching-falling-knives-every-day/",
-        "published_at": "Fri, 11 Dec 2026 22:14:59 +0000",
-        "snippet": "Undead Labs had a rougher summer than most, but lives to tell the tale",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/7jEQKJCKcfQLgrom3hQjX3-1920-80.jpg"
-      },
-      "added_at": "2026-12-12T06:39:32.421598+00:00"
+      "added_at": "2026-12-13T05:36:56.198535+00:00"
     },
     {
       "candidate": {
@@ -674,55 +639,19 @@
         "snippet": "The CTO also believes future games could be scoped down",
         "image_url": "https://cdn.mos.cms.futurecdn.net/fNUCmWqgp2ruCe3AxC9HqE-1920-80.jpg"
       },
-      "added_at": "2026-12-12T06:39:32.421598+00:00"
+      "added_at": "2026-12-13T05:36:56.198535+00:00"
     },
     {
       "candidate": {
-        "id": "51c76c3dd4af",
-        "title": "Продажи 007 First Light достигли пяти миллионов копий",
-        "source": "DTF",
-        "url": "https://dtf.ru/gameindustry/5468031-prodazhi-007-first-light?from=rss",
-        "published_at": "Fri, 11 Dec 2026 19:35:42 +0300",
-        "snippet": "В феврале 2027-го шпионский экшен получит миссию с певицей Doja Cat. <img alt=\"alt\" height=\"540\" src=\"https://leonardo.osnova.io/a98aab61-0092-58e9-84a4-1a2b14952d86/-/resize/1300/\" width=\"960\" />",
-        "image_url": "https://leonardo.osnova.io/a98aab61-0092-58e9-84a4-1a2b14952d86/"
-      },
-      "added_at": "2026-12-12T06:39:32.421598+00:00"
-    },
-    {
-      "candidate": {
-        "id": "71a57b5e3ce7",
-        "title": "Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold",
-        "published_at": "Fri, 11 Dec 2026 13:51:40 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/gameblur-world-of-assassination-title.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Hitman World of Assassination has reached 88 million players and surpassed 28 million lifetime units sold.</p> <p><a href=\"https://www.gamesindustry.biz/hitman",
-        "image_url": "https://assetsio.gnwcdn.com/gameblur-world-of-assassination-title.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-12T06:39:32.421598+00:00"
-    },
-    {
-      "candidate": {
-        "id": "3d991aee2ea4",
-        "title": "Vejrgang Deducted All Points in FC Pro Open 27 Group Stages",
+        "id": "5db4583feccf",
+        "title": "KOTOR Remake Director Says Story Stays True to Original",
         "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/vejrgang-deducted-all-points-in-fc-pro-open-27-group-stages/",
-        "published_at": "Fri, 11 Dec 2026 21:07:24 +0000",
-        "snippet": "<p>EA Sports has deducted all of Vejrgang's points from the first round of the FC Pro Open Group Stages for violating official rules</p> <p>The post <a href=\"https://insider-gaming.com/vejrgang-deducted-all-points-in-fc-pro-open-27-group-stages/\">Vejrgang Deducted All Points in FC Pro Open 27 Group ",
+        "url": "https://insider-gaming.com/kotor-remake-director-story-true-to-original/",
+        "published_at": "Sat, 12 Dec 2026 21:27:08 +0000",
+        "snippet": "<p>Ivan Zorkic says the KOTOR Remake follows \"the campfire principle\": the same legend retold by a different storyteller.</p> <p>The post <a href=\"https://insider-gaming.com/kotor-remake-director-story-true-to-original/\">KOTOR Remake Director Says Story Stays True to Original</a> appeared first on <",
         "image_url": null
       },
-      "added_at": "2026-12-12T06:39:32.421598+00:00"
-    },
-    {
-      "candidate": {
-        "id": "bb32f61bb9ec",
-        "title": "Witcher 4 director reveals Lady Gaga’s character is a monster you’ve never seen before",
-        "source": "Dexerto",
-        "url": "https://www.dexerto.com/gaming/witcher-4-director-reveals-lady-gagas-character-is-a-monster-youve-never-seen-before-3436094/",
-        "published_at": "Fri, 11 Dec 2026 19:03:40 GMT",
-        "snippet": "Lady Gaga’s Aurelia isn’t a vampire, as The Witcher 4’s director confirms she’s a creature new to the series.",
-        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/11/Lady-Gaga-Witcher-4.jpg?width=1080&quality=75&format=auto"
-      },
-      "added_at": "2026-12-12T06:39:32.421598+00:00"
+      "added_at": "2026-12-13T05:36:56.198535+00:00"
     }
   ]
 }

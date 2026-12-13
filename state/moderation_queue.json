@@ -4174,5 +4174,257 @@
     "created_at": "2026-12-12T09:39:28.125489+03:00",
     "updated_at": "2026-12-12T15:45:24.469635+00:00",
     "feedback": "min interval: 0.0 min < 15"
+  },
+  {
+    "candidate": {
+      "id": "223aaaa9fd97",
+      "title": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+      "published_at": "Sat, 12 Dec 2026 11:44:40 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/xbox-logo_OJRhRlL.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Xbox employees feel less like they belong at the company and have less confidence in its leadership than they did earlier this year, according to the results of an internal Micros",
+      "image_url": "https://assetsio.gnwcdn.com/xbox-logo_OJRhRlL.png?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Снижение доверия сотрудников Xbox к руководству по результатам внутреннего опроса",
+      "body": "Согласно утечке результатов внутреннего опроса Microsoft, сотрудники Xbox стали менее уверенными в руководстве компании и ощущают меньшую принадлежность к коллективу. Общий балл \"процветания\" Xbox снизился до 72 из 100, что на три пункта ниже, чем в апреле. Наименьший балл был зафиксирован по критерию \"принадлежность к Xbox\" — 47, а \"доверие к руководству Xbox\" упало до 53. Участие сотрудников в опросе также сократилось с 74% до 69%. Руководство Xbox признало существование разрыва между ощущениями сотрудников о своих командах и всей организацией, а также необходимость большей ясности в направлениях бизнеса. Напомним, что в феврале новым CEO Xbox стала Аша Шарма, которая объявила о сокращении 3,200 рабочих мест в игровом подразделении Microsoft."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/xbox-logo_OJRhRlL.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-13T05:37:36.684748+00:00",
+    "category": "business",
+    "reason": "Утечка внутреннего опроса показывает падение доверия сотрудников к руководству Xbox — важный индикатор проблем платформы.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-13T09:00:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-13T08:36:50.545344+03:00",
+    "updated_at": "2026-12-13T05:40:20.636937+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "3f0263e91d2c",
+      "title": "007 First Light tops 5 million sales",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
+      "published_at": "Sat, 12 Dec 2026 11:04:10 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-10.45.28.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>007 First Light has sold more than 5 million copies.</p> <p><a href=\"https://www.eurogamer.net/007-first-light-5-million-copies-sold\">Read more</a></p>",
+      "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-10.45.28.png?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "007 First Light продана более 5 миллионов копий с момента выхода",
+      "body": "Игра 007 First Light достигла отметки в более чем 5 миллионов проданных копий на всех платформах с момента своего выхода 27 мая. Подтверждение этого факта поступило от студии IO Interactive и Amazon MGM Studios. Ранее, в августе, сообщалось о 4 миллионах проданных копий за первые три месяца, а также о 1,5 миллиона копий, реализованных в первые 24 часа, и 2,7 миллиона за первую неделю, что сделало 007 First Light самой быстро продаваемой игрой в истории студии. В рамках этого объявления также был анонсирован Crown of Aleph, первая из 00 Миссий, которая выйдет в феврале 2027. Игра доступна на PS5, Xbox Series X/S и PC, а версия для Switch 2 ожидается в марте 2027."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-10.45.28.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/007-first-light-5-million-copies-sold"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-13T05:38:01.124784+00:00",
+    "category": "business",
+    "reason": "Пять миллионов проданных копий — крупный коммерческий успех для нового релиза.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-13T09:45:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-13T08:36:50.545344+03:00",
+    "updated_at": "2026-12-13T05:40:20.644665+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "32fcd5cac239",
+      "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
+      "published_at": "Sat, 12 Dec 2026 20:41:42 +0000",
+      "snippet": "It's also considering options for a potential acquisition, as a treat.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "CD Projekt планирует увеличить штат и внедряет AI-инструменты в разработку игр",
+      "body": "CD Projekt Red намерена увеличить количество сотрудников с 1,5 тысячи до более чем 1,8 тысячи к концу 2027 года. В компании также рассматривают возможность использования AI-инструментов для разработки игр, однако подчеркивают, что все креативные аспекты, такие как сюжет, графика и музыка, будут создаваться людьми. В интервью финансовый директор студии, Петр Нелюбович, отметил, что компания не планирует становиться объектом поглощения и стремится развиваться самостоятельно. В настоящее время CD Projekt работает над оригинальным проектом Hadar, о котором пока известно мало."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-13T05:38:10.592490+00:00",
+    "category": "business",
+    "reason": "CD Projekt заявляет о ставке на людей, но внедряет AI-инструменты и рассматривает поглощение — важный бизнес-сигнал.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-13T10:30:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-13T08:36:50.545344+03:00",
+    "updated_at": "2026-12-13T05:40:20.651952+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "f04f8b7b1ed1",
+      "title": "Injustice 3 Character Roster Revealed",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
+      "published_at": "Sat, 12 Dec 2026 06:30:00 GMT",
+      "snippet": "<p><strong>Including DLC and rumoured characters.</strong></p><p></p><p>Following a leak, Ed Boon and the team at NetherRealm Studios yesterday officially announced <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/injustice-3\">Injustice 3</a> would be coming to Switch 2 and other system",
+      "image_url": "https://images.nintendolife.com/61a6df59ac074/large.jpg"
+    },
+    "draft": {
+      "headline": "Официально представлен ростер персонажей Injustice 3 с датой выхода в апреле 2027 года",
+      "body": "Разработчики из NetherRealm Studios под руководством Эда Буна официально анонсировали выход Injustice 3, который состоится 27 апреля 2027 года на Switch 2 и других платформах. В игре уже подтверждены несколько персонажей, включая Харли Квинн, доступную в качестве бонуса при предзаказе. Также ожидается, что в будущем выйдет пакет DLC с семью новыми бойцами. В числе слухов о возможных персонажах упоминаются Аквамен, Бейн, Женщина-кошка и другие. Подробности о DLC будут сообщены позднее."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/61a6df59ac074/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-13T05:38:20.108696+00:00",
+    "category": "release",
+    "reason": "Официально раскрыт ростер Injustice 3 — крупный анонс для файтингового сообщества.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-13T11:15:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-13T08:36:50.545344+03:00",
+    "updated_at": "2026-12-13T05:40:20.659250+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "287633242196",
+      "title": "Witcher 4 Passes 1 Million Wishlists After Lady Gaga Reveal",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/witcher-4-million-wishlists-lady-gaga-reveal/",
+      "published_at": "Sat, 12 Dec 2026 21:59:56 +0000",
+      "snippet": "<p>The Witcher 4 has more than one million wishlists, CD Projekt Red revealed. The milestone was reached less than 24 hours after its Game Awards 2026 trailer debuted.</p> <p>The post <a href=\"https://insider-gaming.com/witcher-4-million-wishlists-lady-gaga-reveal/\">Witcher 4 Passes 1 Million Wishli",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Witcher 4 собрал более 1 миллиона вишлистов менее чем за сутки после трейлера на Game Awards 2026",
+      "body": "Трейлер игры The Witcher 4, представленный на церемонии Game Awards 2026, продемонстрировал новый геймплей и в конце показал участие Леди Гаги, которая объявила, что сыграет королеву вампиров по имени Аурелия. CD Projekt Red сообщила, что игра собрала более 1 миллиона вишлистов менее чем за 24 часа после выхода трейлера. Дополнительные детали о роли Гаги будут представлены в интервью с Variety, которое выйдет 14 декабря. Ранее ремастер The Witcher 3 установил рекорд по количеству игроков на Steam."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/Lady-Gaga-Revealed-to-Be-in-The-Witcher-4-1.png",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/witcher-4-million-wishlists-lady-gaga-reveal/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-13T05:38:37.927018+00:00",
+    "category": "other",
+    "reason": "Миллион вишлистов менее чем за сутки — сильный показатель хайпа вокруг одной из главных RPG.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-13T12:00:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-13T08:36:50.545344+03:00",
+    "updated_at": "2026-12-13T05:40:20.666640+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "9593771e4e6b",
+      "title": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
+      "published_at": "Sat, 12 Dec 2026 18:20:20 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/crimson-desert-dlc-header-lightened.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Crimson Desert's latest update raises the number of Honorary Greymanes you can hire from 30 to 100, and finally lets NPCs join you on your wedding day.</p> <p><a",
+      "image_url": "https://assetsio.gnwcdn.com/crimson-desert-dlc-header-lightened.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "В Crimson Desert добавлены NPC на свадьбе и увеличен лимит Honorary Greymanes до 100",
+      "body": "В обновлении 2.07.00 для Crimson Desert увеличен лимит Honorary Greymanes с 30 до 100, а на свадьбе теперь могут присутствовать основные NPC в роли гостей. Версия патча доступна на Steam, Epic Games Store, PlayStation и Xbox, версия для Mac App Store выйдет позже.\n\nВ разделе игровых механик также изменились требования для владения Flame Knights' Castle: теперь необходимо завершить квест \"A Memory Beyond Ashes\" вместо \"From the Ashes\". Студия предупреждает, что уже начатое строительство замка может быть отменено.\n\nВ строительстве добавлены новые возможности: улучшены дорожки, точность установки дверей и окон, а также появились новые источники для покупки мебели.\n\nТехнические исправления включают устранение вылетов на PS5 и Xbox Series S, а также решение проблемы зависания при загрузке сохранения с высоким прогрессом. Кроме того, исправлены несколько квестовых багов, включая те, что мешали прогрессу в заданиях \"The Legendary Hunter\" и \"Build a Small Ship\"."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/crimson-desert-dlc-header-lightened.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-13T05:40:07.381099+00:00",
+    "category": "update",
+    "reason": "Крупное обновление расширяет возможности найма и социальные механики — заметное изменение для активной аудитории.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-13T12:45:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-13T08:36:50.545344+03:00",
+    "updated_at": "2026-12-13T05:40:20.781766+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "6e3368395fce",
+      "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
+      "published_at": "Sun, 13 Dec 2026 04:00:56 +0000",
+      "snippet": "Vote for Ulala, you cowards.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/tGP4ss3Zs7bmR9BVfRDa73-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Sega запускает голосование за выбор классических серий для Sega Universe",
+      "body": "Sega объявила о начале голосования, в котором игроки смогут выбрать, какие из 36 классических игровых серий войдут в проект Sega Universe. Среди доступных для голосования франшиз находятся Alex Kidd, Shinobi, Space Harrier, Golden Axe, Panzer Dragoon и Shenmue. Топ-10 выбранных серий присоединятся к уже утвержденным девяти: Out Run, Streets of Rage, Nights into Dreams, Sakura Wars, Fantasy Zone, Rent a Hero, Guardian Heroes, Dynamite Cop и Segagaga, которые составят состав на 2027 год. Голосование доступно на сайте Sega Universe, где можно выбрать три серии и повторно голосовать в последующие дни до 5 января."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/tGP4ss3Zs7bmR9BVfRDa73-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-13T05:40:20.619827+00:00",
+    "category": "other",
+    "reason": "Sega официально запускает голосование за возвращение классических игр — значимая инициатива для наследия компании.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-13T13:30:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-13T08:36:50.545344+03:00",
+    "updated_at": "2026-12-13T05:40:20.791888+00:00",
+    "feedback": "auto"
   }
 ]

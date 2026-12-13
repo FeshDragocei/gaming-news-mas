@@ -4275,12 +4275,12 @@
     "approved_at": "2026-12-13T05:38:10.592490+00:00",
     "category": "business",
     "reason": "CD Projekt заявляет о ставке на людей, но внедряет AI-инструменты и рассматривает поглощение — важный бизнес-сигнал.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-13T10:30:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-13T08:36:50.545344+03:00",
-    "updated_at": "2026-12-13T05:40:20.651952+00:00",
+    "updated_at": "2026-12-13T07:31:04.765870+00:00",
     "feedback": "auto"
   },
   {

@@ -4455,12 +4455,12 @@
     "approved_at": "2026-12-13T05:50:37.212986+00:00",
     "category": "update",
     "reason": "Директор ремейка KOTOR подтвердил, что сюжет останется верен оригиналу — важная деталь для одной из самых ожидаемых RPG.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-13T14:15:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-13T08:49:20.676330+03:00",
-    "updated_at": "2026-12-13T05:50:55.390033+00:00",
+    "updated_at": "2026-12-13T11:16:03.186310+00:00",
     "feedback": "auto"
   },
   {

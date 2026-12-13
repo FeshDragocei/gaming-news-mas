@@ -4426,5 +4426,77 @@
     "created_at": "2026-12-13T08:36:50.545344+03:00",
     "updated_at": "2026-12-13T05:40:20.791888+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "5db4583feccf",
+      "title": "KOTOR Remake Director Says Story Stays True to Original",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/kotor-remake-director-story-true-to-original/",
+      "published_at": "Sat, 12 Dec 2026 21:27:08 +0000",
+      "snippet": "<p>Ivan Zorkic says the KOTOR Remake follows \"the campfire principle\": the same legend retold by a different storyteller.</p> <p>The post <a href=\"https://insider-gaming.com/kotor-remake-director-story-true-to-original/\">KOTOR Remake Director Says Story Stays True to Original</a> appeared first on <",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Директор ремейка KOTOR подтвердил верность оригинальному сюжету",
+      "body": "Иван Зоркич, директор ремейка Star Wars: Knights of the Old Republic, заявил, что команда не планирует изменять суть оригинальной истории. В интервью он отметил, что цель заключается в том, чтобы сохранить магию и атмосферу игры, которая полюбилась многим. Также он упомянул, что оригинальные актеры озвучивания вернутся к своим ролям, за исключением Джона Сайгана, который скончался.\n\nЗоркич подчеркнул, что, хотя игроки получили 20 лет опыта в играх, основная задача команды — не изменить направление нарратива, а углубить его и переосмыслить некоторые события. Ремейк будет следовать принципу «костра», где одна и та же легенда пересказывается другим рассказчиком. Официальная дата выхода игры пока не объявлена."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/Star-Wars-Knights-of-the-Old-Republic-Remake-1-1024x576.png",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/kotor-remake-director-story-true-to-original/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-13T05:50:37.212986+00:00",
+    "category": "update",
+    "reason": "Директор ремейка KOTOR подтвердил, что сюжет останется верен оригиналу — важная деталь для одной из самых ожидаемых RPG.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-13T14:15:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-13T08:49:20.676330+03:00",
+    "updated_at": "2026-12-13T05:50:55.390033+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "39984c706294",
+      "title": "Team Falcons and Dplus Lead the Way at PUBG United 2026 Day 2",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/team-falcons-and-dplus-lead-the-way-at-pubg-united-2026-day-2/",
+      "published_at": "Sat, 12 Dec 2026 18:37:50 +0000",
+      "snippet": "<p>The PUBG United 2026 Grand Finals progresses to its final day of action with Team Falcons and Dplus KIA leading their respective fields.</p> <p>The post <a href=\"https://insider-gaming.com/team-falcons-and-dplus-lead-the-way-at-pubg-united-2026-day-2/\">Team Falcons and Dplus Lead the Way at PUBG ",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Team Falcons и Dplus KIA лидируют на PUBG United 2026 перед финальным днем",
+      "body": "На PUBG United 2026 Team Falcons и Dplus KIA занимают лидирующие позиции в своих категориях перед решающим днем турнира. Team Falcons продемонстрировали отличную игру, набрав 71 очко и 61 убийство за 5 матчей, что позволило им подняться с 9-го на 1-е место в таблице PUBG Global Championship. Dplus KIA и Gaming Stars уверенно держатся на первых двух местах в PUBG Mobile Global Championship, между ними всего два очка. Dplus KIA имеют четыре победы, а Gaming Stars — две. В финальный день для PUBG Mobile Championship действует Smash Point с порогом 135 очков, в то время как в PGC Smash Point отсутствует, и чемпион определится по итогам пяти игр."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/1be937aac299dfda84bdcb8a27fd29d91.jpg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/team-falcons-and-dplus-lead-the-way-at-pubg-united-2026-day-2/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-13T05:50:55.373480+00:00",
+    "category": "esports",
+    "reason": "Крупный турнир PUBG United 2026 вышел на финальную стадию, Team Falcons и Dplus лидируют перед решающим днём.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-13T15:00:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-13T08:49:20.676330+03:00",
+    "updated_at": "2026-12-13T05:50:55.399207+00:00",
+    "feedback": "auto"
   }
 ]

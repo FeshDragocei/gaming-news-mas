@@ -592,7 +592,9 @@
     "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
     "https://insider-gaming.com/witcher-4-million-wishlists-lady-gaga-reveal/",
     "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
-    "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/"
+    "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
+    "https://insider-gaming.com/kotor-remake-director-story-true-to-original/",
+    "https://insider-gaming.com/team-falcons-and-dplus-lead-the-way-at-pubg-united-2026-day-2/"
   ],
   "rejected": [
     {
@@ -614,44 +616,12 @@
       "url": "https://insider-gaming.com/navi-furia-pgl-singapore-major-grand-final/",
       "rejected_at": "2026-12-13T05:36:56.198535+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://dtf.ru/games/5469098-vedmak-4-million-vishlistov?from=rss",
+      "rejected_at": "2026-12-13T05:49:25.312036+00:00",
+      "reason": "article too short"
     }
   ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "a76f2a90943e",
-        "title": "Hollow Knight: Silksong player counts explode on PC to celebrate the launch of Sea of Sorrow DLC",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/action/hollow-knight-silksong-player-counts-explode-on-steam-to-celebrate-the-launch-of-sea-of-sorrow-dlc/",
-        "published_at": "Sat, 12 Dec 2026 00:11:54 +0000",
-        "snippet": "That's a lot of folks under the sea",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/dMHK7T7ccjFjyV5QbRHtCf-1920-80.jpg"
-      },
-      "added_at": "2026-12-13T05:36:56.198535+00:00"
-    },
-    {
-      "candidate": {
-        "id": "2fb9f090d1a4",
-        "title": "PlayStation exec thinks AI could be the cure to the games industry's budget problem",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/playstation-exec-thinks-ai-could-be-the-cure-to-the-games-industrys-budget-problem/",
-        "published_at": "Sat, 12 Dec 2026 01:04:48 +0000",
-        "snippet": "The CTO also believes future games could be scoped down",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/fNUCmWqgp2ruCe3AxC9HqE-1920-80.jpg"
-      },
-      "added_at": "2026-12-13T05:36:56.198535+00:00"
-    },
-    {
-      "candidate": {
-        "id": "5db4583feccf",
-        "title": "KOTOR Remake Director Says Story Stays True to Original",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/kotor-remake-director-story-true-to-original/",
-        "published_at": "Sat, 12 Dec 2026 21:27:08 +0000",
-        "snippet": "<p>Ivan Zorkic says the KOTOR Remake follows \"the campfire principle\": the same legend retold by a different storyteller.</p> <p>The post <a href=\"https://insider-gaming.com/kotor-remake-director-story-true-to-original/\">KOTOR Remake Director Says Story Stays True to Original</a> appeared first on <",
-        "image_url": null
-      },
-      "added_at": "2026-12-13T05:36:56.198535+00:00"
-    }
-  ]
+  "backlog": []
 }

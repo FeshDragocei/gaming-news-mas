@@ -118,7 +118,8 @@
     "https://insider-gaming.com/injustice-3-release-date-officially-unveiled-at-the-game-awards/",
     "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
     "https://www.gamedeveloper.com/console/untitled",
-    "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence"
+    "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+    "https://www.eurogamer.net/007-first-light-5-million-copies-sold"
   ],
   "published": [
     {
@@ -588,10 +589,13 @@
     {
       "url": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
       "published_at": "2026-12-13T06:00:21.952615+00:00"
+    },
+    {
+      "url": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
+      "published_at": "2026-12-13T06:45:17.825563+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
     "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
     "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
     "https://insider-gaming.com/witcher-4-million-wishlists-lady-gaga-reveal/",

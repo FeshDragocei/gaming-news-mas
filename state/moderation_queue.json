@@ -4815,12 +4815,12 @@
     "approved_at": "2026-12-14T06:37:05.504469+00:00",
     "category": "rumor",
     "reason": "Роджер Крейг Смит подтверждён как Бэтмен в Injustice 3 и, по данным Eurogamer, может озвучить его в следующей игре Rocksteady по Arkham. Слух от авторитетного источника о потенциально крупном проекте.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-14T14:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-14T09:35:56.706186+03:00",
-    "updated_at": "2026-12-14T06:37:28.794981+00:00",
+    "updated_at": "2026-12-14T11:16:06.436344+00:00",
     "feedback": "auto"
   },
   {

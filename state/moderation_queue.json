@@ -4599,12 +4599,12 @@
     "approved_at": "2026-12-14T06:01:22.342165+00:00",
     "category": "other",
     "reason": "CD Projekt Red и Paramount делают полнометражный фильм по Cyberpunk 2077 — крупная адаптация известной игровой франшизы.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-14T09:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-14T09:00:21.648349+03:00",
-    "updated_at": "2026-12-14T06:03:28.300115+00:00",
+    "updated_at": "2026-12-14T07:31:04.429841+00:00",
     "feedback": "auto"
   },
   {
@@ -4637,11 +4637,11 @@
     "reason": "Утечка данных Eve Online затронула имена персонажей и в некоторых случаях данные игроков — важная история о безопасности в индустрии.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-14T10:31:00+03:00",
+    "scheduled_at": "2026-12-14T15:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-14T09:00:21.648349+03:00",
-    "updated_at": "2026-12-14T06:03:28.307645+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-14T07:31:04.442621+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {

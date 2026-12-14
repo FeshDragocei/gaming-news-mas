@@ -652,7 +652,8 @@
     "https://www.nintendolife.com/news/2026/12/koei-tecmo-announces-romance-of-the-three-kingdoms-xv",
     "https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak/",
     "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
-    "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/"
+    "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
+    "https://dtf.ru/games/5471376-geralt-ostanetsya-vazhnym-personazhem-v-chetvyortom-vedmake?from=rss"
   ],
   "rejected": [
     {
@@ -694,27 +695,39 @@
   "backlog": [
     {
       "candidate": {
-        "id": "32b149e2d12f",
-        "title": "CD Projekt RED не станет принижать значимость Геральта в четвёртом «Ведьмаке», чтобы возвысить Цири",
-        "source": "DTF",
-        "url": "https://dtf.ru/games/5471376-geralt-ostanetsya-vazhnym-personazhem-v-chetvyortom-vedmake?from=rss",
-        "published_at": "Sun, 13 Dec 2026 19:50:31 +0300",
-        "snippet": "Белый волк по-прежнему будет играть важную роль. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/2a563c36-35ce-566d-8de2-81e1eca70f02/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/2a563c36-35ce-566d-8de2-81e1eca70f02/"
+        "id": "b91c8ee52df5",
+        "title": "'Even in the studio, for many of us, it was kept as a big secret': CDPR is still a little giddy about about Lady Gaga's inclusion in The Witcher 4",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-witcher/even-in-the-studio-for-many-of-us-it-was-kept-as-a-big-secret-cdpr-is-still-a-little-giddy-about-about-lady-gagas-inclusion-in-the-witcher-4/",
+        "published_at": "Sun, 13 Dec 2026 22:58:21 +0000",
+        "snippet": "I want your love and I want to play Gwent—you and me could write a critically acclaimed Polish fantasy novel series.",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/stLMLhJVkSe8nvCxD24qrA-1920-80.jpg"
       },
-      "added_at": "2026-12-14T07:31:08.268960+00:00"
+      "added_at": "2026-12-14T08:16:04.439248+00:00"
     },
     {
       "candidate": {
-        "id": "2b708dcf7b6e",
-        "title": "Spyro: A Realm Beyond Is A Game-Key Card Release For Switch 2, According To Activision",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
-        "published_at": "Sun, 13 Dec 2026 01:05:00 GMT",
-        "snippet": "<p><strong>Official support page confirms.</strong></p><p>There was hope <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/spyro-a-realm-beyond\">Spyro: A Realm Beyond</a> might be a <em>proper</em> physical release for Switch 2 following the <a href=\"https://www.nintendolife.com/news/202",
-        "image_url": "https://images.nintendolife.com/4916a603b2e8c/large.jpg"
+        "id": "bc147b31cf06",
+        "title": "How Pragmata went from at risk of being canceled to one of Capcom's best games in years",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/action/how-pragmata-went-from-at-risk-of-being-canceled-to-one-of-capcoms-best-games-in-years-im-so-thankful-that-capcom-believed-in-the-game/",
+        "published_at": "Sun, 13 Dec 2026 18:00:00 +0000",
+        "snippet": "Year in Review 2026 | Capcom producer says the Pragmata devs had to overcome harsh feedback",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/2AFwHDGAh3pBpURN9Z3JyB-1920-80.jpg"
       },
-      "added_at": "2026-12-14T07:31:08.268960+00:00"
+      "added_at": "2026-12-14T08:16:04.439248+00:00"
+    },
+    {
+      "candidate": {
+        "id": "c38036280fec",
+        "title": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
+        "published_at": "Sun, 13 Dec 2026 12:00:40 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/download_INfCDDN.jpeg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/games/phasmophobia\">Phasmophobia</a>'s final update of 2026 is out now, giving 42 Edgefield Road a makeover, overhauling how Player Characters l",
+        "image_url": "https://assetsio.gnwcdn.com/download_INfCDDN.jpeg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-14T08:16:04.439248+00:00"
     },
     {
       "candidate": {
@@ -726,31 +739,19 @@
         "snippet": "<p>Walker, a representative of the Tarkov Arena esports community, has penned a disappointed open letter to Battlestate Games.</p> <p>The post <a href=\"https://insider-gaming.com/tarkov-arena-esports-open-letter-battlestate-games/\">Tarkov&#8217;s Esports Fans Pen Open Letter to Battlestate Games Ami",
         "image_url": null
       },
-      "added_at": "2026-12-14T07:31:08.268960+00:00"
+      "added_at": "2026-12-14T08:16:04.439248+00:00"
     },
     {
       "candidate": {
-        "id": "bba8307bf061",
-        "title": "Rockstar boss couldn’t do everything he wanted in GTA 6 even after 100 hours",
-        "source": "Dexerto",
-        "url": "https://www.dexerto.com/gta/rockstar-boss-couldnt-do-everything-he-wanted-in-gta-6-even-after-100-hours-3436336/",
-        "published_at": "Sun, 13 Dec 2026 16:44:18 GMT",
-        "snippet": "Rob Nelson said he was frustrated during his GTA 6 playthroughs because he couldn’t experience everything he wanted to in 100+ hours.",
-        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/09/GTA-6-PC-reveal-rumor-falls-apart-after-SteamDB-listings-point-to-GTA-5.jpg?width=1080&quality=75&format=auto"
+        "id": "f9da1bcafbb9",
+        "title": "Ex-BioWare legends and Exodus developers want to fill the void left by Mass Effect studio closure",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/rpg/ex-bioware-legends-and-exodus-developers-want-to-fill-the-void-left-by-mass-effect-studio-closure-we-want-to-prove-ourselves/",
+        "published_at": "Sun, 13 Dec 2026 18:00:00 +0000",
+        "snippet": "\"We don't feel pressure, it's more just an opportunity to fill a void that's now a bit bigger maybe because BioWare's gone,\" says Chad Robertson, Archetype GM",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/pHeoMwx7ddYV3zPBRQ3eK4-1920-80.jpg"
       },
-      "added_at": "2026-12-14T07:31:08.268960+00:00"
-    },
-    {
-      "candidate": {
-        "id": "abdd978b9aba",
-        "title": "Ninja calls Epic Games’ use of AI in Fortnite “disgusting” following mass layoffs",
-        "source": "Dexerto",
-        "url": "https://www.dexerto.com/gaming/ninja-calls-epic-games-use-of-ai-in-fortnite-disgusting-following-mass-layoffs-3436292/",
-        "published_at": "Sun, 13 Dec 2026 14:59:59 GMT",
-        "snippet": "Twitch star Tyler ‘Ninja’ Blevins has hit out at Epic Games over its use of artificial intelligence in Fortnite.",
-        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2024/12/10/ninja-reveals-disgusting-amount-of-money-he-earned-in-peak-fortnite-days.jpg?width=1080&quality=75&format=auto"
-      },
-      "added_at": "2026-12-14T07:31:08.268960+00:00"
+      "added_at": "2026-12-14T08:16:04.439248+00:00"
     }
   ]
 }

@@ -4671,12 +4671,12 @@
     "approved_at": "2026-12-14T06:01:57.241311+00:00",
     "category": "release",
     "reason": "Официально подтверждён ремастер The Simpsons Hit & Run для Switch 2 летом 2027 года — долгожданное возвращение культовой игры.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-14T11:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-14T09:00:21.648349+03:00",
-    "updated_at": "2026-12-14T06:03:28.315091+00:00",
+    "updated_at": "2026-12-14T09:00:25.629802+00:00",
     "feedback": "auto"
   },
   {

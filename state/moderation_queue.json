@@ -4887,12 +4887,12 @@
     "approved_at": "2026-12-14T08:16:35.019390+00:00",
     "category": "other",
     "reason": "CD Projekt RED подтвердила, что Геральт останется важным персонажем в «Ведьмаке 4». Это напрямую влияет на ожидания от одной из самых ожидаемых RPG и важно для фанатов серии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-14T18:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-14T11:15:59.819886+03:00",
-    "updated_at": "2026-12-14T13:31:05.458769+00:00",
+    "updated_at": "2026-12-14T15:45:19.460793+00:00",
     "feedback": "min interval: 0.0 min < 15"
   }
 ]

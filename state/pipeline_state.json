@@ -133,7 +133,8 @@
     "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
     "https://insider-gaming.com/gentle-mates-win-rlcs-club-championship-2027-kick-off/",
     "https://www.nintendolife.com/news/2026/12/koei-tecmo-announces-romance-of-the-three-kingdoms-xv",
-    "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3"
+    "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
+    "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/"
   ],
   "published": [
     {
@@ -663,12 +664,15 @@
     {
       "url": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
       "published_at": "2026-12-14T11:16:06.432658+00:00"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
+      "published_at": "2026-12-14T12:45:22.567138+00:00"
     }
   ],
   "approved_urls": [
     "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
     "https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak/",
-    "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
     "https://dtf.ru/games/5471376-geralt-ostanetsya-vazhnym-personazhem-v-chetvyortom-vedmake?from=rss"
   ],
   "rejected": [

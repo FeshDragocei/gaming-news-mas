@@ -4635,12 +4635,12 @@
     "approved_at": "2026-12-14T06:01:40.328138+00:00",
     "category": "business",
     "reason": "Утечка данных Eve Online затронула имена персонажей и в некоторых случаях данные игроков — важная история о безопасности в индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-14T15:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-14T09:00:21.648349+03:00",
-    "updated_at": "2026-12-14T07:31:04.442621+00:00",
+    "updated_at": "2026-12-14T13:31:05.446091+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {
@@ -4889,10 +4889,10 @@
     "reason": "CD Projekt RED подтвердила, что Геральт останется важным персонажем в «Ведьмаке 4». Это напрямую влияет на ожидания от одной из самых ожидаемых RPG и важно для фанатов серии.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-14T16:31:00+03:00",
+    "scheduled_at": "2026-12-14T18:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-14T11:15:59.819886+03:00",
-    "updated_at": "2026-12-14T08:16:35.033821+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-14T13:31:05.458769+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   }
 ]

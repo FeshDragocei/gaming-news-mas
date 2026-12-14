@@ -4563,12 +4563,12 @@
     "approved_at": "2026-12-14T06:01:08.715829+00:00",
     "category": "business",
     "reason": "Ubisoft закрывает Rainbow Six Mobile в 2027 году вскоре после запуска — заметное событие для мобильного сегмента и бизнеса компании.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-14T09:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-14T09:00:21.648349+03:00",
-    "updated_at": "2026-12-14T06:03:28.292550+00:00",
+    "updated_at": "2026-12-14T06:35:56.692905+00:00",
     "feedback": "auto"
   },
   {
@@ -4749,6 +4749,78 @@
     "human_rewrites": 0,
     "created_at": "2026-12-14T09:00:21.648349+03:00",
     "updated_at": "2026-12-14T06:03:28.329870+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "84532ceaacd3",
+      "title": "GTA 6 Drove Red Dead Redemption 2, GTA 4 to New Peak Player Counts",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak/",
+      "published_at": "Sun, 13 Dec 2026 21:09:16 +0000",
+      "snippet": "<p>GTA 6's release was so impactful that it drove player count boosts across Rockstar Games' GTA and Red Dead estates on Steam.</p> <p>The post <a href=\"https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak/\">GTA 6 Drove Red Dead Redemption 2, GTA 4 to New Peak Player Counts</a> appeared ",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Релиз GTA 6 привел к росту онлайна в Red Dead Redemption 2 и GTA 4",
+      "body": "После выхода Grand Theft Auto 6 наблюдается рост числа игроков в других играх Rockstar. Red Dead Redemption 2 достигла нового рекорда, зафиксировав 105 033 игрока 29 ноября, через десять дней после релиза GTA 6. Также Grand Theft Auto 4 установила новый пик с 14 457 игроками всего через три дня после выхода новой части. Причины такого роста остаются предположительными: возможно, игроки возвращаются к классике перед прохождением GTA 6 или же ищут альтернативу, если остались недовольны новым релизом. Точные данные отсутствуют. Кроме того, пики онлайна наблюдаются и у других игр серии: San Andreas достиг максимума с 2022 года, Vice City — трёхлетнего максимума, а GTA 3 — четырёхлетнего. Даже GTA 1 и GTA 2 показали рост числа игроков."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/Jason_and_Lucia_04-scaled.jpg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-14T06:36:44.769420+00:00",
+    "category": "other",
+    "reason": "Влияние релиза GTA 6 на каталог Rockstar: у Red Dead Redemption 2 и GTA 4 новые пики онлайна в Steam. Это заметный индустриальный эффект от главного релиза года.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-14T13:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-14T09:35:56.706186+03:00",
+    "updated_at": "2026-12-14T06:37:28.785052+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "8896d5384d76",
+      "title": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
+      "published_at": "Sun, 13 Dec 2026 15:46:00 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Roger Craig Smith, who has just been confirmed as <a href=\"https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026\">Batman in Injustice 3</a>, will reportedly also voice ",
+      "image_url": "https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Роджер Крейг Смит может озвучить Бэтмена в новой игре Rocksteady по Arkham",
+      "body": "Роджер Крейг Смит, недавно подтверждённый как голос Бэтмена в Injustice 3, по слухам, также озвучит персонажа в следующей игре Rocksteady по вселенной Arkham. Информация поступила от Зая, соучредителя Lego Games News, который ранее корректно предсказал выход Lego Batman: Legacy of the Dark Knight. По его словам, новая игра разрабатывается на Unreal Engine 5 и ожидается в 2028 году. Официальных анонсов от Warner Bros. или Rocksteady пока нет, поэтому стоит воспринимать эту информацию с осторожностью. Смит уже озвучивал Бэтмена в Batman: Arkham Origins и Batman: Arkham Shadow, а его роль в Injustice 3 подтверждена и запланирована на 27 апреля 2027 года."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-14T06:37:05.504469+00:00",
+    "category": "rumor",
+    "reason": "Роджер Крейг Смит подтверждён как Бэтмен в Injustice 3 и, по данным Eurogamer, может озвучить его в следующей игре Rocksteady по Arkham. Слух от авторитетного источника о потенциально крупном проекте.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-14T14:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-14T09:35:56.706186+03:00",
+    "updated_at": "2026-12-14T06:37:28.794981+00:00",
     "feedback": "auto"
   }
 ]

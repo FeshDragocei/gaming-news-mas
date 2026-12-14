@@ -4743,12 +4743,12 @@
     "approved_at": "2026-12-14T06:03:00.674916+00:00",
     "category": "release",
     "reason": "Koei Tecmo анонсировала Romance of the Three Kingdoms XV к 40-летию серии — значимый анонс для поклонников стратегий.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-14T12:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-14T09:00:21.648349+03:00",
-    "updated_at": "2026-12-14T06:03:28.329870+00:00",
+    "updated_at": "2026-12-14T10:31:04.556990+00:00",
     "feedback": "auto"
   },
   {
@@ -4781,11 +4781,11 @@
     "reason": "Влияние релиза GTA 6 на каталог Rockstar: у Red Dead Redemption 2 и GTA 4 новые пики онлайна в Steam. Это заметный индустриальный эффект от главного релиза года.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-14T13:31:00+03:00",
+    "scheduled_at": "2026-12-14T17:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-14T09:35:56.706186+03:00",
-    "updated_at": "2026-12-14T06:37:28.785052+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-14T10:31:04.569605+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {

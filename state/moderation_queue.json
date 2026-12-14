@@ -4534,5 +4534,221 @@
     "created_at": "2026-12-13T09:00:21.969336+03:00",
     "updated_at": "2026-12-13T12:45:21.774118+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "f563968e2e8b",
+      "title": "Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027/",
+      "published_at": "Mon, 14 Dec 2026 03:23:16 GMT",
+      "snippet": "Rainbow Six Mobile is shutting down in 2027, Ubisoft announced just months after the Android and iOS R6 game officially launched.",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/r6-mobile.jpg"
+    },
+    "draft": {
+      "headline": "Ubisoft закроет Rainbow Six Mobile в январе 2027 года",
+      "body": "Ubisoft объявила о закрытии мобильной игры Rainbow Six Mobile, запущенной в бета-версии в сентябре 2022 года. Официальный международный запуск игры для Android и iOS состоялся в феврале 2026 года. Игра будет доступна до 15 января 2027 года, после чего разработчики перейдут к другим долгосрочным проектам. Следующий сезон игры выйдет, как и планировалось, на следующей неделе."
+    },
+    "image": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/r6-mobile.jpg?w=1600&h=900&fit=crop",
+      "source": "og",
+      "attribution": "https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-14T06:01:08.715829+00:00",
+    "category": "business",
+    "reason": "Ubisoft закрывает Rainbow Six Mobile в 2027 году вскоре после запуска — заметное событие для мобильного сегмента и бизнеса компании.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-14T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-14T09:00:21.648349+03:00",
+    "updated_at": "2026-12-14T06:03:28.292550+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "f1345a1df13f",
+      "title": "Cyberpunk 2077 Is Getting an Official Sci-fi Movie Adaptation",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/cyberpunk-2077-movie-adaptation-paramount-cd-projekt-red/",
+      "published_at": "Mon, 14 Dec 2026 02:35:17 GMT",
+      "snippet": "CD Projekt Red and Paramount Pictures are making a Cyberpunk 2077 live-action movie with Transformers producer on board.",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22233661/Cyberpunk2077.jpg"
+    },
+    "draft": {
+      "headline": "Cyberpunk 2077 станет игровым фильмом от Paramount Pictures",
+      "body": "CD Projekt Red совместно с Paramount Pictures анонсировали создание игрового фильма по Cyberpunk 2077. Продюсером проекта выступит Лоренцо ди Бонавентура, известный по серии Transformers. В заявлении Михала Новаковского, совместного CEO CD Projekt, говорится о том, что компания рада сотрудничеству с Paramount, которая разделяет их творческие амбиции. Информация о сценаристе, режиссёре и актёрах пока не раскрыта.\n\nCyberpunk 2077 был выпущен в 2020 году, но из-за низкого качества на старте вызвал негативные отзывы. В последующие годы CD Projekt Red значительно улучшила игру, что способствовало её популярности и продажам более 40 миллионов копий. Кроме того, мир Cyberpunk 2077 был адаптирован в анимационный сериал Cyberpunk: Edgerunners, который вышел на Netflix в 2022 году."
+    },
+    "image": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22233661/Cyberpunk2077.jpg?w=1600&h=900&fit=crop",
+      "source": "og",
+      "attribution": "https://www.polygon.com/cyberpunk-2077-movie-adaptation-paramount-cd-projekt-red/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-14T06:01:22.342165+00:00",
+    "category": "other",
+    "reason": "CD Projekt Red и Paramount делают полнометражный фильм по Cyberpunk 2077 — крупная адаптация известной игровой франшизы.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-14T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-14T09:00:21.648349+03:00",
+    "updated_at": "2026-12-14T06:03:28.300115+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "1d4fd5b38469",
+      "title": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
+      "published_at": "Sun, 13 Dec 2026 13:32:00 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/eve-online-ship_y3b6jAZ.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Eve Online developer Fenris Creations has confirmed a data breach that exposed player account information, including, in some cases, details that link characters to the peop",
+      "image_url": "https://assetsio.gnwcdn.com/eve-online-ship_y3b6jAZ.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Eve Online: утечка раскрыла почты, имена аккаунтов и персонажей, у части игроков — реальные имена",
+      "body": "Компания Fenris Creations, ранее известная как CCP Games, подтвердила утечку данных игроков Eve Online. В результате инцидента, произошедшего 5 декабря, были раскрыты адреса электронной почты, имена аккаунтов и имена персонажей для большинства аккаунтов. У части игроков, в основном тех, кто зарегистрировался до июня 2019 года, также стали известны полные имена и даты рождения. Это создает риск, так как злоумышленники могут сопоставить персонажей с одним аккаунтом и почтой, а в некоторых случаях — с реальными именами пользователей. Пароли, платежные данные, персонажи и внутриигровые активы не были затронуты. Fenris Creations не обнаружила следов захвата аккаунтов или публикации данных. Уязвимость была закрыта 9 декабря, а компания призывает игроков включить двухфакторную аутентификацию и менять пароли."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/eve-online-ship_y3b6jAZ.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-14T06:01:40.328138+00:00",
+    "category": "business",
+    "reason": "Утечка данных Eve Online затронула имена персонажей и в некоторых случаях данные игроков — важная история о безопасности в индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-14T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-14T09:00:21.648349+03:00",
+    "updated_at": "2026-12-14T06:03:28.307645+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "cf15cb9b8069",
+      "title": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
+      "published_at": "Sun, 13 Dec 2026 23:00:00 GMT",
+      "snippet": "<p><strong>Update: \"First look\" scheduled for April.</strong></p><p><strong>:</strong></p><p>Following rumours and stories, we've now got an official confirmation that <strong><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/simpsons-hit-and-run\">The Simpsons Hit &amp; Run</a></strong> ",
+      "image_url": "https://images.nintendolife.com/fad55eac23613/large.jpg"
+    },
+    "draft": {
+      "headline": "Activision подтвердила ремастер The Simpsons Hit & Run для Switch 2 летом 2027 года",
+      "body": "Activision официально подтвердила, что ремастер игры The Simpsons Hit & Run выйдет летом 2027 года для Switch 2 и других платформ. Разработкой и изданием занимается команда Beenox совместно с Activision. Оригинальная версия игры была выпущена в 2003 году и предлагала игрокам гонки по Спрингфилду с участием персонажей, транспортных средств и знаковых мест из мультсериала. Игрокам предстоит расследовать загадочный заговор, что добавляет элемент приключения в игровой процесс. Также стало известно, что 19 апреля 2027 года пройдет показ геймплея, который совпадает со Всемирным днём Симпсонов."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/fad55eac23613/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-14T06:01:57.241311+00:00",
+    "category": "release",
+    "reason": "Официально подтверждён ремастер The Simpsons Hit & Run для Switch 2 летом 2027 года — долгожданное возвращение культовой игры.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-14T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-14T09:00:21.648349+03:00",
+    "updated_at": "2026-12-14T06:03:28.315091+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "fce434362121",
+      "title": "Gentle Mates Win RLCS Club Championship 2027 Kick-Off",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/gentle-mates-win-rlcs-club-championship-2027-kick-off/",
+      "published_at": "Sun, 13 Dec 2026 23:43:30 +0000",
+      "snippet": "<p>Gentle Mates superteam of Zen, Vatira, and Atow, won its first LAN, defeating Twisted Minds in the RLCS Club Championship</p> <p>The post <a href=\"https://insider-gaming.com/gentle-mates-win-rlcs-club-championship-2027-kick-off/\">Gentle Mates Win RLCS Club Championship 2027 Kick-Off</a> appeared ",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Gentle Mates победили на RLCS Club Championship 2027 Kick-Off",
+      "body": "Команда Gentle Mates одержала победу на RLCS Club Championship 2027 Kick-Off, став чемпионами на своем первом LAN-турнире. Организация подписала ключевых игроков Karmine Corp, включая финалистов чемпионата мира Axel ‘Vatira’ Touret и Tristan ‘Atow’ Soyez, а также признанного лучшего механического игрока Alexis ‘zen’ Bernier. В финале Gentle Mates обыграли команду Twisted Minds со счетом 4-1, не проиграв ни одной серии на турнире. В общей сложности Gentle Mates завершили соревнование с рекордом 18-3 по играм, при этом все три поражения были от Twisted Minds. Ранее команда также выиграла предсезонный турнир Coupe de France Slash 2026, проиграв в нем всего одну серию."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/ezgif-45e4ab754796a670.jpg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/gentle-mates-win-rlcs-club-championship-2027-kick-off/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-14T06:02:44.895520+00:00",
+    "category": "esports",
+    "reason": "Gentle Mates выиграли RLCS Club Championship 2027 Kick-Off — крупный результат в киберспорте Rocket League.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-14T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-14T09:00:21.648349+03:00",
+    "updated_at": "2026-12-14T06:03:28.322580+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "286e9132adab",
+      "title": "Koei Tecmo Announces Romance Of The Three Kingdoms XV",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/koei-tecmo-announces-romance-of-the-three-kingdoms-xv",
+      "published_at": "Sun, 13 Dec 2026 08:00:00 GMT",
+      "snippet": "<p><strong>Celebrating 40 years.</strong></p><p></p><p>Koei Tecmo's historical sim and grand strategy series <a href=\"https://www.nintendolife.com/games/nes/romance_of_the_three_kingdoms\">Romance of the Three Kingdoms</a> (inspired by the novel and a heavily romanticised version of Chinese history) ",
+      "image_url": "https://images.nintendolife.com/02a6621a0aa0b/large.jpg"
+    },
+    "draft": {
+      "headline": "Koei Tecmo анонсировала Romance of the Three Kingdoms XV к 40-летию серии",
+      "body": "Koei Tecmo и разработчик Kou Shibusawa анонсировали новую игру Romance of the Three Kingdoms XV в честь 40-летия серии. На данный момент информация о платформах, дате выхода и локализации отсутствует. Предыдущая номерная часть, Romance of the Three Kingdoms XIV, вышла на Nintendo Switch в 2020 году. Также в 2024 году был выпущен ремейк Romance of the Three Kingdoms VIII."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/02a6621a0aa0b/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/koei-tecmo-announces-romance-of-the-three-kingdoms-xv"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-14T06:03:00.674916+00:00",
+    "category": "release",
+    "reason": "Koei Tecmo анонсировала Romance of the Three Kingdoms XV к 40-летию серии — значимый анонс для поклонников стратегий.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-14T12:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-14T09:00:21.648349+03:00",
+    "updated_at": "2026-12-14T06:03:28.329870+00:00",
+    "feedback": "auto"
   }
 ]

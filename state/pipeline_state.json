@@ -139,7 +139,8 @@
     "https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak/",
     "https://dtf.ru/games/5471376-geralt-ostanetsya-vazhnym-personazhem-v-chetvyortom-vedmake?from=rss",
     "https://www.gamesradar.com/games/the-witcher/lady-gagas-witcher-4-character-is-extremely-smart-and-strategic-says-cd-projekt-red-lead-but-she-also-has-this-nature-of-devouring-people-like-pizza/",
-    "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january"
+    "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
+    "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/"
   ],
   "published": [
     {
@@ -693,15 +694,19 @@
     {
       "url": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
       "published_at": "2026-12-15T07:05:23.427134+00:00"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/",
+      "published_at": "2026-12-15T07:31:02.446952+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/",
     "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year",
     "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027",
     "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
     "https://www.nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down",
-    "https://www.videogameschronicle.com/features/wuthering-waves-4-0-adds-mechs-underwater-worlds-and-a-year-long-story/"
+    "https://www.videogameschronicle.com/features/wuthering-waves-4-0-adds-mechs-underwater-worlds-and-a-year-long-story/",
+    "https://www.videogameschronicle.com/features/interviews/witcher-4-director-on-keeping-lady-gaga-secret/"
   ],
   "rejected": [
     {
@@ -733,32 +738,25 @@
       "url": "https://www.gamespot.com/articles/giving-kotor-remakes-protagonist-a-voice-took-trust-and-a-lot-of-text-messages/",
       "rejected_at": "2026-12-15T07:05:27.477674+00:00",
       "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/giving-kotor-remakes-protagonist-a-voice-took-trust-and-a-lot-of-text-messages/"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/kotor-remake-does-not-use-genai-dev-claims-only-humans/",
+      "rejected_at": "2026-12-15T07:31:06.956826+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/kotor-remake-does-not-use-genai-dev-claims-only-humans/"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "985cb83ddaaa",
-        "title": "The Witcher 4's Lady Gaga has already played the series, but we're \"going to have to wait\" to see if she sings in CD Projekt Red's RPG",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series",
-        "published_at": "Mon, 14 Dec 2026 20:45:50 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Oscar-nominated actor, <a href=\"https://x.com/ladygaga/status/1065381293356212224\">noted Bayonetta enjoyer</a> and global pop star <a href=\"https://www.eurogamer.",
-        "image_url": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "id": "294e54458b87",
+        "title": "Nintendo appears to update eShop guidelines to ban low-effort copycat games",
+        "source": "Game Developer",
+        "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
+        "published_at": "Mon, 14 Dec 2026 14:57:15 GMT",
+        "snippet": "Nintendo is cracking down on low-quality games that suffer from 'an apparent lack of sufficient review and quality control.'",
+        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt540724e911d274c4/6a74a04c5335bd66218dbfb3/Nintendo-Switch-2-rebajada.jpg?width=720&quality=80&disable=upscale"
       },
-      "added_at": "2026-12-15T07:05:27.477674+00:00"
-    },
-    {
-      "candidate": {
-        "id": "b6d4f47789ee",
-        "title": "KOTOR Remake Does Not Use GenAI, Dev Claims: “Only Humans”",
-        "source": "GameSpot",
-        "url": "https://www.gamespot.com/articles/kotor-remake-does-not-use-genai-dev-claims-only-humans/",
-        "published_at": "Mon, 14 Dec 2026 18:34:45 +0000",
-        "snippet": "<p class=\"wp-block-paragraph\">One of the big announcements at The Game Awards was the re-reveal of the fan-favorite Star Wars game, Knights of the Old Republic. The developers did not use generative AI to build the game, however, not for art or coding.</p> <p class=\"wp-block-paragraph\">\"We like to s",
-        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/kotorremake.png?w=300"
-      },
-      "added_at": "2026-12-15T07:05:27.477674+00:00"
+      "added_at": "2026-12-15T07:31:06.956826+00:00"
     },
     {
       "candidate": {
@@ -770,55 +768,19 @@
         "snippet": "Shepard himself is behind the #SaveMassEffect wave",
         "image_url": "https://cdn.mos.cms.futurecdn.net/fEdmdSWuCDdYumTt6ikdwi-1920-80.jpg"
       },
-      "added_at": "2026-12-15T07:05:27.477674+00:00"
+      "added_at": "2026-12-15T07:31:06.956826+00:00"
     },
     {
       "candidate": {
-        "id": "ef6e26ee12e3",
-        "title": "Epic Games COO reckons AI could make a GTA 6 as you mostly need people for \"human validation of fun\"",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/grand-theft-auto/epic-games-coo-reckons-ai-could-make-a-gta-6-as-you-mostly-need-people-for-human-validation-of-fun/",
-        "published_at": "Mon, 14 Dec 2026 21:49:12 +0000",
-        "snippet": "GPT 6.3 Astra was a \"turning point,\" exec says",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/VN2gVwqfJLyPHiQu2F2ZNA-1920-80.jpg"
+        "id": "3482133ae131",
+        "title": "Larian покажет больше часа геймплея Divinity 22 апреля 2027 года",
+        "source": "DTF",
+        "url": "https://dtf.ru/games/5473139-larian-pokazhet-geympley-divinity-na-konferentsii-pax-v-bostone?from=rss",
+        "published_at": "Mon, 14 Dec 2026 17:49:55 +0300",
+        "snippet": "«Чистый, без монтажа, в прямом эфире». <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/35f45130-5f99-5b7f-937e-b471da60ecb1/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/35f45130-5f99-5b7f-937e-b471da60ecb1/"
       },
-      "added_at": "2026-12-15T07:05:27.477674+00:00"
-    },
-    {
-      "candidate": {
-        "id": "e32051cdfc1c",
-        "title": "AI-powered game engine Immens announces \"initial investment\" and shows first trailer",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
-        "published_at": "Mon, 14 Dec 2026 14:59:30 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/immens.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>AI-powered 3D game engine Immens, developed by a veteran team from Epic Games including the former lead evangelist for Unreal Engine, has <a href=\"https://www.youtube.com/watch?v=CaLWaVgZAV",
-        "image_url": "https://assetsio.gnwcdn.com/immens.webp?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-15T07:05:27.477674+00:00"
-    },
-    {
-      "candidate": {
-        "id": "8e3d6bfd2786",
-        "title": "Vejrgang Escapes FC Pro Open Group Stage Despite Points Deduction",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/vejrgang-escapes-fc-pro-open-despite-points-deduction/",
-        "published_at": "Mon, 14 Dec 2026 22:36:33 +0000",
-        "snippet": "<p>After losing his 15 points for winning all five of his opening round matches, Vejrgang then won his remaining five in EA FC 27's FC Pro Open</p> <p>The post <a href=\"https://insider-gaming.com/vejrgang-escapes-fc-pro-open-despite-points-deduction/\">Vejrgang Escapes FC Pro Open Group Stage Despite",
-        "image_url": null
-      },
-      "added_at": "2026-12-15T07:05:27.477674+00:00"
-    },
-    {
-      "candidate": {
-        "id": "c30f295c8e7c",
-        "title": "New games showcase Discovery Games Week to take place in February 2027",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027",
-        "published_at": "Mon, 14 Dec 2026 17:00:00 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Discovery-Days-article-header-1200x630.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>A new event has been announced to fill the gap left by the <a href=\"https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-dela",
-        "image_url": "https://assetsio.gnwcdn.com/Discovery-Days-article-header-1200x630.png?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-15T07:05:27.477674+00:00"
+      "added_at": "2026-12-15T07:31:06.956826+00:00"
     },
     {
       "candidate": {
@@ -830,7 +792,19 @@
         "snippet": "<p><strong>Fixes, fixes, and more fixes.</strong></p><p>Last week, Aussie developer Team Cherry released its free content update <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/hollow-knight-silksong-sea-of-sorrow\">Sea of Sorrow</a> for the outstanding <a href=\"https://www.nintendolife",
         "image_url": "https://images.nintendolife.com/dbdd8df6a9a2f/large.jpg"
       },
-      "added_at": "2026-12-15T07:05:27.477674+00:00"
+      "added_at": "2026-12-15T07:31:06.956826+00:00"
+    },
+    {
+      "candidate": {
+        "id": "d076e6445783",
+        "title": "My hour with Wuthering Waves' big 4.0 update",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/my-hour-with-wuthering-waves-big-4-0-update/",
+        "published_at": "Mon, 14 Dec 2026 20:21:23 +0000",
+        "snippet": "Embers of the Everbright is the gacha RPG's biggest update yet.",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/43CqhJmRfEZevLuLQu7JKA-1920-80.jpg"
+      },
+      "added_at": "2026-12-15T07:31:06.956826+00:00"
     }
   ]
 }

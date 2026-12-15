@@ -141,7 +141,8 @@
     "https://www.gamesradar.com/games/the-witcher/lady-gagas-witcher-4-character-is-extremely-smart-and-strategic-says-cd-projekt-red-lead-but-she-also-has-this-nature-of-devouring-people-like-pizza/",
     "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
     "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/",
-    "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year"
+    "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year",
+    "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027"
   ],
   "published": [
     {
@@ -703,10 +704,13 @@
     {
       "url": "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year",
       "published_at": "2026-12-15T08:16:09.446275+00:00"
+    },
+    {
+      "url": "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027",
+      "published_at": "2026-12-15T09:45:22.442679+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027",
     "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
     "https://www.nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down",
     "https://www.videogameschronicle.com/features/wuthering-waves-4-0-adds-mechs-underwater-worlds-and-a-year-long-story/",

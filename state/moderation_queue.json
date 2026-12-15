@@ -5067,12 +5067,12 @@
     "approved_at": "2026-12-15T07:06:20.785027+00:00",
     "category": "other",
     "reason": "Larian после успеха Baldur's Gate 3 впервые покажет геймплей Divinity — знаковое событие для индустрии, пусть и с датой в апреле 2027 года.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-15T12:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-15T10:05:23.440262+03:00",
-    "updated_at": "2026-12-15T07:07:07.020524+00:00",
+    "updated_at": "2026-12-15T09:45:22.446646+00:00",
     "feedback": "auto"
   },
   {

@@ -5247,12 +5247,12 @@
     "approved_at": "2026-12-15T09:01:00.127356+00:00",
     "category": "other",
     "reason": "Подтверждённая деталь разработки долгожданного ремейка Knights of the Old Republic: переработка пути тёмной стороны — substantive новость о крупном проекте, интересная широкой аудитории.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-15T17:17:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-15T12:00:22.118505+03:00",
-    "updated_at": "2026-12-15T13:31:08.469306+00:00",
+    "updated_at": "2026-12-15T14:58:52.485149+00:00",
     "feedback": "min interval: 0.0 min < 15"
   }
 ]

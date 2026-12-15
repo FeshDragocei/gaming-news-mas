@@ -4894,5 +4894,149 @@
     "created_at": "2026-12-14T11:15:59.819886+03:00",
     "updated_at": "2026-12-14T15:45:19.460793+00:00",
     "feedback": "min interval: 0.0 min < 15"
+  },
+  {
+    "candidate": {
+      "id": "f31aeda06dd9",
+      "title": "Lady Gaga's Witcher 4 character is \"extremely smart\" and \"strategic\" but devours \"people like pizza\"",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/the-witcher/lady-gagas-witcher-4-character-is-extremely-smart-and-strategic-says-cd-projekt-red-lead-but-she-also-has-this-nature-of-devouring-people-like-pizza/",
+      "published_at": "Tue, 15 Dec 2026 00:24:00 +0000",
+      "snippet": "And no, she's not a vampire",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/pVC8CLGsxtD7u4ZFGLm2Tg-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Леди Гага сыграет нового персонажа в The Witcher 4 — стратегическую антагонистку",
+      "body": "На The Game Awards 2026 разработчики CD Projekt Red анонсировали, что Леди Гага исполнит роль нового антагониста по имени Аурелия Вандерхофф в игре The Witcher 4. По словам директора игры Себастьяна Калембы, Аурелия — это уникальный и сложный персонаж, который отличается умом и стратегическим мышлением, но в то же время обладает склонностью «поглощать людей, как пиццу». Леди Гага отметила, что создание персонажа стало совместной работой с командой CD Projekt Red, и она активно участвовала в его разработке. После анонса игра собрала более 1 миллиона желающих за менее чем 24 часа."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/pVC8CLGsxtD7u4ZFGLm2Tg-2560-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/the-witcher/lady-gagas-witcher-4-character-is-extremely-smart-and-strategic-says-cd-projekt-red-lead-but-she-also-has-this-nature-of-devouring-people-like-pizza/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-15T06:01:17.094905+00:00",
+    "category": "other",
+    "reason": "Кастинг Леди Гаги в The Witcher 4 — один из главных сюрпризов The Game Awards, вокруг которого строится вся шумиха вокруг игры.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-15T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-15T09:00:21.854339+03:00",
+    "updated_at": "2026-12-15T06:02:54.994924+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "dcfed9e89ac6",
+      "title": "Nintendo to crack down on misleading and low-quality eShop games from January",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
+      "published_at": "Mon, 14 Dec 2026 18:13:10 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/Nintendo_Logo_Nq9Ztsr.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Nintendo has introduced new content guidelines for the Nintendo eShop targeting low-quality, misleading, and copycat games.</p> <p><a href=\"https://www.gamesindustry.biz/ninte",
+      "image_url": "https://assetsio.gnwcdn.com/Nintendo_Logo_Nq9Ztsr.png?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Nintendo вводит новые правила для eShop, направленные на борьбу с низкокачественными играми",
+      "body": "С 6 января 2027 года Nintendo планирует ужесточить правила для контента на платформе eShop, чтобы ограничить появление низкокачественных и вводящих в заблуждение игр. Новые рекомендации, опубликованные на портале для разработчиков, запрещают размещение игр с повторяющимися активами, минимальными функциями и значительными ошибками. Также под запретом окажутся игры, имитирующие другие проекты без разрешения владельцев интеллектуальной собственности. Nintendo будет следить за издателями, которые систематически публикуют схожий контент, и может ограничивать видимость их игр на платформе, включая исключение из разделов «Новые релизы» и «Отличные предложения». Эти меры могут применяться даже к играм, прошедшим предварительную проверку."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/Nintendo_Logo_Nq9Ztsr.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-15T06:01:21.456637+00:00",
+    "category": "hardware",
+    "reason": "Nintendo ужесточает правила eShop с января, борясь с клонами и низкокачественным контентом — важное платформенное решение для всей экосистемы Switch и Switch 2.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-15T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-15T09:00:21.854339+03:00",
+    "updated_at": "2026-12-15T06:02:55.005401+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "fe284e1a9f8a",
+      "title": "Larian sets Divinity gameplay reveal, says it ‘makes Baldur’s Gate 3 look like a linear game’",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/",
+      "published_at": "Mon, 14 Dec 2026 17:06:04 +0000",
+      "snippet": "<img src=\"https://www.videogameschronicle.com/files/2025/12/Divinity-1.jpg\" /> 90 minutes of Divinity gameplay will be shown at PAX East",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Larian представит геймплей Divinity на PAX East 22 апреля",
+      "body": "Larian Studios анонсировала премьеру первого геймплея Divinity, которая состоится 22 апреля на PAX East в Бостоне. Показ пройдет спустя более года после анонса игры на The Game Awards. В течение 90 минут зрители смогут увидеть вживую игровой процесс с комментариями директора Swen Vincke, а также трансляцию онлайн. Vincke отметил, что команда усердно работала над созданием игры, которая, по его мнению, превзойдет Baldur’s Gate 3 по многим параметрам. Он подчеркнул, что Divinity предложит игрокам множество новых возможностей и более глубокий опыт, чем предыдущие проекты студии."
+    },
+    "image": {
+      "url": "https://www.videogameschronicle.com/files/2025/12/Divinity-1.jpg",
+      "source": "og",
+      "attribution": "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-15T06:01:37.207099+00:00",
+    "category": "other",
+    "reason": "Larian наконец покажет геймплей Divinity — первая демонстрация после триумфа Baldur's Gate 3, событие с огромным интересом аудитории.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-15T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-15T09:00:21.854339+03:00",
+    "updated_at": "2026-12-15T06:02:55.015788+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "f7be83be53e4",
+      "title": "Coin Master developer Moon Active reportedly cutting 200 jobs despite record revenue year",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year",
+      "published_at": "Mon, 14 Dec 2026 16:26:50 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/coin%20master%20free%20spins.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Coin Master developer Moon Active is reportedly laying off around 200 employees, roughly 10% of its workforce.</p> <p><a href=\"https://www.gamesindustry.biz/coin-master",
+      "image_url": "https://assetsio.gnwcdn.com/coin%20master%20free%20spins.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Разработчик Coin Master Moon Active сокращает 200 сотрудников при рекордной выручке",
+      "body": "Компания Moon Active, разработчик игры Coin Master, планирует уволить около 200 сотрудников, что составляет примерно 10% от общего числа работников. Это уже третий раунд сокращений в этом году, после уменьшения штата на 110 человек в январе и 55 в июне. Несмотря на прогнозируемый рекордный год по выручке, компания решила оптимизировать свою организационную структуру в условиях быстрого изменения технологий и растущей конкуренции на рынке. Неизвестно, какие офисы компании будут затронуты сокращениями, однако основной офис находится в Израиле, а также есть центры в Киеве, Румынии и Литве."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/coin%20master%20free%20spins.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-15T06:02:09.436977+00:00",
+    "category": "business",
+    "reason": "Moon Active (Coin Master) сокращает около 200 сотрудников несмотря на рекордную выручку — заметный пример проблем занятости в мобильном сегменте.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-15T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-15T09:00:21.854339+03:00",
+    "updated_at": "2026-12-15T06:02:55.026057+00:00",
+    "feedback": "auto"
   }
 ]

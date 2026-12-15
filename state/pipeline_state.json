@@ -685,7 +685,12 @@
       "published_at": "2026-12-14T15:45:19.458234+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.gamesradar.com/games/the-witcher/lady-gagas-witcher-4-character-is-extremely-smart-and-strategic-says-cd-projekt-red-lead-but-she-also-has-this-nature-of-devouring-people-like-pizza/",
+    "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
+    "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/",
+    "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year"
+  ],
   "rejected": [
     {
       "url": "https://dtf.ru/games/5471335-hollow-knight-silksong-onlajn-sea-of-sorrow?from=rss",
@@ -721,68 +726,143 @@
       "url": "https://dtf.ru/games/5472260-pragmata-prodyuser-capcom-nagativnye-otzyvy?from=rss",
       "rejected_at": "2026-12-14T07:31:08.268960+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
+      "rejected_at": "2026-12-15T06:00:25.397952+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
+      "rejected_at": "2026-12-15T06:00:25.397952+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://insider-gaming.com/tarkov-back-online-after-outage-maintenance/",
+      "rejected_at": "2026-12-15T06:00:25.397952+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "b91c8ee52df5",
-        "title": "'Even in the studio, for many of us, it was kept as a big secret': CDPR is still a little giddy about about Lady Gaga's inclusion in The Witcher 4",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/the-witcher/even-in-the-studio-for-many-of-us-it-was-kept-as-a-big-secret-cdpr-is-still-a-little-giddy-about-about-lady-gagas-inclusion-in-the-witcher-4/",
-        "published_at": "Sun, 13 Dec 2026 22:58:21 +0000",
-        "snippet": "I want your love and I want to play Gwent—you and me could write a critically acclaimed Polish fantasy novel series.",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/stLMLhJVkSe8nvCxD24qrA-1920-80.jpg"
+        "id": "b6d4f47789ee",
+        "title": "KOTOR Remake Does Not Use GenAI, Dev Claims: “Only Humans”",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/kotor-remake-does-not-use-genai-dev-claims-only-humans/",
+        "published_at": "Mon, 14 Dec 2026 18:34:45 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">One of the big announcements at The Game Awards was the re-reveal of the fan-favorite Star Wars game, Knights of the Old Republic. The developers did not use generative AI to build the game, however, not for art or coding.</p> <p class=\"wp-block-paragraph\">\"We like to s",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/kotorremake.png?w=300"
       },
-      "added_at": "2026-12-14T08:16:04.439248+00:00"
+      "added_at": "2026-12-15T06:00:25.397952+00:00"
     },
     {
       "candidate": {
-        "id": "bc147b31cf06",
-        "title": "How Pragmata went from at risk of being canceled to one of Capcom's best games in years",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/action/how-pragmata-went-from-at-risk-of-being-canceled-to-one-of-capcoms-best-games-in-years-im-so-thankful-that-capcom-believed-in-the-game/",
-        "published_at": "Sun, 13 Dec 2026 18:00:00 +0000",
-        "snippet": "Year in Review 2026 | Capcom producer says the Pragmata devs had to overcome harsh feedback",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/2AFwHDGAh3pBpURN9Z3JyB-1920-80.jpg"
+        "id": "60dc47bae6c2",
+        "title": "KOTOR Remake’s Cast Knows the Stakes Are High: ‘The Pressure Is Huge’",
+        "source": "Polygon",
+        "url": "https://www.polygon.com/kotor-remake-ben-starr-jennifer-hale-alix-wilton-regan-interview/",
+        "published_at": "Mon, 14 Dec 2026 22:36:33 GMT",
+        "snippet": "The cast of Star Wars: Knights of the Old Republic Remake explains what the emotionally charged project means to them.",
+        "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kotor-remake-bastila-shan.jpg"
       },
-      "added_at": "2026-12-14T08:16:04.439248+00:00"
+      "added_at": "2026-12-15T06:00:25.397952+00:00"
     },
     {
       "candidate": {
-        "id": "c38036280fec",
-        "title": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
+        "id": "f5fd8c6c8acd",
+        "title": "The Witcher 4 Dev Discusses Moving On From Geralt",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/the-witcher-4-dev-discusses-moving-on-from-geralt/",
+        "published_at": "Mon, 14 Dec 2026 21:01:22 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">The Witcher 4 kicks off a new trilogy of The Witcher games that feature Ciri, not Geralt, as the main character. Geralt will still appear in The Witcher 4, and there are still more Geralt stories to come.</p> <p class=\"wp-block-paragraph\">Game director Philip Weber told",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/geraltw4.png?w=300"
+      },
+      "added_at": "2026-12-15T06:00:25.397952+00:00"
+    },
+    {
+      "candidate": {
+        "id": "985cb83ddaaa",
+        "title": "The Witcher 4's Lady Gaga has already played the series, but we're \"going to have to wait\" to see if she sings in CD Projekt Red's RPG",
         "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
-        "published_at": "Sun, 13 Dec 2026 12:00:40 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/download_INfCDDN.jpeg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/games/phasmophobia\">Phasmophobia</a>'s final update of 2026 is out now, giving 42 Edgefield Road a makeover, overhauling how Player Characters l",
-        "image_url": "https://assetsio.gnwcdn.com/download_INfCDDN.jpeg?width=690&quality=85&format=jpg&auto=webp"
+        "url": "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series",
+        "published_at": "Mon, 14 Dec 2026 20:45:50 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Oscar-nominated actor, <a href=\"https://x.com/ladygaga/status/1065381293356212224\">noted Bayonetta enjoyer</a> and global pop star <a href=\"https://www.eurogamer.",
+        "image_url": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-14T08:16:04.439248+00:00"
+      "added_at": "2026-12-15T06:00:25.397952+00:00"
     },
     {
       "candidate": {
-        "id": "93d633f5e03b",
-        "title": "Tarkov’s Esports Fans Pen Open Letter to Battlestate Games Amid Arena Silence",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/tarkov-arena-esports-open-letter-battlestate-games/",
-        "published_at": "Sun, 13 Dec 2026 22:14:17 +0000",
-        "snippet": "<p>Walker, a representative of the Tarkov Arena esports community, has penned a disappointed open letter to Battlestate Games.</p> <p>The post <a href=\"https://insider-gaming.com/tarkov-arena-esports-open-letter-battlestate-games/\">Tarkov&#8217;s Esports Fans Pen Open Letter to Battlestate Games Ami",
+        "id": "3482133ae131",
+        "title": "Larian покажет больше часа геймплея Divinity 22 апреля 2027 года",
+        "source": "DTF",
+        "url": "https://dtf.ru/games/5473139-larian-pokazhet-geympley-divinity-na-konferentsii-pax-v-bostone?from=rss",
+        "published_at": "Mon, 14 Dec 2026 17:49:55 +0300",
+        "snippet": "«Чистый, без монтажа, в прямом эфире». <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/35f45130-5f99-5b7f-937e-b471da60ecb1/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/35f45130-5f99-5b7f-937e-b471da60ecb1/"
+      },
+      "added_at": "2026-12-15T06:00:25.397952+00:00"
+    },
+    {
+      "candidate": {
+        "id": "c6844441068c",
+        "title": "After the runaway success of Baldur's Gate 3, we're finally getting our first look at Larian's Divinity gameplay.... in April 2027",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027",
+        "published_at": "Mon, 14 Dec 2026 14:47:00 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Divinity-header-natasia.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>We're finally going to see some gameplay for Larian's next title, Divinity&hellip; in April 2027. In a press release shared by the studio today - promoting the first of Divi",
+        "image_url": "https://assetsio.gnwcdn.com/Divinity-header-natasia.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-15T06:00:25.397952+00:00"
+    },
+    {
+      "candidate": {
+        "id": "b0a4bd9ee06c",
+        "title": "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new forward by Gabe Newell",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/half-life-2-history-book-raising-the-bar-is-returning-to-print-in-2027-with-a-new-forward-by-gabe-newell/",
+        "published_at": "Mon, 14 Dec 2026 20:17:01 +0000",
+        "snippet": "The updated edition of what is probably the best videogame book of all time will also feature new material on Half Life 2: Episode One and Two.",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/VrZsFJMgUJrMXFZLYZmGCQ-1920-80.jpg"
+      },
+      "added_at": "2026-12-15T06:00:25.397952+00:00"
+    },
+    {
+      "candidate": {
+        "id": "e32051cdfc1c",
+        "title": "AI-powered game engine Immens announces \"initial investment\" and shows first trailer",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
+        "published_at": "Mon, 14 Dec 2026 14:59:30 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/immens.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>AI-powered 3D game engine Immens, developed by a veteran team from Epic Games including the former lead evangelist for Unreal Engine, has <a href=\"https://www.youtube.com/watch?v=CaLWaVgZAV",
+        "image_url": "https://assetsio.gnwcdn.com/immens.webp?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-15T06:00:25.397952+00:00"
+    },
+    {
+      "candidate": {
+        "id": "8e9ad08bc056",
+        "title": "Sega is asking fans to vote for its 10 ‘Selected Titles’ for 2027, to decide which classic IPs get new merch and events",
+        "source": "VGC",
+        "url": "https://www.videogameschronicle.com/news/sega-is-asking-fans-to-vote-for-its-10-selected-titles-for-2027-to-decide-which-classic-ips-get-new-merch-and-events/",
+        "published_at": "Mon, 14 Dec 2026 12:18:18 +0000",
+        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/sega-poll.jpg\" /> 2026's Selected Titles included Out Run, Streets of Rage and Nights",
         "image_url": null
       },
-      "added_at": "2026-12-14T08:16:04.439248+00:00"
+      "added_at": "2026-12-15T06:00:25.397952+00:00"
     },
     {
       "candidate": {
-        "id": "f9da1bcafbb9",
-        "title": "Ex-BioWare legends and Exodus developers want to fill the void left by Mass Effect studio closure",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/rpg/ex-bioware-legends-and-exodus-developers-want-to-fill-the-void-left-by-mass-effect-studio-closure-we-want-to-prove-ourselves/",
-        "published_at": "Sun, 13 Dec 2026 18:00:00 +0000",
-        "snippet": "\"We don't feel pressure, it's more just an opportunity to fill a void that's now a bit bigger maybe because BioWare's gone,\" says Chad Robertson, Archetype GM",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/pHeoMwx7ddYV3zPBRQ3eK4-1920-80.jpg"
+        "id": "c30f295c8e7c",
+        "title": "New games showcase Discovery Games Week to take place in February 2027",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027",
+        "published_at": "Mon, 14 Dec 2026 17:00:00 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Discovery-Days-article-header-1200x630.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>A new event has been announced to fill the gap left by the <a href=\"https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-dela",
+        "image_url": "https://assetsio.gnwcdn.com/Discovery-Days-article-header-1200x630.png?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-14T08:16:04.439248+00:00"
+      "added_at": "2026-12-15T06:00:25.397952+00:00"
     }
   ]
 }

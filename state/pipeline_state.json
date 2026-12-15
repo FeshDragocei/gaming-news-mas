@@ -140,7 +140,8 @@
     "https://dtf.ru/games/5471376-geralt-ostanetsya-vazhnym-personazhem-v-chetvyortom-vedmake?from=rss",
     "https://www.gamesradar.com/games/the-witcher/lady-gagas-witcher-4-character-is-extremely-smart-and-strategic-says-cd-projekt-red-lead-but-she-also-has-this-nature-of-devouring-people-like-pizza/",
     "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
-    "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/"
+    "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/",
+    "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year"
   ],
   "published": [
     {
@@ -698,10 +699,13 @@
     {
       "url": "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/",
       "published_at": "2026-12-15T07:31:02.446952+00:00"
+    },
+    {
+      "url": "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year",
+      "published_at": "2026-12-15T08:16:09.446275+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year",
     "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027",
     "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
     "https://www.nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down",
@@ -709,11 +713,6 @@
     "https://www.videogameschronicle.com/features/interviews/witcher-4-director-on-keeping-lady-gaga-secret/"
   ],
   "rejected": [
-    {
-      "url": "https://dtf.ru/games/5472260-pragmata-prodyuser-capcom-nagativnye-otzyvy?from=rss",
-      "rejected_at": "2026-12-14T07:31:08.268960+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
       "rejected_at": "2026-12-15T06:00:25.397952+00:00",
@@ -743,33 +742,14 @@
       "url": "https://www.gamespot.com/articles/kotor-remake-does-not-use-genai-dev-claims-only-humans/",
       "rejected_at": "2026-12-15T07:31:06.956826+00:00",
       "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/kotor-remake-does-not-use-genai-dev-claims-only-humans/"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
+      "rejected_at": "2026-12-15T08:16:13.808051+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
-    {
-      "candidate": {
-        "id": "294e54458b87",
-        "title": "Nintendo appears to update eShop guidelines to ban low-effort copycat games",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
-        "published_at": "Mon, 14 Dec 2026 14:57:15 GMT",
-        "snippet": "Nintendo is cracking down on low-quality games that suffer from 'an apparent lack of sufficient review and quality control.'",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt540724e911d274c4/6a74a04c5335bd66218dbfb3/Nintendo-Switch-2-rebajada.jpg?width=720&quality=80&disable=upscale"
-      },
-      "added_at": "2026-12-15T07:31:06.956826+00:00"
-    },
-    {
-      "candidate": {
-        "id": "3ad071b91eb4",
-        "title": "Mass Effect's male Commander Shepard says \"it's been wonderful\" seeing Save Mass Effect movement",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/mass-effect/mass-effects-male-commander-shepard-says-in-the-face-of-biowares-closure-its-been-wonderful-to-watch-mass-effect-fans-coming-together-for-save-mass-effect/",
-        "published_at": "Mon, 14 Dec 2026 22:02:23 +0000",
-        "snippet": "Shepard himself is behind the #SaveMassEffect wave",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/fEdmdSWuCDdYumTt6ikdwi-1920-80.jpg"
-      },
-      "added_at": "2026-12-15T07:31:06.956826+00:00"
-    },
     {
       "candidate": {
         "id": "3482133ae131",
@@ -780,19 +760,7 @@
         "snippet": "«Чистый, без монтажа, в прямом эфире». <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/35f45130-5f99-5b7f-937e-b471da60ecb1/-/resize/1300/\" width=\"1280\" />",
         "image_url": "https://leonardo.osnova.io/35f45130-5f99-5b7f-937e-b471da60ecb1/"
       },
-      "added_at": "2026-12-15T07:31:06.956826+00:00"
-    },
-    {
-      "candidate": {
-        "id": "0b6fea5a6e83",
-        "title": "Hollow Knight: Silksong Update Announced, Here Are The Patch Notes",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksong-update-announced-here-are-the-patch-notes",
-        "published_at": "Tue, 15 Dec 2026 00:05:00 GMT",
-        "snippet": "<p><strong>Fixes, fixes, and more fixes.</strong></p><p>Last week, Aussie developer Team Cherry released its free content update <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/hollow-knight-silksong-sea-of-sorrow\">Sea of Sorrow</a> for the outstanding <a href=\"https://www.nintendolife",
-        "image_url": "https://images.nintendolife.com/dbdd8df6a9a2f/large.jpg"
-      },
-      "added_at": "2026-12-15T07:31:06.956826+00:00"
+      "added_at": "2026-12-15T08:16:13.808051+00:00"
     },
     {
       "candidate": {
@@ -804,7 +772,7 @@
         "snippet": "Embers of the Everbright is the gacha RPG's biggest update yet.",
         "image_url": "https://cdn.mos.cms.futurecdn.net/43CqhJmRfEZevLuLQu7JKA-1920-80.jpg"
       },
-      "added_at": "2026-12-15T07:31:06.956826+00:00"
+      "added_at": "2026-12-15T08:16:13.808051+00:00"
     }
   ]
 }

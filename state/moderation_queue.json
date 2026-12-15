@@ -4959,12 +4959,12 @@
     "approved_at": "2026-12-15T06:01:21.456637+00:00",
     "category": "hardware",
     "reason": "Nintendo ужесточает правила eShop с января, борясь с клонами и низкокачественным контентом — важное платформенное решение для всей экосистемы Switch и Switch 2.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-15T09:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-15T09:00:21.854339+03:00",
-    "updated_at": "2026-12-15T06:02:55.005401+00:00",
+    "updated_at": "2026-12-15T07:05:23.429684+00:00",
     "feedback": "auto"
   },
   {
@@ -5037,6 +5037,150 @@
     "human_rewrites": 0,
     "created_at": "2026-12-15T09:00:21.854339+03:00",
     "updated_at": "2026-12-15T06:02:55.026057+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "c6844441068c",
+      "title": "After the runaway success of Baldur's Gate 3, we're finally getting our first look at Larian's Divinity gameplay.... in April 2027",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027",
+      "published_at": "Mon, 14 Dec 2026 14:47:00 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/Divinity-header-natasia.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>We're finally going to see some gameplay for Larian's next title, Divinity&hellip; in April 2027. In a press release shared by the studio today - promoting the first of Divi",
+      "image_url": "https://assetsio.gnwcdn.com/Divinity-header-natasia.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Larian покажет более часа геймплея Divinity на PAX East в 2027 году",
+      "body": "Larian Studios анонсировала, что 22 апреля 2027 года на PAX East в Бостоне зрители смогут увидеть более часа живого геймплея своей новой игры Divinity. Это событие станет первым публичным показом геймплея после успешного выхода Baldur's Gate 3. В рамках подготовки к этому событию студия выпустила видео-обновление, в котором участвуют Свен Винке и Натася Деметриу. Винке также отметил в декабрьском мини-документальном фильме, что новая игра будет предлагать ещё больше свободы выбора, чем Baldur's Gate 3, который уже имеет около 74 часов кат-сцен. Анонс Divinity состоялся на The Game Awards 2025, и после критики за использование генеративного ИИ на ранних этапах разработки, Larian пообещала не применять его в концепт-арте игры."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/Divinity-header-natasia.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-15T07:06:20.785027+00:00",
+    "category": "other",
+    "reason": "Larian после успеха Baldur's Gate 3 впервые покажет геймплей Divinity — знаковое событие для индустрии, пусть и с датой в апреле 2027 года.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-15T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-15T10:05:23.440262+03:00",
+    "updated_at": "2026-12-15T07:07:07.020524+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "1b0475ef37f8",
+      "title": "Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
+      "published_at": "Mon, 14 Dec 2026 18:31:00 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/A-lot-of-Yoshis-racing-in-Mario-Kart-World.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Nintendo is seemingly taking steps to block the low-effort, low-quality shovelware and copycat games that have plagued the Switch and Switch 2 eShop for y",
+      "image_url": "https://assetsio.gnwcdn.com/A-lot-of-Yoshis-racing-in-Mario-Kart-World.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Nintendo обновляет правила eShop для борьбы с низкокачественными играми и копиями",
+      "body": "Nintendo планирует ужесточить правила для разработчиков, чтобы ограничить появление низкокачественного ширпотреба и копий игр на eShop для Switch и Switch 2. Новые руководящие принципы вступят в силу с 6 января 2027 года и будут направлены на борьбу с играми, которые используют базовые активы, а также с теми, кто спамит магазин минимально измененными проектами. Nintendo сможет ограничивать видимость таких игр, исключая их из раздела Новые релизы или полностью удаляя с платформы. Эти меры направлены на предотвращение путаницы среди пользователей и улучшение качества контента на eShop."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/A-lot-of-Yoshis-racing-in-Mario-Kart-World.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-15T07:06:28.428164+00:00",
+    "category": "other",
+    "reason": "Nintendo ужесточает правила eShop против копий и низкокачественного ширпотреба — платформенное решение, затрагивающее всех разработчиков Switch и Switch 2.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-15T12:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-15T10:05:23.440262+03:00",
+    "updated_at": "2026-12-15T07:07:07.028080+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "c8cf5a6c3285",
+      "title": "Power Rangers: Battle For The Grid Developer nWay Shuts Down",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down",
+      "published_at": "Tue, 15 Dec 2026 01:05:00 GMT",
+      "snippet": "<p><strong>The game was delisted from digital stores last week.</strong></p><p><strong>:</strong></p><p>After more than seven years of battles, the fighting game <a href=\"https://www.nintendolife.com/games/switch-eshop/power_rangers_battle_for_the_grid\">Power Rangers: Battle for the Grid</a> is gett",
+      "image_url": "https://images.nintendolife.com/9de88e194254e/large.jpg"
+    },
+    "draft": {
+      "headline": "Студия nWay закрывается после 15 лет, Power Rangers: Battle for the Grid удалена из магазинов",
+      "body": "Студия nWay, разработчик игры Power Rangers: Battle for the Grid, объявила о своем закрытии после 15 лет работы. Онлайн-сервисы обеих последних игр, Power Rangers: Legacy Wars и Battle for the Grid, будут отключены до конца года, причем для Battle for the Grid это произойдет 31 декабря 2026 года. Игра и все ее DLC снимаются с продажи во всех цифровых магазинах, включая PlayStation Store, Microsoft Store, Nintendo eShop и Steam, при этом сроки удаления могут отличаться в зависимости от платформы. После отключения онлайн-сервисов не будут доступны рейтинговые и обычные матчи, лобби, кросплей и лидерборды. Однако игроки смогут продолжить использовать офлайн-режимы, такие как аркада, сюжет, тренировка и локальный versus, а также DLC-бойцы останутся доступными для игры."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/9de88e194254e/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-15T07:06:45.805667+00:00",
+    "category": "business",
+    "reason": "Студия nWay, автор Power Rangers: Battle for the Grid, закрывается, а игра уже удалена из цифровых магазинов — значимая бизнес-новость об индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-15T13:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-15T10:05:23.440262+03:00",
+    "updated_at": "2026-12-15T07:07:07.035494+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "33a940d74fa6",
+      "title": "Wuthering Waves 4.0 adds mechs, underwater worlds and a year-long story",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/wuthering-waves-4-0-adds-mechs-underwater-worlds-and-a-year-long-story/",
+      "published_at": "Mon, 14 Dec 2026 18:43:02 +0000",
+      "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/Screenshot-2026-12-14-183513.jpg\" /> As the hugely popular RPG clears 120m players, we take a look at its next big expansion",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Обновление 4.0 для Wuthering Waves добавляет мех Strider Mechsuit и подводные миры",
+      "body": "Обновление 4.0 для Wuthering Waves под названием «Embers of the Everbright» выйдет 22 декабря и представит новый регион Sierra Buffalo, площадью около 20 км², вдохновлённый американским Западом. В рамках арки «Chapter of the Year», которая продлится весь 2027 год, игроки будут исследовать подводные миры и новые механики. Одним из ключевых нововведений станет носимый мех Strider Mechsuit, который позволяет планировать в воздухе, пикировать, делать рывки и перекаты. Под водой мех сможет исследовать глубины и развернуть Airsphere, чтобы игрок вышел и прошёл по дну. В бою Strider переключается между дальним и ближним режимами. Также в обновлении появятся два новых пятизвёздочных персонажа: Anna и Lucielle, а также побочный квест Dust on the Old Trail, посвящённый персонажу Calcharo. Вернётся коллаборация с Cyberpunk: Edgerunners, предоставляя игрокам возможность получить новых персонажей и оружие."
+    },
+    "image": {
+      "url": "https://www.videogameschronicle.com/files/2026/12/Screenshot-2026-12-14-183513.jpg",
+      "source": "og",
+      "attribution": "https://www.videogameschronicle.com/features/wuthering-waves-4-0-adds-mechs-underwater-worlds-and-a-year-long-story/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-15T07:07:07.004919+00:00",
+    "category": "update",
+    "reason": "Обновление 4.0 для Wuthering Waves — крупнейшее в истории игры с аудиторией 120 млн игроков: мехи, подводные миры и сюжет на год.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-15T14:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-15T10:05:23.440262+03:00",
+    "updated_at": "2026-12-15T07:07:07.042917+00:00",
     "feedback": "auto"
   }
 ]

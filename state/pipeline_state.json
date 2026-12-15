@@ -138,7 +138,8 @@
     "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
     "https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak/",
     "https://dtf.ru/games/5471376-geralt-ostanetsya-vazhnym-personazhem-v-chetvyortom-vedmake?from=rss",
-    "https://www.gamesradar.com/games/the-witcher/lady-gagas-witcher-4-character-is-extremely-smart-and-strategic-says-cd-projekt-red-lead-but-she-also-has-this-nature-of-devouring-people-like-pizza/"
+    "https://www.gamesradar.com/games/the-witcher/lady-gagas-witcher-4-character-is-extremely-smart-and-strategic-says-cd-projekt-red-lead-but-she-also-has-this-nature-of-devouring-people-like-pizza/",
+    "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january"
   ],
   "published": [
     {
@@ -688,44 +689,21 @@
     {
       "url": "https://www.gamesradar.com/games/the-witcher/lady-gagas-witcher-4-character-is-extremely-smart-and-strategic-says-cd-projekt-red-lead-but-she-also-has-this-nature-of-devouring-people-like-pizza/",
       "published_at": "2026-12-15T06:45:21.259335+00:00"
+    },
+    {
+      "url": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
+      "published_at": "2026-12-15T07:05:23.427134+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
     "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/",
-    "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year"
+    "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year",
+    "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027",
+    "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
+    "https://www.nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down",
+    "https://www.videogameschronicle.com/features/wuthering-waves-4-0-adds-mechs-underwater-worlds-and-a-year-long-story/"
   ],
   "rejected": [
-    {
-      "url": "https://dtf.ru/games/5471335-hollow-knight-silksong-onlajn-sea-of-sorrow?from=rss",
-      "rejected_at": "2026-12-14T06:00:26.019113+00:00",
-      "reason": "article too short"
-    },
-    {
-      "url": "https://dtf.ru/gameindustry/5471139-sotrudniki-microsoft-o-doverii-k-rukovodstvu-xbox?from=rss",
-      "rejected_at": "2026-12-14T06:00:26.019113+00:00",
-      "reason": "article too short"
-    },
-    {
-      "url": "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/",
-      "rejected_at": "2026-12-14T06:00:26.019113+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
-      "rejected_at": "2026-12-14T06:00:26.019113+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
-      "rejected_at": "2026-12-14T06:36:01.169308+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://dtf.ru/games/5472263-path-of-exile-2-dostig-bolshogo-onlaina?from=rss",
-      "rejected_at": "2026-12-14T06:45:28.193459+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://dtf.ru/games/5472260-pragmata-prodyuser-capcom-nagativnye-otzyvy?from=rss",
       "rejected_at": "2026-12-14T07:31:08.268960+00:00",
@@ -745,45 +723,19 @@
       "url": "https://insider-gaming.com/tarkov-back-online-after-outage-maintenance/",
       "rejected_at": "2026-12-15T06:00:25.397952+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/the-witcher-4-dev-discusses-moving-on-from-geralt/",
+      "rejected_at": "2026-12-15T07:05:27.477674+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/the-witcher-4-dev-discusses-moving-on-from-geralt/"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/giving-kotor-remakes-protagonist-a-voice-took-trust-and-a-lot-of-text-messages/",
+      "rejected_at": "2026-12-15T07:05:27.477674+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/giving-kotor-remakes-protagonist-a-voice-took-trust-and-a-lot-of-text-messages/"
     }
   ],
   "backlog": [
-    {
-      "candidate": {
-        "id": "b6d4f47789ee",
-        "title": "KOTOR Remake Does Not Use GenAI, Dev Claims: “Only Humans”",
-        "source": "GameSpot",
-        "url": "https://www.gamespot.com/articles/kotor-remake-does-not-use-genai-dev-claims-only-humans/",
-        "published_at": "Mon, 14 Dec 2026 18:34:45 +0000",
-        "snippet": "<p class=\"wp-block-paragraph\">One of the big announcements at The Game Awards was the re-reveal of the fan-favorite Star Wars game, Knights of the Old Republic. The developers did not use generative AI to build the game, however, not for art or coding.</p> <p class=\"wp-block-paragraph\">\"We like to s",
-        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/kotorremake.png?w=300"
-      },
-      "added_at": "2026-12-15T06:00:25.397952+00:00"
-    },
-    {
-      "candidate": {
-        "id": "60dc47bae6c2",
-        "title": "KOTOR Remake’s Cast Knows the Stakes Are High: ‘The Pressure Is Huge’",
-        "source": "Polygon",
-        "url": "https://www.polygon.com/kotor-remake-ben-starr-jennifer-hale-alix-wilton-regan-interview/",
-        "published_at": "Mon, 14 Dec 2026 22:36:33 GMT",
-        "snippet": "The cast of Star Wars: Knights of the Old Republic Remake explains what the emotionally charged project means to them.",
-        "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kotor-remake-bastila-shan.jpg"
-      },
-      "added_at": "2026-12-15T06:00:25.397952+00:00"
-    },
-    {
-      "candidate": {
-        "id": "f5fd8c6c8acd",
-        "title": "The Witcher 4 Dev Discusses Moving On From Geralt",
-        "source": "GameSpot",
-        "url": "https://www.gamespot.com/articles/the-witcher-4-dev-discusses-moving-on-from-geralt/",
-        "published_at": "Mon, 14 Dec 2026 21:01:22 +0000",
-        "snippet": "<p class=\"wp-block-paragraph\">The Witcher 4 kicks off a new trilogy of The Witcher games that feature Ciri, not Geralt, as the main character. Geralt will still appear in The Witcher 4, and there are still more Geralt stories to come.</p> <p class=\"wp-block-paragraph\">Game director Philip Weber told",
-        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/geraltw4.png?w=300"
-      },
-      "added_at": "2026-12-15T06:00:25.397952+00:00"
-    },
     {
       "candidate": {
         "id": "985cb83ddaaa",
@@ -794,43 +746,43 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Oscar-nominated actor, <a href=\"https://x.com/ladygaga/status/1065381293356212224\">noted Bayonetta enjoyer</a> and global pop star <a href=\"https://www.eurogamer.",
         "image_url": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-15T06:00:25.397952+00:00"
+      "added_at": "2026-12-15T07:05:27.477674+00:00"
     },
     {
       "candidate": {
-        "id": "3482133ae131",
-        "title": "Larian покажет больше часа геймплея Divinity 22 апреля 2027 года",
-        "source": "DTF",
-        "url": "https://dtf.ru/games/5473139-larian-pokazhet-geympley-divinity-na-konferentsii-pax-v-bostone?from=rss",
-        "published_at": "Mon, 14 Dec 2026 17:49:55 +0300",
-        "snippet": "«Чистый, без монтажа, в прямом эфире». <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/35f45130-5f99-5b7f-937e-b471da60ecb1/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/35f45130-5f99-5b7f-937e-b471da60ecb1/"
+        "id": "b6d4f47789ee",
+        "title": "KOTOR Remake Does Not Use GenAI, Dev Claims: “Only Humans”",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/kotor-remake-does-not-use-genai-dev-claims-only-humans/",
+        "published_at": "Mon, 14 Dec 2026 18:34:45 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">One of the big announcements at The Game Awards was the re-reveal of the fan-favorite Star Wars game, Knights of the Old Republic. The developers did not use generative AI to build the game, however, not for art or coding.</p> <p class=\"wp-block-paragraph\">\"We like to s",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/kotorremake.png?w=300"
       },
-      "added_at": "2026-12-15T06:00:25.397952+00:00"
+      "added_at": "2026-12-15T07:05:27.477674+00:00"
     },
     {
       "candidate": {
-        "id": "c6844441068c",
-        "title": "After the runaway success of Baldur's Gate 3, we're finally getting our first look at Larian's Divinity gameplay.... in April 2027",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027",
-        "published_at": "Mon, 14 Dec 2026 14:47:00 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Divinity-header-natasia.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>We're finally going to see some gameplay for Larian's next title, Divinity&hellip; in April 2027. In a press release shared by the studio today - promoting the first of Divi",
-        "image_url": "https://assetsio.gnwcdn.com/Divinity-header-natasia.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "id": "3ad071b91eb4",
+        "title": "Mass Effect's male Commander Shepard says \"it's been wonderful\" seeing Save Mass Effect movement",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/mass-effect/mass-effects-male-commander-shepard-says-in-the-face-of-biowares-closure-its-been-wonderful-to-watch-mass-effect-fans-coming-together-for-save-mass-effect/",
+        "published_at": "Mon, 14 Dec 2026 22:02:23 +0000",
+        "snippet": "Shepard himself is behind the #SaveMassEffect wave",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/fEdmdSWuCDdYumTt6ikdwi-1920-80.jpg"
       },
-      "added_at": "2026-12-15T06:00:25.397952+00:00"
+      "added_at": "2026-12-15T07:05:27.477674+00:00"
     },
     {
       "candidate": {
-        "id": "b0a4bd9ee06c",
-        "title": "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new forward by Gabe Newell",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/half-life-2-history-book-raising-the-bar-is-returning-to-print-in-2027-with-a-new-forward-by-gabe-newell/",
-        "published_at": "Mon, 14 Dec 2026 20:17:01 +0000",
-        "snippet": "The updated edition of what is probably the best videogame book of all time will also feature new material on Half Life 2: Episode One and Two.",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/VrZsFJMgUJrMXFZLYZmGCQ-1920-80.jpg"
+        "id": "ef6e26ee12e3",
+        "title": "Epic Games COO reckons AI could make a GTA 6 as you mostly need people for \"human validation of fun\"",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/epic-games-coo-reckons-ai-could-make-a-gta-6-as-you-mostly-need-people-for-human-validation-of-fun/",
+        "published_at": "Mon, 14 Dec 2026 21:49:12 +0000",
+        "snippet": "GPT 6.3 Astra was a \"turning point,\" exec says",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/VN2gVwqfJLyPHiQu2F2ZNA-1920-80.jpg"
       },
-      "added_at": "2026-12-15T06:00:25.397952+00:00"
+      "added_at": "2026-12-15T07:05:27.477674+00:00"
     },
     {
       "candidate": {
@@ -842,19 +794,19 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/immens.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>AI-powered 3D game engine Immens, developed by a veteran team from Epic Games including the former lead evangelist for Unreal Engine, has <a href=\"https://www.youtube.com/watch?v=CaLWaVgZAV",
         "image_url": "https://assetsio.gnwcdn.com/immens.webp?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-15T06:00:25.397952+00:00"
+      "added_at": "2026-12-15T07:05:27.477674+00:00"
     },
     {
       "candidate": {
-        "id": "8e9ad08bc056",
-        "title": "Sega is asking fans to vote for its 10 ‘Selected Titles’ for 2027, to decide which classic IPs get new merch and events",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/sega-is-asking-fans-to-vote-for-its-10-selected-titles-for-2027-to-decide-which-classic-ips-get-new-merch-and-events/",
-        "published_at": "Mon, 14 Dec 2026 12:18:18 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/sega-poll.jpg\" /> 2026's Selected Titles included Out Run, Streets of Rage and Nights",
+        "id": "8e3d6bfd2786",
+        "title": "Vejrgang Escapes FC Pro Open Group Stage Despite Points Deduction",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/vejrgang-escapes-fc-pro-open-despite-points-deduction/",
+        "published_at": "Mon, 14 Dec 2026 22:36:33 +0000",
+        "snippet": "<p>After losing his 15 points for winning all five of his opening round matches, Vejrgang then won his remaining five in EA FC 27's FC Pro Open</p> <p>The post <a href=\"https://insider-gaming.com/vejrgang-escapes-fc-pro-open-despite-points-deduction/\">Vejrgang Escapes FC Pro Open Group Stage Despite",
         "image_url": null
       },
-      "added_at": "2026-12-15T06:00:25.397952+00:00"
+      "added_at": "2026-12-15T07:05:27.477674+00:00"
     },
     {
       "candidate": {
@@ -866,7 +818,19 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/Discovery-Days-article-header-1200x630.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>A new event has been announced to fill the gap left by the <a href=\"https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-dela",
         "image_url": "https://assetsio.gnwcdn.com/Discovery-Days-article-header-1200x630.png?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-15T06:00:25.397952+00:00"
+      "added_at": "2026-12-15T07:05:27.477674+00:00"
+    },
+    {
+      "candidate": {
+        "id": "0b6fea5a6e83",
+        "title": "Hollow Knight: Silksong Update Announced, Here Are The Patch Notes",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksong-update-announced-here-are-the-patch-notes",
+        "published_at": "Tue, 15 Dec 2026 00:05:00 GMT",
+        "snippet": "<p><strong>Fixes, fixes, and more fixes.</strong></p><p>Last week, Aussie developer Team Cherry released its free content update <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/hollow-knight-silksong-sea-of-sorrow\">Sea of Sorrow</a> for the outstanding <a href=\"https://www.nintendolife",
+        "image_url": "https://images.nintendolife.com/dbdd8df6a9a2f/large.jpg"
+      },
+      "added_at": "2026-12-15T07:05:27.477674+00:00"
     }
   ]
 }

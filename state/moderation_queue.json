@@ -5139,12 +5139,12 @@
     "approved_at": "2026-12-15T07:06:45.805667+00:00",
     "category": "business",
     "reason": "Студия nWay, автор Power Rangers: Battle for the Grid, закрывается, а игра уже удалена из цифровых магазинов — значимая бизнес-новость об индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-15T16:31:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-15T10:05:23.440262+03:00",
-    "updated_at": "2026-12-15T10:31:03.604416+00:00",
+    "updated_at": "2026-12-15T13:31:08.458023+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {
@@ -5249,10 +5249,10 @@
     "reason": "Подтверждённая деталь разработки долгожданного ремейка Knights of the Old Republic: переработка пути тёмной стороны — substantive новость о крупном проекте, интересная широкой аудитории.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-15T15:46:00+03:00",
+    "scheduled_at": "2026-12-15T17:17:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-15T12:00:22.118505+03:00",
-    "updated_at": "2026-12-15T09:01:00.180834+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-15T13:31:08.469306+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   }
 ]

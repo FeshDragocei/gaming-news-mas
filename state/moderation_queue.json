@@ -5499,12 +5499,12 @@
     "approved_at": "2026-12-16T07:32:15.793343+00:00",
     "category": "business",
     "reason": "Capcom сообщает о трёх миллионах проданных копий Pragmata — важный коммерческий рубеж для новой IP.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-16T14:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-16T10:31:04.596727+03:00",
-    "updated_at": "2026-12-16T07:32:53.667608+00:00",
+    "updated_at": "2026-12-16T12:00:31.180471+00:00",
     "feedback": "auto"
   },
   {

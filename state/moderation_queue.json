@@ -5319,12 +5319,12 @@
     "approved_at": "2026-12-16T06:02:33.802942+00:00",
     "category": "business",
     "reason": "Закрытие студии nWay после 15 лет работы и делистинг Power Rangers — заметное событие для индустрии и фанатов файтингов.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-16T09:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-16T09:00:23.023398+03:00",
-    "updated_at": "2026-12-16T06:04:12.406102+00:00",
+    "updated_at": "2026-12-16T07:31:04.571810+00:00",
     "feedback": "auto"
   },
   {
@@ -5357,11 +5357,11 @@
     "reason": "007 First Light от IO Interactive преодолела отметку в 5 миллионов проданных копий — крупный коммерческий успех большого релиза.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-16T10:31:00+03:00",
+    "scheduled_at": "2026-12-16T13:31:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-16T09:00:23.023398+03:00",
-    "updated_at": "2026-12-16T06:04:12.417100+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-16T07:31:04.583094+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {
@@ -5469,6 +5469,114 @@
     "human_rewrites": 0,
     "created_at": "2026-12-16T09:45:25.613620+03:00",
     "updated_at": "2026-12-16T06:47:13.185051+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "246e13a56f78",
+      "title": "Pragmata Has Just Hit Another Sales Milestone",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone",
+      "published_at": "Wed, 16 Dec 2026 03:15:00 GMT",
+      "snippet": "<p><strong>Three million sales and counting.</strong></p><p></p><p>Capcom has delivered an outstanding lineup of games in 2026, and one of the many highlights was its new IP <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/pragmata\">Pragmata</a>.</p><p>Read the <a href=\"https://www.nint",
+      "image_url": "https://images.nintendolife.com/2cf45122337e6/large.jpg"
+    },
+    "draft": {
+      "headline": "Capcom сообщает о продаже более 3 миллионов копий Pragmata",
+      "body": "Компания Capcom сообщила, что её новая игра Pragmata, выпущенная в апреле 2026 года, преодолела отметку в три миллиона проданных копий по всему миру. В честь этого события Capcom опубликовала благодарственное сообщение и иллюстрацию от режиссёра Cho Yonghee. Также в игре доступно демо, которое можно скачать из eShop. Ранее в Pragmata был добавлен костюм Mega Man."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/2cf45122337e6/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-16T07:32:15.793343+00:00",
+    "category": "business",
+    "reason": "Capcom сообщает о трёх миллионах проданных копий Pragmata — важный коммерческий рубеж для новой IP.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-16T14:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-16T10:31:04.596727+03:00",
+    "updated_at": "2026-12-16T07:32:53.667608+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "544d6fbf5180",
+      "title": "Gamefam: Roblox attracts 138m DAUs in 2026, up 102% over three years",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years",
+      "published_at": "Tue, 15 Dec 2026 14:07:20 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/roblox_tXvZOEK.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Roblox reached 138 million daily active users (DAUs) in 2026, representing a 102% increase over three years, according to a recent report from native Roblox studio Gamefam.</p> <p><a",
+      "image_url": "https://assetsio.gnwcdn.com/roblox_tXvZOEK.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Roblox достиг 138 миллионов активных пользователей в день в 2026 году, согласно отчету Gamefam",
+      "body": "Согласно отчету Gamefam, в 2026 году Roblox достиг 138 миллионов ежедневных активных пользователей, что на 102% больше по сравнению с 2023 годом. Азиатско-Тихоокеанский регион составил 30,4% пользователей, остальной мир — 29%, Европа — 23,2%, а США и Канада — 17,4%. Более одной трети игроков были в возрасте от 13 до 17 лет, 34% — младше 13, и 29% — старше 18. В 2026 году пользователи проводили в Roblox в среднем более 2,7 часа в день. Гендиректор Gamefam Рикардо Брисено прогнозирует, что в 2027 году Roblox вернётся к стабильному росту, впервые за два года; он также допускает, что новые политики безопасности могли повлиять на прирост пользователей в этом году."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/roblox_tXvZOEK.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-16T07:32:33.591606+00:00",
+    "category": "business",
+    "reason": "Roblox достиг 138 млн DAU в 2026 году, рост на 102% за три года — крупный показатель масштаба платформы.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-16T15:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-16T10:31:04.596727+03:00",
+    "updated_at": "2026-12-16T07:32:53.678572+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "1f15721abc7c",
+      "title": "'If you’re a minority or a woman, they've got chainsaws out' Saros lead actor says harassment may halt his work in games",
+      "source": "Game Developer",
+      "url": "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-",
+      "published_at": "Tue, 15 Dec 2026 19:10:07 GMT",
+      "snippet": "Actor Rahul Kohli states that the community response to his casting in Housemarque's latest title has made him reconsider acting in video games.",
+      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt1d0aeb7c71378e88/69ea5a2ba8e44f7d51a23e51/saroskeyartfeatured.jpg?width=720&quality=80&disable=upscale"
+    },
+    "draft": {
+      "headline": "Актёр Рахул Кохли говорит о негативе в игровом сообществе после своей роли в Saros",
+      "body": "Актёр Рахул Кохли в интервью Polygon сообщил, что негативный отклик сообщества на его роль Арджуна в игре Saros от Housemarque заставил его пересмотреть участие в видеоиграх. После анонса игры он столкнулся с критикой от части аудитории, которая возражала против небелого главного героя. Кохли, который был номинирован на The Game Awards за свою работу, отметил, что игровое сообщество стало «полем боя», где меньшинства и женщины подвергаются ещё большей агрессии, что приводит к необходимости оправдывать своё существование. Он подчеркнул, что делает свою работу для аудитории, и такой подход отбивает желание продолжать карьеру в индустрии игр."
+    },
+    "image": {
+      "url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt1d0aeb7c71378e88/69ea5a2ba8e44f7d51a23e51/saroskeyartfeatured.jpg?disable=upscale&width=1200&height=630&fit=crop",
+      "source": "og",
+      "attribution": "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-16T07:32:53.647130+00:00",
+    "category": "other",
+    "reason": "Актёр Рахул Кохли говорит, что харассмент из-за кастинга может заставить его отказаться от работы в играх — значимая история об индустрии и сообществе.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-16T15:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-16T10:31:04.596727+03:00",
+    "updated_at": "2026-12-16T07:32:53.689428+00:00",
     "feedback": "auto"
   }
 ]

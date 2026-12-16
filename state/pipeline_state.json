@@ -148,7 +148,8 @@
     "https://www.videogameschronicle.com/features/interviews/witcher-4-director-on-keeping-lady-gaga-secret/",
     "https://www.nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down",
     "https://dtf.ru/games/5474188-remeik-knights-of-the-old-republic-obnovit-put-temnoy-storony?from=rss",
-    "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes"
+    "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
+    "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure"
   ],
   "published": [
     {
@@ -738,31 +739,22 @@
     {
       "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
       "published_at": "2026-12-16T06:45:25.589538+00:00"
+    },
+    {
+      "url": "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure",
+      "published_at": "2026-12-16T07:31:04.568338+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure",
     "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold",
     "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
     "https://www.gamesradar.com/games/analyst-predicts-microsoft-will-kick-off-plans-to-spin-off-xbox-in-2027/",
-    "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai"
+    "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
+    "https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone",
+    "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years",
+    "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-"
   ],
   "rejected": [
-    {
-      "url": "https://www.gamespot.com/articles/the-witcher-4-dev-discusses-moving-on-from-geralt/",
-      "rejected_at": "2026-12-15T07:05:27.477674+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/the-witcher-4-dev-discusses-moving-on-from-geralt/"
-    },
-    {
-      "url": "https://www.gamespot.com/articles/giving-kotor-remakes-protagonist-a-voice-took-trust-and-a-lot-of-text-messages/",
-      "rejected_at": "2026-12-15T07:05:27.477674+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/giving-kotor-remakes-protagonist-a-voice-took-trust-and-a-lot-of-text-messages/"
-    },
-    {
-      "url": "https://www.gamespot.com/articles/kotor-remake-does-not-use-genai-dev-claims-only-humans/",
-      "rejected_at": "2026-12-15T07:31:06.956826+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/kotor-remake-does-not-use-genai-dev-claims-only-humans/"
-    },
     {
       "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
       "rejected_at": "2026-12-15T08:16:13.808051+00:00",
@@ -817,21 +809,14 @@
       "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
       "rejected_at": "2026-12-16T06:45:30.291147+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.dexerto.com/gaming/nintendo-announces-banning-on-copycat-games-on-the-eshop-3436876/",
+      "rejected_at": "2026-12-16T07:31:09.575542+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
-    {
-      "candidate": {
-        "id": "746390e57a28",
-        "title": "Nintendo announces banning on “copycat” games on the eShop",
-        "source": "Dexerto",
-        "url": "https://www.dexerto.com/gaming/nintendo-announces-banning-on-copycat-games-on-the-eshop-3436876/",
-        "published_at": "Tue, 15 Dec 2026 17:35:43 GMT",
-        "snippet": "Roblox gave developers a day’s notice before pre-roll ads hit free-to-play games, and there’s no way to opt out.",
-        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/10/Nintendo-is-hiring-someone-to-preserve-old-consoles-games.jpg?width=1080&quality=75&format=auto"
-      },
-      "added_at": "2026-12-16T06:45:30.291147+00:00"
-    },
     {
       "candidate": {
         "id": "3273457b64f6",
@@ -842,7 +827,31 @@
         "snippet": "<img src=\"https://www.videogameschronicle.com/files/2023/11/beyond-good-evil-20th-anniversary-edition-cropped.jpg\" /> Creative Assembly VP Roger Collum will oversee Ubisoft's Creative House 4",
         "image_url": null
       },
-      "added_at": "2026-12-16T06:45:30.291147+00:00"
+      "added_at": "2026-12-16T07:31:09.575542+00:00"
+    },
+    {
+      "candidate": {
+        "id": "56d3ec380adc",
+        "title": "JRPG dev Falcom cracks down on \"unofficial translations\"",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/jrpg/jrpg-dev-falcom-cracks-down-on-unofficial-translations-telling-fans-to-quit-it-with-the-unauthorized-distribution-of-copyrighted-materials/",
+        "published_at": "Tue, 15 Dec 2026 23:28:28 +0000",
+        "snippet": "\"Nihon Falcom has not granted permission for these activities\"",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/VitZ6TXG8yQR57bcTdSAKA-1920-80.jpg"
+      },
+      "added_at": "2026-12-16T07:31:09.575542+00:00"
+    },
+    {
+      "candidate": {
+        "id": "937a7582d60a",
+        "title": "Студия авторов Splitgate переключится на создание «законченных игр»",
+        "source": "DTF",
+        "url": "https://dtf.ru/gameindustry/5476250-studia-1047-games-sozdanie-zakonchennykh-igr?from=rss",
+        "published_at": "Wed, 16 Dec 2026 10:23:01 +0300",
+        "snippet": "И сделает свой недавний шутер Empulse бесплатным. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/762b4854-2367-578f-b1b6-5527b5e06484/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/762b4854-2367-578f-b1b6-5527b5e06484/"
+      },
+      "added_at": "2026-12-16T07:31:09.575542+00:00"
     },
     {
       "candidate": {
@@ -854,43 +863,31 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/84LOIU-_CqVhwUam.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Roblox has begun introducing pre-roll ads in free-to-play games for a limited group of mobile users.</p> <p><a href=\"https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in",
         "image_url": "https://assetsio.gnwcdn.com/84LOIU-_CqVhwUam.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-16T06:45:30.291147+00:00"
+      "added_at": "2026-12-16T07:31:09.575542+00:00"
     },
     {
       "candidate": {
-        "id": "1f15721abc7c",
-        "title": "'If you’re a minority or a woman, they've got chainsaws out' Saros lead actor says harassment may halt his work in games",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-",
-        "published_at": "Tue, 15 Dec 2026 19:10:07 GMT",
-        "snippet": "Actor Rahul Kohli states that the community response to his casting in Housemarque's latest title has made him reconsider acting in video games.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt1d0aeb7c71378e88/69ea5a2ba8e44f7d51a23e51/saroskeyartfeatured.jpg?width=720&quality=80&disable=upscale"
+        "id": "4ae209bd7347",
+        "title": "Fire Emblem: Fortune's Weave (Version 1.2.0) Now Live, Here Are The Full Patch Notes",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-version-1-2-0-now-live-here-are-the-full-patch-notes",
+        "published_at": "Wed, 16 Dec 2026 01:25:00 GMT",
+        "snippet": "<p><strong>Wave 2 and free content added.</strong></p><p>The Switch 2 exclusive <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/fire-emblem-fortunes-weave\">Fire Emblem: Fortune's Weave</a> has today received an new update, bumping it up to <strong>Version 1.2.0</strong>.</p><p>As previ",
+        "image_url": "https://images.nintendolife.com/2d813fbb7eec5/large.jpg"
       },
-      "added_at": "2026-12-16T06:45:30.291147+00:00"
+      "added_at": "2026-12-16T07:31:09.575542+00:00"
     },
     {
       "candidate": {
-        "id": "544d6fbf5180",
-        "title": "Gamefam: Roblox attracts 138m DAUs in 2026, up 102% over three years",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years",
-        "published_at": "Tue, 15 Dec 2026 14:07:20 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/roblox_tXvZOEK.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Roblox reached 138 million daily active users (DAUs) in 2026, representing a 102% increase over three years, according to a recent report from native Roblox studio Gamefam.</p> <p><a",
-        "image_url": "https://assetsio.gnwcdn.com/roblox_tXvZOEK.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "id": "16643c205466",
+        "title": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai",
+        "published_at": "Tue, 15 Dec 2026 11:20:00 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/kotor-remake-hk-47-screen-1.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Developers of the upcoming Star Wars: Knights of The Old Republic Remake have said they're not using generative-AI in making the game, which includes art and asset-creat",
+        "image_url": "https://assetsio.gnwcdn.com/kotor-remake-hk-47-screen-1.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-16T06:45:30.291147+00:00"
-    },
-    {
-      "candidate": {
-        "id": "a07d95ce29af",
-        "title": "Tainted Grail: A King Foretold Reveal Trailer Released",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/tainted-grail-a-king-foretold-reveal-trailer-released/",
-        "published_at": "Tue, 15 Dec 2026 20:05:04 +0000",
-        "snippet": "<p>An official announcement trailer for Tainted Grail: A King Foretold has been revealed. It is the final game in series, coming Spring 2027.</p> <p>The post <a href=\"https://insider-gaming.com/tainted-grail-a-king-foretold-reveal-trailer-released/\">Tainted Grail: A King Foretold Reveal Trailer Rele",
-        "image_url": null
-      },
-      "added_at": "2026-12-16T06:45:30.291147+00:00"
+      "added_at": "2026-12-16T07:31:09.575542+00:00"
     }
   ]
 }

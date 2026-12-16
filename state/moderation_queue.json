@@ -5463,12 +5463,12 @@
     "approved_at": "2026-12-16T06:47:11.483200+00:00",
     "category": "business",
     "reason": "Заявление CCO Epic о возможностях ИИ на уровне GTA 6 на фоне бунта сообщества Fortnite против генеративного ИИ — горячая тема индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-16T17:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-16T09:45:25.613620+03:00",
-    "updated_at": "2026-12-16T10:31:02.858319+00:00",
+    "updated_at": "2026-12-16T15:00:47.457855+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {

@@ -155,7 +155,8 @@
     "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold",
     "https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone",
     "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years",
-    "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-"
+    "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-",
+    "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai"
   ],
   "published": [
     {
@@ -773,10 +774,13 @@
     {
       "url": "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-",
       "published_at": "2026-12-16T13:31:03.559178+00:00"
+    },
+    {
+      "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
+      "published_at": "2026-12-16T15:00:47.454573+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
     "https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in-free-to-play-games-for-small-number-of-mobile-users"
   ],
   "rejected": [

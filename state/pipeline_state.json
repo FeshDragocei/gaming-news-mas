@@ -735,23 +735,13 @@
       "published_at": "2026-12-15T14:58:52.482421+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
+    "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure",
+    "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold",
+    "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6"
+  ],
   "rejected": [
-    {
-      "url": "https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
-      "rejected_at": "2026-12-15T06:00:25.397952+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
-      "rejected_at": "2026-12-15T06:00:25.397952+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://insider-gaming.com/tarkov-back-online-after-outage-maintenance/",
-      "rejected_at": "2026-12-15T06:00:25.397952+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.gamespot.com/articles/the-witcher-4-dev-discusses-moving-on-from-geralt/",
       "rejected_at": "2026-12-15T07:05:27.477674+00:00",
@@ -771,9 +761,87 @@
       "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
       "rejected_at": "2026-12-15T08:16:13.808051+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/xbox-will-begin-spin-off-process-in-2027-analyst-predicts/",
+      "rejected_at": "2026-12-16T06:00:27.535441+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/xbox-will-begin-spin-off-process-in-2027-analyst-predicts/"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/nintendo-to-copycat-games-on-the-eshop-gtfo/",
+      "rejected_at": "2026-12-16T06:00:27.535441+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/nintendo-to-copycat-games-on-the-eshop-gtfo/"
+    },
+    {
+      "url": "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence",
+      "rejected_at": "2026-12-16T06:00:27.535441+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/",
+      "rejected_at": "2026-12-16T06:00:27.535441+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://insider-gaming.com/watch-dogs-legion-is-set-to-return-with-a-directors-cut-including-new-content/",
+      "rejected_at": "2026-12-16T06:00:27.535441+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
+      "rejected_at": "2026-12-16T06:00:27.535441+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
+    {
+      "candidate": {
+        "id": "246e13a56f78",
+        "title": "Pragmata Has Just Hit Another Sales Milestone",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone",
+        "published_at": "Wed, 16 Dec 2026 03:15:00 GMT",
+        "snippet": "<p><strong>Three million sales and counting.</strong></p><p></p><p>Capcom has delivered an outstanding lineup of games in 2026, and one of the many highlights was its new IP <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/pragmata\">Pragmata</a>.</p><p>Read the <a href=\"https://www.nint",
+        "image_url": "https://images.nintendolife.com/2cf45122337e6/large.jpg"
+      },
+      "added_at": "2026-12-16T06:00:27.535441+00:00"
+    },
+    {
+      "candidate": {
+        "id": "1f15721abc7c",
+        "title": "'If you’re a minority or a woman, they've got chainsaws out' Saros lead actor says harassment may halt his work in games",
+        "source": "Game Developer",
+        "url": "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-",
+        "published_at": "Tue, 15 Dec 2026 19:10:07 GMT",
+        "snippet": "Actor Rahul Kohli states that the community response to his casting in Housemarque's latest title has made him reconsider acting in video games.",
+        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt1d0aeb7c71378e88/69ea5a2ba8e44f7d51a23e51/saroskeyartfeatured.jpg?width=720&quality=80&disable=upscale"
+      },
+      "added_at": "2026-12-16T06:00:27.535441+00:00"
+    },
+    {
+      "candidate": {
+        "id": "51732db5c6c4",
+        "title": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
+        "published_at": "Tue, 15 Dec 2026 19:07:27 +0000",
+        "snippet": "\"Game development is a completely different world to how it was six months ago,\" says Facepunch Studios founder Garry Newman.",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-1920-80.jpg"
+      },
+      "added_at": "2026-12-16T06:00:27.535441+00:00"
+    },
+    {
+      "candidate": {
+        "id": "a07d95ce29af",
+        "title": "Tainted Grail: A King Foretold Reveal Trailer Released",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/tainted-grail-a-king-foretold-reveal-trailer-released/",
+        "published_at": "Tue, 15 Dec 2026 20:05:04 +0000",
+        "snippet": "<p>An official announcement trailer for Tainted Grail: A King Foretold has been revealed. It is the final game in series, coming Spring 2027.</p> <p>The post <a href=\"https://insider-gaming.com/tainted-grail-a-king-foretold-reveal-trailer-released/\">Tainted Grail: A King Foretold Reveal Trailer Rele",
+        "image_url": null
+      },
+      "added_at": "2026-12-16T06:00:27.535441+00:00"
+    },
     {
       "candidate": {
         "id": "3482133ae131",
@@ -784,19 +852,19 @@
         "snippet": "«Чистый, без монтажа, в прямом эфире». <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/35f45130-5f99-5b7f-937e-b471da60ecb1/-/resize/1300/\" width=\"1280\" />",
         "image_url": "https://leonardo.osnova.io/35f45130-5f99-5b7f-937e-b471da60ecb1/"
       },
-      "added_at": "2026-12-15T09:00:26.670704+00:00"
+      "added_at": "2026-12-16T06:00:27.535441+00:00"
     },
     {
       "candidate": {
-        "id": "251e93ff7321",
-        "title": "Nintendo To Copycat Games On The eShop: GTFO",
-        "source": "GameSpot",
-        "url": "https://www.gamespot.com/articles/nintendo-to-copycat-games-on-the-eshop-gtfo/",
-        "published_at": "Mon, 14 Dec 2026 18:56:46 +0000",
-        "snippet": "<p class=\"wp-block-paragraph\">Nintendo has seemingly updated its content guidelines for developers with the aim of cracking down on copycat games on the eShop.</p> <p class=\"wp-block-paragraph\"><a href=\"https://www.linkedin.com/posts/simoncarless_weve-been-talking-at-gamediscoverco-about-activity-75",
-        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/eshop.png?w=300"
+        "id": "3662e92f1fc9",
+        "title": "Ubisoft appoints Roger Collum as General Manager of Creative House 4, completing leadership lineup for new structure",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4-completing-leadership-lineup-for-new-structure",
+        "published_at": "Tue, 15 Dec 2026 17:00:30 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/new_ubisoft_logo.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Ubisoft has announced the appointment of Roger Collum as General Manager of Creative House 4, the business unit it created earlier this year to oversee Anno, Beyond Good & Evil, M",
+        "image_url": "https://assetsio.gnwcdn.com/new_ubisoft_logo.webp?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-15T09:00:26.670704+00:00"
+      "added_at": "2026-12-16T06:00:27.535441+00:00"
     },
     {
       "candidate": {
@@ -808,19 +876,7 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/84LOIU-_CqVhwUam.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Roblox has begun introducing pre-roll ads in free-to-play games for a limited group of mobile users.</p> <p><a href=\"https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in",
         "image_url": "https://assetsio.gnwcdn.com/84LOIU-_CqVhwUam.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-15T09:00:26.670704+00:00"
-    },
-    {
-      "candidate": {
-        "id": "3ad071b91eb4",
-        "title": "Mass Effect's male Commander Shepard says \"it's been wonderful\" seeing Save Mass Effect movement",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/mass-effect/mass-effects-male-commander-shepard-says-in-the-face-of-biowares-closure-its-been-wonderful-to-watch-mass-effect-fans-coming-together-for-save-mass-effect/",
-        "published_at": "Mon, 14 Dec 2026 22:02:23 +0000",
-        "snippet": "Shepard himself is behind the #SaveMassEffect wave",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/fEdmdSWuCDdYumTt6ikdwi-1920-80.jpg"
-      },
-      "added_at": "2026-12-15T09:00:26.670704+00:00"
+      "added_at": "2026-12-16T06:00:27.535441+00:00"
     },
     {
       "candidate": {
@@ -832,31 +888,31 @@
         "snippet": "Embers of the Everbright is the gacha RPG's biggest update yet.",
         "image_url": "https://cdn.mos.cms.futurecdn.net/43CqhJmRfEZevLuLQu7JKA-1920-80.jpg"
       },
-      "added_at": "2026-12-15T09:00:26.670704+00:00"
+      "added_at": "2026-12-16T06:00:27.535441+00:00"
     },
     {
       "candidate": {
-        "id": "8e9ad08bc056",
-        "title": "Sega is asking fans to vote for its 10 ‘Selected Titles’ for 2027, to decide which classic IPs get new merch and events",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/sega-is-asking-fans-to-vote-for-its-10-selected-titles-for-2027-to-decide-which-classic-ips-get-new-merch-and-events/",
-        "published_at": "Mon, 14 Dec 2026 12:18:18 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/sega-poll.jpg\" /> 2026's Selected Titles included Out Run, Streets of Rage and Nights",
-        "image_url": null
+        "id": "3ad071b91eb4",
+        "title": "Mass Effect's male Commander Shepard says \"it's been wonderful\" seeing Save Mass Effect movement",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/mass-effect/mass-effects-male-commander-shepard-says-in-the-face-of-biowares-closure-its-been-wonderful-to-watch-mass-effect-fans-coming-together-for-save-mass-effect/",
+        "published_at": "Mon, 14 Dec 2026 22:02:23 +0000",
+        "snippet": "Shepard himself is behind the #SaveMassEffect wave",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/fEdmdSWuCDdYumTt6ikdwi-1920-80.jpg"
       },
-      "added_at": "2026-12-15T09:00:26.670704+00:00"
+      "added_at": "2026-12-16T06:00:27.535441+00:00"
     },
     {
       "candidate": {
-        "id": "c30f295c8e7c",
-        "title": "New games showcase Discovery Games Week to take place in February 2027",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027",
-        "published_at": "Mon, 14 Dec 2026 17:00:00 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Discovery-Days-article-header-1200x630.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>A new event has been announced to fill the gap left by the <a href=\"https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-dela",
-        "image_url": "https://assetsio.gnwcdn.com/Discovery-Days-article-header-1200x630.png?width=690&quality=85&format=jpg&auto=webp"
+        "id": "acddb6d2161c",
+        "title": "CD Projekt Red says it's \"too early\" to say if The Witcher 4 will be on Switch 2",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/the-witcher/cd-projekt-red-says-its-too-early-to-say-if-the-witcher-4-will-be-on-switch-2-but-we-want-our-releases-to-reach-the-broadest-possible-audiences/",
+        "published_at": "Wed, 16 Dec 2026 00:53:29 +0000",
+        "snippet": "The Witcher 4's Game Awards trailer didn't include a Switch 2 logo",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/b8nyaGhHxxyrYLuenzgzej-1920-80.jpg"
       },
-      "added_at": "2026-12-15T09:00:26.670704+00:00"
+      "added_at": "2026-12-16T06:00:27.535441+00:00"
     }
   ]
 }

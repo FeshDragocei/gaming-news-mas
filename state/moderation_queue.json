@@ -5254,5 +5254,149 @@
     "created_at": "2026-12-15T12:00:22.118505+03:00",
     "updated_at": "2026-12-15T14:58:52.485149+00:00",
     "feedback": "min interval: 0.0 min < 15"
+  },
+  {
+    "candidate": {
+      "id": "e1344ea5f6e1",
+      "title": "The Rockstar employment tribunal: when might we hear a verdict, what happens next, and what could its outcomes mean?",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
+      "published_at": "Tue, 15 Dec 2026 15:43:10 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/iwgb-rockstar-tribunal.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>A year ago, <a href=\"https://www.eurogamer.net/gta-6-developer-rockstar-accused-of-union-busting-after-it-fires-dozens-of-developers\">34 people were suddenly fired from Grand",
+      "image_url": "https://assetsio.gnwcdn.com/iwgb-rockstar-tribunal.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Ожидание вердикта трудового трибунала Rockstar: возможные исходы и их последствия",
+      "body": "В Глазго завершился трудовой трибунал, в котором 23 бывших сотрудника Rockstar из 34 уволенных оспаривают свои увольнения, утверждая, что они стали жертвами преследования за профсоюзную деятельность. Rockstar, в свою очередь, утверждает, что уволенные сотрудники допустили грубые нарушения, включая утечку конфиденциальной информации. Ожидается, что вердикт может быть вынесен до Рождества, но более вероятно — в январе. Юрист считает, что победа Rockstar более вероятна, что может негативно сказаться на бюджете профсоюза IWGB и сделать другие профсоюзы более осторожными в своих действиях. В случае победы сотрудников это могло бы стать прецедентом для профсоюзного движения в игровой индустрии. Также существует риск апелляций с обеих сторон, что может затянуть процесс."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/iwgb-rockstar-tribunal.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-16T06:02:18.753876+00:00",
+    "category": "business",
+    "reason": "Разбор возможных исходов трудового трибунала Rockstar вокруг уволенных сотрудников — крупная юридическая история, связанная с GTA 6 и обвинениями в борьбе с профсоюзами.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-16T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-16T09:00:23.023398+03:00",
+    "updated_at": "2026-12-16T06:04:12.394836+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "a92ecb006f2c",
+      "title": "Power Rangers: Battle for the Grid and ChronoBlade studio nWay announces closure",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure",
+      "published_at": "Tue, 15 Dec 2026 10:52:20 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/power-rangers_Nh4L9Cf.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Power Rangers: Battle for the Grid and ChronoBlade developer nWay is closing after 15 years.</p> <p><a href=\"https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-an",
+      "image_url": "https://assetsio.gnwcdn.com/power-rangers_Nh4L9Cf.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Студия nWay, разработавшая Power Rangers, закрывается после 15 лет работы",
+      "body": "Стив Куроки, генеральный директор студии nWay, объявил о закрытии компании в LinkedIn. Студия из Сан-Франциско, известная разработкой игр Power Rangers: Battle for the Grid и Legacy Wars, прекратит онлайн-сервисы для обеих игр. Legacy Wars функционировала в течение девяти лет и набрала около 120 миллионов загрузок. nWay была основана в 2011 году и в 2020 году была приобретена Animoca Brands, после чего компания сместила фокус на разработку игр в области Web3 и NFT, включая проект Wreck League. В ходе своей работы nWay также сотрудничала с Capcom, создавая контент для Street Fighter."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/power-rangers_Nh4L9Cf.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-16T06:02:33.802942+00:00",
+    "category": "business",
+    "reason": "Закрытие студии nWay после 15 лет работы и делистинг Power Rangers — заметное событие для индустрии и фанатов файтингов.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-16T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-16T09:00:23.023398+03:00",
+    "updated_at": "2026-12-16T06:04:12.406102+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "3f27ea1c03e9",
+      "title": "007 First Light reaches over 5 million copies sold",
+      "source": "Game Developer",
+      "url": "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold",
+      "published_at": "Tue, 15 Dec 2026 16:31:00 GMT",
+      "snippet": "IO Interactive's James Bond title hits a major milestone before the end of the year.",
+      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt29dd4b5d48c1fd8d/6a197e638bc1ea7b224df755/Bond_Header.png?width=720&quality=80&disable=upscale"
+    },
+    "draft": {
+      "headline": "IO Interactive сообщила о продажах 007 First Light свыше 5 миллионов копий",
+      "body": "Студия IO Interactive объявила о том, что их игра 007 First Light, выпущенная в 2026 году, преодолела отметку в 5 миллионов проданных копий. Игра была номинирована на премию «Игра года» на The Game Awards. В ходе церемонии студия анонсировала будущее DLC, в том числе новую миссию под названием 00 Mission, в которой примут участие рэпер Doja Cat и Ленни Кравиц, вновь исполняющий роль Bawma."
+    },
+    "image": {
+      "url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt29dd4b5d48c1fd8d/6a197e638bc1ea7b224df755/Bond_Header.png?disable=upscale&width=1200&height=630&fit=crop",
+      "source": "og",
+      "attribution": "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-16T06:02:49.431363+00:00",
+    "category": "business",
+    "reason": "007 First Light от IO Interactive преодолела отметку в 5 миллионов проданных копий — крупный коммерческий успех большого релиза.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-16T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-16T09:00:23.023398+03:00",
+    "updated_at": "2026-12-16T06:04:12.417100+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "6d0cda316ae0",
+      "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "published_at": "Tue, 15 Dec 2026 11:07:40 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/cloud-storage.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>We're closing in on the release date of the final part of the <a href=\"https://www.eurogamer.net/final-fantasy-7-remake-review-a-faithful-remake-with-a-few-missteps-along-the-way\">Fin",
+      "image_url": "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Системные требования Final Fantasy 7 Revelation: 250 ГБ на SSD для ПК",
+      "body": "Системные требования для Final Fantasy 7 Revelation, который выйдет 8 апреля 2027 года на Xbox Series X/S, PlayStation 5, PC и Nintendo Switch 2, требуют значительного объема памяти. В частности, для установки игры на ПК потребуется не менее 250 ГБ свободного места на SSD. Это данные для версии на ПК, и размеры могут варьироваться на других платформах. Например, Final Fantasy 7 Rebirth занимает около 170 ГБ на Xbox и 150 ГБ на PS5.\n\nДля достижения 60 fps при разрешении 4K на высоких настройках пользователям потребуется видеокарта RX 7900 XTX или RTX 5070 Ti. Кроме того, после релиза планируется выпустить два бонусных DLC, которые будут по размеру схожи с Intermission для Remake, как сообщил директор игры Наоки Хамагучи."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-16T06:03:38.887482+00:00",
+    "category": "hardware",
+    "reason": "Системные требования Final Fantasy 7 Revelation с 250 ГБ SSD — заметная деталь для ожидаемого крупного релиза и владельцев консолей и ПК.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-16T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-16T09:00:23.023398+03:00",
+    "updated_at": "2026-12-16T06:04:12.428339+00:00",
+    "feedback": "auto"
   }
 ]

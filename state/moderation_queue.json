@@ -5283,12 +5283,12 @@
     "approved_at": "2026-12-16T06:02:18.753876+00:00",
     "category": "business",
     "reason": "Разбор возможных исходов трудового трибунала Rockstar вокруг уволенных сотрудников — крупная юридическая история, связанная с GTA 6 и обвинениями в борьбе с профсоюзами.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-16T09:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-16T09:00:23.023398+03:00",
-    "updated_at": "2026-12-16T06:04:12.394836+00:00",
+    "updated_at": "2026-12-16T06:45:25.594632+00:00",
     "feedback": "auto"
   },
   {
@@ -5397,6 +5397,78 @@
     "human_rewrites": 0,
     "created_at": "2026-12-16T09:00:23.023398+03:00",
     "updated_at": "2026-12-16T06:04:12.428339+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "d59cc709d5f4",
+      "title": "Analyst predicts Microsoft will \"kick off plans to spin off Xbox\" in 2027",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/analyst-predicts-microsoft-will-kick-off-plans-to-spin-off-xbox-in-2027/",
+      "published_at": "Tue, 15 Dec 2026 22:14:32 +0000",
+      "snippet": "\"The groundwork for that is already happening\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/mm3HQX5Sh5mqbuZTgfGBsn-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Аналитик: Microsoft начнёт планировать выделение Xbox в 2027 году",
+      "body": "Аналитик Rhys Elliott предсказывает, что в 2027 году Microsoft начнёт подготовку к выделению Xbox в отдельную компанию. Это заявление сделано на фоне текущих изменений в компании, включая увольнения и закрытие студий. Новый CEO Asha Sharma подчеркивает, что Xbox не выставлен на продажу, однако слухи о возможном выделении продолжают циркулировать. Elliott считает, что Microsoft должна начать рассматривать Xbox как издателя, а не как бизнес по производству консолей. Он также отмечает, что реального выделения Xbox не стоит ожидать раньше 2028 года. В настоящее время Xbox уже ведёт работу по адаптации своей стратегии, включая сокращение затрат и оптимизацию структуры."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/mm3HQX5Sh5mqbuZTgfGBsn-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/analyst-predicts-microsoft-will-kick-off-plans-to-spin-off-xbox-in-2027/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-16T06:46:33.181151+00:00",
+    "category": "business",
+    "reason": "Прогноз аналитика о выделении Xbox из Microsoft в 2027 году — резонансная тема для всей индустрии, но пока не подтверждённая.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-16T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-16T09:45:25.613620+03:00",
+    "updated_at": "2026-12-16T06:47:13.171608+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "309de2af3fc3",
+      "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
+      "published_at": "Tue, 15 Dec 2026 11:28:50 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/Fortnite-GTA-6.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/games/fortnite\">Fortnite</a> creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his be",
+      "image_url": "https://assetsio.gnwcdn.com/Fortnite-GTA-6.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "CCO Epic Games считает, что возможности ИИ на уровне GTA 6 достижимы",
+      "body": "Директор по креативным вопросам Epic Games Даниэль Фогель заявил, что функции, используемые в Grand Theft Auto 6, могут быть достигнуты с помощью генеративного ИИ. Он отметил, что механические аспекты создания игры, такие как масштаб мира и взаимодействие с контентом, будут легко генерироваться благодаря текущему развитию технологий. Это заявление прозвучало на фоне недовольства сообщества Fortnite, которое выступает против использования генеративного ИИ в игре. Игроки требуют, чтобы в Fortnite не было «AI slop», однако Epic продолжает внедрять эту технологию, что вызывает критику, в том числе от известных личностей, таких как стример Ninja."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/Fortnite-GTA-6.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-16T06:47:11.483200+00:00",
+    "category": "business",
+    "reason": "Заявление CCO Epic о возможностях ИИ на уровне GTA 6 на фоне бунта сообщества Fortnite против генеративного ИИ — горячая тема индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-16T12:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-16T09:45:25.613620+03:00",
+    "updated_at": "2026-12-16T06:47:13.185051+00:00",
     "feedback": "auto"
   }
 ]

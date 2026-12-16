@@ -147,7 +147,8 @@
     "https://www.videogameschronicle.com/features/wuthering-waves-4-0-adds-mechs-underwater-worlds-and-a-year-long-story/",
     "https://www.videogameschronicle.com/features/interviews/witcher-4-director-on-keeping-lady-gaga-secret/",
     "https://www.nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down",
-    "https://dtf.ru/games/5474188-remeik-knights-of-the-old-republic-obnovit-put-temnoy-storony?from=rss"
+    "https://dtf.ru/games/5474188-remeik-knights-of-the-old-republic-obnovit-put-temnoy-storony?from=rss",
+    "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes"
   ],
   "published": [
     {
@@ -733,13 +734,18 @@
     {
       "url": "https://dtf.ru/games/5474188-remeik-knights-of-the-old-republic-obnovit-put-temnoy-storony?from=rss",
       "published_at": "2026-12-15T14:58:52.482421+00:00"
+    },
+    {
+      "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
+      "published_at": "2026-12-16T06:45:25.589538+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
     "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure",
     "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold",
-    "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6"
+    "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+    "https://www.gamesradar.com/games/analyst-predicts-microsoft-will-kick-off-plans-to-spin-off-xbox-in-2027/",
+    "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai"
   ],
   "rejected": [
     {
@@ -791,80 +797,52 @@
       "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
       "rejected_at": "2026-12-16T06:00:27.535441+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/world-of-warcraft-is-slowing-down-its-patch-cycles-as-blizzard-delays-major-update/",
+      "rejected_at": "2026-12-16T06:45:30.291147+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/world-of-warcraft-is-slowing-down-its-patch-cycles-as-blizzard-delays-major-update/"
+    },
+    {
+      "url": "https://dtf.ru/gameindustry/5476153-prodazhi-pragmata-ot-capcom?from=rss",
+      "rejected_at": "2026-12-16T06:45:30.291147+00:00",
+      "reason": "article too short"
+    },
+    {
+      "url": "https://www.gamesradar.com/games/fps/splitgate-co-founders-explain-their-four-failed-fps-launches-and-why-theyve-laid-off-90-percent-of-their-studio-we-are-really-proud-of-the-things-our-team-built-but-we-also-made-a-lot-of-mistakes/",
+      "rejected_at": "2026-12-16T06:45:30.291147+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
+      "rejected_at": "2026-12-16T06:45:30.291147+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "246e13a56f78",
-        "title": "Pragmata Has Just Hit Another Sales Milestone",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone",
-        "published_at": "Wed, 16 Dec 2026 03:15:00 GMT",
-        "snippet": "<p><strong>Three million sales and counting.</strong></p><p></p><p>Capcom has delivered an outstanding lineup of games in 2026, and one of the many highlights was its new IP <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/pragmata\">Pragmata</a>.</p><p>Read the <a href=\"https://www.nint",
-        "image_url": "https://images.nintendolife.com/2cf45122337e6/large.jpg"
+        "id": "746390e57a28",
+        "title": "Nintendo announces banning on “copycat” games on the eShop",
+        "source": "Dexerto",
+        "url": "https://www.dexerto.com/gaming/nintendo-announces-banning-on-copycat-games-on-the-eshop-3436876/",
+        "published_at": "Tue, 15 Dec 2026 17:35:43 GMT",
+        "snippet": "Roblox gave developers a day’s notice before pre-roll ads hit free-to-play games, and there’s no way to opt out.",
+        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/10/Nintendo-is-hiring-someone-to-preserve-old-consoles-games.jpg?width=1080&quality=75&format=auto"
       },
-      "added_at": "2026-12-16T06:00:27.535441+00:00"
+      "added_at": "2026-12-16T06:45:30.291147+00:00"
     },
     {
       "candidate": {
-        "id": "1f15721abc7c",
-        "title": "'If you’re a minority or a woman, they've got chainsaws out' Saros lead actor says harassment may halt his work in games",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-",
-        "published_at": "Tue, 15 Dec 2026 19:10:07 GMT",
-        "snippet": "Actor Rahul Kohli states that the community response to his casting in Housemarque's latest title has made him reconsider acting in video games.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt1d0aeb7c71378e88/69ea5a2ba8e44f7d51a23e51/saroskeyartfeatured.jpg?width=720&quality=80&disable=upscale"
-      },
-      "added_at": "2026-12-16T06:00:27.535441+00:00"
-    },
-    {
-      "candidate": {
-        "id": "51732db5c6c4",
-        "title": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
-        "published_at": "Tue, 15 Dec 2026 19:07:27 +0000",
-        "snippet": "\"Game development is a completely different world to how it was six months ago,\" says Facepunch Studios founder Garry Newman.",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-1920-80.jpg"
-      },
-      "added_at": "2026-12-16T06:00:27.535441+00:00"
-    },
-    {
-      "candidate": {
-        "id": "a07d95ce29af",
-        "title": "Tainted Grail: A King Foretold Reveal Trailer Released",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/tainted-grail-a-king-foretold-reveal-trailer-released/",
-        "published_at": "Tue, 15 Dec 2026 20:05:04 +0000",
-        "snippet": "<p>An official announcement trailer for Tainted Grail: A King Foretold has been revealed. It is the final game in series, coming Spring 2027.</p> <p>The post <a href=\"https://insider-gaming.com/tainted-grail-a-king-foretold-reveal-trailer-released/\">Tainted Grail: A King Foretold Reveal Trailer Rele",
+        "id": "3273457b64f6",
+        "title": "Ubisoft hires Total War boss for Beyond Good & Evil, Rayman, and Prince of Persia division",
+        "source": "VGC",
+        "url": "https://www.videogameschronicle.com/news/ubisoft-hires-total-war-boss-for-beyond-good-evil-rayman-and-prince-of-persia-division/",
+        "published_at": "Tue, 15 Dec 2026 16:45:21 +0000",
+        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2023/11/beyond-good-evil-20th-anniversary-edition-cropped.jpg\" /> Creative Assembly VP Roger Collum will oversee Ubisoft's Creative House 4",
         "image_url": null
       },
-      "added_at": "2026-12-16T06:00:27.535441+00:00"
-    },
-    {
-      "candidate": {
-        "id": "3482133ae131",
-        "title": "Larian покажет больше часа геймплея Divinity 22 апреля 2027 года",
-        "source": "DTF",
-        "url": "https://dtf.ru/games/5473139-larian-pokazhet-geympley-divinity-na-konferentsii-pax-v-bostone?from=rss",
-        "published_at": "Mon, 14 Dec 2026 17:49:55 +0300",
-        "snippet": "«Чистый, без монтажа, в прямом эфире». <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/35f45130-5f99-5b7f-937e-b471da60ecb1/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/35f45130-5f99-5b7f-937e-b471da60ecb1/"
-      },
-      "added_at": "2026-12-16T06:00:27.535441+00:00"
-    },
-    {
-      "candidate": {
-        "id": "3662e92f1fc9",
-        "title": "Ubisoft appoints Roger Collum as General Manager of Creative House 4, completing leadership lineup for new structure",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4-completing-leadership-lineup-for-new-structure",
-        "published_at": "Tue, 15 Dec 2026 17:00:30 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/new_ubisoft_logo.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Ubisoft has announced the appointment of Roger Collum as General Manager of Creative House 4, the business unit it created earlier this year to oversee Anno, Beyond Good & Evil, M",
-        "image_url": "https://assetsio.gnwcdn.com/new_ubisoft_logo.webp?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-16T06:00:27.535441+00:00"
+      "added_at": "2026-12-16T06:45:30.291147+00:00"
     },
     {
       "candidate": {
@@ -876,43 +854,43 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/84LOIU-_CqVhwUam.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Roblox has begun introducing pre-roll ads in free-to-play games for a limited group of mobile users.</p> <p><a href=\"https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in",
         "image_url": "https://assetsio.gnwcdn.com/84LOIU-_CqVhwUam.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-16T06:00:27.535441+00:00"
+      "added_at": "2026-12-16T06:45:30.291147+00:00"
     },
     {
       "candidate": {
-        "id": "d076e6445783",
-        "title": "My hour with Wuthering Waves' big 4.0 update",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/rpg/my-hour-with-wuthering-waves-big-4-0-update/",
-        "published_at": "Mon, 14 Dec 2026 20:21:23 +0000",
-        "snippet": "Embers of the Everbright is the gacha RPG's biggest update yet.",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/43CqhJmRfEZevLuLQu7JKA-1920-80.jpg"
+        "id": "1f15721abc7c",
+        "title": "'If you’re a minority or a woman, they've got chainsaws out' Saros lead actor says harassment may halt his work in games",
+        "source": "Game Developer",
+        "url": "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-",
+        "published_at": "Tue, 15 Dec 2026 19:10:07 GMT",
+        "snippet": "Actor Rahul Kohli states that the community response to his casting in Housemarque's latest title has made him reconsider acting in video games.",
+        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt1d0aeb7c71378e88/69ea5a2ba8e44f7d51a23e51/saroskeyartfeatured.jpg?width=720&quality=80&disable=upscale"
       },
-      "added_at": "2026-12-16T06:00:27.535441+00:00"
+      "added_at": "2026-12-16T06:45:30.291147+00:00"
     },
     {
       "candidate": {
-        "id": "3ad071b91eb4",
-        "title": "Mass Effect's male Commander Shepard says \"it's been wonderful\" seeing Save Mass Effect movement",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/mass-effect/mass-effects-male-commander-shepard-says-in-the-face-of-biowares-closure-its-been-wonderful-to-watch-mass-effect-fans-coming-together-for-save-mass-effect/",
-        "published_at": "Mon, 14 Dec 2026 22:02:23 +0000",
-        "snippet": "Shepard himself is behind the #SaveMassEffect wave",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/fEdmdSWuCDdYumTt6ikdwi-1920-80.jpg"
+        "id": "544d6fbf5180",
+        "title": "Gamefam: Roblox attracts 138m DAUs in 2026, up 102% over three years",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years",
+        "published_at": "Tue, 15 Dec 2026 14:07:20 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/roblox_tXvZOEK.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Roblox reached 138 million daily active users (DAUs) in 2026, representing a 102% increase over three years, according to a recent report from native Roblox studio Gamefam.</p> <p><a",
+        "image_url": "https://assetsio.gnwcdn.com/roblox_tXvZOEK.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-16T06:00:27.535441+00:00"
+      "added_at": "2026-12-16T06:45:30.291147+00:00"
     },
     {
       "candidate": {
-        "id": "acddb6d2161c",
-        "title": "CD Projekt Red says it's \"too early\" to say if The Witcher 4 will be on Switch 2",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/the-witcher/cd-projekt-red-says-its-too-early-to-say-if-the-witcher-4-will-be-on-switch-2-but-we-want-our-releases-to-reach-the-broadest-possible-audiences/",
-        "published_at": "Wed, 16 Dec 2026 00:53:29 +0000",
-        "snippet": "The Witcher 4's Game Awards trailer didn't include a Switch 2 logo",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/b8nyaGhHxxyrYLuenzgzej-1920-80.jpg"
+        "id": "a07d95ce29af",
+        "title": "Tainted Grail: A King Foretold Reveal Trailer Released",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/tainted-grail-a-king-foretold-reveal-trailer-released/",
+        "published_at": "Tue, 15 Dec 2026 20:05:04 +0000",
+        "snippet": "<p>An official announcement trailer for Tainted Grail: A King Foretold has been revealed. It is the final game in series, coming Spring 2027.</p> <p>The post <a href=\"https://insider-gaming.com/tainted-grail-a-king-foretold-reveal-trailer-released/\">Tainted Grail: A King Foretold Reveal Trailer Rele",
+        "image_url": null
       },
-      "added_at": "2026-12-16T06:00:27.535441+00:00"
+      "added_at": "2026-12-16T06:45:30.291147+00:00"
     }
   ]
 }

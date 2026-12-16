@@ -5355,12 +5355,12 @@
     "approved_at": "2026-12-16T06:02:49.431363+00:00",
     "category": "business",
     "reason": "007 First Light от IO Interactive преодолела отметку в 5 миллионов проданных копий — крупный коммерческий успех большого релиза.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-16T13:31:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-16T09:00:23.023398+03:00",
-    "updated_at": "2026-12-16T07:31:04.583094+00:00",
+    "updated_at": "2026-12-16T10:31:02.848806+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {
@@ -5465,11 +5465,11 @@
     "reason": "Заявление CCO Epic о возможностях ИИ на уровне GTA 6 на фоне бунта сообщества Fortnite против генеративного ИИ — горячая тема индустрии.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-16T12:46:00+03:00",
+    "scheduled_at": "2026-12-16T17:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-16T09:45:25.613620+03:00",
-    "updated_at": "2026-12-16T06:47:13.185051+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-16T10:31:02.858319+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {

@@ -5607,12 +5607,12 @@
     "approved_at": "2026-12-16T08:00:55.716304+00:00",
     "category": "business",
     "reason": "Roblox начинает показывать pre-roll рекламу внутри free-to-play игр на мобильных — это изменение монетизации платформы с аудиторией в сотни миллионов, которое затронет и разработчиков, и игроков.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-16T18:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-16T11:00:39.827878+03:00",
-    "updated_at": "2026-12-16T13:31:03.574069+00:00",
+    "updated_at": "2026-12-16T15:45:21.672667+00:00",
     "feedback": "min interval: 0.0 min < 15"
   }
 ]

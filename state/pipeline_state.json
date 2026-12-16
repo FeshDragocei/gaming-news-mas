@@ -752,7 +752,8 @@
     "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
     "https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone",
     "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years",
-    "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-"
+    "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-",
+    "https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in-free-to-play-games-for-small-number-of-mobile-users"
   ],
   "rejected": [
     {
@@ -819,63 +820,15 @@
   "backlog": [
     {
       "candidate": {
-        "id": "3273457b64f6",
-        "title": "Ubisoft hires Total War boss for Beyond Good & Evil, Rayman, and Prince of Persia division",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/ubisoft-hires-total-war-boss-for-beyond-good-evil-rayman-and-prince-of-persia-division/",
-        "published_at": "Tue, 15 Dec 2026 16:45:21 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2023/11/beyond-good-evil-20th-anniversary-edition-cropped.jpg\" /> Creative Assembly VP Roger Collum will oversee Ubisoft's Creative House 4",
-        "image_url": null
-      },
-      "added_at": "2026-12-16T07:31:09.575542+00:00"
-    },
-    {
-      "candidate": {
-        "id": "56d3ec380adc",
-        "title": "JRPG dev Falcom cracks down on \"unofficial translations\"",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/jrpg/jrpg-dev-falcom-cracks-down-on-unofficial-translations-telling-fans-to-quit-it-with-the-unauthorized-distribution-of-copyrighted-materials/",
-        "published_at": "Tue, 15 Dec 2026 23:28:28 +0000",
-        "snippet": "\"Nihon Falcom has not granted permission for these activities\"",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/VitZ6TXG8yQR57bcTdSAKA-1920-80.jpg"
-      },
-      "added_at": "2026-12-16T07:31:09.575542+00:00"
-    },
-    {
-      "candidate": {
-        "id": "937a7582d60a",
-        "title": "Студия авторов Splitgate переключится на создание «законченных игр»",
-        "source": "DTF",
-        "url": "https://dtf.ru/gameindustry/5476250-studia-1047-games-sozdanie-zakonchennykh-igr?from=rss",
-        "published_at": "Wed, 16 Dec 2026 10:23:01 +0300",
-        "snippet": "И сделает свой недавний шутер Empulse бесплатным. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/762b4854-2367-578f-b1b6-5527b5e06484/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/762b4854-2367-578f-b1b6-5527b5e06484/"
-      },
-      "added_at": "2026-12-16T07:31:09.575542+00:00"
-    },
-    {
-      "candidate": {
-        "id": "374b964d9d00",
-        "title": "Roblox implements pre-roll ads in free-to-play games for small number of mobile users",
+        "id": "3662e92f1fc9",
+        "title": "Ubisoft appoints Roger Collum as General Manager of Creative House 4, completing leadership lineup for new structure",
         "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in-free-to-play-games-for-small-number-of-mobile-users",
-        "published_at": "Tue, 15 Dec 2026 08:46:40 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/84LOIU-_CqVhwUam.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Roblox has begun introducing pre-roll ads in free-to-play games for a limited group of mobile users.</p> <p><a href=\"https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in",
-        "image_url": "https://assetsio.gnwcdn.com/84LOIU-_CqVhwUam.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "url": "https://www.gamesindustry.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4-completing-leadership-lineup-for-new-structure",
+        "published_at": "Tue, 15 Dec 2026 17:00:30 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/new_ubisoft_logo.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Ubisoft has announced the appointment of Roger Collum as General Manager of Creative House 4, the business unit it created earlier this year to oversee Anno, Beyond Good & Evil, M",
+        "image_url": "https://assetsio.gnwcdn.com/new_ubisoft_logo.webp?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-16T07:31:09.575542+00:00"
-    },
-    {
-      "candidate": {
-        "id": "4ae209bd7347",
-        "title": "Fire Emblem: Fortune's Weave (Version 1.2.0) Now Live, Here Are The Full Patch Notes",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-version-1-2-0-now-live-here-are-the-full-patch-notes",
-        "published_at": "Wed, 16 Dec 2026 01:25:00 GMT",
-        "snippet": "<p><strong>Wave 2 and free content added.</strong></p><p>The Switch 2 exclusive <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/fire-emblem-fortunes-weave\">Fire Emblem: Fortune's Weave</a> has today received an new update, bumping it up to <strong>Version 1.2.0</strong>.</p><p>As previ",
-        "image_url": "https://images.nintendolife.com/2d813fbb7eec5/large.jpg"
-      },
-      "added_at": "2026-12-16T07:31:09.575542+00:00"
+      "added_at": "2026-12-16T08:00:45.134468+00:00"
     },
     {
       "candidate": {
@@ -887,7 +840,43 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/kotor-remake-hk-47-screen-1.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Developers of the upcoming Star Wars: Knights of The Old Republic Remake have said they're not using generative-AI in making the game, which includes art and asset-creat",
         "image_url": "https://assetsio.gnwcdn.com/kotor-remake-hk-47-screen-1.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-16T07:31:09.575542+00:00"
+      "added_at": "2026-12-16T08:00:45.134468+00:00"
+    },
+    {
+      "candidate": {
+        "id": "937a7582d60a",
+        "title": "Студия авторов Splitgate переключится на создание «законченных игр»",
+        "source": "DTF",
+        "url": "https://dtf.ru/gameindustry/5476250-studia-1047-games-sozdanie-zakonchennykh-igr?from=rss",
+        "published_at": "Wed, 16 Dec 2026 10:23:01 +0300",
+        "snippet": "И сделает свой недавний шутер Empulse бесплатным. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/762b4854-2367-578f-b1b6-5527b5e06484/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/762b4854-2367-578f-b1b6-5527b5e06484/"
+      },
+      "added_at": "2026-12-16T08:00:45.134468+00:00"
+    },
+    {
+      "candidate": {
+        "id": "56d3ec380adc",
+        "title": "JRPG dev Falcom cracks down on \"unofficial translations\"",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/jrpg/jrpg-dev-falcom-cracks-down-on-unofficial-translations-telling-fans-to-quit-it-with-the-unauthorized-distribution-of-copyrighted-materials/",
+        "published_at": "Tue, 15 Dec 2026 23:28:28 +0000",
+        "snippet": "\"Nihon Falcom has not granted permission for these activities\"",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/VitZ6TXG8yQR57bcTdSAKA-1920-80.jpg"
+      },
+      "added_at": "2026-12-16T08:00:45.134468+00:00"
+    },
+    {
+      "candidate": {
+        "id": "4095887709d3",
+        "title": "Exodus добавили в список желаемого миллион раз — в награду авторы показали синематик",
+        "source": "DTF",
+        "url": "https://dtf.ru/games/5476151-exodus-dostig-milliona-vishlistov?from=rss",
+        "published_at": "Wed, 16 Dec 2026 09:43:50 +0300",
+        "snippet": "Демо скачали больше 650 тысяч раз. <img alt=\"alt\" height=\"400\" src=\"https://leonardo.osnova.io/b9636c31-a420-58a0-9fa5-18f556cf3763/-/resize/1300/\" width=\"640\" />",
+        "image_url": "https://leonardo.osnova.io/84ca10f9-d8eb-51b0-99c8-87fe977821bd/"
+      },
+      "added_at": "2026-12-16T08:00:45.134468+00:00"
     }
   ]
 }

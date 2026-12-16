@@ -5578,5 +5578,41 @@
     "created_at": "2026-12-16T10:31:04.596727+03:00",
     "updated_at": "2026-12-16T07:32:53.689428+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "374b964d9d00",
+      "title": "Roblox implements pre-roll ads in free-to-play games for small number of mobile users",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in-free-to-play-games-for-small-number-of-mobile-users",
+      "published_at": "Tue, 15 Dec 2026 08:46:40 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/84LOIU-_CqVhwUam.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Roblox has begun introducing pre-roll ads in free-to-play games for a limited group of mobile users.</p> <p><a href=\"https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in",
+      "image_url": "https://assetsio.gnwcdn.com/84LOIU-_CqVhwUam.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Roblox запускает pre-roll рекламу в бесплатных мобильных играх для ограниченной группы пользователей",
+      "body": "Roblox начал внедрение pre-roll рекламы в бесплатные мобильные игры для небольшой группы пользователей. Эти короткие объявления появляются во время загрузки игры и могут быть пропущены через пять секунд. Реклама будет соответствовать стандартам модерации и возрастным ограничениям платформы. Пользователи Roblox Plus и платных игр не увидят эти объявления, а разработчики продолжат получать 70% дохода от рекламы. Roblox планирует следить за отзывами игроков и доходами создателей в ближайшие недели, чтобы оценить эффективность нововведения. Также разработчики смогут тестировать рекламу в Roblox Studio."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/84LOIU-_CqVhwUam.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in-free-to-play-games-for-small-number-of-mobile-users"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-16T08:00:55.716304+00:00",
+    "category": "business",
+    "reason": "Roblox начинает показывать pre-roll рекламу внутри free-to-play игр на мобильных — это изменение монетизации платформы с аудиторией в сотни миллионов, которое затронет и разработчиков, и игроков.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-16T16:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-16T11:00:39.827878+03:00",
+    "updated_at": "2026-12-16T08:00:55.741343+00:00",
+    "feedback": "auto"
   }
 ]

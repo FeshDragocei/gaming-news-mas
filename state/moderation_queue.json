@@ -5427,12 +5427,12 @@
     "approved_at": "2026-12-16T06:46:33.181151+00:00",
     "category": "business",
     "reason": "Прогноз аналитика о выделении Xbox из Microsoft в 2027 году — резонансная тема для всей индустрии, но пока не подтверждённая.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-16T12:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-16T09:45:25.613620+03:00",
-    "updated_at": "2026-12-16T06:47:13.171608+00:00",
+    "updated_at": "2026-12-16T09:45:20.468671+00:00",
     "feedback": "auto"
   },
   {

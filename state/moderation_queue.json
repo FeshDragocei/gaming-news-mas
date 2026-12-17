@@ -5787,12 +5787,12 @@
     "approved_at": "2026-12-17T06:03:13.506390+00:00",
     "category": "hardware",
     "reason": "По данным VGC, Nintendo ужесточает правила Switch eShop против клонов и «слопа» уже со следующего месяца. Может заметно повлиять на инди-витрину.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-17T12:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-17T09:00:42.606918+03:00",
-    "updated_at": "2026-12-17T06:03:55.572702+00:00",
+    "updated_at": "2026-12-17T09:45:20.731437+00:00",
     "feedback": "auto"
   },
   {

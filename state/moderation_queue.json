@@ -5643,12 +5643,12 @@
     "approved_at": "2026-12-17T06:02:17.427237+00:00",
     "category": "business",
     "reason": "PIF официально объединяет Savvy Games Group с Electronic Arts; это одна из крупнейших сделок в индустрии и серьёзно меняет расклад на рынке.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-17T09:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-17T09:00:42.606918+03:00",
-    "updated_at": "2026-12-17T06:03:55.492645+00:00",
+    "updated_at": "2026-12-17T06:45:23.621078+00:00",
     "feedback": "auto"
   },
   {
@@ -5865,6 +5865,114 @@
     "human_rewrites": 0,
     "created_at": "2026-12-17T09:00:42.606918+03:00",
     "updated_at": "2026-12-17T06:03:55.593720+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "1a7e916860c3",
+      "title": "Saudi Arabia's Public Investment Fund confirms EA merger with Savvy Games Group",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger",
+      "published_at": "Wed, 16 Dec 2026 15:01:40 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/hrw.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Saudi Arabia's sovereign wealth fund, Public Investment Fund (PIF), has announced its intention to merge Savvy Games Group with Battlefield, The Sims and Madden publisher EA. The news follows <",
+      "image_url": "https://assetsio.gnwcdn.com/hrw.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Суверенный фонд Саудовской Аравии подтверждает слияние Savvy Games Group с EA",
+      "body": "Суверенный фонд Саудовской Аравии, Public Investment Fund (PIF), объявил о намерении объединить Savvy Games Group с издателем EA, известным по таким франшизам, как Battlefield и The Sims. Это слияние приведет к созданию новой медиа-компании под названием Savvy Entertainment, которая будет управлять существующими брендами Savvy Games Group и EA. Генеральным директором новой компании станет Эндрю Уилсон, который также продолжит занимать свою должность в EA. Реорганизация требует одобрения регуляторов, и в ней не затрагиваются миноритарные доли Silver Lake и Affinity Partners в EA. В последние месяцы EA сократила 3% сотрудников и закрыла студию BioWare, что говорит о её стремлении сосредоточиться на ключевых направлениях бизнеса."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/hrw.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-17T06:45:51.205287+00:00",
+    "category": "business",
+    "reason": "Крупнейшая консолидация в индустрии: суверенный фонд Саудовской Аравии подтвердил слияние Savvy Games Group с EA. Это затрагивает одного из крупнейших издателей и весь рынок.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-17T14:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-17T09:45:23.640243+03:00",
+    "updated_at": "2026-12-17T06:46:13.233830+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "1b85dc0c07ae",
+      "title": "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
+      "published_at": "Wed, 16 Dec 2026 16:56:40 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/squadron42-star-citizen.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Squadron 42 finally has a release date. This is the star-studded single-player <a href=\"https://www.eurogamer.net/games/star-citizen\">Star Citizen</a> spin-off we've been wa",
+      "image_url": "https://assetsio.gnwcdn.com/squadron42-star-citizen.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Cloud Imperium Games объявила дату выхода Squadron 42 — 30 июня 2027 года",
+      "body": "Разработчик Cloud Imperium Games объявил дату выхода одиночного спин-оффа Star Citizen под названием Squadron 42 — 30 июня 2027 года. Игра с голливудским актёрским составом, в который входят Гэри Олдман, Генри Кавилл, Марк Хэмилл и другие, ожидается более десяти лет. Однако по мнению обозревателя Eurogamer, трейлеры показывают, что игра выглядит устаревшей, особенно в подаче и актёрской игре, а в сравнении с GTA 6 кажется скованной. Сильные моменты игры, по его мнению, связаны с космическими кораблями и стрельбой от первого лица, где действие выглядит более динамично."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/squadron42-star-citizen.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-17T06:46:05.128338+00:00",
+    "category": "release",
+    "reason": "Спустя 11 лет спин-офф Star Citizen наконец получил дату выхода. Это значимая новость для долгостроя и всей космической RPG.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-17T15:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-17T09:45:23.640243+03:00",
+    "updated_at": "2026-12-17T06:46:13.248395+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "c357f983e226",
+      "title": "As Bungie tries to get Marathon back on track, the FPS is getting a Free Starter Edition",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/fps/as-bungie-tries-to-get-marathon-back-on-track-the-fps-is-getting-a-free-starter-edition/",
+      "published_at": "Wed, 16 Dec 2026 20:51:08 +0000",
+      "snippet": "Marathon F2P is coming in March alongside its Evolved update",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/LD3DZJn82A5UB7X8YAtTpf-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Bungie анонсировала бесплатное Starter Edition для Marathon в начале 2027 года",
+      "body": "Студия Bungie объявила о запуске бесплатного Starter Edition для игры Marathon в марте 2027 года, который будет доступен вместе с обновлением Evolved. Эта версия игры предоставит игрокам возможность ознакомиться с множеством функций без необходимости тратить деньги, что может привлечь более широкую аудиторию. Разработчики уверяют, что текущие игроки не столкнутся с изменениями, кроме упрощения процесса приглашения друзей в игру. После введения нового PvE режима Marathon уже заметила увеличение числа игроков, что может свидетельствовать о положительных изменениях в игре."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/LD3DZJn82A5UB7X8YAtTpf-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/fps/as-bungie-tries-to-get-marathon-back-on-track-the-fps-is-getting-a-free-starter-edition/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-17T06:46:13.207932+00:00",
+    "category": "update",
+    "reason": "Bungie вводит бесплатное Starter Edition для Marathon в начале 2027 вместе с крупным обновлением Evolved. Важный шаг для восстановления аудитории шутера.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-17T15:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-17T09:45:23.640243+03:00",
+    "updated_at": "2026-12-17T06:46:13.262739+00:00",
     "feedback": "auto"
   }
 ]

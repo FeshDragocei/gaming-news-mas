@@ -5931,12 +5931,12 @@
     "approved_at": "2026-12-17T06:46:05.128338+00:00",
     "category": "release",
     "reason": "Спустя 11 лет спин-офф Star Citizen наконец получил дату выхода. Это значимая новость для долгостроя и всей космической RPG.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-17T15:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-17T09:45:23.640243+03:00",
-    "updated_at": "2026-12-17T06:46:13.248395+00:00",
+    "updated_at": "2026-12-17T12:22:39.024885+00:00",
     "feedback": "auto"
   },
   {

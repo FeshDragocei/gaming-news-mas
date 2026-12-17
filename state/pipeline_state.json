@@ -165,7 +165,8 @@
     "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
     "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger",
     "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
-    "https://www.eurogamer.net/marathon-free-starter-edition-reveal"
+    "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
+    "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada"
   ],
   "published": [
     {
@@ -823,10 +824,13 @@
     {
       "url": "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
       "published_at": "2026-12-17T13:31:18.973189+00:00"
+    },
+    {
+      "url": "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
+      "published_at": "2026-12-17T14:16:11.649233+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
     "https://www.gamesradar.com/games/fps/as-bungie-tries-to-get-marathon-back-on-track-the-fps-is-getting-a-free-starter-edition/"
   ],
   "rejected": [

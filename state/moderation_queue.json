@@ -5679,12 +5679,12 @@
     "approved_at": "2026-12-17T06:02:26.108435+00:00",
     "category": "release",
     "reason": "Capcom объявила финальную дату выхода Mega Man: Dual Override — 23 апреля 2027 года на Switch 1 и 2. Крупный релиз для франшизы.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-17T09:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-17T09:00:42.606918+03:00",
-    "updated_at": "2026-12-17T06:03:55.540350+00:00",
+    "updated_at": "2026-12-17T07:31:04.972653+00:00",
     "feedback": "auto"
   },
   {
@@ -5717,11 +5717,11 @@
     "reason": "Bungie анонсировала бесплатное Starter Edition для Marathon в начале 2027 года вместе с обновлением Evolved. Важно для привлечения новых игроков и судьбы игры.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-17T10:31:00+03:00",
+    "scheduled_at": "2026-12-17T16:31:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-17T09:00:42.606918+03:00",
-    "updated_at": "2026-12-17T06:03:55.551556+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-17T07:31:04.981823+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {

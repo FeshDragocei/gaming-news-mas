@@ -5614,5 +5614,257 @@
     "created_at": "2026-12-16T11:00:39.827878+03:00",
     "updated_at": "2026-12-16T15:45:21.672667+00:00",
     "feedback": "min interval: 0.0 min < 15"
+  },
+  {
+    "candidate": {
+      "id": "5f528523112f",
+      "title": "Savvy Games Group and Electronic Arts officially merge, with Andrew Wilson as CEO",
+      "source": "Game Developer",
+      "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts",
+      "published_at": "Wed, 16 Dec 2026 17:09:02 GMT",
+      "snippet": "EA CEO Andrew Wilson will be in charge of the merged company, now called Savvy Entertainment.",
+      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt6de866ad2e038809/650f04101f554f4670e40cbb/wilson.jpg?width=720&quality=80&disable=upscale"
+    },
+    "draft": {
+      "headline": "PIF объявила о слиянии Savvy Games Group и EA в Savvy Entertainment Group с Эндрю Уилсоном на посту CEO",
+      "body": "Государственный инвестиционный фонд Саудовской Аравии (PIF) объявил о слиянии Savvy Games Group и Electronic Arts, создавая новую компанию под названием Savvy Entertainment Group. Эндрю Уилсон, ранее возглавлявший EA, станет CEO новой организации. Слияние требует одобрения регуляторов, что может повлиять на его реализацию. В пресс-релизе PIF сообщается, что новая структура объединит мобильные хиты Savvy, такие как Monopoly Go и Pokémon Go, с известными брендами EA, включая серию Madden NFL. Уилсон отметил, что Savvy Entertainment объединяет творческие команды и популярные интеллектуальные свойства, что позволит компании расти и развивать новые формы развлечений. Это слияние стало возможным после того, как PIF приобрел часть акций EA, что изменяет расклад на рынке игровой индустрии."
+    },
+    "image": {
+      "url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt6de866ad2e038809/650f04101f554f4670e40cbb/wilson.jpg?disable=upscale&width=1200&height=630&fit=crop",
+      "source": "og",
+      "attribution": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-17T06:02:17.427237+00:00",
+    "category": "business",
+    "reason": "PIF официально объединяет Savvy Games Group с Electronic Arts; это одна из крупнейших сделок в индустрии и серьёзно меняет расклад на рынке.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-17T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-17T09:00:42.606918+03:00",
+    "updated_at": "2026-12-17T06:03:55.492645+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "4fdafa079d3b",
+      "title": "Mega Man: Dual Override Gets A Final Release Date In New Trailer",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-gets-a-final-release-date-in-new-trailer",
+      "published_at": "Wed, 16 Dec 2026 22:30:00 GMT",
+      "snippet": "<p><strong>Set your calendar!</strong></p><p>Capcom has announced that <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/mega-man-dual-override\">Mega Man: Dual Override</a> will launch on Switch 1 and 2 on <strong>23rd April 2027</strong>, releasing a new trailer to showcase the upcoming",
+      "image_url": "https://images.nintendolife.com/0a2cb2ed10634/large.jpg"
+    },
+    "draft": {
+      "headline": "Capcom объявила дату выхода Mega Man: Dual Override — 23 апреля 2027 года",
+      "body": "Компания Capcom сообщила, что игра Mega Man: Dual Override выйдет на консолях Switch 1 и 2 23 апреля 2027 года. В связи с этим был представлен новый трейлер, демонстрирующий особенности игры. Предзаказы уже открыты: стандартное издание будет стоить $39,99, а делюкс-версия — $49,99. Также будет доступен набор для ранних покупателей, включающий уникальные скины и набор 'прототипов поддержки'. На сайте Capcom подтверждено, что физическая версия для Switch 2 будет представлена в формате Game-Key Card."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/0a2cb2ed10634/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-gets-a-final-release-date-in-new-trailer"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-17T06:02:26.108435+00:00",
+    "category": "release",
+    "reason": "Capcom объявила финальную дату выхода Mega Man: Dual Override — 23 апреля 2027 года на Switch 1 и 2. Крупный релиз для франшизы.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-17T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-17T09:00:42.606918+03:00",
+    "updated_at": "2026-12-17T06:03:55.540350+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "01cb363a1f2e",
+      "title": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
+      "published_at": "Wed, 16 Dec 2026 18:56:30 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/Marathon_N0UraGO.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Bungie has just announced Marathon's Free Starter Edition, which is an easy way for newcomers to dip their toes into the game. As Bungie tries to give its <a href=\"https://www.euro",
+      "image_url": "https://assetsio.gnwcdn.com/Marathon_N0UraGO.png?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Bungie анонсировала бесплатное Starter Edition для Marathon, запуск в марте 2027 года",
+      "body": "Bungie объявила о запуске бесплатной Starter Edition для игры Marathon, который состоится в марте 2027 года вместе с обновлением Evolved. Это решение направлено на привлечение новых игроков, так как игра не смогла достичь ожидаемой популярности после выхода. Starter Edition предоставит возможность игрокам бесплатно ознакомиться с игровым процессом и возможностями, а также позволит им легко перейти на полную версию. В Bungie отметили, что для существующих игроков изменений не будет, однако новая версия может упростить привлечение друзей без необходимости оплачивать доступ. В будущем разработчики планируют поделиться дополнительной информацией о возможных ограничениях бесплатной версии и обновлениях в игровом мире."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/Marathon_N0UraGO.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/marathon-free-starter-edition-reveal"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-17T06:02:34.167206+00:00",
+    "category": "release",
+    "reason": "Bungie анонсировала бесплатное Starter Edition для Marathon в начале 2027 года вместе с обновлением Evolved. Важно для привлечения новых игроков и судьбы игры.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-17T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-17T09:00:42.606918+03:00",
+    "updated_at": "2026-12-17T06:03:55.551556+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "0ad43186dfd8",
+      "title": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
+      "published_at": "Wed, 16 Dec 2026 18:27:00 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/20260528120351-01KSQ41K7ZKNVSKWSAHS6ZYS3X.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Capcom's generational hot streak reached a boiling point this year. Case in point, the publisher today announced that its action-adventure game Pragmata ha",
+      "image_url": "https://assetsio.gnwcdn.com/20260528120351-01KSQ41K7ZKNVSKWSAHS6ZYS3X.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Pragmata разошлась тиражом более 3 миллионов копий с момента релиза",
+      "body": "Компания Capcom сообщила о том, что её игра Pragmata продалась тиражом более 3 миллионов копий с момента выхода в апреле 2026 года. Успех Pragmata особенно примечателен, поскольку это оригинальная игра, не связанная с другими франшизами компании. Игра быстро достигла отметки в 1 миллион копий всего через день после запуска, а затем продажи продолжили расти благодаря положительным отзывам, номинациям на награды и рекламным инициативам, включая бесплатные костюмы Mega Man для главных героев Хью и Дианы.\n\nPragmata была удостоена двух наград на Japan Game Awards, PlayStation Partner Awards и Thailand Game Awards. Несмотря на успех, игра не смогла получить призы на The Game Awards в категориях «Лучшая режиссура» и «Лучший экшен-приключенческий проект». Pragmata является частью успешной линейки релизов Capcom, к которым также относятся ребут Onimusha и другие игры, такие как Monster Hunter Stories 3 и Resident Evil Requiem."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/20260528120351-01KSQ41K7ZKNVSKWSAHS6ZYS3X.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-17T06:02:54.091691+00:00",
+    "category": "business",
+    "reason": "Pragmata разошлась тиражом более 3 млн копий, продолжая успешную серию релизов Capcom. Заметный финансовый успех.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-17T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-17T09:00:42.606918+03:00",
+    "updated_at": "2026-12-17T06:03:55.562160+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "0af99da59119",
+      "title": "Nintendo is reportedly toughening its Switch eShop guidelines to prevent ‘slop’ and clone games",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games/",
+      "published_at": "Wed, 16 Dec 2026 13:23:28 +0000",
+      "snippet": "<img src=\"https://www.videogameschronicle.com/files/2019/04/swi.3.jpg\" /> The new guidelines are said to be starting next month",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "По сообщениям, Nintendo ужесточает правила eShop для предотвращения низкокачественного контента",
+      "body": "Согласно обновлённым правилам на портале разработчиков Nintendo, которые опубликовал Саймон Карлесс, компания планирует ужесточить требования к разработчикам игр для eShop Switch и Switch 2 с 6 января 2027 года. Игроки выражали недовольство по поводу сложности поиска качественных игр на платформе из-за большого количества низкокачественного контента. Новые правила направлены на то, чтобы помочь пользователям легче находить качественные игры и избежать путаницы. Nintendo оставляет за собой право скрывать контент из разделов новинок и акций, отключать возможность поиска и полностью удалять игры с eShop. Также возможно временное или постоянное блокирование аккаунтов разработчиков, что может привести к удалению всего их контента."
+    },
+    "image": {
+      "url": "https://www.videogameschronicle.com/files/2019/04/swi.3.jpg",
+      "source": "og",
+      "attribution": "https://www.videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-17T06:03:13.506390+00:00",
+    "category": "hardware",
+    "reason": "По данным VGC, Nintendo ужесточает правила Switch eShop против клонов и «слопа» уже со следующего месяца. Может заметно повлиять на инди-витрину.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-17T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-17T09:00:42.606918+03:00",
+    "updated_at": "2026-12-17T06:03:55.572702+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "dd095558b37c",
+      "title": "EU state aid rules now cover games, letting member states fund studios without Commission sign-off",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
+      "published_at": "Wed, 16 Dec 2026 20:48:20 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/alexandre-lallemand-Pcs3mOL14Sk-unsplash.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>The European Commission has adopted new state aid rules that explicitly cover games for the first time, allowing EU member states to fund game development w",
+      "image_url": "https://assetsio.gnwcdn.com/alexandre-lallemand-Pcs3mOL14Sk-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Еврокомиссия расширила правила госпомощи на игры, позволяя финансировать студии без согласования",
+      "body": "Еврокомиссия приняла новые правила государственной помощи, которые впервые охватывают игровую индустрию, позволяя странам ЕС финансировать разработку игр без предварительного уведомления Комиссии. Новые правила, вступающие в силу с 1 января 2027 года, позволяют государствам поддерживать предпроизводственные, производственные и распределительные этапы игр без длительных процедур уведомления. Однако EGDF выразила разочарование по поводу ограничения культурной поддержки игр до 25 миллионов долларов (22 миллиона евро) в год, в то время как аналогичные схемы для кино могут достигать 94 миллионов долларов (82,5 миллиона евро). Также помощь на производство ограничена 50%. EGDF призывает государства-члены внедрить инструменты государственной поддержки, которые ждали нового GBER, и просит Еврокомиссию совместно с отраслью выработать рекомендации по культурным критериям для игр."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/alexandre-lallemand-Pcs3mOL14Sk-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-17T06:03:42.053988+00:00",
+    "category": "business",
+    "reason": "Еврокомиссия впервые распространила правила госпомощи на игры, разрешив странам ЕС финансировать студии без отдельного согласования. Важное изменение для индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-17T12:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-17T09:00:42.606918+03:00",
+    "updated_at": "2026-12-17T06:03:55.583285+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "fb90830339e0",
+      "title": "More than 160 Blackbird Interactive workers unionize with CWA Canada",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
+      "published_at": "Wed, 16 Dec 2026 17:37:10 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/blackbird.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>More than 160 workers at Hardspace: Shipbreaker developer Blackbird Interactive have unionized with CWA Canada.</p> <p><a href=\"https://www.gamesindustry.biz/more-than-160-blackbird-inter",
+      "image_url": "https://assetsio.gnwcdn.com/blackbird.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Более 160 сотрудников Blackbird Interactive объединились в профсоюз с CWA Canada",
+      "body": "Более 160 работников компании Blackbird Interactive, разработчика игры Hardspace: Shipbreaker, создали профсоюз с CWA Canada. Заявка на сертификацию была подана 6 ноября, и трудовые комиссии Британской Колумбии, Онтарио и Квебека подтвердили поддержку большинства работников. В Онтарио более 90% участников проголосовали за онлайн-сертификацию. Работники объединились в единую структуру, охватывающую все отделы, включая QA, аудио, программирование, арт, дизайн и продакшн. Генеральный директор Blackbird Эрик Торин выразил готовность к конструктивному сотрудничеству с профсоюзом, в настоящее время обсуждается соглашение о добровольном признании."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/blackbird.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-17T06:03:54.260557+00:00",
+    "category": "business",
+    "reason": "Более 160 сотрудников Blackbird Interactive (Hardspace: Shipbreaker) объединились в профсоюз с CWA Canada. Значимая новость о трудовых правах в индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-17T13:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-17T09:00:42.606918+03:00",
+    "updated_at": "2026-12-17T06:03:55.593720+00:00",
+    "feedback": "auto"
   }
 ]

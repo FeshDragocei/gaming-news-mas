@@ -785,43 +785,16 @@
       "published_at": "2026-12-16T15:45:21.667510+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts",
+    "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-gets-a-final-release-date-in-new-trailer",
+    "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
+    "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
+    "https://www.videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games/",
+    "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
+    "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada"
+  ],
   "rejected": [
-    {
-      "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
-      "rejected_at": "2026-12-15T08:16:13.808051+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.gamespot.com/articles/xbox-will-begin-spin-off-process-in-2027-analyst-predicts/",
-      "rejected_at": "2026-12-16T06:00:27.535441+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/xbox-will-begin-spin-off-process-in-2027-analyst-predicts/"
-    },
-    {
-      "url": "https://www.gamespot.com/articles/nintendo-to-copycat-games-on-the-eshop-gtfo/",
-      "rejected_at": "2026-12-16T06:00:27.535441+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/nintendo-to-copycat-games-on-the-eshop-gtfo/"
-    },
-    {
-      "url": "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence",
-      "rejected_at": "2026-12-16T06:00:27.535441+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/",
-      "rejected_at": "2026-12-16T06:00:27.535441+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://insider-gaming.com/watch-dogs-legion-is-set-to-return-with-a-directors-cut-including-new-content/",
-      "rejected_at": "2026-12-16T06:00:27.535441+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
-      "rejected_at": "2026-12-16T06:00:27.535441+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.gamespot.com/articles/world-of-warcraft-is-slowing-down-its-patch-cycles-as-blizzard-delays-major-update/",
       "rejected_at": "2026-12-16T06:45:30.291147+00:00",
@@ -846,68 +819,83 @@
       "url": "https://www.dexerto.com/gaming/nintendo-announces-banning-on-copycat-games-on-the-eshop-3436876/",
       "rejected_at": "2026-12-16T07:31:09.575542+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/ill-believe-it-when-i-see-it-star-citizen-squadron-42-mode-is-officially-out-next-year-june/",
+      "rejected_at": "2026-12-17T06:00:48.010770+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/ill-believe-it-when-i-see-it-star-citizen-squadron-42-mode-is-officially-out-next-year-june/"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/",
+      "rejected_at": "2026-12-17T06:00:48.010770+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/"
+    },
+    {
+      "url": "https://dtf.ru/gameindustry/5477502-detroit-become-human-dostigla-20-millionov-prodazh?from=rss",
+      "rejected_at": "2026-12-17T06:00:48.010770+00:00",
+      "reason": "article too short"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "3662e92f1fc9",
-        "title": "Ubisoft appoints Roger Collum as General Manager of Creative House 4, completing leadership lineup for new structure",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4-completing-leadership-lineup-for-new-structure",
-        "published_at": "Tue, 15 Dec 2026 17:00:30 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/new_ubisoft_logo.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Ubisoft has announced the appointment of Roger Collum as General Manager of Creative House 4, the business unit it created earlier this year to oversee Anno, Beyond Good & Evil, M",
-        "image_url": "https://assetsio.gnwcdn.com/new_ubisoft_logo.webp?width=690&quality=85&format=jpg&auto=webp"
+        "id": "77a0cdbdce81",
+        "title": "Rand Miller, Creator of Myst, Departing Cyan Worlds",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/rand-miller-departing-cyan-worlds/",
+        "published_at": "Wed, 16 Dec 2026 21:11:51 +0000",
+        "snippet": "<p>A legend in the gaming industry, Rand Miller, creator of Myst, is retiring from his CEO role at Cyan Worlds, the studio he co-founded.</p> <p>The post <a href=\"https://insider-gaming.com/rand-miller-departing-cyan-worlds/\">Rand Miller, Creator of Myst, Departing Cyan Worlds</a> appeared first on ",
+        "image_url": null
       },
-      "added_at": "2026-12-16T08:00:45.134468+00:00"
+      "added_at": "2026-12-17T06:00:48.010770+00:00"
     },
     {
       "candidate": {
-        "id": "16643c205466",
-        "title": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
+        "id": "cf95ccc46613",
+        "title": "Panic lowers price of Playdate to $199",
+        "source": "Game Developer",
+        "url": "https://www.gamedeveloper.com/console/panic-lowers-price-of-playdate-to-199",
+        "published_at": "Wed, 16 Dec 2026 21:15:00 GMT",
+        "snippet": "A video game console getting cheaper in 2026 is a rare sight indeed.",
+        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt73124657d70bb06e/69e2396ef56bbb9398296ea3/Playdate_Header.png?width=720&quality=80&disable=upscale"
+      },
+      "added_at": "2026-12-17T06:00:48.010770+00:00"
+    },
+    {
+      "candidate": {
+        "id": "c28048c66575",
+        "title": "1047 Games shares candid postmortem of Splitgate, Empulse struggles",
+        "source": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment",
+        "published_at": "Wed, 16 Dec 2026 18:15:00 GMT",
+        "snippet": "Thought to be closed after layoffs and the failure of Empulse, 1047 Games is still around and sharing details about its struggles.",
+        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt43f191d7b77ed352/66d71f7e7c2beb1bac5b8e3c/Splitgate_2.png?width=720&quality=80&disable=upscale"
+      },
+      "added_at": "2026-12-17T06:00:48.010770+00:00"
+    },
+    {
+      "candidate": {
+        "id": "221343fc2568",
+        "title": "Продажи ремейка Gothic превысили миллион копий",
+        "source": "DTF",
+        "url": "https://dtf.ru/gameindustry/5477376-prodazhi-remeika-gothic?from=rss",
+        "published_at": "Wed, 16 Dec 2026 18:21:53 +0300",
+        "snippet": "Разработчики занимаются крупными апдейтами для игры. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/f7352da9-bad5-5919-af39-2ac503dc2eaa/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/f7352da9-bad5-5919-af39-2ac503dc2eaa/"
+      },
+      "added_at": "2026-12-17T06:00:48.010770+00:00"
+    },
+    {
+      "candidate": {
+        "id": "bf1a0b4ee05f",
+        "title": "The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early",
         "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai",
-        "published_at": "Tue, 15 Dec 2026 11:20:00 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/kotor-remake-hk-47-screen-1.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Developers of the upcoming Star Wars: Knights of The Old Republic Remake have said they're not using generative-AI in making the game, which includes art and asset-creat",
-        "image_url": "https://assetsio.gnwcdn.com/kotor-remake-hk-47-screen-1.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "url": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak",
+        "published_at": "Wed, 16 Dec 2026 17:34:30 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Star-Wars-KOTOR-remake.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/games/star-wars-knights-of-the-old-republic-remake\">Star Wars: Knights of the Old Republic Remake</a> made a dramatic return at this year's",
+        "image_url": "https://assetsio.gnwcdn.com/Star-Wars-KOTOR-remake.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-16T08:00:45.134468+00:00"
-    },
-    {
-      "candidate": {
-        "id": "937a7582d60a",
-        "title": "Студия авторов Splitgate переключится на создание «законченных игр»",
-        "source": "DTF",
-        "url": "https://dtf.ru/gameindustry/5476250-studia-1047-games-sozdanie-zakonchennykh-igr?from=rss",
-        "published_at": "Wed, 16 Dec 2026 10:23:01 +0300",
-        "snippet": "И сделает свой недавний шутер Empulse бесплатным. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/762b4854-2367-578f-b1b6-5527b5e06484/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/762b4854-2367-578f-b1b6-5527b5e06484/"
-      },
-      "added_at": "2026-12-16T08:00:45.134468+00:00"
-    },
-    {
-      "candidate": {
-        "id": "56d3ec380adc",
-        "title": "JRPG dev Falcom cracks down on \"unofficial translations\"",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/jrpg/jrpg-dev-falcom-cracks-down-on-unofficial-translations-telling-fans-to-quit-it-with-the-unauthorized-distribution-of-copyrighted-materials/",
-        "published_at": "Tue, 15 Dec 2026 23:28:28 +0000",
-        "snippet": "\"Nihon Falcom has not granted permission for these activities\"",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/VitZ6TXG8yQR57bcTdSAKA-1920-80.jpg"
-      },
-      "added_at": "2026-12-16T08:00:45.134468+00:00"
-    },
-    {
-      "candidate": {
-        "id": "4095887709d3",
-        "title": "Exodus добавили в список желаемого миллион раз — в награду авторы показали синематик",
-        "source": "DTF",
-        "url": "https://dtf.ru/games/5476151-exodus-dostig-milliona-vishlistov?from=rss",
-        "published_at": "Wed, 16 Dec 2026 09:43:50 +0300",
-        "snippet": "Демо скачали больше 650 тысяч раз. <img alt=\"alt\" height=\"400\" src=\"https://leonardo.osnova.io/b9636c31-a420-58a0-9fa5-18f556cf3763/-/resize/1300/\" width=\"640\" />",
-        "image_url": "https://leonardo.osnova.io/84ca10f9-d8eb-51b0-99c8-87fe977821bd/"
-      },
-      "added_at": "2026-12-16T08:00:45.134468+00:00"
+      "added_at": "2026-12-17T06:00:48.010770+00:00"
     }
   ]
 }

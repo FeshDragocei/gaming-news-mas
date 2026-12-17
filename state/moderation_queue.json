@@ -5895,12 +5895,12 @@
     "approved_at": "2026-12-17T06:45:51.205287+00:00",
     "category": "business",
     "reason": "Крупнейшая консолидация в индустрии: суверенный фонд Саудовской Аравии подтвердил слияние Savvy Games Group с EA. Это затрагивает одного из крупнейших издателей и весь рынок.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-17T14:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-17T09:45:23.640243+03:00",
-    "updated_at": "2026-12-17T06:46:13.233830+00:00",
+    "updated_at": "2026-12-17T11:16:03.563850+00:00",
     "feedback": "auto"
   },
   {

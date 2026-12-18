@@ -6327,12 +6327,12 @@
     "approved_at": "2026-12-18T08:20:00.170549+00:00",
     "category": "business",
     "reason": "Сокращения в GameMaker — заметное событие для инди-разработчиков и рынка игровых движков; компания официально объявила об изменениях.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-18T18:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-18T11:18:45.691890+03:00",
-    "updated_at": "2026-12-18T13:31:11.189895+00:00",
+    "updated_at": "2026-12-18T15:45:29.159769+00:00",
     "feedback": "min interval: 0.0 min < 15"
   }
 ]

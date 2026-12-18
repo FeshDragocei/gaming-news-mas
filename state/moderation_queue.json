@@ -6041,11 +6041,11 @@
     "reason": "Перестановки в руководстве Halo Studios и приход ветерана Bungie в Methodical Games — значимые кадровые изменения для флагманской франшизы.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-18T09:46:00+03:00",
+    "scheduled_at": "2026-12-18T15:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-18T09:00:32.945258+03:00",
-    "updated_at": "2026-12-18T06:03:00.095992+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-18T06:51:05.191829+00:00",
+    "feedback": "min interval: 5.6 min < 15"
   },
   {
     "candidate": {

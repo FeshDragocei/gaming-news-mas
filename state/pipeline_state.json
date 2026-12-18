@@ -879,44 +879,30 @@
       "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
       "rejected_at": "2026-12-18T06:45:33.228653+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+      "rejected_at": "2026-12-18T06:51:08.186620+00:00",
+      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
+      "rejected_at": "2026-12-18T06:51:08.186620+00:00",
+      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "f2a811940f3a",
-        "title": "GTA 6 smashes US sales records, fuelling the games industry’s biggest November on record",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
-        "published_at": "Thu, 17 Dec 2026 15:08:36 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/GTA-6-All-Endings-Explained-9.jpg\" /> GTA 6 is already the best-selling console game of the generation",
-        "image_url": null
-      },
-      "added_at": "2026-12-18T06:45:33.228653+00:00"
-    },
-    {
-      "candidate": {
-        "id": "c6b7b78492b0",
-        "title": "GTA 6 tops Newzoo's November console revenue and MAU charts after 12 days on sale",
+        "id": "9a11f39c0480",
+        "title": "GameMaker announces layoffs to provide a \"more sustainable future\" for its cross-platform engine",
         "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale",
-        "published_at": "Thu, 17 Dec 2026 15:02:00 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Image_7DDB0FEB-FD4C-4595-A53F-A59E4306FCAA.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Grand Theft Auto 6 topped Newzoo's console revenue and MAU charts for November after just 12 days on sale.</p> <p><a href=\"https://www.gamesindustry.biz/g",
-        "image_url": "https://assetsio.gnwcdn.com/Image_7DDB0FEB-FD4C-4595-A53F-A59E4306FCAA.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "url": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
+        "published_at": "Thu, 17 Dec 2026 11:21:50 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/capsule_616x353-(1).jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Cross-platform game engine GameMaker has announced changes to its business model, resulting in an unspecified number of layoffs.</p> <p><a href=\"https://www.gamesindustry.biz/ga",
+        "image_url": "https://assetsio.gnwcdn.com/capsule_616x353-(1).jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-18T06:45:33.228653+00:00"
-    },
-    {
-      "candidate": {
-        "id": "9caf1664f11a",
-        "title": "GTA 6 stole the most players from Minecraft",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
-        "published_at": "Thu, 17 Dec 2026 17:51:10 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/collage-maker-(1).png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>The analytics firm Ampere Analysis has conducted a study of the games that players switched over from to play Grand Theft Auto 6 on its launch in November.</p> <p><a href=\"https:/",
-        "image_url": "https://assetsio.gnwcdn.com/collage-maker-(1).png?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-18T06:45:33.228653+00:00"
+      "added_at": "2026-12-18T06:51:08.186620+00:00"
     },
     {
       "candidate": {
@@ -928,67 +914,7 @@
         "snippet": "<p>Paradox Interactive has made headlines recently for AI concerns in their games. Now, the team is reportedly making AI use mandatory.</p> <p>The post <a href=\"https://insider-gaming.com/paradox-makes-generative-ai-mandatory/\">Paradox Forcing Generative AI Into Development, It&#8217;s Claimed</a> a",
         "image_url": null
       },
-      "added_at": "2026-12-18T06:45:33.228653+00:00"
-    },
-    {
-      "candidate": {
-        "id": "c92bc0ede833",
-        "title": "Original Halo veteran joins Activision’s new Halo studio for franchise revival",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
-        "published_at": "Thu, 17 Dec 2026 11:50:30 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2021/08/Halo-3-master-chief.jpg\" /> Halo Studios has also seen a regime change",
-        "image_url": null
-      },
-      "added_at": "2026-12-18T06:45:33.228653+00:00"
-    },
-    {
-      "candidate": {
-        "id": "2c3b9cbf4785",
-        "title": "Chinese Delta Force players are paying African gamers $154 a month to grind the game for them",
-        "source": "Dexerto",
-        "url": "https://www.dexerto.com/gaming/chinese-delta-force-players-are-paying-african-gamers-154-a-month-to-grind-the-game-for-them-3437847/",
-        "published_at": "Thu, 17 Dec 2026 20:38:40 GMT",
-        "snippet": "Chinese-owned studios across Africa are paying young gamers to farm Delta Force gear for players back in China.",
-        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/17/Delta-Force-players-in-Africa-1.jpg?width=1080&quality=75&format=auto"
-      },
-      "added_at": "2026-12-18T06:45:33.228653+00:00"
-    },
-    {
-      "candidate": {
-        "id": "cc46ac9a1c9a",
-        "title": "Исследование открытого мира в «Ведьмаке 4» будет во многом вдохновлено таковым в Red Dead Redemption 2",
-        "source": "DTF",
-        "url": "https://dtf.ru/games/5479554-issledovanie-otkrytogo-mira-v-vedmake-4?from=rss",
-        "published_at": "Thu, 17 Dec 2026 20:33:16 +0300",
-        "snippet": "За побочный контент в опенворлде отвечает отдельная команда. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/d4c49cb6-f729-5ea5-b502-8bc07d998ceb/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/d4c49cb6-f729-5ea5-b502-8bc07d998ceb/"
-      },
-      "added_at": "2026-12-18T06:45:33.228653+00:00"
-    },
-    {
-      "candidate": {
-        "id": "7766fc16952d",
-        "title": "Tabletop Simulator Claims Zero AI Assets Used During 2.0 Review Bomb",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/tabletop-simulator-claims-zero-ai-assets/",
-        "published_at": "Thu, 17 Dec 2026 21:35:13 +0000",
-        "snippet": "<p>Tabletop Simulator has been largely adored since it first came out. Now, the 2.0 update is making players question how it was made.</p> <p>The post <a href=\"https://insider-gaming.com/tabletop-simulator-claims-zero-ai-assets/\">Tabletop Simulator Claims Zero AI Assets Used During 2.0 Review Bomb</",
-        "image_url": null
-      },
-      "added_at": "2026-12-18T06:45:33.228653+00:00"
-    },
-    {
-      "candidate": {
-        "id": "72e80a7876d4",
-        "title": "Yakuza boss doesn't care if women drop the series \"as long as men were able to take their place\"",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/yakuza/yakuza-boss-doesnt-care-if-women-drop-the-series-as-long-as-men-were-able-to-take-their-place-and-sales-dont-decline/",
-        "published_at": "Thu, 17 Dec 2026 22:10:09 +0000",
-        "snippet": "\"If they were to all disappear it would be fine\"",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/wqjLQDJgoWa2kv4RVmFm8B-1920-80.jpg"
-      },
-      "added_at": "2026-12-18T06:45:33.228653+00:00"
+      "added_at": "2026-12-18T06:51:08.186620+00:00"
     }
   ]
 }

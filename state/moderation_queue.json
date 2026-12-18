@@ -6291,12 +6291,12 @@
     "approved_at": "2026-12-18T07:32:44.377149+00:00",
     "category": "business",
     "reason": "GTA 6 возглавила ноябрьские чарты Newzoo по выручке и MAU на консолях всего за 12 дней продаж. Это один из самых заметных бизнес-показателей года для индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-18T15:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-18T10:31:30.135103+03:00",
-    "updated_at": "2026-12-18T07:32:44.399101+00:00",
+    "updated_at": "2026-12-18T13:31:11.173475+00:00",
     "feedback": "auto"
   },
   {
@@ -6329,10 +6329,10 @@
     "reason": "Сокращения в GameMaker — заметное событие для инди-разработчиков и рынка игровых движков; компания официально объявила об изменениях.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-18T16:31:00+03:00",
+    "scheduled_at": "2026-12-18T18:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-18T11:18:45.691890+03:00",
-    "updated_at": "2026-12-18T08:20:00.187953+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-18T13:31:11.189895+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   }
 ]

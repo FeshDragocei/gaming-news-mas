@@ -169,7 +169,8 @@
     "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
     "https://www.gamesradar.com/games/fps/as-bungie-tries-to-get-marathon-back-on-track-the-fps-is-getting-a-free-starter-edition/",
     "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
-    "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff"
+    "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
+    "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo"
   ],
   "published": [
     {
@@ -843,11 +844,14 @@
     {
       "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
       "published_at": "2026-12-18T07:31:30.117496+00:00"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo",
+      "published_at": "2026-12-18T08:16:05.607676+00:00"
     }
   ],
   "approved_urls": [
     "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
-    "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo",
     "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
     "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
     "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027",
@@ -899,6 +903,11 @@
       "url": "https://dtf.ru/gameindustry/5480591-sony-ne-planiruet-smeny-pokoleniy-playstation?from=rss",
       "rejected_at": "2026-12-18T07:31:33.825132+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://insider-gaming.com/paradox-makes-generative-ai-mandatory/",
+      "rejected_at": "2026-12-18T08:16:10.192930+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
@@ -912,19 +921,7 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/capsule_616x353-(1).jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Cross-platform game engine GameMaker has announced changes to its business model, resulting in an unspecified number of layoffs.</p> <p><a href=\"https://www.gamesindustry.biz/ga",
         "image_url": "https://assetsio.gnwcdn.com/capsule_616x353-(1).jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-18T07:31:33.825132+00:00"
-    },
-    {
-      "candidate": {
-        "id": "a0ea9d4870e8",
-        "title": "Paradox Forcing Generative AI Into Development, It’s Claimed",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/paradox-makes-generative-ai-mandatory/",
-        "published_at": "Thu, 17 Dec 2026 22:36:43 +0000",
-        "snippet": "<p>Paradox Interactive has made headlines recently for AI concerns in their games. Now, the team is reportedly making AI use mandatory.</p> <p>The post <a href=\"https://insider-gaming.com/paradox-makes-generative-ai-mandatory/\">Paradox Forcing Generative AI Into Development, It&#8217;s Claimed</a> a",
-        "image_url": null
-      },
-      "added_at": "2026-12-18T07:31:33.825132+00:00"
+      "added_at": "2026-12-18T08:16:10.192930+00:00"
     },
     {
       "candidate": {
@@ -936,7 +933,79 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/collage-maker-(1).png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>The analytics firm Ampere Analysis has conducted a study of the games that players switched over from to play Grand Theft Auto 6 on its launch in November.</p> <p><a href=\"https:/",
         "image_url": "https://assetsio.gnwcdn.com/collage-maker-(1).png?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-18T07:31:33.825132+00:00"
+      "added_at": "2026-12-18T08:16:10.192930+00:00"
+    },
+    {
+      "candidate": {
+        "id": "00f3cda14d7c",
+        "title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
+        "published_at": "Thu, 17 Dec 2026 17:27:30 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>One of the biggest reveals during The Game Awards 2026 <a href=\"https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026\">was, of course, Injustice 3",
+        "image_url": "https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-18T08:16:10.192930+00:00"
+    },
+    {
+      "candidate": {
+        "id": "cf95ccc46613",
+        "title": "Panic lowers price of Playdate to $199",
+        "source": "Game Developer",
+        "url": "https://www.gamedeveloper.com/console/panic-lowers-price-of-playdate-to-199",
+        "published_at": "Wed, 16 Dec 2026 21:15:00 GMT",
+        "snippet": "A video game console getting cheaper in 2026 is a rare sight indeed.",
+        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt73124657d70bb06e/69e2396ef56bbb9398296ea3/Playdate_Header.png?width=720&quality=80&disable=upscale"
+      },
+      "added_at": "2026-12-18T08:16:10.192930+00:00"
+    },
+    {
+      "candidate": {
+        "id": "49ff1f419b8e",
+        "title": "Ремейк BioShock добавили в список желаемого миллион раз",
+        "source": "DTF",
+        "url": "https://dtf.ru/games/5480632-remeik-bioshock-ozhidaemyy-taytl?from=rss",
+        "published_at": "Fri, 18 Dec 2026 10:26:14 +0300",
+        "snippet": "Ранее игра оказалась в списке самых популярных тайтлов по итогам The Game Awards 2026. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/78fddce2-0eb5-56b0-8362-c07455fb21f6/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/78fddce2-0eb5-56b0-8362-c07455fb21f6/"
+      },
+      "added_at": "2026-12-18T08:16:10.192930+00:00"
+    },
+    {
+      "candidate": {
+        "id": "7ae1391aea85",
+        "title": "Crimson Desert, Forza Horizon 6, RE Requiem, 007 First Light и Phantom Blade Zero претендуют на звание игры года на премии Steam",
+        "source": "DTF",
+        "url": "https://dtf.ru/games/5479712-crimson-desert-forza-horizon-6-igra-goda-premiya-steam?from=rss",
+        "published_at": "Thu, 17 Dec 2026 21:45:15 +0300",
+        "snippet": "Победителей в этой и других номинациях объявят 2 января. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/82edba74-06ea-574b-8ccb-82ce5115aabc/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/82edba74-06ea-574b-8ccb-82ce5115aabc/"
+      },
+      "added_at": "2026-12-18T08:16:10.192930+00:00"
+    },
+    {
+      "candidate": {
+        "id": "bc98cd388474",
+        "title": "Clair Obscur’s Live Concert Sold Out An 81,338-Seat Arena, So It’s Getting Another Date",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/clair-obscurs-live-concert-sold-out-an-81338-seat-arena-so-its-getting-another-date/",
+        "published_at": "Thu, 17 Dec 2026 17:42:27 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">After announcing last week during The Game Awards that <a href=\"https://www.gamespot.com/games/clair-obscur-expedition-33/\">Clair Obscur: Expedition 33</a> will be doing what no other video game soundtrack has done before, Sandfall Interactive has now doubled that achie",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/original/1624/16240817/4545867-clair-obscur-landscape.jpg?w=300"
+      },
+      "added_at": "2026-12-18T08:16:10.192930+00:00"
+    },
+    {
+      "candidate": {
+        "id": "2c3b9cbf4785",
+        "title": "Chinese Delta Force players are paying African gamers $154 a month to grind the game for them",
+        "source": "Dexerto",
+        "url": "https://www.dexerto.com/gaming/chinese-delta-force-players-are-paying-african-gamers-154-a-month-to-grind-the-game-for-them-3437847/",
+        "published_at": "Thu, 17 Dec 2026 20:38:40 GMT",
+        "snippet": "Chinese-owned studios across Africa are paying young gamers to farm Delta Force gear for players back in China.",
+        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/17/Delta-Force-players-in-Africa-1.jpg?width=1080&quality=75&format=auto"
+      },
+      "added_at": "2026-12-18T08:16:10.192930+00:00"
     }
   ]
 }

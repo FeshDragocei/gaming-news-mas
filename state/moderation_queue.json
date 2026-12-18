@@ -6003,12 +6003,12 @@
     "approved_at": "2026-12-18T06:01:03.048294+00:00",
     "category": "business",
     "reason": "GTA 6 установила рекорд запуска в истории США и подняла расходы на игры до $7,14 млрд за ноябрь — ключевая финансовая новость индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-18T09:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-18T09:00:32.945258+03:00",
-    "updated_at": "2026-12-18T06:03:00.080351+00:00",
+    "updated_at": "2026-12-18T06:45:28.321297+00:00",
     "feedback": "auto"
   },
   {
@@ -6117,6 +6117,150 @@
     "human_rewrites": 0,
     "created_at": "2026-12-18T09:00:32.945258+03:00",
     "updated_at": "2026-12-18T06:03:00.141127+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "5a2192691de8",
+      "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
+      "published_at": "Thu, 17 Dec 2026 14:00:00 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/gta-6-walkthrough\">Grand Theft Auto 6</a> was not only the best-selling video in the US in November 2026 - and the best-sel",
+      "image_url": "https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "GTA 6 установила рекорд по продажам в США, подтянув весь рынок видеоигр",
+      "body": "Игра Grand Theft Auto 6 стала самой продаваемой видеоигрой в США в ноябре 2026 года и установила рекорд по величине запуска, основанному на продажах в долларах. По данным аналитической компании Circana, GTA 6 заняла первое место на платформах PlayStation 5 и Xbox Series X/S, став их самой продаваемой игрой за всю историю. В результате выхода двух ожидаемых игр в одном месяце, расходы на цифровые загрузки премиум-игр выросли на 386 процентов, достигнув 1,5 миллиарда долларов. Физические продажи программного обеспечения также увеличились на 87 процентов по сравнению с прошлым годом. В то же время, спрос на игровое оборудование вырос на 56 процентов, несмотря на дефицит поставок. Общие расходы на игры в ноябре составили 7,14 миллиарда долларов, что является новым рекордом для этого месяца."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-18T06:45:49.151099+00:00",
+    "category": "business",
+    "reason": "GTA 6 показала крупнейший старт в истории США и подтянула весь рынок — ключевая финансовая новость месяца по данным Circana.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-18T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-18T09:45:28.339291+03:00",
+    "updated_at": "2026-12-18T06:47:50.583640+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "46b5d226fbca",
+      "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+      "published_at": "Thu, 17 Dec 2026 21:04:26 +0000",
+      "snippet": "Strategy publisher doubles down on AI use following recent controversy, mandating it company-wide.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/Pqk6BtPGwLE966WgdENbad-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Paradox обязывает сотрудников использовать ИИ в работе с последствиями за отказ",
+      "body": "По данным Vertical Slice, компания Paradox Interactive ввела обязательное использование генеративного ИИ для всех сотрудников. В рамках новой политики работники должны будут демонстрировать, где ИИ участвует в их работе, а где нет. Руководство подчеркнуло, что это «направление компании, а не личный выбор». За отказ от использования ИИ предусмотрены последствия. Вице-президент по данным и ИИ компании признал, что тон обращения к сотрудникам «прозвучал плохо». В официальном заявлении Paradox отметила, что некоторые формулировки презентации были излишне агрессивными и подчеркнула, что ИИ является ценным инструментом. Напомним, что использование ИИ в написании событий для DLC Silk and Silver не было раскрыто до релиза, что привело к более чем 1000 негативным отзывам в Steam."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/Pqk6BtPGwLE966WgdENbad-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-18T06:46:42.511073+00:00",
+    "category": "business",
+    "reason": "Paradox обязывает сотрудников использовать генеративный ИИ — резонансное решение крупного издателя, влияющее на всю индустрию.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-18T12:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-18T09:45:28.339291+03:00",
+    "updated_at": "2026-12-18T06:47:50.599284+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "c3f93d452507",
+      "title": "Injustice 3 \"First Broadcast\" Teased For January 2027",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027",
+      "published_at": "Fri, 18 Dec 2026 06:00:00 GMT",
+      "snippet": "<p><strong>The resistance needs you!</strong></p><p>The next entry in NetherRealm's DC Comic book fighter series got announced at The Game Awards last week, locking in a release for Switch 2 and other platforms on <strong>27th April 2027</strong>.</p><p>Fortunately, it seems we won't have to wait lo",
+      "image_url": "https://images.nintendolife.com/e543e375c12ca/large.jpg"
+    },
+    "draft": {
+      "headline": "NetherRealm анонсировала первую трансляцию по Injustice 3 на январь 2027 года",
+      "body": "Игра Injustice 3 была анонсирована на The Game Awards и запланирована к выходу 27 апреля 2027 года на Switch 2 и других платформах. Сегодня NetherRealm объявила о проведении первой трансляции, которая состоится в январе 2027 года. Конкретные детали пока не раскрыты, но ожидается показ нового геймплея. В трейлере был представлен краткий взгляд на игровой процесс, а Роджер Крэйг Смит подтвердил, что озвучит Бэтмена в этой игре."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/e543e375c12ca/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-18T06:47:32.112824+00:00",
+    "category": "release",
+    "reason": "Injustice 3 получила дату выхода (27 апреля 2027) и анонс «First Broadcast» на январь — крупный анонс файтинга для Switch 2 и других платформ.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-18T13:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-18T09:45:28.339291+03:00",
+    "updated_at": "2026-12-18T06:47:50.615366+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "807bf1aebc73",
+      "title": "Two charged after police recover $200 million worth of Nvidia chips from stolen trailers",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/entertainment/two-charged-after-police-recover-200-million-worth-of-nvidia-chips-from-stolen-trailers-3437839/",
+      "published_at": "Thu, 17 Dec 2026 20:31:09 GMT",
+      "snippet": "California police have recovered more than $200 million worth of stolen Nvidia chips after tracking down two trailers and arresting two suspects.",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2024/08/21/nvidia-chip.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "В Калифорнии задержаны двое за кражу чипов Nvidia на $200 миллионов",
+      "body": "Полиция Калифорнии вернула более $200 миллионов украденных чипов Nvidia после задержания двух подозреваемых. Кража произошла 9 декабря в Онтарио, и в расследовании участвовали несколько правоохранительных органов, включая FBI, который, по данным источников ABC News, рассматривает дело как потенциальный вопрос нацбезопасности. Водитель, 25-летний Амриндер Сингх, был остановлен при попытке уехать по трассе, а второй украденный прицеп был найден в Палмдейле. 36-летний Партап Рана Бану был арестован после отслеживания двух автомобилей, которые, предположительно, следовали за фурой. Оба подозреваемых были обвинены в крупной краже и не признали вину, залог для каждого установлен в $100,000. Nvidia вернула свои чипы, однако информация о моделях и количестве не раскрыта. Расследование продолжается под руководством полиции Фонтаны и Inland Empire Cargo Theft Task Force."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2024/08/21/nvidia-chip.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/entertainment/two-charged-after-police-recover-200-million-worth-of-nvidia-chips-from-stolen-trailers-3437839/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-18T06:47:50.552561+00:00",
+    "category": "hardware",
+    "reason": "Полиция вернула украденные чипы Nvidia на $200 млн — заметная история вокруг дефицитного игрового железа.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-18T14:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-18T09:45:28.339291+03:00",
+    "updated_at": "2026-12-18T06:47:50.631126+00:00",
     "feedback": "auto"
   }
 ]

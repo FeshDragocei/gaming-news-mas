@@ -167,7 +167,8 @@
     "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
     "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
     "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
-    "https://www.gamesradar.com/games/fps/as-bungie-tries-to-get-marathon-back-on-track-the-fps-is-getting-a-free-starter-edition/"
+    "https://www.gamesradar.com/games/fps/as-bungie-tries-to-get-marathon-back-on-track-the-fps-is-getting-a-free-starter-edition/",
+    "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026"
   ],
   "published": [
     {
@@ -833,30 +834,22 @@
     {
       "url": "https://www.gamesradar.com/games/fps/as-bungie-tries-to-get-marathon-back-on-track-the-fps-is-getting-a-free-starter-edition/",
       "published_at": "2026-12-17T15:45:21.261083+00:00"
+    },
+    {
+      "url": "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
+      "published_at": "2026-12-18T06:45:28.316278+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
     "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
     "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
-    "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo"
+    "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo",
+    "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
+    "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+    "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027",
+    "https://www.dexerto.com/entertainment/two-charged-after-police-recover-200-million-worth-of-nvidia-chips-from-stolen-trailers-3437839/"
   ],
   "rejected": [
-    {
-      "url": "https://www.gamespot.com/articles/ill-believe-it-when-i-see-it-star-citizen-squadron-42-mode-is-officially-out-next-year-june/",
-      "rejected_at": "2026-12-17T06:00:48.010770+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/ill-believe-it-when-i-see-it-star-citizen-squadron-42-mode-is-officially-out-next-year-june/"
-    },
-    {
-      "url": "https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/",
-      "rejected_at": "2026-12-17T06:00:48.010770+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/"
-    },
-    {
-      "url": "https://dtf.ru/gameindustry/5477502-detroit-become-human-dostigla-20-millionov-prodazh?from=rss",
-      "rejected_at": "2026-12-17T06:00:48.010770+00:00",
-      "reason": "article too short"
-    },
     {
       "url": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/",
       "rejected_at": "2026-12-18T06:00:37.835431+00:00",
@@ -881,68 +874,25 @@
       "url": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada",
       "rejected_at": "2026-12-18T06:00:37.835431+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
+      "rejected_at": "2026-12-18T06:45:33.228653+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "00f3cda14d7c",
-        "title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
-        "published_at": "Thu, 17 Dec 2026 17:27:30 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>One of the biggest reveals during The Game Awards 2026 <a href=\"https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026\">was, of course, Injustice 3",
-        "image_url": "https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-18T06:00:37.835431+00:00"
-    },
-    {
-      "candidate": {
-        "id": "bc98cd388474",
-        "title": "Clair Obscur’s Live Concert Sold Out An 81,338-Seat Arena, So It’s Getting Another Date",
-        "source": "GameSpot",
-        "url": "https://www.gamespot.com/articles/clair-obscurs-live-concert-sold-out-an-81338-seat-arena-so-its-getting-another-date/",
-        "published_at": "Thu, 17 Dec 2026 17:42:27 +0000",
-        "snippet": "<p class=\"wp-block-paragraph\">After announcing last week during The Game Awards that <a href=\"https://www.gamespot.com/games/clair-obscur-expedition-33/\">Clair Obscur: Expedition 33</a> will be doing what no other video game soundtrack has done before, Sandfall Interactive has now doubled that achie",
-        "image_url": "https://www.gamespot.com/wp-content/uploads/original/1624/16240817/4545867-clair-obscur-landscape.jpg?w=300"
-      },
-      "added_at": "2026-12-18T06:00:37.835431+00:00"
-    },
-    {
-      "candidate": {
-        "id": "e87f95a7d2a3",
-        "title": "Pragmata producer agrees \"it has the possibility to continue\" as Capcom ponders a sequel",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/action/pragmata-producer-agrees-it-has-the-possibility-to-continue-beyond-this-one-game-as-capcom-ponders-a-sequel/",
-        "published_at": "Thu, 17 Dec 2026 22:12:13 +0000",
-        "snippet": "\"I don't know if there's going to be a sequel or not\"",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/LckdF6Pg3UDLmUfFdwGLZC-1920-80.jpg"
-      },
-      "added_at": "2026-12-18T06:00:37.835431+00:00"
-    },
-    {
-      "candidate": {
-        "id": "72e80a7876d4",
-        "title": "Yakuza boss doesn't care if women drop the series \"as long as men were able to take their place\"",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/yakuza/yakuza-boss-doesnt-care-if-women-drop-the-series-as-long-as-men-were-able-to-take-their-place-and-sales-dont-decline/",
-        "published_at": "Thu, 17 Dec 2026 22:10:09 +0000",
-        "snippet": "\"If they were to all disappear it would be fine\"",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/wqjLQDJgoWa2kv4RVmFm8B-1920-80.jpg"
-      },
-      "added_at": "2026-12-18T06:00:37.835431+00:00"
-    },
-    {
-      "candidate": {
-        "id": "1859602d041d",
-        "title": "Queen&#039;s Domain купили 500 тысяч раз — на это ушло чуть больше полутора месяцев",
-        "source": "DTF",
-        "url": "https://dtf.ru/gameindustry/5479829-queens-domain-dostigla-500-tysyach-prodazh?from=rss",
-        "published_at": "Thu, 17 Dec 2026 22:20:17 +0300",
-        "snippet": "Разработчики экшен-RPG сопроводили новость трейлером с хвалебными выдержками из обзоров критиков. <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/a4696ee9-29a8-5b01-a640-564d9b9171e8/-/resize/1300/\" width=\"1280\" />",
+        "id": "f2a811940f3a",
+        "title": "GTA 6 smashes US sales records, fuelling the games industry’s biggest November on record",
+        "source": "VGC",
+        "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+        "published_at": "Thu, 17 Dec 2026 15:08:36 +0000",
+        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/GTA-6-All-Endings-Explained-9.jpg\" /> GTA 6 is already the best-selling console game of the generation",
         "image_url": null
       },
-      "added_at": "2026-12-18T06:00:37.835431+00:00"
+      "added_at": "2026-12-18T06:45:33.228653+00:00"
     },
     {
       "candidate": {
@@ -954,7 +904,7 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/Image_7DDB0FEB-FD4C-4595-A53F-A59E4306FCAA.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Grand Theft Auto 6 topped Newzoo's console revenue and MAU charts for November after just 12 days on sale.</p> <p><a href=\"https://www.gamesindustry.biz/g",
         "image_url": "https://assetsio.gnwcdn.com/Image_7DDB0FEB-FD4C-4595-A53F-A59E4306FCAA.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-18T06:00:37.835431+00:00"
+      "added_at": "2026-12-18T06:45:33.228653+00:00"
     },
     {
       "candidate": {
@@ -966,91 +916,7 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/collage-maker-(1).png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>The analytics firm Ampere Analysis has conducted a study of the games that players switched over from to play Grand Theft Auto 6 on its launch in November.</p> <p><a href=\"https:/",
         "image_url": "https://assetsio.gnwcdn.com/collage-maker-(1).png?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-18T06:00:37.835431+00:00"
-    },
-    {
-      "candidate": {
-        "id": "f2a811940f3a",
-        "title": "GTA 6 smashes US sales records, fuelling the games industry’s biggest November on record",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
-        "published_at": "Thu, 17 Dec 2026 15:08:36 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/GTA-6-All-Endings-Explained-9.jpg\" /> GTA 6 is already the best-selling console game of the generation",
-        "image_url": null
-      },
-      "added_at": "2026-12-18T06:00:37.835431+00:00"
-    },
-    {
-      "candidate": {
-        "id": "5a2192691de8",
-        "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
-        "published_at": "Thu, 17 Dec 2026 14:00:00 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/gta-6-walkthrough\">Grand Theft Auto 6</a> was not only the best-selling video in the US in November 2026 - and the best-sel",
-        "image_url": "https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-18T06:00:37.835431+00:00"
-    },
-    {
-      "candidate": {
-        "id": "1ae2bbf09e2d",
-        "title": "GTA VI показала лучший старт продаж в истории США",
-        "source": "DTF",
-        "url": "https://dtf.ru/gameindustry/5479280-gta-vi-rekord-prodazh-ssha?from=rss",
-        "published_at": "Thu, 17 Dec 2026 18:16:02 +0300",
-        "snippet": "Игра также установила рекорд по выручке на PS5 и Xbox Series X|S. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/6b5b0bd9-70f5-5ac7-b457-690a6d51a762/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/6b5b0bd9-70f5-5ac7-b457-690a6d51a762/"
-      },
-      "added_at": "2026-12-18T06:00:37.835431+00:00"
-    },
-    {
-      "candidate": {
-        "id": "cd8c9bcc7522",
-        "title": "Report: Head of Halo Studios Pierre Hintze is departing the company",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
-        "published_at": "Thu, 17 Dec 2026 19:45:00 GMT",
-        "snippet": "Hintze is reportedly being replaced by Halo Studios executive producer Damon Conn and director of operations Angela Hession.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltc141bcfe6189b145/6b241e338552d0c46a29ea17/ss_3696511ddbe8cc4d80706d435f6dbe77620ef64d.1920x1080.jpg?width=720&quality=80&disable=upscale"
-      },
-      "added_at": "2026-12-18T06:00:37.835431+00:00"
-    },
-    {
-      "candidate": {
-        "id": "c92bc0ede833",
-        "title": "Original Halo veteran joins Activision’s new Halo studio for franchise revival",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
-        "published_at": "Thu, 17 Dec 2026 11:50:30 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2021/08/Halo-3-master-chief.jpg\" /> Halo Studios has also seen a regime change",
-        "image_url": null
-      },
-      "added_at": "2026-12-18T06:00:37.835431+00:00"
-    },
-    {
-      "candidate": {
-        "id": "fa80527e3ad5",
-        "title": "Halo Studios and Methodical Games Make Major Leadership Changes",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/halo-studios-and-methodical-games-make-major-leadership-changes/",
-        "published_at": "Wed, 16 Dec 2026 19:50:20 +0000",
-        "snippet": "<p>Leadership changes have come to Methodical Games and Halo Studios shortly after the announcement of the new Halo work split.</p> <p>The post <a href=\"https://insider-gaming.com/halo-studios-and-methodical-games-make-major-leadership-changes/\">Halo Studios and Methodical Games Make Major Leadershi",
-        "image_url": null
-      },
-      "added_at": "2026-12-18T06:00:37.835431+00:00"
-    },
-    {
-      "candidate": {
-        "id": "9a11f39c0480",
-        "title": "GameMaker announces layoffs to provide a \"more sustainable future\" for its cross-platform engine",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
-        "published_at": "Thu, 17 Dec 2026 11:21:50 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/capsule_616x353-(1).jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Cross-platform game engine GameMaker has announced changes to its business model, resulting in an unspecified number of layoffs.</p> <p><a href=\"https://www.gamesindustry.biz/ga",
-        "image_url": "https://assetsio.gnwcdn.com/capsule_616x353-(1).jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-18T06:00:37.835431+00:00"
+      "added_at": "2026-12-18T06:45:33.228653+00:00"
     },
     {
       "candidate": {
@@ -1062,19 +928,67 @@
         "snippet": "<p>Paradox Interactive has made headlines recently for AI concerns in their games. Now, the team is reportedly making AI use mandatory.</p> <p>The post <a href=\"https://insider-gaming.com/paradox-makes-generative-ai-mandatory/\">Paradox Forcing Generative AI Into Development, It&#8217;s Claimed</a> a",
         "image_url": null
       },
-      "added_at": "2026-12-18T06:00:37.835431+00:00"
+      "added_at": "2026-12-18T06:45:33.228653+00:00"
     },
     {
       "candidate": {
-        "id": "77a0cdbdce81",
-        "title": "Rand Miller, Creator of Myst, Departing Cyan Worlds",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/rand-miller-departing-cyan-worlds/",
-        "published_at": "Wed, 16 Dec 2026 21:11:51 +0000",
-        "snippet": "<p>A legend in the gaming industry, Rand Miller, creator of Myst, is retiring from his CEO role at Cyan Worlds, the studio he co-founded.</p> <p>The post <a href=\"https://insider-gaming.com/rand-miller-departing-cyan-worlds/\">Rand Miller, Creator of Myst, Departing Cyan Worlds</a> appeared first on ",
+        "id": "c92bc0ede833",
+        "title": "Original Halo veteran joins Activision’s new Halo studio for franchise revival",
+        "source": "VGC",
+        "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
+        "published_at": "Thu, 17 Dec 2026 11:50:30 +0000",
+        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2021/08/Halo-3-master-chief.jpg\" /> Halo Studios has also seen a regime change",
         "image_url": null
       },
-      "added_at": "2026-12-18T06:00:37.835431+00:00"
+      "added_at": "2026-12-18T06:45:33.228653+00:00"
+    },
+    {
+      "candidate": {
+        "id": "2c3b9cbf4785",
+        "title": "Chinese Delta Force players are paying African gamers $154 a month to grind the game for them",
+        "source": "Dexerto",
+        "url": "https://www.dexerto.com/gaming/chinese-delta-force-players-are-paying-african-gamers-154-a-month-to-grind-the-game-for-them-3437847/",
+        "published_at": "Thu, 17 Dec 2026 20:38:40 GMT",
+        "snippet": "Chinese-owned studios across Africa are paying young gamers to farm Delta Force gear for players back in China.",
+        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/17/Delta-Force-players-in-Africa-1.jpg?width=1080&quality=75&format=auto"
+      },
+      "added_at": "2026-12-18T06:45:33.228653+00:00"
+    },
+    {
+      "candidate": {
+        "id": "cc46ac9a1c9a",
+        "title": "Исследование открытого мира в «Ведьмаке 4» будет во многом вдохновлено таковым в Red Dead Redemption 2",
+        "source": "DTF",
+        "url": "https://dtf.ru/games/5479554-issledovanie-otkrytogo-mira-v-vedmake-4?from=rss",
+        "published_at": "Thu, 17 Dec 2026 20:33:16 +0300",
+        "snippet": "За побочный контент в опенворлде отвечает отдельная команда. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/d4c49cb6-f729-5ea5-b502-8bc07d998ceb/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/d4c49cb6-f729-5ea5-b502-8bc07d998ceb/"
+      },
+      "added_at": "2026-12-18T06:45:33.228653+00:00"
+    },
+    {
+      "candidate": {
+        "id": "7766fc16952d",
+        "title": "Tabletop Simulator Claims Zero AI Assets Used During 2.0 Review Bomb",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/tabletop-simulator-claims-zero-ai-assets/",
+        "published_at": "Thu, 17 Dec 2026 21:35:13 +0000",
+        "snippet": "<p>Tabletop Simulator has been largely adored since it first came out. Now, the 2.0 update is making players question how it was made.</p> <p>The post <a href=\"https://insider-gaming.com/tabletop-simulator-claims-zero-ai-assets/\">Tabletop Simulator Claims Zero AI Assets Used During 2.0 Review Bomb</",
+        "image_url": null
+      },
+      "added_at": "2026-12-18T06:45:33.228653+00:00"
+    },
+    {
+      "candidate": {
+        "id": "72e80a7876d4",
+        "title": "Yakuza boss doesn't care if women drop the series \"as long as men were able to take their place\"",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/yakuza/yakuza-boss-doesnt-care-if-women-drop-the-series-as-long-as-men-were-able-to-take-their-place-and-sales-dont-decline/",
+        "published_at": "Thu, 17 Dec 2026 22:10:09 +0000",
+        "snippet": "\"If they were to all disappear it would be fine\"",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/wqjLQDJgoWa2kv4RVmFm8B-1920-80.jpg"
+      },
+      "added_at": "2026-12-18T06:45:33.228653+00:00"
     }
   ]
 }

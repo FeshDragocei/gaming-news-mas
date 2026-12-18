@@ -168,7 +168,8 @@
     "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
     "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
     "https://www.gamesradar.com/games/fps/as-bungie-tries-to-get-marathon-back-on-track-the-fps-is-getting-a-free-starter-edition/",
-    "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026"
+    "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
+    "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff"
   ],
   "published": [
     {
@@ -838,16 +839,20 @@
     {
       "url": "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
       "published_at": "2026-12-18T06:45:28.316278+00:00"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
+      "published_at": "2026-12-18T07:31:30.117496+00:00"
     }
   ],
   "approved_urls": [
     "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
-    "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
     "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo",
     "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
     "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
     "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027",
-    "https://www.dexerto.com/entertainment/two-charged-after-police-recover-200-million-worth-of-nvidia-chips-from-stolen-trailers-3437839/"
+    "https://www.dexerto.com/entertainment/two-charged-after-police-recover-200-million-worth-of-nvidia-chips-from-stolen-trailers-3437839/",
+    "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale"
   ],
   "rejected": [
     {
@@ -889,6 +894,11 @@
       "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
       "rejected_at": "2026-12-18T06:51:08.186620+00:00",
       "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/"
+    },
+    {
+      "url": "https://dtf.ru/gameindustry/5480591-sony-ne-planiruet-smeny-pokoleniy-playstation?from=rss",
+      "rejected_at": "2026-12-18T07:31:33.825132+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
@@ -902,7 +912,7 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/capsule_616x353-(1).jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Cross-platform game engine GameMaker has announced changes to its business model, resulting in an unspecified number of layoffs.</p> <p><a href=\"https://www.gamesindustry.biz/ga",
         "image_url": "https://assetsio.gnwcdn.com/capsule_616x353-(1).jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-18T06:51:08.186620+00:00"
+      "added_at": "2026-12-18T07:31:33.825132+00:00"
     },
     {
       "candidate": {
@@ -914,7 +924,19 @@
         "snippet": "<p>Paradox Interactive has made headlines recently for AI concerns in their games. Now, the team is reportedly making AI use mandatory.</p> <p>The post <a href=\"https://insider-gaming.com/paradox-makes-generative-ai-mandatory/\">Paradox Forcing Generative AI Into Development, It&#8217;s Claimed</a> a",
         "image_url": null
       },
-      "added_at": "2026-12-18T06:51:08.186620+00:00"
+      "added_at": "2026-12-18T07:31:33.825132+00:00"
+    },
+    {
+      "candidate": {
+        "id": "9caf1664f11a",
+        "title": "GTA 6 stole the most players from Minecraft",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
+        "published_at": "Thu, 17 Dec 2026 17:51:10 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/collage-maker-(1).png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>The analytics firm Ampere Analysis has conducted a study of the games that players switched over from to play Grand Theft Auto 6 on its launch in November.</p> <p><a href=\"https:/",
+        "image_url": "https://assetsio.gnwcdn.com/collage-maker-(1).png?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-18T07:31:33.825132+00:00"
     }
   ]
 }

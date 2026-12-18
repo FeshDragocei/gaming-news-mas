@@ -6075,12 +6075,12 @@
     "approved_at": "2026-12-18T06:01:35.032091+00:00",
     "category": "business",
     "reason": "GameMaker проводит реструктуризацию и увольнения ради «устойчивого будущего» движка — заметное событие для инди-разработчиков.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-18T10:31:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-18T09:00:32.945258+03:00",
-    "updated_at": "2026-12-18T06:03:00.110762+00:00",
+    "updated_at": "2026-12-18T07:31:30.121091+00:00",
     "feedback": "auto"
   },
   {
@@ -6261,6 +6261,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-18T09:45:28.339291+03:00",
     "updated_at": "2026-12-18T06:47:50.631126+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "c6b7b78492b0",
+      "title": "GTA 6 tops Newzoo's November console revenue and MAU charts after 12 days on sale",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale",
+      "published_at": "Thu, 17 Dec 2026 15:02:00 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/Image_7DDB0FEB-FD4C-4595-A53F-A59E4306FCAA.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Grand Theft Auto 6 topped Newzoo's console revenue and MAU charts for November after just 12 days on sale.</p> <p><a href=\"https://www.gamesindustry.biz/g",
+      "image_url": "https://assetsio.gnwcdn.com/Image_7DDB0FEB-FD4C-4595-A53F-A59E4306FCAA.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "GTA 6 возглавила ноябрьские чарты Newzoo по MAU и выручке за 12 дней продаж",
+      "body": "GTA 6 возглавила ноябрьские консольные чарты по MAU и выручке всего за 12 дней продаж. Этот титул также лидирует в январско-ноябрьском рейтинге новых игр по выручке. В то время как GTA 6 занимает первое место по MAU на консолях, Fortnite достигла верхней позиции по MAU и выручке на ПК в рамках мини-сезона Treasure Hunters, где игроки могли бесплатно забрать все предметы из Item Shop, которые обычно покупаются за V-Bucks. Среди других заметных изменений в чартах, Euro Truck Simulator 2 поднялся на 92 позиции и занял 17-е место по выручке на ПК после выхода DLC про Исландию, а Bodycam увеличил свои позиции на 35 и занял 8-е место по выручке на ПК после обновления. Newzoo отмечает, что в ноябре наблюдался рост игр, которые давали действующим игрокам повод вернуться."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/Image_7DDB0FEB-FD4C-4595-A53F-A59E4306FCAA.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-18T07:32:44.377149+00:00",
+    "category": "business",
+    "reason": "GTA 6 возглавила ноябрьские чарты Newzoo по выручке и MAU на консолях всего за 12 дней продаж. Это один из самых заметных бизнес-показателей года для индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-18T15:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-18T10:31:30.135103+03:00",
+    "updated_at": "2026-12-18T07:32:44.399101+00:00",
     "feedback": "auto"
   }
 ]

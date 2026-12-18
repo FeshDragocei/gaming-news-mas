@@ -6298,5 +6298,41 @@
     "created_at": "2026-12-18T10:31:30.135103+03:00",
     "updated_at": "2026-12-18T07:32:44.399101+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "9a11f39c0480",
+      "title": "GameMaker announces layoffs to provide a \"more sustainable future\" for its cross-platform engine",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
+      "published_at": "Thu, 17 Dec 2026 11:21:50 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/capsule_616x353-(1).jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Cross-platform game engine GameMaker has announced changes to its business model, resulting in an unspecified number of layoffs.</p> <p><a href=\"https://www.gamesindustry.biz/ga",
+      "image_url": "https://assetsio.gnwcdn.com/capsule_616x353-(1).jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "GameMaker изменяет бизнес-модель и объявляет о сокращениях сотрудников",
+      "body": "GameMaker, кроссплатформенный игровой движок, объявил о изменениях в своей бизнес-модели, что привело к сокращению сотрудников, точное число которых не раскрыто. Руководитель компании Рассел Кэй отметил, что изменения вызваны «серьезными вызовами» в индустрии, и это решение было принято для улучшения устойчивости компании. В числе уволенных оказались контент- и софтверный инженер Эшли Дуглас, техник по контролю качества Кэмерон Хоум и координатор по работе с сообществом Ребекка О'Салливан. Ранее в этом году GameMaker перешел на модель с доступными исходниками, а в октябре было объявлено, что рантайм нового поколения GMRT будет доступен под лицензией «commercially free» со следующего года. Кэй также подчеркнул важность сообщества для компании и намерение продолжать с ним сотрудничество."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/capsule_616x353-(1).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-18T08:20:00.170549+00:00",
+    "category": "business",
+    "reason": "Сокращения в GameMaker — заметное событие для инди-разработчиков и рынка игровых движков; компания официально объявила об изменениях.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-18T16:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-18T11:18:45.691890+03:00",
+    "updated_at": "2026-12-18T08:20:00.187953+00:00",
+    "feedback": "auto"
   }
 ]

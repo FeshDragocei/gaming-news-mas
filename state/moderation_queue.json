@@ -5974,5 +5974,149 @@
     "created_at": "2026-12-17T09:45:23.640243+03:00",
     "updated_at": "2026-12-17T15:45:21.263916+00:00",
     "feedback": "min interval: 0.0 min < 15"
+  },
+  {
+    "candidate": {
+      "id": "c316eb62217c",
+      "title": "GTA 6 and Ocarina of Time boost US video game spending 31% to $7.14bn in November 2026",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
+      "published_at": "Thu, 17 Dec 2026 14:00:00 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/gta6-zelda.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Grand Theft Auto 6 and The Legend of Zelda: Ocarina of Time remake drove US video game spending, rising 31% to a November record of $7.14 billion.</p> <p><a href=\"https://www.gamesindust",
+      "image_url": "https://assetsio.gnwcdn.com/gta6-zelda.png?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Расходы на видеоигры в США достигли рекорда в $7,14 млрд в ноябре 2026 года",
+      "body": "В ноябре 2026 года расходы на видеоигры в США увеличились на 31% и составили рекордные $7,14 миллиардов. Основными факторами роста стали успешные запуски Grand Theft Auto 6 и ремейка The Legend of Zelda: Ocarina of Time. GTA 6 установила рекорд как крупнейший запуск видеоигры в истории США и стала самой продаваемой игрой на консолях PlayStation 5 и Xbox Series. Ремейк Ocarina of Time стал лидером продаж на Nintendo Switch 2, обойдя Donkey Kong Bananza. Также наблюдается рост продаж оборудования и аксессуаров, с увеличением расходов на консоли на 56% по сравнению с прошлым годом."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/gta6-zelda.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-18T06:01:03.048294+00:00",
+    "category": "business",
+    "reason": "GTA 6 установила рекорд запуска в истории США и подняла расходы на игры до $7,14 млрд за ноябрь — ключевая финансовая новость индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-18T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-18T09:00:32.945258+03:00",
+    "updated_at": "2026-12-18T06:03:00.080351+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "cc3d943cde9e",
+      "title": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios sees leadership shake-up",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
+      "published_at": "Thu, 17 Dec 2026 13:16:30 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/Halo-2-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>CJ Cowan, a Bungie veteran, and key figure in Halo history, has joined the Methodical Games team as narrative design director on its as-yet-unrevealed Halo game. Cowan is a 13-year ve",
+      "image_url": "https://assetsio.gnwcdn.com/Halo-2-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "CJ Cowan из Bungie стал директором по нарративу в Methodical Games для новой игры Halo",
+      "body": "CJ Cowan, ветеран Bungie с 2003 года, присоединился к команде Methodical Games в качестве директора по нарративу для ещё не анонсированной игры Halo. В Bungie он работал над Halo 2, Halo 3, ODST и Reach, а также руководил сюжетными командами для Destiny и его крупного дополнения The Taken King. Разработка Halo была передана Methodical Games, в то время как Halo Studios осталась в роли консультанта. Variety подтвердила уход главы Halo Studios Пьера Хинтце, которого обвиняли в деструктивном лидерстве. Damon Conn, имеющий 13-летний опыт работы над играми Halo, занял пост исполнительного продюсера, а Angela Hession стала директором по операциям в Halo Studios."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/Halo-2-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-18T06:01:21.704724+00:00",
+    "category": "business",
+    "reason": "Перестановки в руководстве Halo Studios и приход ветерана Bungie в Methodical Games — значимые кадровые изменения для флагманской франшизы.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-18T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-18T09:00:32.945258+03:00",
+    "updated_at": "2026-12-18T06:03:00.095992+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "b1586a61d917",
+      "title": "GameMaker restructures, lays off undisclosed number of staff",
+      "source": "Game Developer",
+      "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
+      "published_at": "Thu, 17 Dec 2026 17:31:00 GMT",
+      "snippet": "The company behind the long-running engine is laying off workers as a &quot;necessary step&quot; in changing its business model.",
+      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt734556b7d95b0e3c/6adba2900194af6b95dc39c5/gamemakerfeatured.jpg?width=720&quality=80&disable=upscale"
+    },
+    "draft": {
+      "headline": "GameMaker сократит неназванное число сотрудников в рамках реструктуризации",
+      "body": "Компания GameMaker объявила о сокращении неназванного числа сотрудников в связи с реструктуризацией. Рассел Кей, глава GameMaker и технический директор YoYo Games, сообщил, что данное решение принято для изменения бизнес-модели с целью создания более устойчивого будущего и продолжения работы на благо сообщества разработчиков. В дальнейшем компания планирует продолжить свою деятельность с меньшей основной командой и в сотрудничестве с сообществом. Конкретные изменения в бизнес-модели и точное количество уволенных сотрудников не раскрыты."
+    },
+    "image": {
+      "url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt734556b7d95b0e3c/6adba2900194af6b95dc39c5/gamemakerfeatured.jpg?disable=upscale&width=1200&height=630&fit=crop",
+      "source": "og",
+      "attribution": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-18T06:01:35.032091+00:00",
+    "category": "business",
+    "reason": "GameMaker проводит реструктуризацию и увольнения ради «устойчивого будущего» движка — заметное событие для инди-разработчиков.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-18T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-18T09:00:32.945258+03:00",
+    "updated_at": "2026-12-18T06:03:00.110762+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "90f079b6a80b",
+      "title": "Myst creator Rand Miller retires, Cyan Worlds taps new CEO",
+      "source": "Game Developer",
+      "url": "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo",
+      "published_at": "Thu, 17 Dec 2026 19:01:00 GMT",
+      "snippet": "Rand co-founded the company in 1987 and has been its CEO ever since.",
+      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt216a958fdf3ce3df/6b241993aa4410d9a9e6a9a6/myststeam.jpg?width=720&quality=80&disable=upscale"
+    },
+    "draft": {
+      "headline": "Рэнд Миллер уходит с поста CEO Cyan Worlds, новым руководителем становится Ханна Гамиэль",
+      "body": "Рэнд Миллер, сооснователь компании Cyan Worlds, покидает пост CEO после почти 40 лет работы. Он занимал эту должность с момента основания компании в 1987 году. Cyan Worlds известна благодаря игре Myst, выпущенной в 1993 году, которая долгое время оставалась самым продаваемым ПК-игрой. Ханна Гамиэль, соруководитель студии, станет новым CEO и сохранит ежедневное операционное управление. Информация приведена по материалам Variety."
+    },
+    "image": {
+      "url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt216a958fdf3ce3df/6b241993aa4410d9a9e6a9a6/myststeam.jpg?disable=upscale&width=1200&height=630&fit=crop",
+      "source": "og",
+      "attribution": "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-18T06:02:26.200768+00:00",
+    "category": "business",
+    "reason": "Создатель Myst Рэнд Миллер покидает пост CEO Cyan Worlds после почти 40 лет — значимая веха для легендарной студии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-18T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-18T09:00:32.945258+03:00",
+    "updated_at": "2026-12-18T06:03:00.141127+00:00",
+    "feedback": "auto"
   }
 ]

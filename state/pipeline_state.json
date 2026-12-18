@@ -835,33 +835,13 @@
       "published_at": "2026-12-17T15:45:21.261083+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
+    "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
+    "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
+    "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo"
+  ],
   "rejected": [
-    {
-      "url": "https://www.gamespot.com/articles/world-of-warcraft-is-slowing-down-its-patch-cycles-as-blizzard-delays-major-update/",
-      "rejected_at": "2026-12-16T06:45:30.291147+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/world-of-warcraft-is-slowing-down-its-patch-cycles-as-blizzard-delays-major-update/"
-    },
-    {
-      "url": "https://dtf.ru/gameindustry/5476153-prodazhi-pragmata-ot-capcom?from=rss",
-      "rejected_at": "2026-12-16T06:45:30.291147+00:00",
-      "reason": "article too short"
-    },
-    {
-      "url": "https://www.gamesradar.com/games/fps/splitgate-co-founders-explain-their-four-failed-fps-launches-and-why-theyve-laid-off-90-percent-of-their-studio-we-are-really-proud-of-the-things-our-team-built-but-we-also-made-a-lot-of-mistakes/",
-      "rejected_at": "2026-12-16T06:45:30.291147+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
-      "rejected_at": "2026-12-16T06:45:30.291147+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.dexerto.com/gaming/nintendo-announces-banning-on-copycat-games-on-the-eshop-3436876/",
-      "rejected_at": "2026-12-16T07:31:09.575542+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.gamespot.com/articles/ill-believe-it-when-i-see-it-star-citizen-squadron-42-mode-is-officially-out-next-year-june/",
       "rejected_at": "2026-12-17T06:00:48.010770+00:00",
@@ -876,20 +856,177 @@
       "url": "https://dtf.ru/gameindustry/5477502-detroit-become-human-dostigla-20-millionov-prodazh?from=rss",
       "rejected_at": "2026-12-17T06:00:48.010770+00:00",
       "reason": "article too short"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/",
+      "rejected_at": "2026-12-18T06:00:37.835431+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
+      "rejected_at": "2026-12-18T06:00:37.835431+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/"
+    },
+    {
+      "url": "https://dtf.ru/gameindustry/5479841-auditoriya-the-game-awards-rekord?from=rss",
+      "rejected_at": "2026-12-18T06:00:37.835431+00:00",
+      "reason": "article too short"
+    },
+    {
+      "url": "https://dtf.ru/games/5477748-world-of-warcraft-forever-rezhim-s-permanentnoy-smertyu?from=rss",
+      "rejected_at": "2026-12-18T06:00:37.835431+00:00",
+      "reason": "article too short"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada",
+      "rejected_at": "2026-12-18T06:00:37.835431+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "bf1a0b4ee05f",
-        "title": "The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early",
+        "id": "00f3cda14d7c",
+        "title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
         "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak",
-        "published_at": "Wed, 16 Dec 2026 17:34:30 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Star-Wars-KOTOR-remake.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/games/star-wars-knights-of-the-old-republic-remake\">Star Wars: Knights of the Old Republic Remake</a> made a dramatic return at this year's",
-        "image_url": "https://assetsio.gnwcdn.com/Star-Wars-KOTOR-remake.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
+        "published_at": "Thu, 17 Dec 2026 17:27:30 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>One of the biggest reveals during The Game Awards 2026 <a href=\"https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026\">was, of course, Injustice 3",
+        "image_url": "https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-17T06:45:29.070489+00:00"
+      "added_at": "2026-12-18T06:00:37.835431+00:00"
+    },
+    {
+      "candidate": {
+        "id": "bc98cd388474",
+        "title": "Clair Obscur’s Live Concert Sold Out An 81,338-Seat Arena, So It’s Getting Another Date",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/clair-obscurs-live-concert-sold-out-an-81338-seat-arena-so-its-getting-another-date/",
+        "published_at": "Thu, 17 Dec 2026 17:42:27 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">After announcing last week during The Game Awards that <a href=\"https://www.gamespot.com/games/clair-obscur-expedition-33/\">Clair Obscur: Expedition 33</a> will be doing what no other video game soundtrack has done before, Sandfall Interactive has now doubled that achie",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/original/1624/16240817/4545867-clair-obscur-landscape.jpg?w=300"
+      },
+      "added_at": "2026-12-18T06:00:37.835431+00:00"
+    },
+    {
+      "candidate": {
+        "id": "e87f95a7d2a3",
+        "title": "Pragmata producer agrees \"it has the possibility to continue\" as Capcom ponders a sequel",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/action/pragmata-producer-agrees-it-has-the-possibility-to-continue-beyond-this-one-game-as-capcom-ponders-a-sequel/",
+        "published_at": "Thu, 17 Dec 2026 22:12:13 +0000",
+        "snippet": "\"I don't know if there's going to be a sequel or not\"",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/LckdF6Pg3UDLmUfFdwGLZC-1920-80.jpg"
+      },
+      "added_at": "2026-12-18T06:00:37.835431+00:00"
+    },
+    {
+      "candidate": {
+        "id": "72e80a7876d4",
+        "title": "Yakuza boss doesn't care if women drop the series \"as long as men were able to take their place\"",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/yakuza/yakuza-boss-doesnt-care-if-women-drop-the-series-as-long-as-men-were-able-to-take-their-place-and-sales-dont-decline/",
+        "published_at": "Thu, 17 Dec 2026 22:10:09 +0000",
+        "snippet": "\"If they were to all disappear it would be fine\"",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/wqjLQDJgoWa2kv4RVmFm8B-1920-80.jpg"
+      },
+      "added_at": "2026-12-18T06:00:37.835431+00:00"
+    },
+    {
+      "candidate": {
+        "id": "1859602d041d",
+        "title": "Queen&#039;s Domain купили 500 тысяч раз — на это ушло чуть больше полутора месяцев",
+        "source": "DTF",
+        "url": "https://dtf.ru/gameindustry/5479829-queens-domain-dostigla-500-tysyach-prodazh?from=rss",
+        "published_at": "Thu, 17 Dec 2026 22:20:17 +0300",
+        "snippet": "Разработчики экшен-RPG сопроводили новость трейлером с хвалебными выдержками из обзоров критиков. <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/a4696ee9-29a8-5b01-a640-564d9b9171e8/-/resize/1300/\" width=\"1280\" />",
+        "image_url": null
+      },
+      "added_at": "2026-12-18T06:00:37.835431+00:00"
+    },
+    {
+      "candidate": {
+        "id": "c6b7b78492b0",
+        "title": "GTA 6 tops Newzoo's November console revenue and MAU charts after 12 days on sale",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale",
+        "published_at": "Thu, 17 Dec 2026 15:02:00 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Image_7DDB0FEB-FD4C-4595-A53F-A59E4306FCAA.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Grand Theft Auto 6 topped Newzoo's console revenue and MAU charts for November after just 12 days on sale.</p> <p><a href=\"https://www.gamesindustry.biz/g",
+        "image_url": "https://assetsio.gnwcdn.com/Image_7DDB0FEB-FD4C-4595-A53F-A59E4306FCAA.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-18T06:00:37.835431+00:00"
+    },
+    {
+      "candidate": {
+        "id": "9caf1664f11a",
+        "title": "GTA 6 stole the most players from Minecraft",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
+        "published_at": "Thu, 17 Dec 2026 17:51:10 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/collage-maker-(1).png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>The analytics firm Ampere Analysis has conducted a study of the games that players switched over from to play Grand Theft Auto 6 on its launch in November.</p> <p><a href=\"https:/",
+        "image_url": "https://assetsio.gnwcdn.com/collage-maker-(1).png?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-18T06:00:37.835431+00:00"
+    },
+    {
+      "candidate": {
+        "id": "f2a811940f3a",
+        "title": "GTA 6 smashes US sales records, fuelling the games industry’s biggest November on record",
+        "source": "VGC",
+        "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+        "published_at": "Thu, 17 Dec 2026 15:08:36 +0000",
+        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/GTA-6-All-Endings-Explained-9.jpg\" /> GTA 6 is already the best-selling console game of the generation",
+        "image_url": null
+      },
+      "added_at": "2026-12-18T06:00:37.835431+00:00"
+    },
+    {
+      "candidate": {
+        "id": "5a2192691de8",
+        "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
+        "published_at": "Thu, 17 Dec 2026 14:00:00 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/gta-6-walkthrough\">Grand Theft Auto 6</a> was not only the best-selling video in the US in November 2026 - and the best-sel",
+        "image_url": "https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-18T06:00:37.835431+00:00"
+    },
+    {
+      "candidate": {
+        "id": "1ae2bbf09e2d",
+        "title": "GTA VI показала лучший старт продаж в истории США",
+        "source": "DTF",
+        "url": "https://dtf.ru/gameindustry/5479280-gta-vi-rekord-prodazh-ssha?from=rss",
+        "published_at": "Thu, 17 Dec 2026 18:16:02 +0300",
+        "snippet": "Игра также установила рекорд по выручке на PS5 и Xbox Series X|S. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/6b5b0bd9-70f5-5ac7-b457-690a6d51a762/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/6b5b0bd9-70f5-5ac7-b457-690a6d51a762/"
+      },
+      "added_at": "2026-12-18T06:00:37.835431+00:00"
+    },
+    {
+      "candidate": {
+        "id": "cd8c9bcc7522",
+        "title": "Report: Head of Halo Studios Pierre Hintze is departing the company",
+        "source": "Game Developer",
+        "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
+        "published_at": "Thu, 17 Dec 2026 19:45:00 GMT",
+        "snippet": "Hintze is reportedly being replaced by Halo Studios executive producer Damon Conn and director of operations Angela Hession.",
+        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltc141bcfe6189b145/6b241e338552d0c46a29ea17/ss_3696511ddbe8cc4d80706d435f6dbe77620ef64d.1920x1080.jpg?width=720&quality=80&disable=upscale"
+      },
+      "added_at": "2026-12-18T06:00:37.835431+00:00"
+    },
+    {
+      "candidate": {
+        "id": "c92bc0ede833",
+        "title": "Original Halo veteran joins Activision’s new Halo studio for franchise revival",
+        "source": "VGC",
+        "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
+        "published_at": "Thu, 17 Dec 2026 11:50:30 +0000",
+        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2021/08/Halo-3-master-chief.jpg\" /> Halo Studios has also seen a regime change",
+        "image_url": null
+      },
+      "added_at": "2026-12-18T06:00:37.835431+00:00"
     },
     {
       "candidate": {
@@ -901,43 +1038,31 @@
         "snippet": "<p>Leadership changes have come to Methodical Games and Halo Studios shortly after the announcement of the new Halo work split.</p> <p>The post <a href=\"https://insider-gaming.com/halo-studios-and-methodical-games-make-major-leadership-changes/\">Halo Studios and Methodical Games Make Major Leadershi",
         "image_url": null
       },
-      "added_at": "2026-12-17T06:45:29.070489+00:00"
+      "added_at": "2026-12-18T06:00:37.835431+00:00"
     },
     {
       "candidate": {
-        "id": "cf95ccc46613",
-        "title": "Panic lowers price of Playdate to $199",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/console/panic-lowers-price-of-playdate-to-199",
-        "published_at": "Wed, 16 Dec 2026 21:15:00 GMT",
-        "snippet": "A video game console getting cheaper in 2026 is a rare sight indeed.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt73124657d70bb06e/69e2396ef56bbb9398296ea3/Playdate_Header.png?width=720&quality=80&disable=upscale"
+        "id": "9a11f39c0480",
+        "title": "GameMaker announces layoffs to provide a \"more sustainable future\" for its cross-platform engine",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
+        "published_at": "Thu, 17 Dec 2026 11:21:50 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/capsule_616x353-(1).jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Cross-platform game engine GameMaker has announced changes to its business model, resulting in an unspecified number of layoffs.</p> <p><a href=\"https://www.gamesindustry.biz/ga",
+        "image_url": "https://assetsio.gnwcdn.com/capsule_616x353-(1).jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-17T06:45:29.070489+00:00"
+      "added_at": "2026-12-18T06:00:37.835431+00:00"
     },
     {
       "candidate": {
-        "id": "221343fc2568",
-        "title": "Продажи ремейка Gothic превысили миллион копий",
-        "source": "DTF",
-        "url": "https://dtf.ru/gameindustry/5477376-prodazhi-remeika-gothic?from=rss",
-        "published_at": "Wed, 16 Dec 2026 18:21:53 +0300",
-        "snippet": "Разработчики занимаются крупными апдейтами для игры. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/f7352da9-bad5-5919-af39-2ac503dc2eaa/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/f7352da9-bad5-5919-af39-2ac503dc2eaa/"
+        "id": "a0ea9d4870e8",
+        "title": "Paradox Forcing Generative AI Into Development, It’s Claimed",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/paradox-makes-generative-ai-mandatory/",
+        "published_at": "Thu, 17 Dec 2026 22:36:43 +0000",
+        "snippet": "<p>Paradox Interactive has made headlines recently for AI concerns in their games. Now, the team is reportedly making AI use mandatory.</p> <p>The post <a href=\"https://insider-gaming.com/paradox-makes-generative-ai-mandatory/\">Paradox Forcing Generative AI Into Development, It&#8217;s Claimed</a> a",
+        "image_url": null
       },
-      "added_at": "2026-12-17T06:45:29.070489+00:00"
-    },
-    {
-      "candidate": {
-        "id": "b75eb7db6721",
-        "title": "World of Warcraft: Forever получит режим с перманентной смертью 5 февраля",
-        "source": "DTF",
-        "url": "https://dtf.ru/games/5477748-world-of-warcraft-forever-rezhim-s-permanentnoy-smertyu?from=rss",
-        "published_at": "Wed, 16 Dec 2026 21:42:53 +0300",
-        "snippet": "Аналогичные серверы есть и для Classic-версии MMORPG. <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/5e9d590e-a096-5396-99b4-3ca2e9d81511/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/5e9d590e-a096-5396-99b4-3ca2e9d81511/"
-      },
-      "added_at": "2026-12-17T06:45:29.070489+00:00"
+      "added_at": "2026-12-18T06:00:37.835431+00:00"
     },
     {
       "candidate": {
@@ -949,7 +1074,7 @@
         "snippet": "<p>A legend in the gaming industry, Rand Miller, creator of Myst, is retiring from his CEO role at Cyan Worlds, the studio he co-founded.</p> <p>The post <a href=\"https://insider-gaming.com/rand-miller-departing-cyan-worlds/\">Rand Miller, Creator of Myst, Departing Cyan Worlds</a> appeared first on ",
         "image_url": null
       },
-      "added_at": "2026-12-17T06:45:29.070489+00:00"
+      "added_at": "2026-12-18T06:00:37.835431+00:00"
     }
   ]
 }

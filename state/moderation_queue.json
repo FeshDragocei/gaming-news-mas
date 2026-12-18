@@ -6183,12 +6183,12 @@
     "approved_at": "2026-12-18T06:46:42.511073+00:00",
     "category": "business",
     "reason": "Paradox обязывает сотрудников использовать генеративный ИИ — резонансное решение крупного издателя, влияющее на всю индустрию.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-18T12:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-18T09:45:28.339291+03:00",
-    "updated_at": "2026-12-18T06:47:50.599284+00:00",
+    "updated_at": "2026-12-18T10:31:30.728833+00:00",
     "feedback": "auto"
   },
   {
@@ -6221,11 +6221,11 @@
     "reason": "Injustice 3 получила дату выхода (27 апреля 2027) и анонс «First Broadcast» на январь — крупный анонс файтинга для Switch 2 и других платформ.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-18T13:31:00+03:00",
+    "scheduled_at": "2026-12-18T17:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-18T09:45:28.339291+03:00",
-    "updated_at": "2026-12-18T06:47:50.615366+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-18T10:31:30.741382+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {

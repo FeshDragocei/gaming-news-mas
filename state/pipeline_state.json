@@ -186,7 +186,8 @@
     "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation",
     "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
     "https://www.gamesradar.com/games/valve-says-it-wont-let-steam-devs-set-up-alternatives-to-the-next-fest-it-canceled-as-ai-slop-floods-the-store/",
-    "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports"
+    "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
+    "https://insider-gaming.com/next-onimusha-wont-take-20-years-capcom/"
   ],
   "published": [
     {
@@ -928,11 +929,13 @@
     {
       "url": "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
       "published_at": "2026-12-19T12:45:28.130867+00:00"
+    },
+    {
+      "url": "https://insider-gaming.com/next-onimusha-wont-take-20-years-capcom/",
+      "published_at": "2026-12-19T13:26:21.075033+00:00"
     }
   ],
-  "approved_urls": [
-    "https://insider-gaming.com/next-onimusha-wont-take-20-years-capcom/"
-  ],
+  "approved_urls": [],
   "rejected": [
     {
       "url": "https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/",

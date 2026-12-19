@@ -6687,12 +6687,12 @@
     "approved_at": "2026-12-19T09:46:01.852358+00:00",
     "category": "release",
     "reason": "Capcom официально заявляет о планах выпускать Onimusha чаще — это значимая новость для одной из ключевых франшиз компании.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-19T16:26:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-19T12:45:34.554061+03:00",
-    "updated_at": "2026-12-19T09:46:01.878424+00:00",
+    "updated_at": "2026-12-19T13:26:21.081268+00:00",
     "feedback": "auto"
   }
 ]

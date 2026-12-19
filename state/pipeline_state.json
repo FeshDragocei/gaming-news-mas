@@ -182,7 +182,8 @@
     "https://insider-gaming.com/xbox-teams-with-skydance-halo-and-warcraft/",
     "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
     "https://insider-gaming.com/valve-not-accepting-steam-demo-events/",
-    "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures"
+    "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
+    "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation"
   ],
   "published": [
     {
@@ -908,10 +909,13 @@
     {
       "url": "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
       "published_at": "2026-12-19T09:45:34.535765+00:00"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation",
+      "published_at": "2026-12-19T10:31:08.926269+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation",
     "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
     "https://www.gamesradar.com/games/valve-says-it-wont-let-steam-devs-set-up-alternatives-to-the-next-fest-it-canceled-as-ai-slop-floods-the-store/",
     "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",

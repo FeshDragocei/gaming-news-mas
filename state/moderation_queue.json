@@ -6399,12 +6399,12 @@
     "approved_at": "2026-12-19T06:43:41.626783+00:00",
     "category": "other",
     "reason": "Xbox и Skydance анонсировали первый официальный фильм по Halo и новый сериал по Warcraft. Это крупные трансмедийные проекты для ключевых игровых IP.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-19T10:26:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-19T09:40:44.427979+03:00",
-    "updated_at": "2026-12-19T06:45:08.792169+00:00",
+    "updated_at": "2026-12-19T07:31:20.965757+00:00",
     "feedback": "auto"
   },
   {

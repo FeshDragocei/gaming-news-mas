@@ -6622,5 +6622,41 @@
     "created_at": "2026-12-19T09:45:34.269742+03:00",
     "updated_at": "2026-12-19T06:46:31.754331+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "af48c3bdad20",
+      "title": "GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
+      "published_at": "Fri, 18 Dec 2026 15:12:30 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/Grand-Theft-Auto-6_0-14-scaled.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Grand Theft Auto 6 helped boost the overall retail price index in the UK last month, according to the Office for National Statistics (ONS).</p> <p><a href=\"https://ww",
+      "image_url": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-6_0-14-scaled.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Запуск GTA 6 поддержал рост розничных продаж в Великобритании на 0,3% в ноябре",
+      "body": "По данным Управления национальной статистики Великобритании (ONS), объёмы розничных продаж в стране в ноябре увеличились на 0,3% по сравнению с предыдущим месяцем. Этот рост был поддержан запуском GTA 6, который назван крупнейшим в истории развлечений, а также ремейком The Legend of Zelda: Ocarina of Time и скидками Чёрной пятницы. Продажи электроники в целом выросли на 35% в годовом исчислении, что связано с увеличением покупок игровых консолей, контроллеров и гарнитур. Оценка NielsenIQ показывает, что выручка от игр в Великобритании за трёхдневный период запуска GTA 6 увеличилась на 99% по сравнению с предыдущей неделей, составив 142 миллиона фунтов. Физические продажи игр в этот период достигли 32 миллионов фунтов, что составляет 74% от общего объёма физических продаж программного обеспечения в стране."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-6_0-14-scaled.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-19T07:51:12.385074+00:00",
+    "category": "business",
+    "reason": "GTA 6 уже влияет на розничный индекс Великобритании — редкий пример измеримого макроэкономического эффекта игры.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-19T15:41:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-19T10:49:51.948963+03:00",
+    "updated_at": "2026-12-19T07:51:12.415313+00:00",
+    "feedback": "auto"
   }
 ]

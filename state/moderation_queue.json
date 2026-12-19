@@ -6334,5 +6334,185 @@
     "created_at": "2026-12-18T11:18:45.691890+03:00",
     "updated_at": "2026-12-18T15:45:29.159769+00:00",
     "feedback": "min interval: 0.0 min < 15"
+  },
+  {
+    "candidate": {
+      "id": "ddcddd025932",
+      "title": "Paradox Interactive reportedly makes generative AI \"a company direction, not a personal choice\" with new policy mandating its use",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use",
+      "published_at": "Fri, 18 Dec 2026 11:22:30 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/paradox-interactive-logo.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Paradox Interactive has reportedly made generative AI \"a company direction, not a personal choice\" with a new policy mandating its use among employees.</p> <p><a href=\"http",
+      "image_url": "https://assetsio.gnwcdn.com/paradox-interactive-logo.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Paradox Interactive, по данным СМИ, обязала сотрудников использовать генеративный ИИ",
+      "body": "По информации издания Vertical Slice, Paradox Interactive внедрила новую политику, согласно которой использование генеративного ИИ стало обязательным для сотрудников. В презентации компании указано, что «отказ имеет последствия», и работники должны демонстрировать, где ИИ применяется в их работе, а также объяснять, где он не используется. Сотрудники выражают опасения, что это может повлиять на их оценки, повышения и премии, хотя случаев наказания пока не зафиксировано. В ответ на критику компания отметила, что язык и тон презентации были излишне агрессивными, но ожидает от сотрудников использования ИИ и наличия плана по его внедрению, при этом предоставляя гибкость в подходах к его применению."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/paradox-interactive-logo.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-19T06:42:40.732848+00:00",
+    "category": "business",
+    "reason": "Сообщается, что Paradox Interactive сделала использование генеративного ИИ обязательным направлением компании. Это важная история о трудовой политике и технологиях в разработке игр.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-19T09:41:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-19T09:40:44.427979+03:00",
+    "updated_at": "2026-12-19T06:45:08.779965+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "c1ee49c2f691",
+      "title": "XBOX and Skydance Partner for Halo Film and Warcraft Series",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/xbox-teams-with-skydance-halo-and-warcraft/",
+      "published_at": "Sat, 19 Dec 2026 02:08:26 +0000",
+      "snippet": "<p>XBOX Wire announced an expanded partnership with Skydance to develop the first-ever official Halo feature film and new Warcraft adaptations..</p> <p>The post <a href=\"https://insider-gaming.com/xbox-teams-with-skydance-halo-and-warcraft/\">XBOX and Skydance Partner for Halo Film and Warcraft Serie",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "XBOX и Skydance анонсировали фильм по Halo и сериал по Warcraft",
+      "body": "Microsoft XBOX расширила партнерство с Skydance для разработки официального фильма по Halo и нового сериала по вселенной Warcraft от Blizzard Entertainment. Об этом было объявлено 18 декабря на XBOX Wire. Исполнительными продюсерами сериала Warcraft станут Джонатан Нолан, Лиза Джой и Афина Уикхэм из Kilter Films. Эти проекты создают возможность для фанатов обеих франшиз, которые имеют долгую историю, увидеть знакомые миры в новом формате. Ранее Halo была адаптирована в сериале на Paramount+. В 2027 году Warner Bros. выпустит новый фильм по Minecraft, а в 2028 году Paramount Pictures представит экранизацию Call of Duty: Modern Warfare. Также известно, что по играм Far Cry, God of War и Life Is Strange ведутся проекты на различных стриминговых платформах."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/09/halo-activision-blizzard.jpg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/xbox-teams-with-skydance-halo-and-warcraft/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-19T06:43:41.626783+00:00",
+    "category": "other",
+    "reason": "Xbox и Skydance анонсировали первый официальный фильм по Halo и новый сериал по Warcraft. Это крупные трансмедийные проекты для ключевых игровых IP.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-19T10:26:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-19T09:40:44.427979+03:00",
+    "updated_at": "2026-12-19T06:45:08.792169+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "ccd7cb19a115",
+      "title": "GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
+      "published_at": "Fri, 18 Dec 2026 13:34:20 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/gta-6-cal-hampton-jason-duval.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Grand Theft Auto 6 still accounted for 55% of its players' total gaming time three weeks post-launch, even as overall hours fell 39% and rival titles recovered a fract",
+      "image_url": "https://assetsio.gnwcdn.com/gta-6-cal-hampton-jason-duval.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "GTA 6 занимает 55% игрового времени игроков через три недели после запуска",
+      "body": "Спустя три недели после запуска Grand Theft Auto 6, игра по-прежнему занимает 55% игрового времени своих пользователей, несмотря на общее снижение игрового времени на 39%. Конкурирующие игры в среднем вернули около четверти потерянных игроков и 44% предзапусковых часов. В 26 из 30 отслеживаемых игр время игры увеличилось, однако в медианной игре оно составило только 42% от предзапускового уровня. Например, Rainbow Six Siege почти полностью восстановила свои часы, достигнув 99% предзапускового времени, тогда как Fortnite вернула около 46% потерянных игроков после мини-сезона. Call of Duty, напротив, смогла вернуть только 25% своих часов. Керри Нортон, исследовательский директор Open World, отметила, что с учетом текущих данных, вряд ли часы игроков вернутся сами по себе."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/gta-6-cal-hampton-jason-duval.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-19T06:44:15.849313+00:00",
+    "category": "business",
+    "reason": "GTA 6 всё ещё занимает 55% игрового времени у своих игроков спустя три недели после запуска. Данные показывают рекордную вовлечённость и влияние игры на рынок.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-19T11:11:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-19T09:40:44.427979+03:00",
+    "updated_at": "2026-12-19T06:45:08.803897+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "e0f940f34a8a",
+      "title": "Valve Won’t Accept Demo Events Post-Next Fest Cancellation",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/valve-not-accepting-steam-demo-events/",
+      "published_at": "Fri, 18 Dec 2026 21:46:13 +0000",
+      "snippet": "<p>In the wake of the Steam Next Fest cancellation, Valve has shared more news. Third-party demo events won't be accepted. </p> <p>The post <a href=\"https://insider-gaming.com/valve-not-accepting-steam-demo-events/\">Valve Won&#8217;t Accept Demo Events Post-Next Fest Cancellation</a> appeared first ",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Valve не принимает заявки на сторонние демо-события после отмены Next Fest февраля 2027 года",
+      "body": "Valve объявила, что не будет принимать заявки на проведение сторонних демо-событий после отмены Next Fest, запланированного на февраль 2027 года. Это решение стало результатом наплыва заявок от разработчиков, которые стремились организовать альтернативные мероприятия для продвижения своих игр. Однако Valve отметила, что проведение таких событий на платформе Steam сталкивается с теми же проблемами, что и отменённый фестиваль, включая процесс проверки билдов и очереди. Кроме того, события, ориентированные на демо, не соответствуют обновлённым требованиям компании. Это решение может повлиять на возможность инди-разработчиков продвигать свои игры на платформе."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/IMG_9957.jpeg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/valve-not-accepting-steam-demo-events/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-19T06:44:33.619340+00:00",
+    "category": "hardware",
+    "reason": "Valve не будет принимать сторонние демо-события после отмены Next Fest. Решение важно для инди-разработчиков и всей витрины Steam.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-19T11:56:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-19T09:40:44.427979+03:00",
+    "updated_at": "2026-12-19T06:45:08.815581+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "1d886720214c",
+      "title": "The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
+      "published_at": "Fri, 18 Dec 2026 09:22:40 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2026-12-18-091445.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>The Game Awards 2026 broke viewership records once again, attracting 205 milllion global livestreams representing an increase of 20% over last year.</p> <p><a href=\"htt",
+      "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-18-091445.png?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "The Game Awards 2026 собрали 205 миллионов трансляций, рост на 20% по сравнению с прошлым годом",
+      "body": "The Game Awards 2026 установили новый рекорд по количеству трансляций, достигнув 205 миллионов во всем мире. Это на 20% больше, чем в прошлом году. Впервые шоу транслировалось на Roblox, где его посмотрели около 70 000 зрителей одновременно. На TikTok количество просмотров увеличилось на 550%, а на YouTube — на 54%. В этом году Grand Theft Auto 6 выиграла восемь наград, включая 'Игру года', а также были анонсированы новые игры, такие как следующий BioShock и ремейк Star Wars: Knights of the Old Republic."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-18-091445.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-19T06:45:08.697404+00:00",
+    "category": "business",
+    "reason": "The Game Awards 2026 собрала 205 млн глобальных трансляций, на 20% больше прошлого года. Рекорд подчёркивает рост влияния игровых шоу и рекламного рынка.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-19T12:41:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-19T09:40:44.427979+03:00",
+    "updated_at": "2026-12-19T06:45:08.827389+00:00",
+    "feedback": "auto"
   }
 ]

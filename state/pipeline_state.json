@@ -885,33 +885,14 @@
       "published_at": "2026-12-18T15:45:29.154209+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use",
+    "https://insider-gaming.com/xbox-teams-with-skydance-halo-and-warcraft/",
+    "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
+    "https://insider-gaming.com/valve-not-accepting-steam-demo-events/",
+    "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures"
+  ],
   "rejected": [
-    {
-      "url": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/",
-      "rejected_at": "2026-12-18T06:00:37.835431+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/"
-    },
-    {
-      "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
-      "rejected_at": "2026-12-18T06:00:37.835431+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/"
-    },
-    {
-      "url": "https://dtf.ru/gameindustry/5479841-auditoriya-the-game-awards-rekord?from=rss",
-      "rejected_at": "2026-12-18T06:00:37.835431+00:00",
-      "reason": "article too short"
-    },
-    {
-      "url": "https://dtf.ru/games/5477748-world-of-warcraft-forever-rezhim-s-permanentnoy-smertyu?from=rss",
-      "rejected_at": "2026-12-18T06:00:37.835431+00:00",
-      "reason": "article too short"
-    },
-    {
-      "url": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada",
-      "rejected_at": "2026-12-18T06:00:37.835431+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
       "rejected_at": "2026-12-18T06:45:33.228653+00:00",
@@ -936,44 +917,81 @@
       "url": "https://insider-gaming.com/paradox-makes-generative-ai-mandatory/",
       "rejected_at": "2026-12-18T08:16:10.192930+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/",
+      "rejected_at": "2026-12-19T06:40:47.626497+00:00",
+      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
+      "rejected_at": "2026-12-19T06:40:47.626497+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+      "rejected_at": "2026-12-19T06:40:47.626497+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
+      "rejected_at": "2026-12-19T06:40:47.626497+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://insider-gaming.com/steam-down-globally-winter-sale-starts/",
+      "rejected_at": "2026-12-19T06:40:47.626497+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "9caf1664f11a",
-        "title": "GTA 6 stole the most players from Minecraft",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
-        "published_at": "Thu, 17 Dec 2026 17:51:10 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/collage-maker-(1).png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>The analytics firm Ampere Analysis has conducted a study of the games that players switched over from to play Grand Theft Auto 6 on its launch in November.</p> <p><a href=\"https:/",
-        "image_url": "https://assetsio.gnwcdn.com/collage-maker-(1).png?width=690&quality=85&format=jpg&auto=webp"
+        "id": "3f2b06524fc8",
+        "title": "\"Warframe had its best financial year of all time,\" says creative director Rebecca Ford",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/third-person-shooter/warframe-had-its-best-financial-year-of-all-time-says-creative-director-rebecca-ford-who-acknowledges-valid-critiques-going-into-2027/",
+        "published_at": "Sat, 19 Dec 2026 00:58:12 +0000",
+        "snippet": "\"We strive to learn from 2026 and make 2027 stronger for its lessons\"",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/xeH5WwREN8xQuvEgGJcxV9-1920-80.jpg"
       },
-      "added_at": "2026-12-18T08:18:48.669919+00:00"
+      "added_at": "2026-12-19T06:40:47.626497+00:00"
     },
     {
       "candidate": {
-        "id": "cf95ccc46613",
-        "title": "Panic lowers price of Playdate to $199",
+        "id": "53fea5fd0ad3",
+        "title": "Capcom Wants Faster Onimusha Releases After Way of the Sword",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/next-onimusha-wont-take-20-years-capcom/",
+        "published_at": "Fri, 18 Dec 2026 22:20:43 +0000",
+        "snippet": "<p>Onimusha: Way of the Sword director Satoru Nihei and producer Akihito Kadowaki revealed they hope the next game won’t take 20 years.</p> <p>The post <a href=\"https://insider-gaming.com/next-onimusha-wont-take-20-years-capcom/\">Capcom Wants Faster Onimusha Releases After Way of the Sword</a> appea",
+        "image_url": null
+      },
+      "added_at": "2026-12-19T06:40:47.626497+00:00"
+    },
+    {
+      "candidate": {
+        "id": "40004ee5d339",
+        "title": "'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance",
         "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/console/panic-lowers-price-of-playdate-to-199",
-        "published_at": "Wed, 16 Dec 2026 21:15:00 GMT",
-        "snippet": "A video game console getting cheaper in 2026 is a rare sight indeed.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt73124657d70bb06e/69e2396ef56bbb9398296ea3/Playdate_Header.png?width=720&quality=80&disable=upscale"
+        "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
+        "published_at": "Fri, 18 Dec 2026 16:45:00 GMT",
+        "snippet": "Masayoshi Yokoyama says he doesn’t want to pander to any gender, but for some reason singled out women in doing so.",
+        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blteea59a9ed415677f/6b25574b0f6dde296f47dc18/strangerthanheavensteam.jpg?width=720&quality=80&disable=upscale"
       },
-      "added_at": "2026-12-18T08:18:48.669919+00:00"
+      "added_at": "2026-12-19T06:40:47.626497+00:00"
     },
     {
       "candidate": {
-        "id": "fd258e92391f",
-        "title": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/",
-        "published_at": "Thu, 17 Dec 2026 21:02:52 +0000",
-        "snippet": "The hardcore ruleset is available for testing right now before it launches next year.",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/3yhvmXABMTiUYvTKkm3X27-1920-80.jpg"
+        "id": "af48c3bdad20",
+        "title": "GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
+        "published_at": "Fri, 18 Dec 2026 15:12:30 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Grand-Theft-Auto-6_0-14-scaled.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Grand Theft Auto 6 helped boost the overall retail price index in the UK last month, according to the Office for National Statistics (ONS).</p> <p><a href=\"https://ww",
+        "image_url": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-6_0-14-scaled.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-18T08:18:48.669919+00:00"
+      "added_at": "2026-12-19T06:40:47.626497+00:00"
     }
   ]
 }

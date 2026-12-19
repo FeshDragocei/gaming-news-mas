@@ -963,6 +963,11 @@
       "url": "https://dtf.ru/gameindustry/5482197-io-interactive-izdatel-sikvela-007-first-light?from=rss",
       "rejected_at": "2026-12-19T08:16:15.258238+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
+      "rejected_at": "2026-12-19T08:53:43.360240+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
@@ -976,19 +981,31 @@
         "snippet": "<p>Onimusha: Way of the Sword director Satoru Nihei and producer Akihito Kadowaki revealed they hope the next game won’t take 20 years.</p> <p>The post <a href=\"https://insider-gaming.com/next-onimusha-wont-take-20-years-capcom/\">Capcom Wants Faster Onimusha Releases After Way of the Sword</a> appea",
         "image_url": null
       },
-      "added_at": "2026-12-19T08:16:15.258238+00:00"
+      "added_at": "2026-12-19T08:53:43.360240+00:00"
     },
     {
       "candidate": {
-        "id": "40004ee5d339",
-        "title": "'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
-        "published_at": "Fri, 18 Dec 2026 16:45:00 GMT",
-        "snippet": "Masayoshi Yokoyama says he doesn’t want to pander to any gender, but for some reason singled out women in doing so.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blteea59a9ed415677f/6b25574b0f6dde296f47dc18/strangerthanheavensteam.jpg?width=720&quality=80&disable=upscale"
+        "id": "e8b87c564f91",
+        "title": "Epic refunds Palworld players after Fortnite Depresso skin is canceled",
+        "source": "Dexerto",
+        "url": "https://www.dexerto.com/fortnite/epic-refunds-palworld-players-after-fortnite-depresso-skin-is-canceled-3438083/",
+        "published_at": "Fri, 18 Dec 2026 17:11:11 GMT",
+        "snippet": "Epic Games Store buyers are getting their money back and keeping Palworld after the Depresso Fortnite skin was pulled.",
+        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/18/Depresso-Fortnite.jpg?width=1080&quality=75&format=auto"
       },
-      "added_at": "2026-12-19T08:16:15.258238+00:00"
+      "added_at": "2026-12-19T08:53:43.360240+00:00"
+    },
+    {
+      "candidate": {
+        "id": "a25d0310b795",
+        "title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
+        "published_at": "Fri, 18 Dec 2026 16:09:50 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/ace-combat-8_mcMTaoQ.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>If you're looking for something new to try out this holiday season, something that perhaps could lift you out of an end-of-year stupor, then Ace Combat 8's new demo may be wort",
+        "image_url": "https://assetsio.gnwcdn.com/ace-combat-8_mcMTaoQ.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-19T08:53:43.360240+00:00"
     },
     {
       "candidate": {
@@ -1000,7 +1017,7 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Vampire Survivors and Vampire Crawlers developer poncle has rounded out its trilogy of vampire-less vampire games with a seemingly delightful Christmas treat: Vampire Party.",
         "image_url": "https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-19T08:16:15.258238+00:00"
+      "added_at": "2026-12-19T08:53:43.360240+00:00"
     },
     {
       "candidate": {
@@ -1012,7 +1029,7 @@
         "snippet": "<p class=\"wp-block-paragraph\">Developer 1047 Games has teased what it's making next, and it's not going to be anything like the studio's past games, it appears.</p> <p class=\"wp-block-paragraph\">In a <a href=\"https://x.com/1047Games/status/2132907400311304557\">statement</a>, the studio said it is cu",
         "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/empulse.jpg?w=300"
       },
-      "added_at": "2026-12-19T08:16:15.258238+00:00"
+      "added_at": "2026-12-19T08:53:43.360240+00:00"
     }
   ]
 }

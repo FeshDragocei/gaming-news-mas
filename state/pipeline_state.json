@@ -177,7 +177,8 @@
     "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
     "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale",
     "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027",
-    "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine"
+    "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
+    "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use"
   ],
   "published": [
     {
@@ -883,21 +884,22 @@
     {
       "url": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
       "published_at": "2026-12-18T15:45:29.154209+00:00"
+    },
+    {
+      "url": "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use",
+      "published_at": "2026-12-19T06:45:34.244236+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use",
     "https://insider-gaming.com/xbox-teams-with-skydance-halo-and-warcraft/",
     "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
     "https://insider-gaming.com/valve-not-accepting-steam-demo-events/",
-    "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures"
+    "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
+    "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation",
+    "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
+    "https://www.gamesradar.com/games/valve-says-it-wont-let-steam-devs-set-up-alternatives-to-the-next-fest-it-canceled-as-ai-slop-floods-the-store/"
   ],
   "rejected": [
-    {
-      "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
-      "rejected_at": "2026-12-18T06:45:33.228653+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
       "rejected_at": "2026-12-18T06:51:08.186620+00:00",
@@ -942,9 +944,31 @@
       "url": "https://insider-gaming.com/steam-down-globally-winter-sale-starts/",
       "rejected_at": "2026-12-19T06:40:47.626497+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/",
+      "rejected_at": "2026-12-19T06:45:38.994571+00:00",
+      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/"
+    },
+    {
+      "url": "https://dtf.ru/cinema/5482705-serial-po-warcraft-i-film-po-halo-ot-xbox-i-skydance?from=rss",
+      "rejected_at": "2026-12-19T06:45:38.994571+00:00",
+      "reason": "article too short"
     }
   ],
   "backlog": [
+    {
+      "candidate": {
+        "id": "af48c3bdad20",
+        "title": "GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
+        "published_at": "Fri, 18 Dec 2026 15:12:30 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Grand-Theft-Auto-6_0-14-scaled.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Grand Theft Auto 6 helped boost the overall retail price index in the UK last month, according to the Office for National Statistics (ONS).</p> <p><a href=\"https://ww",
+        "image_url": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-6_0-14-scaled.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-19T06:45:38.994571+00:00"
+    },
     {
       "candidate": {
         "id": "3f2b06524fc8",
@@ -955,7 +979,7 @@
         "snippet": "\"We strive to learn from 2026 and make 2027 stronger for its lessons\"",
         "image_url": "https://cdn.mos.cms.futurecdn.net/xeH5WwREN8xQuvEgGJcxV9-1920-80.jpg"
       },
-      "added_at": "2026-12-19T06:40:47.626497+00:00"
+      "added_at": "2026-12-19T06:45:38.994571+00:00"
     },
     {
       "candidate": {
@@ -967,7 +991,19 @@
         "snippet": "<p>Onimusha: Way of the Sword director Satoru Nihei and producer Akihito Kadowaki revealed they hope the next game won’t take 20 years.</p> <p>The post <a href=\"https://insider-gaming.com/next-onimusha-wont-take-20-years-capcom/\">Capcom Wants Faster Onimusha Releases After Way of the Sword</a> appea",
         "image_url": null
       },
-      "added_at": "2026-12-19T06:40:47.626497+00:00"
+      "added_at": "2026-12-19T06:45:38.994571+00:00"
+    },
+    {
+      "candidate": {
+        "id": "e8b87c564f91",
+        "title": "Epic refunds Palworld players after Fortnite Depresso skin is canceled",
+        "source": "Dexerto",
+        "url": "https://www.dexerto.com/fortnite/epic-refunds-palworld-players-after-fortnite-depresso-skin-is-canceled-3438083/",
+        "published_at": "Fri, 18 Dec 2026 17:11:11 GMT",
+        "snippet": "Epic Games Store buyers are getting their money back and keeping Palworld after the Depresso Fortnite skin was pulled.",
+        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/18/Depresso-Fortnite.jpg?width=1080&quality=75&format=auto"
+      },
+      "added_at": "2026-12-19T06:45:38.994571+00:00"
     },
     {
       "candidate": {
@@ -979,19 +1015,31 @@
         "snippet": "Masayoshi Yokoyama says he doesn’t want to pander to any gender, but for some reason singled out women in doing so.",
         "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blteea59a9ed415677f/6b25574b0f6dde296f47dc18/strangerthanheavensteam.jpg?width=720&quality=80&disable=upscale"
       },
-      "added_at": "2026-12-19T06:40:47.626497+00:00"
+      "added_at": "2026-12-19T06:45:38.994571+00:00"
     },
     {
       "candidate": {
-        "id": "af48c3bdad20",
-        "title": "GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
-        "published_at": "Fri, 18 Dec 2026 15:12:30 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Grand-Theft-Auto-6_0-14-scaled.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Grand Theft Auto 6 helped boost the overall retail price index in the UK last month, according to the Office for National Statistics (ONS).</p> <p><a href=\"https://ww",
-        "image_url": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-6_0-14-scaled.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "id": "9ccc7563a848",
+        "title": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
+        "published_at": "Fri, 18 Dec 2026 20:01:20 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/JUDAS---Geoff-Plays-Ken-Levine's-New-Game-in-Boston-0-6-screenshot.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Original <a href=\"https://www.eurogamer.net/games/bioshock\">BioShock</a> co-creator and Judas director Ken Levine has chimed in on",
+        "image_url": "https://assetsio.gnwcdn.com/JUDAS---Geoff-Plays-Ken-Levine's-New-Game-in-Boston-0-6-screenshot.png?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-19T06:40:47.626497+00:00"
+      "added_at": "2026-12-19T06:45:38.994571+00:00"
+    },
+    {
+      "candidate": {
+        "id": "6ce41f856435",
+        "title": "Spligate Dev Teases New Games After Last Projects Failed, And They Won’t Be Live-Service",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/",
+        "published_at": "Fri, 18 Dec 2026 19:07:55 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">Developer 1047 Games has teased what it's making next, and it's not going to be anything like the studio's past games, it appears.</p> <p class=\"wp-block-paragraph\">In a <a href=\"https://x.com/1047Games/status/2132907400311304557\">statement</a>, the studio said it is cu",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/empulse.jpg?w=300"
+      },
+      "added_at": "2026-12-19T06:45:38.994571+00:00"
     }
   ]
 }

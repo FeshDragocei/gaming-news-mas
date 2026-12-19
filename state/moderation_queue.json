@@ -6363,12 +6363,12 @@
     "approved_at": "2026-12-19T06:42:40.732848+00:00",
     "category": "business",
     "reason": "Сообщается, что Paradox Interactive сделала использование генеративного ИИ обязательным направлением компании. Это важная история о трудовой политике и технологиях в разработке игр.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-19T09:41:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-19T09:40:44.427979+03:00",
-    "updated_at": "2026-12-19T06:45:08.779965+00:00",
+    "updated_at": "2026-12-19T06:45:34.249333+00:00",
     "feedback": "auto"
   },
   {
@@ -6513,6 +6513,114 @@
     "human_rewrites": 0,
     "created_at": "2026-12-19T09:40:44.427979+03:00",
     "updated_at": "2026-12-19T06:45:08.827389+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "c75ec212e885",
+      "title": "Sony CEO says the company is not rushing its next-generation consoles",
+      "source": "Game Developer",
+      "url": "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation",
+      "published_at": "Fri, 18 Dec 2026 18:42:07 GMT",
+      "snippet": "Despite all indications that a PlayStation 6 is in the works, Sony's CEO is making statements that the company is choosing to take a generational transition more slowly.",
+      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blte4c604a2b857d10c/69c67f33e4404f7a8b748017/PS5_Header.png?width=720&quality=80&disable=upscale"
+    },
+    "draft": {
+      "headline": "CEO Sony заявил, что компания не спешит с выходом следующего поколения консолей",
+      "body": "Генеральный директор Sony Хироки Тотоки заявил, что компания не торопится с выпуском следующего поколения консолей, несмотря на слухи о разработке PlayStation 6. В интервью он отметил, что текущая консоль PS5 продолжает хорошо продаваться, и Sony хочет внимательно следить за спросом. Тотоки подчеркнул, что сейчас нет необходимости в агрессивном переходе на новое поколение, так как продажи PS5 остаются высокими, а вовлеченность пользователей на платформе также значительна. Ранее предполагалось, что PlayStation 6 может выйти уже в конце 2027 года, но теперь это заявление может изменить ожидания в индустрии."
+    },
+    "image": {
+      "url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blte4c604a2b857d10c/69c67f33e4404f7a8b748017/PS5_Header.png?disable=upscale&width=1200&height=630&fit=crop",
+      "source": "og",
+      "attribution": "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-19T06:45:51.291898+00:00",
+    "category": "hardware",
+    "reason": "Заявление CEO Sony о том, что компания не торопится с下一代 консолями, — редкий официальный комментарий о сроках PlayStation 6 и стратегии платформы. Это влияет на ожидания всей индустрии на годы вперёд.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-19T13:26:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-19T09:45:34.269742+03:00",
+    "updated_at": "2026-12-19T06:46:31.668179+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "2b9d252061e7",
+      "title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
+      "published_at": "Fri, 18 Dec 2026 16:52:20 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/crusader-kings-3-legends-of-the-dead.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Paradox Interactive - the studio behind strategy darlings like the Crusader Kings series - has reportedly introduced a generative AI mandate to its developers f",
+      "image_url": "https://assetsio.gnwcdn.com/crusader-kings-3-legends-of-the-dead.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Paradox Interactive вводит обязательное использование генеративного ИИ для разработчиков",
+      "body": "По данным Vertical Slice, студия Paradox Interactive внедрила обязательное использование генеративного ИИ для своих разработчиков. Отказ от применения этой технологии, согласно информации издания, «имеет последствия». Разработчики должны будут демонстрировать, где они использовали ИИ, и объяснять, почему не применяли его в своих проектах. Вице-президент компании Серж де Госсон де Варен признал, что тон презентации мог «плохо восприняться» некоторыми сотрудниками. Paradox также отметила, что часть формулировок в презентации была излишне агрессивной, однако продолжает ожидать от разработчиков использования ИИ и наличия плана его применения. Анонимный разработчик сообщил, что использование ИИ теперь учитывается в оценке эффективности сотрудников. Недавно студия столкнулась с негативной реакцией на использование ИИ в разработке дополнения к Crusader Kings 3 Silk and Silver, что также добавило контекста к текущей ситуации."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/crusader-kings-3-legends-of-the-dead.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-19T06:46:13.634604+00:00",
+    "category": "business",
+    "reason": "Сообщения о принудительном внедрении генеративного ИИ в Paradox Interactive — значимая бизнес-история о том, как крупные студии меняют производство. Тема ИИ в разработке сейчас одна из самых горячих в индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-19T14:11:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-19T09:45:34.269742+03:00",
+    "updated_at": "2026-12-19T06:46:31.685816+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "e30e3ab9c2b8",
+      "title": "Valve won't let Steam devs set up alternatives to the Next Fest it canceled amid flood of AI slop",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/valve-says-it-wont-let-steam-devs-set-up-alternatives-to-the-next-fest-it-canceled-as-ai-slop-floods-the-store/",
+      "published_at": "Fri, 18 Dec 2026 23:22:24 +0000",
+      "snippet": "\"Unfortunately, hosting these events on Steam runs into the same build review process and backlog that caused us to cancel this February's Next Fest to begin with\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/Akh2QCcXR3ysWNXUPDdn2g-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Valve не будет принимать сторонние мероприятия, посвящённые демоверсиям, после отмены февральского Next Fest 2027",
+      "body": "Valve отменила февральский Steam Next Fest из-за проблем с очередью проверки сборок, вызванной увеличением числа новых игр, в том числе связанных с ИИ-инструментами. Теперь компания сообщила, что не будет принимать заявки на проведение сторонних демо-событий в тот же период, так как они сталкиваются с той же проблемой проверки. Новые требования к мероприятиям подразумевают наличие чёткой темы, жанра или целевой аудитории, а также минимальное пересечение с другими событиями. В результате широкие демо-мероприятия не будут одобряться. Тем не менее, тематические сторонние события на Steam продолжают проходить."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/Akh2QCcXR3ysWNXUPDdn2g-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/valve-says-it-wont-let-steam-devs-set-up-alternatives-to-the-next-fest-it-canceled-as-ai-slop-floods-the-store/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-19T06:46:30.552220+00:00",
+    "category": "other",
+    "reason": "Valve запрещает сторонние альтернативы отменённому Next Fest из-за завала на модерации — важное решение для всей экосистемы Steam и инди-разработчиков. Показывает масштаб проблемы с потоком контента и ИИ-игр в магазине.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-19T14:56:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-19T09:45:34.269742+03:00",
+    "updated_at": "2026-12-19T06:46:31.754331+00:00",
     "feedback": "auto"
   }
 ]

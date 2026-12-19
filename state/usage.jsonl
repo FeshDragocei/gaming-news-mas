@@ -1102,3 +1102,14 @@
 {"ts":"2026-12-19T06:45:01.318437+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":1970,"output_tokens":1048,"cost_usd":0.01442}
 {"ts":"2026-12-19T06:45:04.732315+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":1087,"output_tokens":175,"cost_usd":0.000268}
 {"ts":"2026-12-19T06:45:08.697094+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":2241,"output_tokens":395,"cost_usd":0.008432}
+{"ts":"2026-12-19T06:45:46.808751+00:00","stage":"curator","model":"deepseek/deepseek-v4.1-flash-1017","input_tokens":11071,"output_tokens":1937,"cost_usd":0.00072}
+{"ts":"2026-12-19T06:45:50.486271+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":1107,"output_tokens":181,"cost_usd":0.000275}
+{"ts":"2026-12-19T06:45:51.291588+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":2296,"output_tokens":38,"cost_usd":0.004972}
+{"ts":"2026-12-19T06:45:54.972099+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":1230,"output_tokens":209,"cost_usd":0.00031}
+{"ts":"2026-12-19T06:46:04.203918+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":2468,"output_tokens":1192,"cost_usd":0.016856}
+{"ts":"2026-12-19T06:46:08.044563+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":1475,"output_tokens":242,"cost_usd":0.000366}
+{"ts":"2026-12-19T06:46:13.634326+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":2517,"output_tokens":671,"cost_usd":0.011744}
+{"ts":"2026-12-19T06:46:16.507589+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":1131,"output_tokens":140,"cost_usd":0.000254}
+{"ts":"2026-12-19T06:46:22.820559+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":2233,"output_tokens":843,"cost_usd":0.012896}
+{"ts":"2026-12-19T06:46:25.968888+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":1357,"output_tokens":183,"cost_usd":0.000313}
+{"ts":"2026-12-19T06:46:30.551959+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":2284,"output_tokens":473,"cost_usd":0.009298}

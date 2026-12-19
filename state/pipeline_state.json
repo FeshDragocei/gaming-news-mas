@@ -180,7 +180,8 @@
     "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
     "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use",
     "https://insider-gaming.com/xbox-teams-with-skydance-halo-and-warcraft/",
-    "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data"
+    "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
+    "https://insider-gaming.com/valve-not-accepting-steam-demo-events/"
   ],
   "published": [
     {
@@ -898,10 +899,13 @@
     {
       "url": "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
       "published_at": "2026-12-19T08:16:10.135868+00:00"
+    },
+    {
+      "url": "https://insider-gaming.com/valve-not-accepting-steam-demo-events/",
+      "published_at": "2026-12-19T09:00:28.442165+00:00"
     }
   ],
   "approved_urls": [
-    "https://insider-gaming.com/valve-not-accepting-steam-demo-events/",
     "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
     "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation",
     "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
@@ -968,6 +972,11 @@
       "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
       "rejected_at": "2026-12-19T08:53:43.360240+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.dexerto.com/fortnite/epic-refunds-palworld-players-after-fortnite-depresso-skin-is-canceled-3438083/",
+      "rejected_at": "2026-12-19T09:00:34.676680+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
@@ -981,43 +990,31 @@
         "snippet": "<p>Onimusha: Way of the Sword director Satoru Nihei and producer Akihito Kadowaki revealed they hope the next game won’t take 20 years.</p> <p>The post <a href=\"https://insider-gaming.com/next-onimusha-wont-take-20-years-capcom/\">Capcom Wants Faster Onimusha Releases After Way of the Sword</a> appea",
         "image_url": null
       },
-      "added_at": "2026-12-19T08:53:43.360240+00:00"
+      "added_at": "2026-12-19T09:00:34.676680+00:00"
     },
     {
       "candidate": {
-        "id": "e8b87c564f91",
-        "title": "Epic refunds Palworld players after Fortnite Depresso skin is canceled",
-        "source": "Dexerto",
-        "url": "https://www.dexerto.com/fortnite/epic-refunds-palworld-players-after-fortnite-depresso-skin-is-canceled-3438083/",
-        "published_at": "Fri, 18 Dec 2026 17:11:11 GMT",
-        "snippet": "Epic Games Store buyers are getting their money back and keeping Palworld after the Depresso Fortnite skin was pulled.",
-        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/18/Depresso-Fortnite.jpg?width=1080&quality=75&format=auto"
+        "id": "741fa63a72f8",
+        "title": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
+        "published_at": "Sat, 19 Dec 2026 02:55:00 GMT",
+        "snippet": "<p><strong>Try campaign, multiplayer and DMZ.</strong></p><p>If you haven't already tried out <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/call-of-duty-modern-warfare-4\">Call of Duty: Modern Warfare 4</a> on the Switch 2, Activision has now launched a free trial period from now unti",
+        "image_url": "https://images.nintendolife.com/1f45c53d85278/large.jpg"
       },
-      "added_at": "2026-12-19T08:53:43.360240+00:00"
+      "added_at": "2026-12-19T09:00:34.676680+00:00"
     },
     {
       "candidate": {
-        "id": "a25d0310b795",
-        "title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
-        "published_at": "Fri, 18 Dec 2026 16:09:50 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/ace-combat-8_mcMTaoQ.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>If you're looking for something new to try out this holiday season, something that perhaps could lift you out of an end-of-year stupor, then Ace Combat 8's new demo may be wort",
-        "image_url": "https://assetsio.gnwcdn.com/ace-combat-8_mcMTaoQ.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "id": "e775fe182495",
+        "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
+        "published_at": "Fri, 18 Dec 2026 20:04:21 +0000",
+        "snippet": "Fly before you buy.",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/WHdkAPeoAzjZ8eHf9DwXG4-1920-80.png"
       },
-      "added_at": "2026-12-19T08:53:43.360240+00:00"
-    },
-    {
-      "candidate": {
-        "id": "5d356703ff58",
-        "title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
-        "published_at": "Fri, 18 Dec 2026 18:36:00 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Vampire Survivors and Vampire Crawlers developer poncle has rounded out its trilogy of vampire-less vampire games with a seemingly delightful Christmas treat: Vampire Party.",
-        "image_url": "https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-19T08:53:43.360240+00:00"
+      "added_at": "2026-12-19T09:00:34.676680+00:00"
     },
     {
       "candidate": {
@@ -1029,7 +1026,19 @@
         "snippet": "<p class=\"wp-block-paragraph\">Developer 1047 Games has teased what it's making next, and it's not going to be anything like the studio's past games, it appears.</p> <p class=\"wp-block-paragraph\">In a <a href=\"https://x.com/1047Games/status/2132907400311304557\">statement</a>, the studio said it is cu",
         "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/empulse.jpg?w=300"
       },
-      "added_at": "2026-12-19T08:53:43.360240+00:00"
+      "added_at": "2026-12-19T09:00:34.676680+00:00"
+    },
+    {
+      "candidate": {
+        "id": "d1c7165015db",
+        "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
+        "published_at": "Sat, 19 Dec 2026 00:11:02 +0000",
+        "snippet": "Torpedia enters early access after almost nine years of development, on a games platform that's only a couple of months old.",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/MBQUAycfyNooo2Z33Gfk2H-1920-80.jpg"
+      },
+      "added_at": "2026-12-19T09:00:34.676680+00:00"
     }
   ]
 }

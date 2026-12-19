@@ -6507,12 +6507,12 @@
     "approved_at": "2026-12-19T06:45:08.697404+00:00",
     "category": "business",
     "reason": "The Game Awards 2026 собрала 205 млн глобальных трансляций, на 20% больше прошлого года. Рекорд подчёркивает рост влияния игровых шоу и рекламного рынка.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-19T12:41:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-19T09:40:44.427979+03:00",
-    "updated_at": "2026-12-19T06:45:08.827389+00:00",
+    "updated_at": "2026-12-19T09:45:34.539882+00:00",
     "feedback": "auto"
   },
   {
@@ -6657,6 +6657,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-19T10:49:51.948963+03:00",
     "updated_at": "2026-12-19T07:51:12.415313+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "53fea5fd0ad3",
+      "title": "Capcom Wants Faster Onimusha Releases After Way of the Sword",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/next-onimusha-wont-take-20-years-capcom/",
+      "published_at": "Fri, 18 Dec 2026 22:20:43 +0000",
+      "snippet": "<p>Onimusha: Way of the Sword director Satoru Nihei and producer Akihito Kadowaki revealed they hope the next game won’t take 20 years.</p> <p>The post <a href=\"https://insider-gaming.com/next-onimusha-wont-take-20-years-capcom/\">Capcom Wants Faster Onimusha Releases After Way of the Sword</a> appea",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Разработчики Onimusha: Way of the Sword хотят более регулярных релизов серии",
+      "body": "Директор Сатору Нихей и продюсер Акихито Кадоваке в интервью GamesRadar+ заявили, что не хотят ждать ещё 20 лет до следующей игры. Кадоваке отметил, что шесть лет разработки Onimusha: Way of the Sword были слишком долгими и выразил надежду, что в следующий раз процесс займет меньше времени. Они хотели бы видеть регулярные релизы в виде игр, фильмов или анимации, при этом вселенная Onimusha должна оставаться на виду. В настоящее время конкретных планов на следующий релиз нет."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/06/Onimusha-Way-of-the-Sword.jpg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/next-onimusha-wont-take-20-years-capcom/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-19T09:46:01.852358+00:00",
+    "category": "release",
+    "reason": "Capcom официально заявляет о планах выпускать Onimusha чаще — это значимая новость для одной из ключевых франшиз компании.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-19T16:26:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-19T12:45:34.554061+03:00",
+    "updated_at": "2026-12-19T09:46:01.878424+00:00",
     "feedback": "auto"
   }
 ]

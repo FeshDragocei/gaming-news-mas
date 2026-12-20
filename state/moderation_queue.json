@@ -6759,12 +6759,12 @@
     "approved_at": "2026-12-20T06:02:09.740095+00:00",
     "category": "other",
     "reason": "Ремейк BioShock собрал миллион вишлистов меньше чем за неделю после анонса — сильный показатель интереса к крупному релизу.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-20T09:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-20T09:00:30.022651+03:00",
-    "updated_at": "2026-12-20T06:03:43.227637+00:00",
+    "updated_at": "2026-12-20T07:31:11.469451+00:00",
     "feedback": "auto"
   },
   {
@@ -6797,11 +6797,11 @@
     "reason": "Forza Horizon 6 и Fable в лидерах предзаказов на PS5 — сигнал о смене стратегии эксклюзивности Xbox, важный для платформ.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-20T10:31:00+03:00",
+    "scheduled_at": "2026-12-20T15:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-20T09:00:30.022651+03:00",
-    "updated_at": "2026-12-20T06:03:43.244514+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-20T07:31:11.487145+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {

@@ -6975,12 +6975,12 @@
     "approved_at": "2026-12-20T06:43:24.918284+00:00",
     "category": "release",
     "reason": "Студия Poncle, автор Vampire Survivors, внезапно выпустила новую игру Vampire Party — полноценный релиз от создателей мегахита, а не мелкий патч или скидка. Это заметный анонс в предпраздничный период.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-20T14:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-20T09:42:42.008704+03:00",
-    "updated_at": "2026-12-20T06:43:41.734589+00:00",
+    "updated_at": "2026-12-20T11:16:08.485209+00:00",
     "feedback": "auto"
   },
   {

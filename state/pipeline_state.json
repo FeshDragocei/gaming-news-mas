@@ -187,7 +187,8 @@
     "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
     "https://www.gamesradar.com/games/valve-says-it-wont-let-steam-devs-set-up-alternatives-to-the-next-fest-it-canceled-as-ai-slop-floods-the-store/",
     "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
-    "https://insider-gaming.com/next-onimusha-wont-take-20-years-capcom/"
+    "https://insider-gaming.com/next-onimusha-wont-take-20-years-capcom/",
+    "https://www.polygon.com/pokemon-unite-shutting-down-2027/"
   ],
   "published": [
     {
@@ -933,43 +934,23 @@
     {
       "url": "https://insider-gaming.com/next-onimusha-wont-take-20-years-capcom/",
       "published_at": "2026-12-19T13:26:21.075033+00:00"
+    },
+    {
+      "url": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
+      "published_at": "2026-12-20T06:42:41.982859+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
     "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
     "https://www.gamesradar.com/games/forza-horizon/xboxs-forza-horizon-6-and-fable-are-two-of-the-most-pre-ordered-games-on-ps5-and-one-analyst-says-there-might-be-no-going-back-to-console-exclusivity-after/",
     "https://insider-gaming.com/the-witcher-4-teases-future-sequels-in-new-trilogy/",
     "https://www.gamesradar.com/games/yakuza-like-a-dragon/yakuza-boss-is-truly-sorry-for-saying-he-didnt-care-if-female-like-a-dragon-fans-dropped-the-series/",
     "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
-    "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+    "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+    "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
+    "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans"
   ],
   "rejected": [
-    {
-      "url": "https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/",
-      "rejected_at": "2026-12-19T06:40:47.626497+00:00",
-      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/"
-    },
-    {
-      "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
-      "rejected_at": "2026-12-19T06:40:47.626497+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
-      "rejected_at": "2026-12-19T06:40:47.626497+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
-      "rejected_at": "2026-12-19T06:40:47.626497+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://insider-gaming.com/steam-down-globally-winter-sale-starts/",
-      "rejected_at": "2026-12-19T06:40:47.626497+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/",
       "rejected_at": "2026-12-19T06:45:38.994571+00:00",
@@ -1024,6 +1005,11 @@
       "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
       "rejected_at": "2026-12-20T06:00:33.293119+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+      "rejected_at": "2026-12-20T06:42:45.203158+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
@@ -1037,19 +1023,7 @@
         "snippet": "Don't take it Persona-lly.",
         "image_url": "https://cdn.mos.cms.futurecdn.net/MMKtGTRMH4GYhxPut6LeF4-1920-80.jpg"
       },
-      "added_at": "2026-12-20T06:00:33.293119+00:00"
-    },
-    {
-      "candidate": {
-        "id": "5d934a5bcce0",
-        "title": "An Outlast movie is once again in the works",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
-        "published_at": "Sat, 19 Dec 2026 12:05:00 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/digitalfoundry-2014-outlast-face-off-1403876048959.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>An <a href=\"https://www.eurogamer.net/games/outlast\">Outlast</a> movie is in the works with JT Petty, who wrote the games, writing the script.</p>",
-        "image_url": "https://assetsio.gnwcdn.com/digitalfoundry-2014-outlast-face-off-1403876048959.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-20T06:00:33.293119+00:00"
+      "added_at": "2026-12-20T06:42:45.203158+00:00"
     },
     {
       "candidate": {
@@ -1061,19 +1035,19 @@
         "snippet": "On December 16, speedrunner EBen, who streams on Twitch as English_Ben, completed GTA 6 on PS5 in 21 hours, 38 minutes, and six seconds.",
         "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/19/gta-speedrun.jpg?width=1080&quality=75&format=auto"
       },
-      "added_at": "2026-12-20T06:00:33.293119+00:00"
+      "added_at": "2026-12-20T06:42:45.203158+00:00"
     },
     {
       "candidate": {
-        "id": "762787eb15e6",
-        "title": "CS2 streamer makes his own Operation with it’s own battle pass while waiting for Valve’s first",
-        "source": "Dexerto",
-        "url": "https://www.dexerto.com/counter-strike-2/cs2-streamer-makes-his-own-operation-with-its-own-battle-pass-while-waiting-for-valves-first-3438215/",
-        "published_at": "Sat, 19 Dec 2026 16:29:11 GMT",
-        "snippet": "CS2 streamer dima_wallhacks has released his own Operation, with a 100-level battle pass, 86 missions and a new Hatchet melee weapon.",
-        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/19/Dima-CS2-operation.jpg?width=1080&quality=75&format=auto"
+        "id": "5d934a5bcce0",
+        "title": "An Outlast movie is once again in the works",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
+        "published_at": "Sat, 19 Dec 2026 12:05:00 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/digitalfoundry-2014-outlast-face-off-1403876048959.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>An <a href=\"https://www.eurogamer.net/games/outlast\">Outlast</a> movie is in the works with JT Petty, who wrote the games, writing the script.</p>",
+        "image_url": "https://assetsio.gnwcdn.com/digitalfoundry-2014-outlast-face-off-1403876048959.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-20T06:00:33.293119+00:00"
+      "added_at": "2026-12-20T06:42:45.203158+00:00"
     }
   ]
 }

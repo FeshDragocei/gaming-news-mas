@@ -6795,12 +6795,12 @@
     "approved_at": "2026-12-20T06:02:39.833145+00:00",
     "category": "business",
     "reason": "Forza Horizon 6 и Fable в лидерах предзаказов на PS5 — сигнал о смене стратегии эксклюзивности Xbox, важный для платформ.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-20T15:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-20T09:00:30.022651+03:00",
-    "updated_at": "2026-12-20T07:31:11.487145+00:00",
+    "updated_at": "2026-12-20T13:31:16.559194+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {
@@ -7049,10 +7049,10 @@
     "reason": "Xbox анонсировала фильм по Halo и сериал по Warcraft — крупная трансмедийная инициатива вокруг двух ключевых игровых франшиз. Новость свежая (в пределах суток) и касается стратегии платформы, а не отдельного патча или промо.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-20T16:31:00+03:00",
+    "scheduled_at": "2026-12-20T18:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-20T11:00:02.189663+03:00",
-    "updated_at": "2026-12-20T08:00:36.268993+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-20T13:31:16.572544+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   }
 ]

@@ -935,7 +935,15 @@
       "published_at": "2026-12-19T13:26:21.075033+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
+    "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+    "https://www.gamesradar.com/games/forza-horizon/xboxs-forza-horizon-6-and-fable-are-two-of-the-most-pre-ordered-games-on-ps5-and-one-analyst-says-there-might-be-no-going-back-to-console-exclusivity-after/",
+    "https://insider-gaming.com/the-witcher-4-teases-future-sequels-in-new-trilogy/",
+    "https://www.gamesradar.com/games/yakuza-like-a-dragon/yakuza-boss-is-truly-sorry-for-saying-he-didnt-care-if-female-like-a-dragon-fans-dropped-the-series/",
+    "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
+    "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+  ],
   "rejected": [
     {
       "url": "https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/",
@@ -1001,44 +1009,71 @@
       "url": "https://www.dexerto.com/fortnite/epic-refunds-palworld-players-after-fortnite-depresso-skin-is-canceled-3438083/",
       "rejected_at": "2026-12-19T09:00:34.676680+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://dtf.ru/gameindustry/5483169-valve-izmenila-pravila-festivaley-demoversiy-v-steam?from=rss",
+      "rejected_at": "2026-12-20T06:00:33.293119+00:00",
+      "reason": "article too short"
+    },
+    {
+      "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
+      "rejected_at": "2026-12-20T06:00:33.293119+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+      "rejected_at": "2026-12-20T06:00:33.293119+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "a25d0310b795",
-        "title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
-        "published_at": "Fri, 18 Dec 2026 16:09:50 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/ace-combat-8_mcMTaoQ.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>If you're looking for something new to try out this holiday season, something that perhaps could lift you out of an end-of-year stupor, then Ace Combat 8's new demo may be wort",
-        "image_url": "https://assetsio.gnwcdn.com/ace-combat-8_mcMTaoQ.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "id": "07ad5f467fdc",
+        "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
+        "published_at": "Sat, 19 Dec 2026 22:41:42 +0000",
+        "snippet": "Don't take it Persona-lly.",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/MMKtGTRMH4GYhxPut6LeF4-1920-80.jpg"
       },
-      "added_at": "2026-12-19T09:45:37.271652+00:00"
+      "added_at": "2026-12-20T06:00:33.293119+00:00"
     },
     {
       "candidate": {
-        "id": "5d356703ff58",
-        "title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
+        "id": "5d934a5bcce0",
+        "title": "An Outlast movie is once again in the works",
         "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
-        "published_at": "Fri, 18 Dec 2026 18:36:00 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Vampire Survivors and Vampire Crawlers developer poncle has rounded out its trilogy of vampire-less vampire games with a seemingly delightful Christmas treat: Vampire Party.",
-        "image_url": "https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
+        "published_at": "Sat, 19 Dec 2026 12:05:00 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/digitalfoundry-2014-outlast-face-off-1403876048959.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>An <a href=\"https://www.eurogamer.net/games/outlast\">Outlast</a> movie is in the works with JT Petty, who wrote the games, writing the script.</p>",
+        "image_url": "https://assetsio.gnwcdn.com/digitalfoundry-2014-outlast-face-off-1403876048959.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-19T09:45:37.271652+00:00"
+      "added_at": "2026-12-20T06:00:33.293119+00:00"
     },
     {
       "candidate": {
-        "id": "741fa63a72f8",
-        "title": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
-        "published_at": "Sat, 19 Dec 2026 02:55:00 GMT",
-        "snippet": "<p><strong>Try campaign, multiplayer and DMZ.</strong></p><p>If you haven't already tried out <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/call-of-duty-modern-warfare-4\">Call of Duty: Modern Warfare 4</a> on the Switch 2, Activision has now launched a free trial period from now unti",
-        "image_url": "https://images.nintendolife.com/1f45c53d85278/large.jpg"
+        "id": "bb8b688f93e5",
+        "title": "GTA 6 speedrunner becomes first to beat the game in under 24 hours",
+        "source": "Dexerto",
+        "url": "https://www.dexerto.com/gaming/gta-6-speedrunner-becomes-first-to-beat-the-game-in-under-24-hours-3438206/",
+        "published_at": "Sat, 19 Dec 2026 16:06:13 GMT",
+        "snippet": "On December 16, speedrunner EBen, who streams on Twitch as English_Ben, completed GTA 6 on PS5 in 21 hours, 38 minutes, and six seconds.",
+        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/19/gta-speedrun.jpg?width=1080&quality=75&format=auto"
       },
-      "added_at": "2026-12-19T09:45:37.271652+00:00"
+      "added_at": "2026-12-20T06:00:33.293119+00:00"
+    },
+    {
+      "candidate": {
+        "id": "762787eb15e6",
+        "title": "CS2 streamer makes his own Operation with it’s own battle pass while waiting for Valve’s first",
+        "source": "Dexerto",
+        "url": "https://www.dexerto.com/counter-strike-2/cs2-streamer-makes-his-own-operation-with-its-own-battle-pass-while-waiting-for-valves-first-3438215/",
+        "published_at": "Sat, 19 Dec 2026 16:29:11 GMT",
+        "snippet": "CS2 streamer dima_wallhacks has released his own Operation, with a 100-level battle pass, 86 missions and a new Hatchet melee weapon.",
+        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/19/Dima-CS2-operation.jpg?width=1080&quality=75&format=auto"
+      },
+      "added_at": "2026-12-20T06:00:33.293119+00:00"
     }
   ]
 }

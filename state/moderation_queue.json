@@ -6694,5 +6694,257 @@
     "created_at": "2026-12-19T12:45:34.554061+03:00",
     "updated_at": "2026-12-19T13:26:21.081268+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "67765d1aaabe",
+      "title": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
+      "published_at": "Sun, 20 Dec 2026 02:15:16 GMT",
+      "snippet": "Pokémon Unite, a free MOBA, will shut down on Android, iOS, and Nintendo Switch in March 2027, The Pokémon Company has confirmed.",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokemon_unite_-_team_up-_take_down-_-_screenshot_1.jpg"
+    },
+    "draft": {
+      "headline": "Pokémon Unite закроется 22 марта 2027 года, подтверждено The Pokémon Company",
+      "body": "The Pokémon Company объявила о закрытии игры Pokémon Unite, которая была выпущена летом 2021 года. Серверы игры будут отключены 22 марта 2027 года в 21:00 по восточному времени. Закрытие произойдет после турнира Pokémon UNITE Aeos Crown 2027, который станет последним шансом для игроков попрощаться с проектом. После отключения серверов игра больше не будет доступна на Nintendo Switch, Android и iOS. В компании не уточнили причины закрытия. Чтобы предотвратить ненужные траты, продажа внутриигровой валюты Gems прекращена, а неиспользованные средства будут возвращены. В игре также была добавлена возможность просмотра статистики и контента после завершения работы сервера."
+    },
+    "image": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokemon_unite_-_team_up-_take_down-_-_screenshot_1.jpg?w=1600&h=900&fit=crop",
+      "source": "og",
+      "attribution": "https://www.polygon.com/pokemon-unite-shutting-down-2027/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-20T06:01:33.928167+00:00",
+    "category": "business",
+    "reason": "Официальное закрытие Pokémon Unite в 2027 году — заметное событие для мобильного и Switch-сегмента, подтверждено The Pokémon Company.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-20T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-20T09:00:30.022651+03:00",
+    "updated_at": "2026-12-20T06:03:43.210667+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "c36baf1f7aa8",
+      "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+      "published_at": "Sat, 19 Dec 2026 16:31:10 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2026-12-19-at-16.14.18.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>The ground-up remake of <a href=\"https://www.eurogamer.net/games/bioshock\">BioShock</a> has passed 1 million wishlists, less than a week after it was <a href=\"http",
+      "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-19-at-16.14.18.png?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Ремейк BioShock собрал более 1 миллиона вишлистов за неделю после анонса",
+      "body": "Ремейк BioShock, который разрабатывает студия Certain Affinity, достиг отметки в 1 миллион вишлистов менее чем за неделю после своего анонса на The Game Awards. Об этом сообщила компания 2K в Twitter. Игра планируется к выходу в начале 2028 года на платформах Xbox Series X/S, PS5 и PC. Кроме того, на мероприятии был представлен проект BioShock Memento Mori, который станет новым этапом в истории франшизы. Разработка ведется студией Lightkeeper, ранее известной как Cloud Chamber. Также владельцы BioShock: The Collection получили бесплатное обновление, добавляющее улучшения производительности и новые достижения для всех трех игр оригинальной серии."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-19-at-16.14.18.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-20T06:02:09.740095+00:00",
+    "category": "other",
+    "reason": "Ремейк BioShock собрал миллион вишлистов меньше чем за неделю после анонса — сильный показатель интереса к крупному релизу.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-20T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-20T09:00:30.022651+03:00",
+    "updated_at": "2026-12-20T06:03:43.227637+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "f08b2a98e0a8",
+      "title": "Xbox's Forza Horizon 6 and Fable are two of the most pre-ordered games on PS5",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/forza-horizon/xboxs-forza-horizon-6-and-fable-are-two-of-the-most-pre-ordered-games-on-ps5-and-one-analyst-says-there-might-be-no-going-back-to-console-exclusivity-after/",
+      "published_at": "Sat, 19 Dec 2026 13:53:18 +0000",
+      "snippet": "God of War Laufey tops the chart",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/mWKmDJbSyUJu2hq6nZ9Fw5-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Аналитик: Forza Horizon 6 и Fable в числе самых предзаказанных игр на PS5",
+      "body": "По оценке Alinea Analytics, Forza Horizon 6 и Fable заняли второе и пятое места соответственно в списке самых предзаказанных игр на PS5 в 2027 году по выручке от предзаказов. Лидером рейтинга стала God of War Laufey. Аналитик Рис Эллиотт отметил, что продажи этих игр на PS5 могут существенно повлиять на долгосрочную стратегию эксклюзивности Microsoft. Если обе игры принесут девятизначные суммы в первом полугодии 2027 года, возврата к консольным эксклюзивам в компании может не быть. Forza Horizon 6 выйдет на PlayStation 26 января вместе с первым дополнением, а Fable запланирован на 23 февраля. В последние годы Microsoft делала шаги к мультиплатформенности, однако Gears of War: E-Day вышла как консольный эксклюзив, а Clockwork Revolution будет доступна только на PC и Xbox."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/mWKmDJbSyUJu2hq6nZ9Fw5-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/forza-horizon/xboxs-forza-horizon-6-and-fable-are-two-of-the-most-pre-ordered-games-on-ps5-and-one-analyst-says-there-might-be-no-going-back-to-console-exclusivity-after/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-20T06:02:39.833145+00:00",
+    "category": "business",
+    "reason": "Forza Horizon 6 и Fable в лидерах предзаказов на PS5 — сигнал о смене стратегии эксклюзивности Xbox, важный для платформ.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-20T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-20T09:00:30.022651+03:00",
+    "updated_at": "2026-12-20T06:03:43.244514+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "9efef01a298d",
+      "title": "The Witcher 4 Teases Future Sequels in New Trilogy",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/the-witcher-4-teases-future-sequels-in-new-trilogy/",
+      "published_at": "Sat, 19 Dec 2026 18:07:21 +0000",
+      "snippet": "<p>CDPR narrative director Philipp Weber says The Witcher 4 has teases for future sequels that players might only appreciate down the line.</p> <p>The post <a href=\"https://insider-gaming.com/the-witcher-4-teases-future-sequels-in-new-trilogy/\">The Witcher 4 Teases Future Sequels in New Trilogy</a> ",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "CD Projekt Red намекает на будущие игры новой трилогии «Ведьмака» в The Witcher 4",
+      "body": "В интервью Bloomberg Филипп Вебер из CD Projekt Red сообщил, что The Witcher 4 будет содержать намёки на будущие игры новой трилогии, в которой главной героиней станет Цири. Студия планирует долгосрочное развитие и надеется на более быстрый выпуск игр по сравнению с 13-летним интервалом между The Witcher 3 и 4. Трейлер The Witcher 4, представленный на Game Awards 2026, показал Цири и Леди Гагу, при этом все кадры были игровыми. Также разработчики хотят предоставить Цири несколько способов подхода к врагам, сравнивая это с Cyberpunk 2077. The Witcher 4 запланирован к выходу в 2028 году."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2024/12/Screenshot-2024-12-13-011617.png",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/the-witcher-4-teases-future-sequels-in-new-trilogy/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-20T06:02:59.590394+00:00",
+    "category": "other",
+    "reason": "CDPR намекает на продолжения в новой трилогии «Ведьмака» — значимая новость для одной из самых ожидаемых игр.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-20T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-20T09:00:30.022651+03:00",
+    "updated_at": "2026-12-20T06:03:43.261433+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "eecc618194e7",
+      "title": "Yakuza boss is \"sorry\" for saying he doesn't care if female Like A Dragon fans drop the series",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/yakuza-like-a-dragon/yakuza-boss-is-truly-sorry-for-saying-he-didnt-care-if-female-like-a-dragon-fans-dropped-the-series/",
+      "published_at": "Sat, 19 Dec 2026 16:04:40 +0000",
+      "snippet": "Masayoshi Yokoyama responds to the backlash",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/KNoR7tY2aBY46ABM2PbVKf-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Глава RGG Studio извинился за высказывание о фанатках Like A Dragon",
+      "body": "Масайоши Ёкояма, глава студии Ryu Ga Gotoku и ответственный за серию Yakuza, извинился за свои комментарии о женщинах-фанатках Like A Dragon. На прошлой неделе он вызвал критику, заявив, что не заботится о том, покинут ли серию женщины, так как их могли бы заменить мужчины. Его главная забота заключается в падении продаж. В ответ на критику Ёкояма отметил, что его слова могли быть вырваны из контекста и выразил сожаление тем, кто был расстроен его высказываниями. Он также подчеркнул, что ценит всех фанатов, независимо от пола и возраста, и серия продолжит создавать игры для взрослых мужчин, но будет учитывать интересы всех поклонников."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/KNoR7tY2aBY46ABM2PbVKf-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/yakuza-like-a-dragon/yakuza-boss-is-truly-sorry-for-saying-he-didnt-care-if-female-like-a-dragon-fans-dropped-the-series/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-20T06:03:12.567574+00:00",
+    "category": "other",
+    "reason": "Глава RGG Studio извинился за резонансное высказывание о фанатках Like a Dragon — заметный скандал вокруг крупной студии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-20T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-20T09:00:30.022651+03:00",
+    "updated_at": "2026-12-20T06:03:43.278205+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "472192567f83",
+      "title": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
+      "published_at": "Sat, 19 Dec 2026 23:10:16 GMT",
+      "snippet": "S-Game's Phantom Blade 0 will get a 2027 physical release, including a disc-based version for PlayStation 5.",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/phantom-blade-0.jpg"
+    },
+    "draft": {
+      "headline": "S-Game анонсировала физическое издание Phantom Blade Zero для PS5 на 2027 год",
+      "body": "S-Game объявила о выходе физического издания Phantom Blade Zero для PlayStation 5, которое состоится только в 2027 году. В отличие от многих современных релизов, в комплекте будет диск, а не просто код. Игра вышла 28 октября на PS5, Steam и Epic Games Store. Ожидаемые цены на физические издания: стандартное — $59,99, делюкс — $69,99, который включает цифровой артбук, саундтрек и скины Wulin Legend и Blood-Steel. Также будет доступно ультимейт-издание с коллекционным SteelBook, цена и содержимое которого пока неизвестны. Не подтверждены бонусы за предзаказ."
+    },
+    "image": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/phantom-blade-0.jpg?w=1600&h=900&fit=crop",
+      "source": "og",
+      "attribution": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-20T06:03:38.461500+00:00",
+    "category": "release",
+    "reason": "Phantom Blade Zero получит физическое издание на PS5 в 2027 году — важная деталь для ожидаемого экшена.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-20T12:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-20T09:00:30.022651+03:00",
+    "updated_at": "2026-12-20T06:03:43.294887+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "fc5216c25cf9",
+      "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+      "published_at": "Sun, 20 Dec 2026 00:19:38 +0000",
+      "snippet": "\"I appreciate that they asked me, but I'm not really involved with it.\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/xE4qHnPRsmChr5v7Hgmd9n-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Кен Левин не участвует в ремейке BioShock, но ждет его выхода",
+      "body": "Кен Левин, создатель оригинальной игры BioShock, подтвердил, что не участвует в разработке ремейка, который анонсирован на The Game Awards. В интервью он отметил, что общался с представителями 2K, но его вовлеченность в проект ограничена. Разработкой занимается студия Certain Affinity и Lightkeeper, возглавляемая Родом Фергюссоном. Левин выразил интерес к ремейку, однако подчеркнул, что не может быть активно вовлечен в его создание. Ремейк BioShock запланирован на 2028 год."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/xE4qHnPRsmChr5v7Hgmd9n-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-20T06:03:43.181012+00:00",
+    "category": "other",
+    "reason": "Кен Левин подтвердил, что не участвует в ремейке BioShock — важный комментарий по поводу одного из самых ожидаемых проектов.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-20T13:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-20T09:00:30.022651+03:00",
+    "updated_at": "2026-12-20T06:03:43.358278+00:00",
+    "feedback": "auto"
   }
 ]

@@ -952,24 +952,10 @@
     "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
     "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
     "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
-    "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans"
+    "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+    "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/"
   ],
   "rejected": [
-    {
-      "url": "https://dtf.ru/games/5481743-sikvel-007-first-light-ot-io-interactive-i-amazon-mgm-studios?from=rss",
-      "rejected_at": "2026-12-19T07:31:25.358427+00:00",
-      "reason": "article too short"
-    },
-    {
-      "url": "https://www.gamesradar.com/games/third-person-shooter/warframe-had-its-best-financial-year-of-all-time-says-creative-director-rebecca-ford-who-acknowledges-valid-critiques-going-into-2027/",
-      "rejected_at": "2026-12-19T07:31:25.358427+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
-      "rejected_at": "2026-12-19T07:49:57.026732+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://dtf.ru/gameindustry/5482197-io-interactive-izdatel-sikvela-007-first-light?from=rss",
       "rejected_at": "2026-12-19T08:16:15.258238+00:00",
@@ -1019,6 +1005,18 @@
   "backlog": [
     {
       "candidate": {
+        "id": "972e4b5b3b68",
+        "title": "007 First Light sequel announced in conjunction with Amazon MGM",
+        "source": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
+        "published_at": "Fri, 18 Dec 2026 19:30:00 GMT",
+        "snippet": "A sequel to the 2026 title has already been announced, developed by IO Interactive in cooperation with Amazon MGM.",
+        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltd76e7ed3de3b8f61/6a214566205cd54cfb80721b/First_Light_Header.png?width=720&quality=80&disable=upscale"
+      },
+      "added_at": "2026-12-20T08:00:06.304428+00:00"
+    },
+    {
+      "candidate": {
         "id": "31ed6476b6ab",
         "title": "A Nintendo Direct focused on The Legend of Zelda movie will be broadcast next week",
         "source": "VGC",
@@ -1027,7 +1025,7 @@
         "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/HZ037BVbgAAGqQU.jpg\" /> The Legend of Zelda Direct will show footage from the film for the first time",
         "image_url": null
       },
-      "added_at": "2026-12-20T07:31:17.958884+00:00"
+      "added_at": "2026-12-20T08:00:06.304428+00:00"
     },
     {
       "candidate": {
@@ -1039,19 +1037,31 @@
         "snippet": "<p>Steam has dropped offline globally, impacting potentially millions of users as the platform's huge winter sale starts.</p> <p>The post <a href=\"https://insider-gaming.com/steam-down-globally-winter-sale-starts/\">Steam Goes Down Globally as Winter Sale Kicks Off</a> appeared first on <a href=\"http",
         "image_url": null
       },
-      "added_at": "2026-12-20T07:31:17.958884+00:00"
+      "added_at": "2026-12-20T08:00:06.304428+00:00"
     },
     {
       "candidate": {
-        "id": "bb0528466013",
-        "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
-        "published_at": "Sat, 19 Dec 2026 22:50:57 +0000",
-        "snippet": "\"Just swap 'em around, it'll work this time for sure.\"",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/cQ6vjk2kxQg9PjYKnYoLVV-1920-80.jpg"
+        "id": "bb8b688f93e5",
+        "title": "GTA 6 speedrunner becomes first to beat the game in under 24 hours",
+        "source": "Dexerto",
+        "url": "https://www.dexerto.com/gaming/gta-6-speedrunner-becomes-first-to-beat-the-game-in-under-24-hours-3438206/",
+        "published_at": "Sat, 19 Dec 2026 16:06:13 GMT",
+        "snippet": "On December 16, speedrunner EBen, who streams on Twitch as English_Ben, completed GTA 6 on PS5 in 21 hours, 38 minutes, and six seconds.",
+        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/19/gta-speedrun.jpg?width=1080&quality=75&format=auto"
       },
-      "added_at": "2026-12-20T07:31:17.958884+00:00"
+      "added_at": "2026-12-20T08:00:06.304428+00:00"
+    },
+    {
+      "candidate": {
+        "id": "cd8c9bcc7522",
+        "title": "Head of Halo Studios Pierre Hintze is departing the company",
+        "source": "Game Developer",
+        "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
+        "published_at": "Thu, 17 Dec 2026 19:45:00 GMT",
+        "snippet": "Update: Hintze is being replaced by Halo Studios executive producer Damon Conn and director of operations Angela Hession.",
+        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltc141bcfe6189b145/6b241e338552d0c46a29ea17/ss_3696511ddbe8cc4d80706d435f6dbe77620ef64d.1920x1080.jpg?width=720&quality=80&disable=upscale"
+      },
+      "added_at": "2026-12-20T08:00:06.304428+00:00"
     }
   ]
 }

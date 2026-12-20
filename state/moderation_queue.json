@@ -7018,5 +7018,41 @@
     "created_at": "2026-12-20T09:42:42.008704+03:00",
     "updated_at": "2026-12-20T06:43:41.752770+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "bb0528466013",
+      "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
+      "published_at": "Sat, 19 Dec 2026 22:50:57 +0000",
+      "snippet": "\"Just swap 'em around, it'll work this time for sure.\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/cQ6vjk2kxQg9PjYKnYoLVV-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Xbox анонсировала фильм по Halo и сериал по Warcraft с известными продюсерами",
+      "body": "Xbox через Xbox Wire объявила о разработке первого полнометражного фильма по Halo и сериала по Warcraft. Исполнительными продюсерами сериала станут Джонатан Нолан, Лиза Джой и Атена Уикхэм из Kilter Films, которые также создали сериал Fallout. Ранее сериал по Halo был закрыт после двух сезонов. Кроме того, Xbox и Skydance планируют выпустить «A Minecraft Movie Squared» 23 июля 2027 года."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/cQ6vjk2kxQg9PjYKnYoLVV-1280-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-20T08:00:36.241329+00:00",
+    "category": "other",
+    "reason": "Xbox анонсировала фильм по Halo и сериал по Warcraft — крупная трансмедийная инициатива вокруг двух ключевых игровых франшиз. Новость свежая (в пределах суток) и касается стратегии платформы, а не отдельного патча или промо.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-20T16:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-20T11:00:02.189663+03:00",
+    "updated_at": "2026-12-20T08:00:36.268993+00:00",
+    "feedback": "auto"
   }
 ]

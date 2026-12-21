@@ -7083,12 +7083,12 @@
     "approved_at": "2026-12-21T06:02:47.463722+00:00",
     "category": "esports",
     "reason": "Ubisoft серьёзно сокращает призовые фонды Rainbow Six Siege — многомиллионные cuts в киберспорте, важная бизнес-новость для всей дисциплины.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-21T09:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-21T09:00:29.339263+03:00",
-    "updated_at": "2026-12-21T06:04:59.511737+00:00",
+    "updated_at": "2026-12-21T06:21:27.488277+00:00",
     "feedback": "auto"
   },
   {
@@ -7305,6 +7305,78 @@
     "human_rewrites": 0,
     "created_at": "2026-12-21T09:00:29.339263+03:00",
     "updated_at": "2026-12-21T06:04:59.620335+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "ea110525c693",
+      "title": "Rainbow Six Esports Receives Major Overhaul for 2027",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/rainbow-six-esports-major-changes/",
+      "published_at": "Sun, 20 Dec 2026 19:19:15 +0000",
+      "snippet": "<p>Ubisoft has unveiled major changes coming to the Rainbow Six Siege esports landscape, starting as soon as May 2027.</p> <p>The post <a href=\"https://insider-gaming.com/rainbow-six-esports-major-changes/\">Rainbow Six Esports Receives Major Overhaul for 2027</a> appeared first on <a href=\"https://i",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Ubisoft анонсировала изменения в киберспортивной сцене Rainbow Six Siege с 2027 года",
+      "body": "Ubisoft объявила о значительных изменениях в соревновательной сцене Rainbow Six Siege, которые вступят в силу с 2027 года. В частности, формат турниров Major будет изменён на двухэтапный: сначала пройдет Swiss Stage, а затем плей-офф, без этапа Play-In. Все 16 квалифицированных команд сразу попадут в Swiss Stage, что обеспечит равные условия для всех участников.\n\nКоличество квалификационных слотов на регион сократится с четырёх до трёх. Также Ubisoft подтвердила сокращение призовых фондов, включая уменьшение на $1 млн для Six Invitational 2028. Компания заявила, что изменения направлены на упрощение просмотра турниров, при этом значимость матчей останется неизменной."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/rainbow-six-esports.jpg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/rainbow-six-esports-major-changes/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-21T06:22:27.380274+00:00",
+    "category": "esports",
+    "reason": "Ubisoft объявила крупную перестройку соревновательной сцены Rainbow Six Siege с 2027 года — это значимое изменение для большого киберспортивного направления.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-21T14:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-21T09:21:27.508746+03:00",
+    "updated_at": "2026-12-21T06:23:13.081560+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "a111217bcc6d",
+      "title": "Capcom Discounts Monster Hunter Stories 3 To Celebrate Spin-Off Series Surpassing Five Million Sales",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales",
+      "published_at": "Mon, 21 Dec 2026 05:45:00 GMT",
+      "snippet": "<p><strong>\"Thank you for playing!\".</strong></p><p></p><p>The mainline <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/monster-hunter-wilds\">Monster Hunter</a> series has become an absolute powerhouse for Capcom, and while its turn-based spin-off series <a href=\"https://www.nintendoli",
+      "image_url": "https://images.nintendolife.com/c1eec9049c62f/large.jpg"
+    },
+    "draft": {
+      "headline": "Monster Hunter Stories преодолела 5 миллионов продаж, Capcom снизила цену третьей части на 45%",
+      "body": "Серия Monster Hunter Stories, стартовавшая на 3DS в 2016/17 годах, достигла отметки в 5 миллионов проданных копий. В честь этого события Capcom объявила о скидке на третью часть игры, Monster Hunter Stories 3: Twisted Reflection, которая теперь доступна с 45% снижением цены — с £54,99 / $69,99 до £30,24 / $38,49. Первая игра серии продалась тиражом в 1,2 миллиона копий, а Wings of Ruin — в 2,7 миллиона. Также сообщается, что новая часть, Twisted Reflection, преодолела отметку в 1 миллион проданных копий."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/c1eec9049c62f/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-21T06:23:13.050798+00:00",
+    "category": "business",
+    "reason": "Серия Monster Hunter Stories преодолела пять миллионов продаж — заметная бизнес-веха для Capcom, пусть и поданная через скидку.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-21T15:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-21T09:21:27.508746+03:00",
+    "updated_at": "2026-12-21T06:23:13.099395+00:00",
     "feedback": "auto"
   }
 ]

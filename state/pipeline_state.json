@@ -197,7 +197,8 @@
     "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
     "https://www.gamesradar.com/games/forza-horizon/xboxs-forza-horizon-6-and-fable-are-two-of-the-most-pre-ordered-games-on-ps5-and-one-analyst-says-there-might-be-no-going-back-to-console-exclusivity-after/",
     "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
-    "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/"
+    "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
+    "https://insider-gaming.com/ubisoft-cut-rainbow-six-budget-millions/"
   ],
   "published": [
     {
@@ -983,33 +984,23 @@
     {
       "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
       "published_at": "2026-12-20T15:27:26.442261+00:00"
+    },
+    {
+      "url": "https://insider-gaming.com/ubisoft-cut-rainbow-six-budget-millions/",
+      "published_at": "2026-12-21T06:21:27.482951+00:00"
     }
   ],
   "approved_urls": [
-    "https://insider-gaming.com/ubisoft-cut-rainbow-six-budget-millions/",
     "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
     "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
     "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
     "https://insider-gaming.com/cd-projekt-red-lady-gaga-wont-sing-the-witcher-4/",
     "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-also-takes-notes-from-kotor-2-not-just-the-original-bioware-rpg/",
-    "https://www.eurogamer.net/queens-domain-500000-copies-sold"
+    "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+    "https://insider-gaming.com/rainbow-six-esports-major-changes/",
+    "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales"
   ],
   "rejected": [
-    {
-      "url": "https://dtf.ru/gameindustry/5483169-valve-izmenila-pravila-festivaley-demoversiy-v-steam?from=rss",
-      "rejected_at": "2026-12-20T06:00:33.293119+00:00",
-      "reason": "article too short"
-    },
-    {
-      "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
-      "rejected_at": "2026-12-20T06:00:33.293119+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
-      "rejected_at": "2026-12-20T06:00:33.293119+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
       "rejected_at": "2026-12-20T06:42:45.203158+00:00",
@@ -1029,9 +1020,26 @@
       "url": "https://dtf.ru/gameindustry/5485058-drunken-goddess-reflux-prodazha-tri-milliona?from=rss",
       "rejected_at": "2026-12-21T06:00:32.810422+00:00",
       "reason": "article too short"
+    },
+    {
+      "url": "https://dtf.ru/gameindustry/5485517-izvineniya-glavy-rgg-studio-o-zhenskoy-auditorii-yakuza?from=rss",
+      "rejected_at": "2026-12-21T06:21:31.939042+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
+    {
+      "candidate": {
+        "id": "6548674e0a5e",
+        "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+        "published_at": "Mon, 21 Dec 2026 01:05:14 +0000",
+        "snippet": "Alundra and Team Buddies both have Steam pages, but no official announcement.",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/LZX2V4XU2JeBrTpea6juFZ-1920-80.jpg"
+      },
+      "added_at": "2026-12-21T06:21:31.939042+00:00"
+    },
     {
       "candidate": {
         "id": "2b34d44978a2",
@@ -1042,31 +1050,31 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics ",
         "image_url": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-21T06:00:32.810422+00:00"
+      "added_at": "2026-12-21T06:21:31.939042+00:00"
     },
     {
       "candidate": {
-        "id": "0acec978ccfa",
-        "title": "Epic Games boss responds to backlash over AI comments and calls GTA 6 a “masterpiece”",
-        "source": "Dexerto",
-        "url": "https://www.dexerto.com/gaming/epic-games-boss-responds-to-backlash-over-ai-comments-and-calls-gta-6-a-masterpiece-3438330/",
-        "published_at": "Sun, 20 Dec 2026 14:16:21 GMT",
-        "snippet": "Vogel said he meant no disrespect to Rockstar’s developers after facing backlash for claiming AI could be used to make a game like GTA 6 in months.",
-        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/09/GTA-6-PC-reveal-rumor-falls-apart-after-SteamDB-listings-point-to-GTA-5.jpg?width=1080&quality=75&format=auto"
+        "id": "416be60d6197",
+        "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+        "published_at": "Sun, 20 Dec 2026 15:22:40 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/megabonk-mystery-danidev-vedinad.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person.</p> <p><a ",
+        "image_url": "https://assetsio.gnwcdn.com/megabonk-mystery-danidev-vedinad.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-21T06:00:32.810422+00:00"
+      "added_at": "2026-12-21T06:21:31.939042+00:00"
     },
     {
       "candidate": {
-        "id": "ca0f85112f96",
-        "title": "Кен Левин об участии в производстве ремейка BioShock: «У меня был разговор с 2K, который длился полчаса»",
-        "source": "DTF",
-        "url": "https://dtf.ru/gameindustry/5485286-ken-levin-o-remeike-bioshock?from=rss",
-        "published_at": "Sun, 20 Dec 2026 15:52:59 +0300",
-        "snippet": "Геймдизайнер не вовлечён в разработку, но заинтересован результатом. <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/7275c3b3-dd35-5781-8844-a76fd0899c7b/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/7275c3b3-dd35-5781-8844-a76fd0899c7b/"
+        "id": "988ca680e4b9",
+        "title": "Lady Gaga Says Witcher 4 Motion Capture Felt ‘So Freeing’",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role/",
+        "published_at": "Sun, 20 Dec 2026 21:30:18 +0000",
+        "snippet": "<p>Lady Gaga recently stated that motion capture in The Witcher 4 was freeing without makeup or fashion, aiming to respect and honor Witcher fans.</p> <p>The post <a href=\"https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role/\">Lady Gaga Says Witcher 4 Motion Capture Felt &#8216;So Freei",
+        "image_url": null
       },
-      "added_at": "2026-12-21T06:00:32.810422+00:00"
+      "added_at": "2026-12-21T06:21:31.939042+00:00"
     },
     {
       "candidate": {
@@ -1078,7 +1086,19 @@
         "snippet": "<p><strong>\"I want everyone to imagine\".</strong></p><p><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/pragmata\">Pragmata</a> has officially <a href=\"https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone\">sold more than three million copies</a> worldw",
         "image_url": "https://images.nintendolife.com/dbe6bf5f9e235/large.jpg"
       },
-      "added_at": "2026-12-21T06:00:32.810422+00:00"
+      "added_at": "2026-12-21T06:21:31.939042+00:00"
+    },
+    {
+      "candidate": {
+        "id": "13422f14c6a9",
+        "title": "Soulcalibur's 30th Anniversary Begins With Official Logo Reveal",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal",
+        "published_at": "Mon, 21 Dec 2026 00:30:00 GMT",
+        "snippet": "<p><strong>\"The Legend Will Never Die\".</strong></p><p></p><p>This year is coming to an end, but many companies are busy preparing for some rather <em>big</em> anniversaries. With this in mind, Bandai Namco has now officially begun its <strong>30th anniversary</strong> celebrations for its popular f",
+        "image_url": "https://images.nintendolife.com/5768ef0150e91/large.jpg"
+      },
+      "added_at": "2026-12-21T06:21:31.939042+00:00"
     }
   ]
 }

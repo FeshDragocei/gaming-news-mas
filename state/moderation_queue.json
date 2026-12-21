@@ -7054,5 +7054,257 @@
     "created_at": "2026-12-20T11:00:02.189663+03:00",
     "updated_at": "2026-12-20T15:27:26.447662+00:00",
     "feedback": "min interval: 0.0 min < 15"
+  },
+  {
+    "candidate": {
+      "id": "9a7a2283b671",
+      "title": "Ubisoft Cuts Huge Sum From Rainbow Six Esports Budget",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/ubisoft-cut-rainbow-six-budget-millions/",
+      "published_at": "Sun, 20 Dec 2026 19:46:18 +0000",
+      "snippet": "<p>Ubisoft has revealed massive changes to the Rainbow Six Siege esports ecosystem that includes millions of dollars of cuts from prize pools.</p> <p>The post <a href=\"https://insider-gaming.com/ubisoft-cut-rainbow-six-budget-millions/\">Ubisoft Cuts Huge Sum From Rainbow Six Esports Budget</a> appea",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Ubisoft сокращает призовые фонды Rainbow Six Siege на миллионы долларов",
+      "body": "Ubisoft объявила о значительном сокращении призовых фондов в киберспорте Rainbow Six Siege. В рамках пересмотра структуры призовых фондов компания решила уменьшить общую сумму на миллионы долларов, чтобы обеспечить устойчивость экосистемы в будущем. В частности, призовой фонд Six Invitational сократится на $1 миллион, что сделает его последним турниром с суммой в $3 миллиона. \n\nТакже ожидаются изменения в призовых фондах для других крупных турниров, включая Majors, где сумма будет снижена с $600,000 до $450,000 за мероприятие. Региональные лиги также пострадают, их призовые фонды уменьшатся до $80,000, что почти на 50% меньше по сравнению с предыдущими годами. Эти изменения затронут команды и игроков, и Ubisoft подчеркивает, что они были вынуждены принять такие меры для поддержания долгосрочной стабильности."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/blast-osaka-major-winner-ubisoft-rainbow-cuts.webp",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/ubisoft-cut-rainbow-six-budget-millions/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-21T06:02:47.463722+00:00",
+    "category": "esports",
+    "reason": "Ubisoft серьёзно сокращает призовые фонды Rainbow Six Siege — многомиллионные cuts в киберспорте, важная бизнес-новость для всей дисциплины.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-21T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-21T09:00:29.339263+03:00",
+    "updated_at": "2026-12-21T06:04:59.511737+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "e7ceacad2da1",
+      "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+      "published_at": "Sun, 20 Dec 2026 17:18:10 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2026-12-20-at-17.04.46.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Just 10 percent of all playtime on Steam this year went to games released in 2026.</p> <p><a href=\"https://www.eurogamer.net/steam-replay-2026-new-releases-10-perc",
+      "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-20-at-17.04.46.png?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "В 2026 году лишь 10% игрового времени в Steam пришлось на новые релизы",
+      "body": "Согласно отчету Steam Replay 2026, только 10% всего игрового времени на платформе в этом году было потрачено на новые релизы. Доля времени, уделяемого новым играм, снизилась с 14% в 2025 году и 15% в 2024 году. Игры, выпущенные от одного до семи лет назад, составили 42% игрового времени, а старые игры, выпущенные восемь и более лет назад, заняли 46%, что выше по сравнению с 40% в прошлом году. Также сообщается, что средний пользователь Steam сыграл в четыре игры и разблокировал 10 достижений. Более подробные данные Valve представит 29 декабря."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-20-at-17.04.46.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-21T06:02:54.144568+00:00",
+    "category": "other",
+    "reason": "Отчёт о том, что лишь 10% игрового времени в Steam в 2026 году пришлось на новые релизы, — важный индикатор состояния рынка и поведения игроков.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-21T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-21T09:00:29.339263+03:00",
+    "updated_at": "2026-12-21T06:04:59.530711+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "900f9aba2480",
+      "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
+      "published_at": "Sun, 20 Dec 2026 20:41:10 +0000",
+      "snippet": "Grand Theft Articuno.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/Bz7gG8oyZmS4gMcAf5CTTF-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Pearl Abyss подтвердила релиз DokeV в 2028 году новым трейлером",
+      "body": "Компания Pearl Abyss представила новый трейлер своей игры DokeV, который подтвердил сроки релиза на 2028 год и стал первой заметной активностью проекта за несколько лет. Игра разворачивается в мире, где дети могут видеть духов, называемых докеби, и используют магическое огнестрельное оружие для борьбы с врагами, такими как анимированные дорожные конусы и гигантские медведи. Игроки смогут передвигаться на скейтбордах и использовать рельсовый гринд в открытом мире. Трейлер также продемонстрировал множество мини-игр, включая бейсбол, боулинг, дартс, аркадный баскетбол, футбол и бильярд, которые, по-видимому, не связаны с духами. Жанр игры заявлен как open-world action-adventure, однако детали геймплея остаются не до конца ясными."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/Bz7gG8oyZmS4gMcAf5CTTF-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-21T06:03:22.349210+00:00",
+    "category": "release",
+    "reason": "Проект Pearl Abyss вернулся после пяти лет тишины и официально получил окно релиза в 2028 году — значимый анонс для индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-21T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-21T09:00:29.339263+03:00",
+    "updated_at": "2026-12-21T06:04:59.548560+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "0eaf715854ed",
+      "title": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+      "published_at": "Sun, 20 Dec 2026 11:57:30 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/like-a-dragon-infinite-wealth-ichiban-celebrating-passing-exam.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>RGG Studio head Masayoshi Yokoyama has apologised to fans who were upset by his recent comments about Like a Dragon's female players, ",
+      "image_url": "https://assetsio.gnwcdn.com/like-a-dragon-infinite-wealth-ichiban-celebrating-passing-exam.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Глава RGG Studio извинился за резкие слова о женской аудитории Like a Dragon",
+      "body": "Глава RGG Studio Масайоши Ёкояма извинился в посте на Twitter/X за нежелательный резонанс, вызванный его недавними комментариями о женской аудитории серии Like a Dragon. В ноябре на шоу ABEMA Prime он отметил, что женщины составляют около 40% игроков, и добавил, что было бы «нормально», если бы они ушли, пока их место занимают мужчины. После негативной реакции со стороны фанатов, особенно давних поклонников, Ёкояма подчеркнул, что студия продолжит создавать игры для взрослых мужчин, при этом всех фанатов, независимо от пола и возраста, он считает ценными участниками сообщества. Стоит отметить, что перевод его сообщения был выполнен машинным способом."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/like-a-dragon-infinite-wealth-ichiban-celebrating-passing-exam.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-21T06:03:38.965354+00:00",
+    "category": "other",
+    "reason": "Глава RGG Studio извинился за резкие слова о женской аудитории Yakuza/Like a Dragon — заметный скандал вокруг крупной франшизы.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-21T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-21T09:00:29.339263+03:00",
+    "updated_at": "2026-12-21T06:04:59.566451+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "24d1c57f05fb",
+      "title": "Lady Gaga Won’t Sing in The Witcher 4, Director Confirms",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/cd-projekt-red-lady-gaga-wont-sing-the-witcher-4/",
+      "published_at": "Sun, 20 Dec 2026 21:53:52 +0000",
+      "snippet": "<p>Lady Gaga will not sing in The Witcher 4, director Sebastian Kalemba stated in a recent interview. Still, he promises her performance will not disappoint fans.</p> <p>The post <a href=\"https://insider-gaming.com/cd-projekt-red-lady-gaga-wont-sing-the-witcher-4/\">Lady Gaga Won&#8217;t Sing in The ",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Себастьян Калемба подтвердил, что Lady Gaga не будет петь в The Witcher 4",
+      "body": "Себастьян Калемба из CD Projekt Red сообщил в интервью Bloomberg, что Lady Gaga не будет петь в The Witcher 4. Тем не менее, он заверил, что её присутствие в игре не разочарует игроков. Lady Gaga озвучивает персонажа по имени Аурелия, роль которого была подтверждена в трейлере на Game Awards 2026. Аурелия описывается как смелый, сильный правитель с безупречным вкусом в моде, за царственным фасадом которого скрывается тёмный монстр. Gaga также выполнила захват движения для своего персонажа, назвав этот опыт похожим на «хореографический танец». Релиз The Witcher 4 запланирован на 2028 год; игра станет началом новой трилогии от CD Projekt Red."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/Lady-Gaga-Revealed-to-Be-in-The-Witcher-4-4.png",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/cd-projekt-red-lady-gaga-wont-sing-the-witcher-4/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-21T06:03:56.539029+00:00",
+    "category": "other",
+    "reason": "Режиссёр The Witcher 4 подтвердил, что Lady Gaga не будет петь в игре — заметная новость о кастинге в одном из самых ожидаемых проектов.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-21T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-21T09:00:29.339263+03:00",
+    "updated_at": "2026-12-21T06:04:59.584202+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "2fd9c3f59381",
+      "title": "Star Wars: Knights of the Old Republic Remake also takes notes from KOTOR 2, not just the OG RPG",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-also-takes-notes-from-kotor-2-not-just-the-original-bioware-rpg/",
+      "published_at": "Sun, 20 Dec 2026 18:02:48 +0000",
+      "snippet": "\"We're looking at everything that was expanded around the original\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/gMdfbyk78K2Q5vKDxqYSwX-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Ремейк KOTOR частично ориентируется на KOTOR 2",
+      "body": "Геймдиректоры ремейка Star Wars: Knights of the Old Republic Иван Зоркич и Урош Банджесевич сообщили, что проект будет опираться не только на оригинальную игру, но и на её сиквел. Они отметили, что персонажи и сюжет останутся прежними, но с некоторыми изменениями. Команда изучает KOTOR 2, разбирая, что и зачем было изменено в сиквеле, и планирует взять оттуда «некоторые мелкие элементы», но не уточнили, какие именно.\n\nПосле показа трейлера стало известно, что в ремейке вернутся все живые участники основного актёрского состава оригинала. Также Saber Interactive отказывается от боевой системы в стиле D&D и переосмысляет некоторые события сюжета. Студия надеется, что их ремейк станет значительным проектом в игровой индустрии."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/gMdfbyk78K2Q5vKDxqYSwX-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-also-takes-notes-from-kotor-2-not-just-the-original-bioware-rpg/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-21T06:04:25.805996+00:00",
+    "category": "other",
+    "reason": "Ремейк Knights of the Old Republic будет опираться не только на первую часть, но и на KOTOR 2 — важная деталь для одной из самых ожидаемых RPG.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-21T12:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-21T09:00:29.339263+03:00",
+    "updated_at": "2026-12-21T06:04:59.602516+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "bb6c6926498a",
+      "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+      "published_at": "Sun, 20 Dec 2026 12:31:00 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/queens-domain-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Queen's Domain, the retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has sold 500,000 copies less than two months after launch.</p> <p><a href=\"https:",
+      "image_url": "https://assetsio.gnwcdn.com/queens-domain-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Инди-игра Queen's Domain продала 500 тысяч копий за два месяца",
+      "body": "Игра Queen's Domain от двух человек, студии Freshly Baked Games, достигла отметки в 500 тысяч проданных копий менее чем за два месяца после релиза. Об этом разработчики сообщили в посте на Steam 17 декабря. Игра попала в чарты бестселлеров на платформах Steam и Switch 2, о чем заявил издатель Future Friends Games. Queen's Domain была выпущена 30 октября на PC, PS5, Xbox Series X/S и Switch 2, и уже в первые пять дней продаж преодолела 100 тысяч копий. В ноябре этот показатель возрос до 300 тысяч. Игра вдохновлена King's Field от FromSoftware и предлагает игрокам исследовать остров Neasied в поисках пропавшего отца. Eurogamer оценил Queen's Domain на 5 из 5 звезд, отметив её увлекательный игровой процесс и уникальную атмосферу."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/queens-domain-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/queens-domain-500000-copies-sold"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-21T06:04:38.916091+00:00",
+    "category": "business",
+    "reason": "Инди-хит Queen's Domain от студии из двух человек продал 500 тысяч копий за два месяца — показательный успех небольшой команды.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-21T13:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-21T09:00:29.339263+03:00",
+    "updated_at": "2026-12-21T06:04:59.620335+00:00",
+    "feedback": "auto"
   }
 ]

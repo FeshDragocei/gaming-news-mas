@@ -985,23 +985,16 @@
       "published_at": "2026-12-20T15:27:26.442261+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://insider-gaming.com/ubisoft-cut-rainbow-six-budget-millions/",
+    "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+    "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
+    "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+    "https://insider-gaming.com/cd-projekt-red-lady-gaga-wont-sing-the-witcher-4/",
+    "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-also-takes-notes-from-kotor-2-not-just-the-original-bioware-rpg/",
+    "https://www.eurogamer.net/queens-domain-500000-copies-sold"
+  ],
   "rejected": [
-    {
-      "url": "https://dtf.ru/gameindustry/5482197-io-interactive-izdatel-sikvela-007-first-light?from=rss",
-      "rejected_at": "2026-12-19T08:16:15.258238+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
-      "rejected_at": "2026-12-19T08:53:43.360240+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.dexerto.com/fortnite/epic-refunds-palworld-players-after-fortnite-depresso-skin-is-canceled-3438083/",
-      "rejected_at": "2026-12-19T09:00:34.676680+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://dtf.ru/gameindustry/5483169-valve-izmenila-pravila-festivaley-demoversiy-v-steam?from=rss",
       "rejected_at": "2026-12-20T06:00:33.293119+00:00",
@@ -1031,68 +1024,61 @@
       "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/",
       "rejected_at": "2026-12-20T07:31:17.958884+00:00",
       "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/"
+    },
+    {
+      "url": "https://dtf.ru/gameindustry/5485058-drunken-goddess-reflux-prodazha-tri-milliona?from=rss",
+      "rejected_at": "2026-12-21T06:00:32.810422+00:00",
+      "reason": "article too short"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "972e4b5b3b68",
-        "title": "007 First Light sequel announced in conjunction with Amazon MGM",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
-        "published_at": "Fri, 18 Dec 2026 19:30:00 GMT",
-        "snippet": "A sequel to the 2026 title has already been announced, developed by IO Interactive in cooperation with Amazon MGM.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltd76e7ed3de3b8f61/6a214566205cd54cfb80721b/First_Light_Header.png?width=720&quality=80&disable=upscale"
+        "id": "2b34d44978a2",
+        "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+        "published_at": "Sun, 20 Dec 2026 13:56:10 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics ",
+        "image_url": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-20T08:00:06.304428+00:00"
+      "added_at": "2026-12-21T06:00:32.810422+00:00"
     },
     {
       "candidate": {
-        "id": "31ed6476b6ab",
-        "title": "A Nintendo Direct focused on The Legend of Zelda movie will be broadcast next week",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/",
-        "published_at": "Fri, 18 Dec 2026 14:10:14 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/HZ037BVbgAAGqQU.jpg\" /> The Legend of Zelda Direct will show footage from the film for the first time",
-        "image_url": null
-      },
-      "added_at": "2026-12-20T08:00:06.304428+00:00"
-    },
-    {
-      "candidate": {
-        "id": "e4365c6707f7",
-        "title": "Steam Goes Down Globally as Winter Sale Kicks Off",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/steam-down-globally-winter-sale-starts/",
-        "published_at": "Fri, 18 Dec 2026 22:46:25 +0000",
-        "snippet": "<p>Steam has dropped offline globally, impacting potentially millions of users as the platform's huge winter sale starts.</p> <p>The post <a href=\"https://insider-gaming.com/steam-down-globally-winter-sale-starts/\">Steam Goes Down Globally as Winter Sale Kicks Off</a> appeared first on <a href=\"http",
-        "image_url": null
-      },
-      "added_at": "2026-12-20T08:00:06.304428+00:00"
-    },
-    {
-      "candidate": {
-        "id": "bb8b688f93e5",
-        "title": "GTA 6 speedrunner becomes first to beat the game in under 24 hours",
+        "id": "0acec978ccfa",
+        "title": "Epic Games boss responds to backlash over AI comments and calls GTA 6 a “masterpiece”",
         "source": "Dexerto",
-        "url": "https://www.dexerto.com/gaming/gta-6-speedrunner-becomes-first-to-beat-the-game-in-under-24-hours-3438206/",
-        "published_at": "Sat, 19 Dec 2026 16:06:13 GMT",
-        "snippet": "On December 16, speedrunner EBen, who streams on Twitch as English_Ben, completed GTA 6 on PS5 in 21 hours, 38 minutes, and six seconds.",
-        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/19/gta-speedrun.jpg?width=1080&quality=75&format=auto"
+        "url": "https://www.dexerto.com/gaming/epic-games-boss-responds-to-backlash-over-ai-comments-and-calls-gta-6-a-masterpiece-3438330/",
+        "published_at": "Sun, 20 Dec 2026 14:16:21 GMT",
+        "snippet": "Vogel said he meant no disrespect to Rockstar’s developers after facing backlash for claiming AI could be used to make a game like GTA 6 in months.",
+        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/09/GTA-6-PC-reveal-rumor-falls-apart-after-SteamDB-listings-point-to-GTA-5.jpg?width=1080&quality=75&format=auto"
       },
-      "added_at": "2026-12-20T08:00:06.304428+00:00"
+      "added_at": "2026-12-21T06:00:32.810422+00:00"
     },
     {
       "candidate": {
-        "id": "cd8c9bcc7522",
-        "title": "Head of Halo Studios Pierre Hintze is departing the company",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
-        "published_at": "Thu, 17 Dec 2026 19:45:00 GMT",
-        "snippet": "Update: Hintze is being replaced by Halo Studios executive producer Damon Conn and director of operations Angela Hession.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltc141bcfe6189b145/6b241e338552d0c46a29ea17/ss_3696511ddbe8cc4d80706d435f6dbe77620ef64d.1920x1080.jpg?width=720&quality=80&disable=upscale"
+        "id": "ca0f85112f96",
+        "title": "Кен Левин об участии в производстве ремейка BioShock: «У меня был разговор с 2K, который длился полчаса»",
+        "source": "DTF",
+        "url": "https://dtf.ru/gameindustry/5485286-ken-levin-o-remeike-bioshock?from=rss",
+        "published_at": "Sun, 20 Dec 2026 15:52:59 +0300",
+        "snippet": "Геймдизайнер не вовлечён в разработку, но заинтересован результатом. <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/7275c3b3-dd35-5781-8844-a76fd0899c7b/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/7275c3b3-dd35-5781-8844-a76fd0899c7b/"
       },
-      "added_at": "2026-12-20T08:00:06.304428+00:00"
+      "added_at": "2026-12-21T06:00:32.810422+00:00"
+    },
+    {
+      "candidate": {
+        "id": "eb332b70726f",
+        "title": "Pragmata Producer Says There's Definitely A Chance To Go Beyond One Game",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/pragmata-producer-says-theres-definitely-a-chance-to-go-beyond-one-game",
+        "published_at": "Mon, 21 Dec 2026 01:30:00 GMT",
+        "snippet": "<p><strong>\"I want everyone to imagine\".</strong></p><p><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/pragmata\">Pragmata</a> has officially <a href=\"https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone\">sold more than three million copies</a> worldw",
+        "image_url": "https://images.nintendolife.com/dbe6bf5f9e235/large.jpg"
+      },
+      "added_at": "2026-12-21T06:00:32.810422+00:00"
     }
   ]
 }

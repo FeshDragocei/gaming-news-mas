@@ -998,19 +998,10 @@
     "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-also-takes-notes-from-kotor-2-not-just-the-original-bioware-rpg/",
     "https://www.eurogamer.net/queens-domain-500000-copies-sold",
     "https://insider-gaming.com/rainbow-six-esports-major-changes/",
-    "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales"
+    "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales",
+    "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq"
   ],
   "rejected": [
-    {
-      "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-      "rejected_at": "2026-12-20T06:42:45.203158+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
-      "rejected_at": "2026-12-20T06:45:29.511140+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/"
-    },
     {
       "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/",
       "rejected_at": "2026-12-20T07:31:17.958884+00:00",
@@ -1030,51 +1021,15 @@
   "backlog": [
     {
       "candidate": {
-        "id": "6548674e0a5e",
-        "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
-        "published_at": "Mon, 21 Dec 2026 01:05:14 +0000",
-        "snippet": "Alundra and Team Buddies both have Steam pages, but no official announcement.",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/LZX2V4XU2JeBrTpea6juFZ-1920-80.jpg"
+        "id": "718da1b264b5",
+        "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
+        "published_at": "Sat, 19 Dec 2026 12:23:20 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/XBOX_SKYDANCE_BW_1920x1080_12_18_2026.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Xbox has announced a deal with Skydance to produce a Halo feature film and a Warcraft TV series, extending a previous relationship that has delivered the two h",
+        "image_url": "https://assetsio.gnwcdn.com/XBOX_SKYDANCE_BW_1920x1080_12_18_2026.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-21T06:21:31.939042+00:00"
-    },
-    {
-      "candidate": {
-        "id": "2b34d44978a2",
-        "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
-        "published_at": "Sun, 20 Dec 2026 13:56:10 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics ",
-        "image_url": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-21T06:21:31.939042+00:00"
-    },
-    {
-      "candidate": {
-        "id": "416be60d6197",
-        "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
-        "published_at": "Sun, 20 Dec 2026 15:22:40 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/megabonk-mystery-danidev-vedinad.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person.</p> <p><a ",
-        "image_url": "https://assetsio.gnwcdn.com/megabonk-mystery-danidev-vedinad.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-21T06:21:31.939042+00:00"
-    },
-    {
-      "candidate": {
-        "id": "988ca680e4b9",
-        "title": "Lady Gaga Says Witcher 4 Motion Capture Felt ‘So Freeing’",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role/",
-        "published_at": "Sun, 20 Dec 2026 21:30:18 +0000",
-        "snippet": "<p>Lady Gaga recently stated that motion capture in The Witcher 4 was freeing without makeup or fashion, aiming to respect and honor Witcher fans.</p> <p>The post <a href=\"https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role/\">Lady Gaga Says Witcher 4 Motion Capture Felt &#8216;So Freei",
-        "image_url": null
-      },
-      "added_at": "2026-12-21T06:21:31.939042+00:00"
+      "added_at": "2026-12-21T06:45:30.373681+00:00"
     },
     {
       "candidate": {
@@ -1086,19 +1041,79 @@
         "snippet": "<p><strong>\"I want everyone to imagine\".</strong></p><p><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/pragmata\">Pragmata</a> has officially <a href=\"https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone\">sold more than three million copies</a> worldw",
         "image_url": "https://images.nintendolife.com/dbe6bf5f9e235/large.jpg"
       },
-      "added_at": "2026-12-21T06:21:31.939042+00:00"
+      "added_at": "2026-12-21T06:45:30.373681+00:00"
     },
     {
       "candidate": {
-        "id": "13422f14c6a9",
-        "title": "Soulcalibur's 30th Anniversary Begins With Official Logo Reveal",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal",
-        "published_at": "Mon, 21 Dec 2026 00:30:00 GMT",
-        "snippet": "<p><strong>\"The Legend Will Never Die\".</strong></p><p></p><p>This year is coming to an end, but many companies are busy preparing for some rather <em>big</em> anniversaries. With this in mind, Bandai Namco has now officially begun its <strong>30th anniversary</strong> celebrations for its popular f",
-        "image_url": "https://images.nintendolife.com/5768ef0150e91/large.jpg"
+        "id": "d12a8cba4e66",
+        "title": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+        "published_at": "Sun, 20 Dec 2026 19:59:36 +0000",
+        "snippet": "What could it mean?",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/tptPhk6DiijKG5ipJThGM8-1920-80.jpg"
       },
-      "added_at": "2026-12-21T06:21:31.939042+00:00"
+      "added_at": "2026-12-21T06:45:30.373681+00:00"
+    },
+    {
+      "candidate": {
+        "id": "988ca680e4b9",
+        "title": "Lady Gaga Says Witcher 4 Motion Capture Felt ‘So Freeing’",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role/",
+        "published_at": "Sun, 20 Dec 2026 21:30:18 +0000",
+        "snippet": "<p>Lady Gaga recently stated that motion capture in The Witcher 4 was freeing without makeup or fashion, aiming to respect and honor Witcher fans.</p> <p>The post <a href=\"https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role/\">Lady Gaga Says Witcher 4 Motion Capture Felt &#8216;So Freei",
+        "image_url": null
+      },
+      "added_at": "2026-12-21T06:45:30.373681+00:00"
+    },
+    {
+      "candidate": {
+        "id": "6548674e0a5e",
+        "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+        "published_at": "Mon, 21 Dec 2026 01:05:14 +0000",
+        "snippet": "Alundra and Team Buddies both have Steam pages, but no official announcement.",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/LZX2V4XU2JeBrTpea6juFZ-1920-80.jpg"
+      },
+      "added_at": "2026-12-21T06:45:30.373681+00:00"
+    },
+    {
+      "candidate": {
+        "id": "416be60d6197",
+        "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+        "published_at": "Sun, 20 Dec 2026 15:22:40 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/megabonk-mystery-danidev-vedinad.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person.</p> <p><a ",
+        "image_url": "https://assetsio.gnwcdn.com/megabonk-mystery-danidev-vedinad.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-21T06:45:30.373681+00:00"
+    },
+    {
+      "candidate": {
+        "id": "ca0f85112f96",
+        "title": "Кен Левин об участии в производстве ремейка BioShock: «У меня был разговор с 2K, который длился полчаса»",
+        "source": "DTF",
+        "url": "https://dtf.ru/gameindustry/5485286-ken-levin-o-remeike-bioshock?from=rss",
+        "published_at": "Sun, 20 Dec 2026 15:52:59 +0300",
+        "snippet": "Геймдизайнер не вовлечён в разработку, но заинтересован результатом. <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/7275c3b3-dd35-5781-8844-a76fd0899c7b/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/7275c3b3-dd35-5781-8844-a76fd0899c7b/"
+      },
+      "added_at": "2026-12-21T06:45:30.373681+00:00"
+    },
+    {
+      "candidate": {
+        "id": "0acec978ccfa",
+        "title": "Epic Games boss responds to backlash over AI comments and calls GTA 6 a “masterpiece”",
+        "source": "Dexerto",
+        "url": "https://www.dexerto.com/gaming/epic-games-boss-responds-to-backlash-over-ai-comments-and-calls-gta-6-a-masterpiece-3438330/",
+        "published_at": "Sun, 20 Dec 2026 14:16:21 GMT",
+        "snippet": "Vogel said he meant no disrespect to Rockstar’s developers after facing backlash for claiming AI could be used to make a game like GTA 6 in months.",
+        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/09/GTA-6-PC-reveal-rumor-falls-apart-after-SteamDB-listings-point-to-GTA-5.jpg?width=1080&quality=75&format=auto"
+      },
+      "added_at": "2026-12-21T06:45:30.373681+00:00"
     }
   ]
 }

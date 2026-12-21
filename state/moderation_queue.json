@@ -7378,5 +7378,41 @@
     "created_at": "2026-12-21T09:21:27.508746+03:00",
     "updated_at": "2026-12-21T06:23:13.099395+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "2b34d44978a2",
+      "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+      "published_at": "Sun, 20 Dec 2026 13:56:10 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics ",
+      "image_url": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Суини критикует советы Kotaku по ИИ, Фогель защищён бывшим VP Epic",
+      "body": "Генеральный директор Epic Games Тим Суини раскритиковал Kotaku за советы по искусственному интеллекту, которые, по его мнению, могут привести разработчиков к разрушению. Его комментарий последовал после того, как действующий CCO Epic Даниил Фогель заявил, что GTA является шедевром, но все её элементы доступны для ИИ. Эти слова вызвали критику среди игроков, на что бывший VP Epic Джо Крейнер защитил Фогеля, назвав критиков «low IQ crowd». Суини также отметил, что Epic активно делится опытом использования ИИ, так как видит в этом значительные преимущества для разработчиков. Он подчеркнул, что большинство игр создаются слишком долго и дорого по сравнению с их доходами, и добавил, что многие разработчики из небольших компаний боятся публично поддерживать ИИ из-за негативной реакции общественности."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-21T06:46:07.581907+00:00",
+    "category": "business",
+    "reason": "Публичный конфликт вокруг ИИ в разработке игр с участием CEO Epic Тима Суини и бывшего руководителя Epic — тема, напрямую влияющая на индустрию и вызывающая широкую дискуссию. Свежая новость (менее 24 часов), подтверждённые цитаты, авторитетный источник.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-21T15:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-21T09:45:25.594899+03:00",
+    "updated_at": "2026-12-21T06:46:07.612545+00:00",
+    "feedback": "auto"
   }
 ]

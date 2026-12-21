@@ -7299,12 +7299,12 @@
     "approved_at": "2026-12-21T06:04:38.916091+00:00",
     "category": "business",
     "reason": "Инди-хит Queen's Domain от студии из двух человек продал 500 тысяч копий за два месяца — показательный успех небольшой команды.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-21T17:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-21T09:00:29.339263+03:00",
-    "updated_at": "2026-12-21T10:31:29.712250+00:00",
+    "updated_at": "2026-12-21T14:16:09.328693+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {

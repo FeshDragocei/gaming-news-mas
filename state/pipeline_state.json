@@ -202,7 +202,8 @@
     "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
     "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
     "https://insider-gaming.com/cd-projekt-red-lady-gaga-wont-sing-the-witcher-4/",
-    "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-also-takes-notes-from-kotor-2-not-just-the-original-bioware-rpg/"
+    "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-also-takes-notes-from-kotor-2-not-just-the-original-bioware-rpg/",
+    "https://insider-gaming.com/rainbow-six-esports-major-changes/"
   ],
   "published": [
     {
@@ -1008,12 +1009,15 @@
     {
       "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-also-takes-notes-from-kotor-2-not-just-the-original-bioware-rpg/",
       "published_at": "2026-12-21T10:31:29.694592+00:00"
+    },
+    {
+      "url": "https://insider-gaming.com/rainbow-six-esports-major-changes/",
+      "published_at": "2026-12-21T11:16:08.611628+00:00"
     }
   ],
   "approved_urls": [
     "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
     "https://www.eurogamer.net/queens-domain-500000-copies-sold",
-    "https://insider-gaming.com/rainbow-six-esports-major-changes/",
     "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales",
     "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq"
   ],

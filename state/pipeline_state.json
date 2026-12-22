@@ -207,7 +207,8 @@
     "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales",
     "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
     "https://www.eurogamer.net/queens-domain-500000-copies-sold",
-    "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq"
+    "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+    "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns"
   ],
   "published": [
     {
@@ -1033,29 +1034,23 @@
     {
       "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
       "published_at": "2026-12-21T15:45:27.264791+00:00"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
+      "published_at": "2026-12-22T06:45:30.006575+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
     "https://insider-gaming.com/star-wars-kotor-remake-rewritten/",
     "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
     "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
     "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
     "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
     "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
-    "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk"
+    "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
+    "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/"
   ],
   "rejected": [
-    {
-      "url": "https://dtf.ru/gameindustry/5485058-drunken-goddess-reflux-prodazha-tri-milliona?from=rss",
-      "rejected_at": "2026-12-21T06:00:32.810422+00:00",
-      "reason": "article too short"
-    },
-    {
-      "url": "https://dtf.ru/gameindustry/5485517-izvineniya-glavy-rgg-studio-o-zhenskoy-auditorii-yakuza?from=rss",
-      "rejected_at": "2026-12-21T06:21:31.939042+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
       "rejected_at": "2026-12-22T06:00:32.554050+00:00",
@@ -1065,45 +1060,14 @@
       "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
       "rejected_at": "2026-12-22T06:00:32.554050+00:00",
       "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/",
+      "rejected_at": "2026-12-22T06:45:35.123581+00:00",
+      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/"
     }
   ],
   "backlog": [
-    {
-      "candidate": {
-        "id": "13b6b29bb433",
-        "title": "8BitDo Teases Premium Controller With Interchangeable ABXY Layout",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/8bitdo-teases-premium-controller-with-interchangeable-abxy-layout",
-        "published_at": "Mon, 21 Dec 2026 15:30:00 GMT",
-        "snippet": "<p><strong>Full reveal coming in January.</strong></p><p>Accessory maker 8BitDo <a href=\"https://x.com/8BitDo/status/2133955698169909701\">has teased a new premium controller</a> with an interchangeable ABXY layout, with a full reveal coming in January.</p><p>Having created the excellent <a href=\"htt",
-        "image_url": "https://images.nintendolife.com/fcb1a2510eb66/large.jpg"
-      },
-      "added_at": "2026-12-22T06:00:32.554050+00:00"
-    },
-    {
-      "candidate": {
-        "id": "8e2309ba4c46",
-        "title": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
-        "published_at": "Mon, 21 Dec 2026 10:10:40 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/void-share.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Void Interactive has formed a new publishing label, expanding beyond its self-published tactical FPS Ready or Not to publish games developed by external studios, including original IP.</",
-        "image_url": "https://assetsio.gnwcdn.com/void-share.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-22T06:00:32.554050+00:00"
-    },
-    {
-      "candidate": {
-        "id": "eb332b70726f",
-        "title": "Pragmata Producer Says There's Definitely A Chance To Go Beyond One Game",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/pragmata-producer-says-theres-definitely-a-chance-to-go-beyond-one-game",
-        "published_at": "Mon, 21 Dec 2026 01:30:00 GMT",
-        "snippet": "<p><strong>\"I want everyone to imagine\".</strong></p><p><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/pragmata\">Pragmata</a> has officially <a href=\"https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone\">sold more than three million copies</a> worldw",
-        "image_url": "https://images.nintendolife.com/dbe6bf5f9e235/large.jpg"
-      },
-      "added_at": "2026-12-22T06:00:32.554050+00:00"
-    },
     {
       "candidate": {
         "id": "01a2e5974443",
@@ -1114,7 +1078,19 @@
         "snippet": "The 2.0 update adds tribe management, randomized combat stages and a tower-defense mode to an already crowded world.",
         "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/arknights-endfield-2-0-chapter-preview-event-key-art.png"
       },
-      "added_at": "2026-12-22T06:00:32.554050+00:00"
+      "added_at": "2026-12-22T06:45:35.123581+00:00"
+    },
+    {
+      "candidate": {
+        "id": "f9775b9228bd",
+        "title": "Divinity: Original Sin 2 Adds Cross-Gen Multiplayer In Surprise Game Update",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update",
+        "published_at": "Tue, 22 Dec 2026 00:55:00 GMT",
+        "snippet": "<p><strong>Switch 1 & 2 players can now adventure together.</strong></p><p>Last December, Larian Studios released a Switch 2 version of its critically acclaimed RPG <a href=\"https://www.nintendolife.com/games/switch-eshop/divinity_original_sin_2_-_definitive_edition\">Divinity: Original Sin 2 - Defin",
+        "image_url": "https://images.nintendolife.com/5127b1ca03df0/large.jpg"
+      },
+      "added_at": "2026-12-22T06:45:35.123581+00:00"
     },
     {
       "candidate": {
@@ -1126,7 +1102,19 @@
         "snippet": "\"Our engagement spike was stronger than what we thought it would be\"",
         "image_url": "https://cdn.mos.cms.futurecdn.net/NYDrLbwGCaKmtKTvRuwqD-1920-80.jpg"
       },
-      "added_at": "2026-12-22T06:00:32.554050+00:00"
+      "added_at": "2026-12-22T06:45:35.123581+00:00"
+    },
+    {
+      "candidate": {
+        "id": "8e2309ba4c46",
+        "title": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
+        "published_at": "Mon, 21 Dec 2026 10:10:40 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/void-share.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Void Interactive has formed a new publishing label, expanding beyond its self-published tactical FPS Ready or Not to publish games developed by external studios, including original IP.</",
+        "image_url": "https://assetsio.gnwcdn.com/void-share.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-22T06:45:35.123581+00:00"
     },
     {
       "candidate": {
@@ -1138,7 +1126,19 @@
         "snippet": "<p>Riot Games has revealed more details about LoL Ranked Rush, including it's start date, how to get Timless Victorious skins and the Iron reset</p> <p>The post <a href=\"https://insider-gaming.com/lol-ranked-rush-explained-iron-reset-timeless-victorious-skins/\">LoL Ranked Rush Explained: Start Date,",
         "image_url": null
       },
-      "added_at": "2026-12-22T06:00:32.554050+00:00"
+      "added_at": "2026-12-22T06:45:35.123581+00:00"
+    },
+    {
+      "candidate": {
+        "id": "13b6b29bb433",
+        "title": "8BitDo Teases Premium Controller With Interchangeable ABXY Layout",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/8bitdo-teases-premium-controller-with-interchangeable-abxy-layout",
+        "published_at": "Mon, 21 Dec 2026 15:30:00 GMT",
+        "snippet": "<p><strong>Full reveal coming in January.</strong></p><p>Accessory maker 8BitDo <a href=\"https://x.com/8BitDo/status/2133955698169909701\">has teased a new premium controller</a> with an interchangeable ABXY layout, with a full reveal coming in January.</p><p>Having created the excellent <a href=\"htt",
+        "image_url": "https://images.nintendolife.com/fcb1a2510eb66/large.jpg"
+      },
+      "added_at": "2026-12-22T06:45:35.123581+00:00"
     }
   ]
 }

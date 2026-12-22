@@ -7443,12 +7443,12 @@
     "approved_at": "2026-12-22T06:02:01.821428+00:00",
     "category": "business",
     "reason": "GTA 6 показала крупнейший запуск в истории США — ключевая новость для всей индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-22T09:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-22T09:00:28.482739+03:00",
-    "updated_at": "2026-12-22T06:04:30.620982+00:00",
+    "updated_at": "2026-12-22T06:45:30.012455+00:00",
     "feedback": "auto"
   },
   {
@@ -7701,6 +7701,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-22T09:00:28.482739+03:00",
     "updated_at": "2026-12-22T06:04:30.793633+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "83729022693e",
+      "title": "The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
+      "published_at": "Mon, 21 Dec 2026 18:59:40 +0000",
+      "snippet": "Despite a strong start, NetEase is pulling the plug on Destiny: Rising.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/XB7J2RrfYJaiqKM3nj5Zz9-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Закрытие мобильной игры Destiny: Rising назначено на 21 февраля 2027 года",
+      "body": "Мобильная игра Destiny: Rising, разработанная компанией NetEase, будет закрыта 21 февраля 2027 года в 23:00 по тихоокеанскому времени. Об этом стало известно из сообщения в игре, опубликованного на Reddit. Игра была запущена в августе 2025 года и номинирована на звание лучшей мобильной игры на The Game Awards 2025. С 20 декабря 2026 года внутриигровые пополнения и регистрация новых пользователей были отключены, а сама игра удалена из App Store и Google Play. По оценкам аналитической компании AppMagic, за первую неделю Destiny: Rising заработала около 2 миллионов долларов."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/XB7J2RrfYJaiqKM3nj5Zz9-1268-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-22T06:45:59.922841+00:00",
+    "category": "business",
+    "reason": "NetEase закрывает Destiny: Rising — заметное мобильное ответвление Destiny, которое ранее номинировалось на The Game Awards. Это значимая новость о закрытии игры и сокращении live-сервисов.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-22T15:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-22T09:45:30.031877+03:00",
+    "updated_at": "2026-12-22T06:46:00.017406+00:00",
     "feedback": "auto"
   }
 ]

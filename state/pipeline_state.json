@@ -208,7 +208,8 @@
     "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
     "https://www.eurogamer.net/queens-domain-500000-copies-sold",
     "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
-    "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns"
+    "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
+    "https://insider-gaming.com/star-wars-kotor-remake-rewritten/"
   ],
   "published": [
     {
@@ -1038,17 +1039,21 @@
     {
       "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
       "published_at": "2026-12-22T06:45:30.006575+00:00"
+    },
+    {
+      "url": "https://insider-gaming.com/star-wars-kotor-remake-rewritten/",
+      "published_at": "2026-12-22T07:03:32.850394+00:00"
     }
   ],
   "approved_urls": [
-    "https://insider-gaming.com/star-wars-kotor-remake-rewritten/",
     "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
     "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
     "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
     "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
     "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
     "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
-    "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/"
+    "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
+    "https://www.polygon.com/arknights-endfields-major-new-update-bonkers/"
   ],
   "rejected": [
     {
@@ -1070,15 +1075,39 @@
   "backlog": [
     {
       "candidate": {
-        "id": "01a2e5974443",
-        "title": "Arknights: Endfield’s major new update is the right amount of bonkers",
-        "source": "Polygon",
-        "url": "https://www.polygon.com/arknights-endfields-major-new-update-bonkers/",
-        "published_at": "Tue, 22 Dec 2026 04:00:18 GMT",
-        "snippet": "The 2.0 update adds tribe management, randomized combat stages and a tower-defense mode to an already crowded world.",
-        "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/arknights-endfield-2-0-chapter-preview-event-key-art.png"
+        "id": "25fd720f2660",
+        "title": "Bungie chief teases \"forever home for Guardians beyond Destiny 2,\" reports surprising Marathon boost",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/destiny/bungie-chief-teases-forever-home-for-guardians-beyond-destiny-2-reports-highest-in-game-satisfaction-ever-for-marathon-after-pve-update/",
+        "published_at": "Mon, 21 Dec 2026 21:44:47 +0000",
+        "snippet": "\"Our engagement spike was stronger than what we thought it would be\"",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/NYDrLbwGCaKmtKTvRuwqD-1920-80.jpg"
       },
-      "added_at": "2026-12-22T06:45:35.123581+00:00"
+      "added_at": "2026-12-22T07:03:38.935135+00:00"
+    },
+    {
+      "candidate": {
+        "id": "a608addea8b2",
+        "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
+        "published_at": "Mon, 21 Dec 2026 20:04:30 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/close-up-of-Joanna-Dark-from-Perfect-Dark.jfif?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Beloved Doom and Quake developer id Software was heavily impacted by recent <a href=\"https://www.eurogamer.net/microsoft-xbox-layoffs-2026-double-fine-com",
+        "image_url": "https://assetsio.gnwcdn.com/close-up-of-Joanna-Dark-from-Perfect-Dark.jfif?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-22T07:03:38.935135+00:00"
+    },
+    {
+      "candidate": {
+        "id": "c732e07a8a9a",
+        "title": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
+        "published_at": "Mon, 21 Dec 2026 13:04:00 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/bishop-in-aliens.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Lance Henriksen, the actor famed for playing Bishop in the Aliens film and Frank Black in Millennium, and who appeared in numerous video games, has died. He was 86 years old.</p> <",
+        "image_url": "https://assetsio.gnwcdn.com/bishop-in-aliens.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-22T07:03:38.935135+00:00"
     },
     {
       "candidate": {
@@ -1090,31 +1119,19 @@
         "snippet": "<p><strong>Switch 1 & 2 players can now adventure together.</strong></p><p>Last December, Larian Studios released a Switch 2 version of its critically acclaimed RPG <a href=\"https://www.nintendolife.com/games/switch-eshop/divinity_original_sin_2_-_definitive_edition\">Divinity: Original Sin 2 - Defin",
         "image_url": "https://images.nintendolife.com/5127b1ca03df0/large.jpg"
       },
-      "added_at": "2026-12-22T06:45:35.123581+00:00"
+      "added_at": "2026-12-22T07:03:38.935135+00:00"
     },
     {
       "candidate": {
-        "id": "25fd720f2660",
-        "title": "Bungie chief teases \"forever home for Guardians beyond Destiny 2,\" reports surprising Marathon boost",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/destiny/bungie-chief-teases-forever-home-for-guardians-beyond-destiny-2-reports-highest-in-game-satisfaction-ever-for-marathon-after-pve-update/",
-        "published_at": "Mon, 21 Dec 2026 21:44:47 +0000",
-        "snippet": "\"Our engagement spike was stronger than what we thought it would be\"",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/NYDrLbwGCaKmtKTvRuwqD-1920-80.jpg"
-      },
-      "added_at": "2026-12-22T06:45:35.123581+00:00"
-    },
-    {
-      "candidate": {
-        "id": "8e2309ba4c46",
-        "title": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
+        "id": "2137a15004e0",
+        "title": "Gears of War creator Cliff Bleszinski says \"vast majority\" of devs are using AI, though \"nobody's willing to admit they're doing it\"",
         "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
-        "published_at": "Mon, 21 Dec 2026 10:10:40 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/void-share.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Void Interactive has formed a new publishing label, expanding beyond its self-published tactical FPS Ready or Not to publish games developed by external studios, including original IP.</",
-        "image_url": "https://assetsio.gnwcdn.com/void-share.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "url": "https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it",
+        "published_at": "Mon, 21 Dec 2026 13:47:10 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2026-12-21-134357.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Gears of War creator Cliff Bleszinski has said that the \"vast majority\" of developers are using AI, though \"nobody's willing to admit they're doing it\".</p> <p><a href=",
+        "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-21-134357.png?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-22T06:45:35.123581+00:00"
+      "added_at": "2026-12-22T07:03:38.935135+00:00"
     },
     {
       "candidate": {
@@ -1126,7 +1143,31 @@
         "snippet": "<p>Riot Games has revealed more details about LoL Ranked Rush, including it's start date, how to get Timless Victorious skins and the Iron reset</p> <p>The post <a href=\"https://insider-gaming.com/lol-ranked-rush-explained-iron-reset-timeless-victorious-skins/\">LoL Ranked Rush Explained: Start Date,",
         "image_url": null
       },
-      "added_at": "2026-12-22T06:45:35.123581+00:00"
+      "added_at": "2026-12-22T07:03:38.935135+00:00"
+    },
+    {
+      "candidate": {
+        "id": "beb22338237d",
+        "title": "\"Palworld fans want so much more content that they just want a new game at this point,\" lead says",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/survival/palworld-fans-want-so-much-more-content-that-they-just-want-a-new-game-at-this-point-lead-says-and-pocketpair-is-thinking-about-our-next-big-thing/",
+        "published_at": "Mon, 21 Dec 2026 18:45:20 +0000",
+        "snippet": "\"Is that going to be something Palworld, or is that going to be something not Palworld?\"",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/dLzVdrYHrfsZqiM5xJDJ73-1920-80.jpg"
+      },
+      "added_at": "2026-12-22T07:03:38.935135+00:00"
+    },
+    {
+      "candidate": {
+        "id": "8e2309ba4c46",
+        "title": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
+        "published_at": "Mon, 21 Dec 2026 10:10:40 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/void-share.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Void Interactive has formed a new publishing label, expanding beyond its self-published tactical FPS Ready or Not to publish games developed by external studios, including original IP.</",
+        "image_url": "https://assetsio.gnwcdn.com/void-share.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-22T07:03:38.935135+00:00"
     },
     {
       "candidate": {
@@ -1138,7 +1179,31 @@
         "snippet": "<p><strong>Full reveal coming in January.</strong></p><p>Accessory maker 8BitDo <a href=\"https://x.com/8BitDo/status/2133955698169909701\">has teased a new premium controller</a> with an interchangeable ABXY layout, with a full reveal coming in January.</p><p>Having created the excellent <a href=\"htt",
         "image_url": "https://images.nintendolife.com/fcb1a2510eb66/large.jpg"
       },
-      "added_at": "2026-12-22T06:45:35.123581+00:00"
+      "added_at": "2026-12-22T07:03:38.935135+00:00"
+    },
+    {
+      "candidate": {
+        "id": "234162002ffc",
+        "title": "В сеть попали ранние анимации геймплея отменённой Mass Effect Universe",
+        "source": "DTF",
+        "url": "https://dtf.ru/games/5488503-ranie-animacii-gejmpleya-otmenennoy-mass-effect-universe?from=rss",
+        "published_at": "Mon, 21 Dec 2026 23:02:02 +0300",
+        "snippet": "Включая способности телепортироваться к противникам. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/af2ea9df-3c87-57bc-ba97-56555ee5e44f/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/af2ea9df-3c87-57bc-ba97-56555ee5e44f/"
+      },
+      "added_at": "2026-12-22T07:03:38.935135+00:00"
+    },
+    {
+      "candidate": {
+        "id": "fb7a43bd1724",
+        "title": "Lady Gaga Won’t Sing In The Witcher 4, But You’ll Be Impressed By Her Presence, Director Says",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/",
+        "published_at": "Mon, 21 Dec 2026 16:32:17 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\"><a href=\"https://www.gamespot.com/games/the-witcher-4/\">The Witcher 4</a> features acclaimed singer-songwriter Lady Gaga as Aurelia, but will she sing in the highly anticipated RPG?</p> <p class=\"wp-block-paragraph\">Game director Sebastian Kalemba told <a href=\"https://",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Witcher4LadyGaga.png?w=300"
+      },
+      "added_at": "2026-12-22T07:03:38.935135+00:00"
     }
   ]
 }

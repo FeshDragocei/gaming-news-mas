@@ -7479,12 +7479,12 @@
     "approved_at": "2026-12-22T06:02:20.262006+00:00",
     "category": "release",
     "reason": "Ремейк KOTOR переписали с нуля — важная деталь для одной из самых ожидаемых игр.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-22T09:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-22T09:00:28.482739+03:00",
-    "updated_at": "2026-12-22T06:04:30.639529+00:00",
+    "updated_at": "2026-12-22T07:03:32.854352+00:00",
     "feedback": "auto"
   },
   {
@@ -7737,6 +7737,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-22T09:45:30.031877+03:00",
     "updated_at": "2026-12-22T06:46:00.017406+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "01a2e5974443",
+      "title": "Arknights: Endfield’s major new update is the right amount of bonkers",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/arknights-endfields-major-new-update-bonkers/",
+      "published_at": "Tue, 22 Dec 2026 04:00:18 GMT",
+      "snippet": "The 2.0 update adds tribe management, randomized combat stages and a tower-defense mode to an already crowded world.",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/arknights-endfield-2-0-chapter-preview-event-key-art.png"
+    },
+    "draft": {
+      "headline": "Обновление 2.0 Arknights: Endfield добавляет новые режимы и сюжетный контент",
+      "body": "Arknights: Endfield анонсировала обновление 2.0, которое выйдет в начале 2027 года. В обновлении игроки смогут исследовать новый регион Gypsosia, который включает четыре новые карты. Также будет доступно до 15 различных составов отрядов. На превью-мероприятии были продемонстрированы новые сюжетные элементы и бои. В бою можно использовать отряд до четырёх операторов, между которыми можно переключаться, а их боевые навыки, комбо-навыки и ультимейты запускаются без переключения. Кроме того, обновление вводит три новых режима: Management Simulation, где игроки будут развивать племя Золотой Ветки, Shattered Protocol с случайными этапами, врагами и чертами операторов, а также Rhodes Island Deck Defense, в котором необходимо защищать объект, размещая турели и другие защитные юниты."
+    },
+    "image": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/arknights-endfield-2-0-chapter-preview-event-key-art.png?w=1600&h=900&fit=crop",
+      "source": "og",
+      "attribution": "https://www.polygon.com/arknights-endfields-major-new-update-bonkers/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-22T07:04:21.868202+00:00",
+    "category": "update",
+    "reason": "Крупное обновление 2.0 для одной из самых заметных live-service игр: новый режим, менеджмент племени и переработанные бои. Свежая и подтверждённая новость с большим охватом аудитории.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-22T15:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-22T10:03:32.866956+03:00",
+    "updated_at": "2026-12-22T07:04:21.889214+00:00",
     "feedback": "auto"
   }
 ]

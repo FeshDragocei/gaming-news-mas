@@ -7414,5 +7414,293 @@
     "created_at": "2026-12-21T09:45:25.594899+03:00",
     "updated_at": "2026-12-21T15:45:27.270924+00:00",
     "feedback": "min interval: 0.0 min < 15"
+  },
+  {
+    "candidate": {
+      "id": "5aecf467623b",
+      "title": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
+      "published_at": "Tue, 22 Dec 2026 03:30:00 GMT",
+      "snippet": "<p><strong>Here are the best-selling games of November in the US.</strong></p><p></p><p>November was a <em>huge</em> month in video game history, and we've now got a look at the US chart data.</p><p>Read the <a href=\"https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-",
+      "image_url": "https://images.nintendolife.com/e579e5955660a/large.jpg"
+    },
+    "draft": {
+      "headline": "GTA 6 стал крупнейшим запуском видеоигр в истории США, Zelda на втором месте",
+      "body": "В ноябре 2026 года GTA 6 установил рекорд, став крупнейшим запуском видеоигр в истории США. Согласно данным Circana, игра заняла первое место в списке самых продаваемых видеоигр месяца. На втором месте дебютировала переработанная версия The Legend of Zelda: Ocarina of Time для Switch 2, а Call of Duty: Modern Warfare 4 опустился на третью позицию. Кроме того, Donkey Kong Bananza вернулся в топ-10, поднявшись с 34-го на 7-е место. В сегменте аппаратного обеспечения Switch 2 также показал отличные результаты, опередив по продажам Nintendo Switch на 19% за 18 месяцев на рынке."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/e579e5955660a/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-22T06:02:01.821428+00:00",
+    "category": "business",
+    "reason": "GTA 6 показала крупнейший запуск в истории США — ключевая новость для всей индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-22T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-22T09:00:28.482739+03:00",
+    "updated_at": "2026-12-22T06:04:30.620982+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "75c337f47fa3",
+      "title": "Star Wars: KOTOR Remake Was “Rewritten From Scratch”",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/star-wars-kotor-remake-rewritten/",
+      "published_at": "Mon, 21 Dec 2026 23:39:09 +0000",
+      "snippet": "<p>After the craziness of Star Wars: KOTOR's week at The Game Awards, Saber has revealed more info about how the game's story is handled.</p> <p>The post <a href=\"https://insider-gaming.com/star-wars-kotor-remake-rewritten/\">Star Wars: KOTOR Remake Was &#8220;Rewritten From Scratch&#8221;</a> appear",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Сценарий ремейка KOTOR переписали с нуля из-за озвученного протагониста и новой системы диалогов",
+      "body": "Команда разработчиков ремейка Star Wars: Knights of the Old Republic в Saber Interactive сообщила, что сценарий игры был переписан с нуля. Это связано с введением озвученного протагониста и новой кинематографичной системой диалогов, что потребовало значительных изменений в повествовании. Директор проекта Урош Баньеевич в интервью Variety отметил, что история не будет противоречить ожиданиям игроков, а персонажи останутся прежними. Часть диалогов была переписана, а часть написана заново. Разработчики также черпают вдохновение из материалов, вышедших за последние два десятилетия, включая комиксы и книги, но не используют их напрямую. Главного героя озвучивают Бен Старр и Аликс Уилтон Риган, что также влияет на изменения в сценарии."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/ss_0149670bba93bb0530274bcf61ced5ef11ea3cbe.1920x1080.jpeg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/star-wars-kotor-remake-rewritten/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-22T06:02:20.262006+00:00",
+    "category": "release",
+    "reason": "Ремейк KOTOR переписали с нуля — важная деталь для одной из самых ожидаемых игр.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-22T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-22T09:00:28.482739+03:00",
+    "updated_at": "2026-12-22T06:04:30.639529+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "041ffba97b37",
+      "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
+      "published_at": "Mon, 21 Dec 2026 20:37:14 +0000",
+      "snippet": "The judge on the case dismissed the complaint entirely, although he gave the plaintiffs 45 days to amend and refile.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/fCZpmmPcWnSpeCe86pnft8-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Суд отклонил иск против Sony о возврате тарифов на PlayStation",
+      "body": "Суд в США отклонил иск против Sony, в котором требовалось вернуть более 500 миллионов долларов, полученных от тарифов на консоли PlayStation. Судья Чарльз Р. Брейер отметил, что покупатели получили именно то, за что заплатили. Иск был подан в мае, после решения Верховного суда о неконституционности тарифов, введенных администрацией Трампа. Sony, в отличие от других компаний, не передала тарифные возвраты своим клиентам, что и стало причиной иска. Судья указал, что цена на консоли не была завышена, а последующие повышения цен не связаны с тарифами. Истцам предоставлено 45 дней для возможного пересмотра и повторной подачи иска."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/fCZpmmPcWnSpeCe86pnft8-2560-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-22T06:02:25.409534+00:00",
+    "category": "business",
+    "reason": "Суд встал на сторону Sony в деле о тарифных возвратах — важный прецедент для цен на PlayStation.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-22T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-22T09:00:28.482739+03:00",
+    "updated_at": "2026-12-22T06:04:30.658096+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "472e286216d7",
+      "title": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
+      "published_at": "Mon, 21 Dec 2026 19:00:20 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/destiny-2-cayde-6-dead.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with <a href=\"https://www.eurogamer.net/bittersweet-farewell-destiny-2\">Destiny 2'",
+      "image_url": "https://assetsio.gnwcdn.com/destiny-2-cayde-6-dead.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Мобильный спин-офф Destiny: Rising закроется 21 февраля 2027 года",
+      "body": "Издатель NetEase объявил о закрытии мобильной игры Destiny: Rising, которая прекратит свою работу 21 февраля 2027 года. Игра, выпущенная в августе 2025 года, предлагала игрокам альтернативную временную линию во вселенной Destiny и уже была удалена из цифровых магазинов. Также закрыта регистрация новых пользователей и отключены покупки внутри игры.\n\nНа фоне закрытия Destiny: Rising, у Destiny 2 вышло финальное обновление, после которого Sony и Bungie уволили большую часть команды, работающей над франшизой. В сентябре руководство Bungie заявило о планах продолжить работу с Destiny и разработать новые истории, однако Eurogamer отмечает, что в обозримом будущем не стоит ожидать нового контента для игры."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/destiny-2-cayde-6-dead.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-22T06:02:54.312949+00:00",
+    "category": "business",
+    "reason": "NetEase закрывает Destiny: Rising — заметное закрытие мобильного спин-оффа крупной франшизы.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-22T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-22T09:00:28.482739+03:00",
+    "updated_at": "2026-12-22T06:04:30.676342+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "053b73999409",
+      "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
+      "published_at": "Mon, 21 Dec 2026 17:49:40 +0000",
+      "snippet": "Larkspur Interactive will announce its debut title next year.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/sBhdWNwskSVNzixNEqXPJP-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Дизайнер Portal Ким Свифт основала новую студию Larkspur Interactive после увольнения из Xbox",
+      "body": "Ким Свифт, дизайнер культовой игры Portal, объявила о создании новой студии Larkspur Interactive. Свифт сообщила о своем решении на LinkedIn, отметив, что идея основать инди-студию появилась у нее после увольнения из Xbox в конце 2024 года. В марте 2026 года она и ее соратники, Омар Родригес (технический директор Xbox) и Патрик Шеттлсворт (Principal Art Director), также уволенные из компании в 2025 году, основали Larkspur Interactive. Студия уже работает над своим дебютным проектом, который будет анонсирован в 2027 году. Larkspur планирует создавать оригинальные интеллектуальные свойства и разрабатывать мультиплеерные «третьи места»."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/sBhdWNwskSVNzixNEqXPJP-2560-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-22T06:03:12.814493+00:00",
+    "category": "business",
+    "reason": "Известный дизайнер Portal после увольнения из Xbox основала Larkspur Interactive — заметная кадровая новость.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-22T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-22T09:00:28.482739+03:00",
+    "updated_at": "2026-12-22T06:04:30.737360+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "fdd5a23f1013",
+      "title": "\"We're a small team with no server costs, we don't need to sell millions\" – Splitgate dev 1047 Games abandons live-service titles to focus on budget-priced indies",
+      "source": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
+      "published_at": "Mon, 21 Dec 2026 11:19:20 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/1047-games.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Splitgate developer 1047 Games is abandoning live-service multiplayer titles to focus on budget-priced indie games.</p> <p><a href=\"https://www.gamesindustry.biz/were-a-small-team-with-n",
+      "image_url": "https://assetsio.gnwcdn.com/1047-games.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Студия 1047 Games отказывается от live-service и сосредоточится на бюджетных инди-играх",
+      "body": "Разработчик Splitgate, студия 1047 Games, объявила о прекращении работы над live-service мультиплеерными проектами. Вместо этого команда сосредоточится на создании небольших игр в различных жанрах, идеи для которых предложили сами сотрудники. Новые проекты будут продаваться один раз, скорее всего, по цене ниже 10 долларов. Все игры будут работать по принципу peer-to-peer, без дорожной карты live-service и не будут зависеть от большого числа игроков для обеспечения интересного геймплея. Это решение стало следствием сокращения штата с примерно 90 до 25 человек после трудностей с финансированием, что позволило избежать расходов на серверы и снизить требования к объемам продаж. Объявление последовало за постмортемом по проектам Splitgate, Splitgate 2 и Empulse."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/1047-games.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-22T06:03:30.931151+00:00",
+    "category": "business",
+    "reason": "Splitgate-студия 1047 Games отказывается от live-service в пользу бюджетных инди — показательный сдвиг для рынка.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-22T12:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-22T09:00:28.482739+03:00",
+    "updated_at": "2026-12-22T06:04:30.756486+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "36deebc9375d",
+      "title": "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
+      "published_at": "Mon, 21 Dec 2026 18:10:20 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/Untitled-2_81p0NEm.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/games/mass-effect\">Mass Effect</a> Universe may have been cancelled alongside the sudden shutdown of developer BioWare, but we're still being t",
+      "image_url": "https://assetsio.gnwcdn.com/Untitled-2_81p0NEm.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Утечка геймплея отменённой Mass Effect Universe после закрытия BioWare",
+      "body": "BioWare была внезапно закрыта два месяца назад, что привело к отмене Mass Effect Universe, внутреннего названия Mass Effect 5. Бывший старший аниматор Чарльз Икай поделился клипами раннего прототипа игры, которые содержат заглушки и белый бокс. В показанном геймплейном фрагменте демонстрируется новая биотическая способность, объединяющая телепортацию, урон по области и оглушение: в первом ролике персонаж бросает снаряд, оглушающий врагов, а во втором он телепортируется в снаряд перед его взрывом. Эти клипы были удалены из его личного аккаунта X, однако фанаты успели их сохранить. Также в утёкшем трейлере, предположительно созданном для руководства EA, упоминаются новые персонажи и шпионский сюжет, действие которого происходит через 600 лет после оригинальной трилогии."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/Untitled-2_81p0NEm.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-22T06:04:03.488217+00:00",
+    "category": "rumor",
+    "reason": "Утечка геймплея отменённой Mass Effect Universe после закрытия BioWare интересна для фанатов франшизы.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-22T13:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-22T09:00:28.482739+03:00",
+    "updated_at": "2026-12-22T06:04:30.775264+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "daaa0bad2604",
+      "title": "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
+      "published_at": "Mon, 21 Dec 2026 13:59:10 +0000",
+      "snippet": "<img src=\"https://assetsio.gnwcdn.com/onimusha-preview-1.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>There were 20 years between the release of Onimusha: Way of the Sword and its most recent mainline predecessor, Onimusha: Dawn of Dreams. It's a gap so large the series was consi",
+      "image_url": "https://assetsio.gnwcdn.com/onimusha-preview-1.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    "draft": {
+      "headline": "Capcom хочет больше Onimusha и надеется сократить время разработки сиквелов",
+      "body": "Между выходом Onimusha: Dawn of Dreams и Onimusha: Way of the Sword прошло 20 лет, что привело к тому, что серия считалась неактивной. Теперь Capcom хочет сократить паузы между новыми играми. Продюсер Акихито Кадоваки отметил, что регулярные релизы были бы отличным шагом для бренда. Однако он добавил, что на данный момент нет анонсированных проектов и игры требуют много времени на разработку. Кадоваки выразил надежду, что следующий проект не займет еще шести лет. Он также подчеркнул важность сохранения основных механик, таких как система с перчаткой, при создании новых игровых опытов."
+    },
+    "image": {
+      "url": "https://assetsio.gnwcdn.com/onimusha-preview-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "source": "og",
+      "attribution": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-22T06:04:30.588079+00:00",
+    "category": "other",
+    "reason": "Capcom хочет развивать Onimusha дальше — важный сигнал для поклонников возрождённой серии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-22T14:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-22T09:00:28.482739+03:00",
+    "updated_at": "2026-12-22T06:04:30.793633+00:00",
+    "feedback": "auto"
   }
 ]

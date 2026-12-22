@@ -216,7 +216,8 @@
     "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
     "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
     "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
-    "https://www.eurogamer.net/mass-effect-universe-gameplay-leak"
+    "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
+    "https://www.polygon.com/arknights-endfields-major-new-update-bonkers/"
   ],
   "published": [
     {
@@ -1078,11 +1079,13 @@
     {
       "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
       "published_at": "2026-12-22T13:31:11.286391+00:00"
+    },
+    {
+      "url": "https://www.polygon.com/arknights-endfields-major-new-update-bonkers/",
+      "published_at": "2026-12-22T15:00:44.856138+00:00"
     }
   ],
-  "approved_urls": [
-    "https://www.polygon.com/arknights-endfields-major-new-update-bonkers/"
-  ],
+  "approved_urls": [],
   "rejected": [
     {
       "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",

@@ -211,7 +211,8 @@
     "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
     "https://insider-gaming.com/star-wars-kotor-remake-rewritten/",
     "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
-    "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down"
+    "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
+    "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/"
   ],
   "published": [
     {
@@ -1053,10 +1054,13 @@
     {
       "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
       "published_at": "2026-12-22T08:16:06.683184+00:00"
+    },
+    {
+      "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
+      "published_at": "2026-12-22T09:45:29.303605+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
     "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
     "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
     "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",

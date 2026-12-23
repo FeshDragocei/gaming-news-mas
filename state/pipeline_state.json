@@ -217,7 +217,8 @@
     "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
     "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
     "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
-    "https://www.polygon.com/arknights-endfields-major-new-update-bonkers/"
+    "https://www.polygon.com/arknights-endfields-major-new-update-bonkers/",
+    "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/"
   ],
   "published": [
     {
@@ -1083,10 +1084,15 @@
     {
       "url": "https://www.polygon.com/arknights-endfields-major-new-update-bonkers/",
       "published_at": "2026-12-22T15:00:44.856138+00:00"
+    },
+    {
+      "url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
+      "published_at": "2026-12-23T06:45:24.097635+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/"
+    "https://insider-gaming.com/kotor-remake-not-coming-to-game-pass-at-launch/",
+    "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally"
   ],
   "rejected": [
     {
@@ -1138,104 +1144,55 @@
       "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
       "rejected_at": "2026-12-23T06:00:32.572749+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/",
+      "rejected_at": "2026-12-23T06:45:28.287078+00:00",
+      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/"
+    },
+    {
+      "url": "https://dtf.ru/games/5491320-team-cherry-anonsirovala-rasshirenie-steelslayer?from=rss",
+      "rejected_at": "2026-12-23T06:45:28.287078+00:00",
+      "reason": "article too short"
+    },
+    {
+      "url": "https://dtf.ru/gameindustry/5490758-udalenie-repozitoriev-s-github-gta-vi?from=rss",
+      "rejected_at": "2026-12-23T06:45:28.287078+00:00",
+      "reason": "article too short"
+    },
+    {
+      "url": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
+      "rejected_at": "2026-12-23T06:45:28.287078+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
+      "rejected_at": "2026-12-23T06:45:28.287078+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://insider-gaming.com/shanks-stays-anyones-legend-lpl-2027/",
+      "rejected_at": "2026-12-23T06:45:28.287078+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-sent-boobie-ikes-actor-hate-messages-and-death-threats-because-his-character-is-very-disrespectful-to-lucia/",
+      "rejected_at": "2026-12-23T06:45:28.287078+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "de0f3b0f8db8",
-        "title": "The Legend Of Zelda Series Has Now Sold Over 163 Million Copies Globally",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally",
-        "published_at": "Wed, 23 Dec 2026 00:55:00 GMT",
-        "snippet": "<p><strong>That's a lot of rupees.</strong></p><p>Nintendo has <em>finally</em> released a trailer for <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/legend-of-zelda-ocarina-of-time\">The Legend of Zelda</a> live-action movie, and while it said not to expect any game-related updates, t",
-        "image_url": "https://images.nintendolife.com/f58b1610acc60/large.jpg"
+        "id": "e031df812111",
+        "title": "Microsoft Getting Rid Of Dishonored Studio Didn’t Surprise BioShock Creator",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
+        "published_at": "Mon, 21 Dec 2026 18:57:56 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">One of the biggest stories in gaming this year was the Xbox \"reset,\" which included mass layoffs, game cancellations, and studio divestitures. One studio that Microsoft is getting rid of is Arkane Lyon, the team best known for the Dishonored series. Microsoft dumping Ar",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/dishonored.png?w=300"
       },
-      "added_at": "2026-12-23T06:00:32.572749+00:00"
-    },
-    {
-      "candidate": {
-        "id": "8a757c63869c",
-        "title": "Shanks Re-Signs With Anyone’s Legend for the LPL 2027",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/shanks-stays-anyones-legend-lpl-2027/",
-        "published_at": "Tue, 22 Dec 2026 23:18:20 +0000",
-        "snippet": "<p>Anyone's Legend have confirmed the contract extension of Chinese midlaner Shanks ahead of the 2027 LPL season</p> <p>The post <a href=\"https://insider-gaming.com/shanks-stays-anyones-legend-lpl-2027/\">Shanks Re-Signs With Anyone&#8217;s Legend for the LPL 2027</a> appeared first on <a href=\"https",
-        "image_url": null
-      },
-      "added_at": "2026-12-23T06:00:32.572749+00:00"
-    },
-    {
-      "candidate": {
-        "id": "e97a2019b811",
-        "title": "С GitHub удалили более 2000 репозиториев, связанных с популярными неофициальными ПК-портами GTA VI",
-        "source": "DTF",
-        "url": "https://dtf.ru/gameindustry/5490758-udalenie-repozitoriev-s-github-gta-vi?from=rss",
-        "published_at": "Tue, 22 Dec 2026 23:03:40 +0300",
-        "snippet": "Все они получили страйки от правообладателя. <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/3f068cc7-af03-528f-ab90-6b675d2492fb/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/3f068cc7-af03-528f-ab90-6b675d2492fb/"
-      },
-      "added_at": "2026-12-23T06:00:32.572749+00:00"
-    },
-    {
-      "candidate": {
-        "id": "c32bc7806b43",
-        "title": "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever",
-        "source": "Polygon",
-        "url": "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/",
-        "published_at": "Tue, 22 Dec 2026 21:51:30 GMT",
-        "snippet": "Marvel is bringin Avengers: Doomsday to gaming in massive push that invades Fortnite, Marvel Rivals, and more",
-        "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-illustrated-poster.jpg"
-      },
-      "added_at": "2026-12-23T06:00:32.572749+00:00"
-    },
-    {
-      "candidate": {
-        "id": "a22a9a6b766e",
-        "title": "Lost Ark players, it's time to get ready for the big handover in January",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
-        "published_at": "Tue, 22 Dec 2026 21:10:20 +0000",
-        "snippet": "The MMO is changing hands in just a few weeks, and new publisher Smilegate wants everyone to know what to expect.",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/vrHSyeCAaUp3R3paJedNYC-1920-80.jpg"
-      },
-      "added_at": "2026-12-23T06:00:32.572749+00:00"
-    },
-    {
-      "candidate": {
-        "id": "4bd4f16a1d93",
-        "title": "Way of the Sword devs want more regular Onimusha releases",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
-        "published_at": "Tue, 22 Dec 2026 12:44:52 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/08/Onimusha-.jpg\" /> Capcom leads share vague ideas for what the next Onimusha game could look like",
-        "image_url": null
-      },
-      "added_at": "2026-12-23T06:00:32.572749+00:00"
-    },
-    {
-      "candidate": {
-        "id": "55dd7424cc7a",
-        "title": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
-        "published_at": "Tue, 22 Dec 2026 12:25:40 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/bioshock-big-daddy.jpeg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/games/bioshock\">BioShock</a> lead creator Ken Levine was apparently very briefly consulted about the BioShock Remake, he's revealed, despite n",
-        "image_url": "https://assetsio.gnwcdn.com/bioshock-big-daddy.jpeg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-23T06:00:32.572749+00:00"
-    },
-    {
-      "candidate": {
-        "id": "f9775b9228bd",
-        "title": "Divinity: Original Sin 2 Adds Cross-Gen Multiplayer In Surprise Game Update",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update",
-        "published_at": "Tue, 22 Dec 2026 00:55:00 GMT",
-        "snippet": "<p><strong>Switch 1 & 2 players can now adventure together.</strong></p><p>Last December, Larian Studios released a Switch 2 version of its critically acclaimed RPG <a href=\"https://www.nintendolife.com/games/switch-eshop/divinity_original_sin_2_-_definitive_edition\">Divinity: Original Sin 2 - Defin",
-        "image_url": "https://images.nintendolife.com/5127b1ca03df0/large.jpg"
-      },
-      "added_at": "2026-12-23T06:00:32.572749+00:00"
+      "added_at": "2026-12-23T06:45:28.287078+00:00"
     },
     {
       "candidate": {
@@ -1247,7 +1204,91 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/master-chief.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>A satirical comedy film about Bungie's development of Halo has been announced, titled Halo'd.</p> <p><a href=\"https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-devel",
         "image_url": "https://assetsio.gnwcdn.com/master-chief.webp?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-23T06:00:32.572749+00:00"
+      "added_at": "2026-12-23T06:45:28.287078+00:00"
+    },
+    {
+      "candidate": {
+        "id": "f9775b9228bd",
+        "title": "Divinity: Original Sin 2 Adds Cross-Gen Multiplayer In Surprise Game Update",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update",
+        "published_at": "Tue, 22 Dec 2026 00:55:00 GMT",
+        "snippet": "<p><strong>Switch 1 & 2 players can now adventure together.</strong></p><p>Last December, Larian Studios released a Switch 2 version of its critically acclaimed RPG <a href=\"https://www.nintendolife.com/games/switch-eshop/divinity_original_sin_2_-_definitive_edition\">Divinity: Original Sin 2 - Defin",
+        "image_url": "https://images.nintendolife.com/5127b1ca03df0/large.jpg"
+      },
+      "added_at": "2026-12-23T06:45:28.287078+00:00"
+    },
+    {
+      "candidate": {
+        "id": "4bd4f16a1d93",
+        "title": "Way of the Sword devs want more regular Onimusha releases",
+        "source": "VGC",
+        "url": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
+        "published_at": "Tue, 22 Dec 2026 12:44:52 +0000",
+        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/08/Onimusha-.jpg\" /> Capcom leads share vague ideas for what the next Onimusha game could look like",
+        "image_url": null
+      },
+      "added_at": "2026-12-23T06:45:28.287078+00:00"
+    },
+    {
+      "candidate": {
+        "id": "c32bc7806b43",
+        "title": "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever",
+        "source": "Polygon",
+        "url": "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/",
+        "published_at": "Tue, 22 Dec 2026 21:51:30 GMT",
+        "snippet": "Marvel is bringin Avengers: Doomsday to gaming in massive push that invades Fortnite, Marvel Rivals, and more",
+        "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-illustrated-poster.jpg"
+      },
+      "added_at": "2026-12-23T06:45:28.287078+00:00"
+    },
+    {
+      "candidate": {
+        "id": "0b92a1497a1a",
+        "title": "The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/",
+        "published_at": "Tue, 22 Dec 2026 13:40:00 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">While most people are taking the week off for some festive fun, Nintendo dropped a new Direct themed entirely around its upcoming <a href=\"https://www.gamespot.com/articles/the-legend-of-zelda-movie-based-on-the-legend-of-zelda-is-called-the-legend-of-zelda/\">The Legend",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Zelda-Movie-1.jpg?w=300"
+      },
+      "added_at": "2026-12-23T06:45:28.287078+00:00"
+    },
+    {
+      "candidate": {
+        "id": "cff2736db5c7",
+        "title": "Hollow Knight: Silksong's Second Free Expansion Teased, Arriving In 2027",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
+        "published_at": "Wed, 23 Dec 2026 05:30:00 GMT",
+        "snippet": "<p><strong>\"The sleeping blades have woken!\".</strong></p><p>Team Cherry might have only just released the <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/hollow-knight-silksong-sea-of-sorrow\">Sea of Sorrow</a> DLC for <a href=\"https://www.nintendolife.com/games/switch-eshop/hollow_kni",
+        "image_url": "https://images.nintendolife.com/56b6a0d028c10/large.jpg"
+      },
+      "added_at": "2026-12-23T06:45:28.287078+00:00"
+    },
+    {
+      "candidate": {
+        "id": "665505d0c393",
+        "title": "BioShock Creator Was Asked About Things He’d Fix In Remake, But He’s Not Very Involved",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
+        "published_at": "Mon, 21 Dec 2026 19:52:50 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">A BioShock remake was <a href=\"https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/\">announced at The Game Awards</a>, and one of the questions people had was if the franchise's creator, Ken Levine, is involved. </p> <p class=\"",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/bioshockremake.png?w=300"
+      },
+      "added_at": "2026-12-23T06:45:28.287078+00:00"
+    },
+    {
+      "candidate": {
+        "id": "bcf866cec07c",
+        "title": "«Надежда ещё есть»: дебютный трейлер фильма по The Legend of Zelda",
+        "source": "DTF",
+        "url": "https://dtf.ru/cinema/5286898-trejler-filma-the-legend-of-zelda?from=rss",
+        "published_at": "Tue, 22 Dec 2026 17:09:22 +0300",
+        "snippet": "Лента выйдет 30 апреля 2027 года. <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/e8dc6e3b-e830-542b-a11d-47d4d2d5c606/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/d0dcbb19-e270-51df-9134-ba9550397db6/"
+      },
+      "added_at": "2026-12-23T06:45:28.287078+00:00"
     },
     {
       "candidate": {
@@ -1259,7 +1300,19 @@
         "snippet": "\"If anybody's going to do it right, it's studios like Rockstar\"",
         "image_url": "https://cdn.mos.cms.futurecdn.net/BaNNcPeige7cis7S9EyHVU-1920-80.jpg"
       },
-      "added_at": "2026-12-23T06:00:32.572749+00:00"
+      "added_at": "2026-12-23T06:45:28.287078+00:00"
+    },
+    {
+      "candidate": {
+        "id": "bdbfba4ff91d",
+        "title": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
+        "source": "VGC",
+        "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
+        "published_at": "Tue, 22 Dec 2026 10:48:29 +0000",
+        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/rob-nelson-interview.jpg\" /> Our hour-long chat with the Rockstar boss brings the curtain down on GTA 6",
+        "image_url": null
+      },
+      "added_at": "2026-12-23T06:45:28.287078+00:00"
     }
   ]
 }

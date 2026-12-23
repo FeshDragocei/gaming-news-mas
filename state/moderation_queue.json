@@ -7803,12 +7803,84 @@
     "approved_at": "2026-12-23T06:01:11.643445+00:00",
     "category": "business",
     "reason": "FTC подала иск к Roblox, обвиняя платформу в том, что она ставила выручку выше безопасности детей. Громкое юридическое разбирательство вокруг одной из самых популярных игровых платформ.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-23T09:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-23T09:00:28.586735+03:00",
-    "updated_at": "2026-12-23T06:03:29.890030+00:00",
+    "updated_at": "2026-12-23T06:45:24.101908+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "5ad4f26644c9",
+      "title": "Star Wars: KOTOR Remake Won’t Be a Day-One Xbox Game Pass Release",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/kotor-remake-not-coming-to-game-pass-at-launch/",
+      "published_at": "Tue, 22 Dec 2026 21:00:43 +0000",
+      "snippet": "<p>Saber CEO Matt Karch confirms Star Wars: KOTOR Remake won't launch on Xbox Game Pass despite the leaked trailer mentioning the service.</p> <p>The post <a href=\"https://insider-gaming.com/kotor-remake-not-coming-to-game-pass-at-launch/\">Star Wars: KOTOR Remake Won&#8217;t Be a Day-One Xbox Game P",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Ремейк Star Wars: KOTOR не будет доступен в Xbox Game Pass в день релиза",
+      "body": "Saber Interactive подтвердила, что ремейк Star Wars: Knights of the Old Republic не выйдет в Xbox Game Pass в день запуска. Генеральный директор компании Мэтт Карч пояснил, что в трейлере игры упоминание сервиса было ошибочным, и на данный момент нет соглашения о включении игры в подписку. Ремейк планируется к релизу на PC, PlayStation 5, Xbox Series X|S и Nintendo Switch 2, однако точная дата выхода пока не объявлена. Разработка проекта продолжается, и Карч отметил, что работа идет успешно."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/KOTO.jpg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/kotor-remake-not-coming-to-game-pass-at-launch/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-23T06:46:27.119314+00:00",
+    "category": "release",
+    "reason": "Saber подтвердила, что ремейк Star Wars: KOTOR не выйдет в Xbox Game Pass в день релиза, несмотря на упоминание сервиса в утёкшем трейлере.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-23T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-23T09:45:24.115917+03:00",
+    "updated_at": "2026-12-23T06:48:21.195777+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "de0f3b0f8db8",
+      "title": "The Legend Of Zelda Series Has Now Sold Over 163 Million Copies Globally",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally",
+      "published_at": "Wed, 23 Dec 2026 00:55:00 GMT",
+      "snippet": "<p><strong>That's a lot of rupees.</strong></p><p>Nintendo has <em>finally</em> released a trailer for <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/legend-of-zelda-ocarina-of-time\">The Legend of Zelda</a> live-action movie, and while it said not to expect any game-related updates, t",
+      "image_url": "https://images.nintendolife.com/f58b1610acc60/large.jpg"
+    },
+    "draft": {
+      "headline": "Серия The Legend of Zelda продала более 163 миллионов копий по данным сайта Sony",
+      "body": "Согласно описанию фильма The Legend of Zelda на официальном сайте Sony, серия игр преодолела отметку в 163 миллиона проданных копий по всему миру. Это заявление совпадает с анонсом предстоящего полнометражного фильма, который выйдет в прокат 30 апреля 2027 года. В этом году Nintendo также отметила 40-летие франшизы, выпустив ремейк The Legend of Zelda: Ocarina of Time эксклюзивно для Switch 2. Игра стала самой быстро продаваемой среди проектов Nintendo с момента запуска консоли, продав более пяти миллионов копий за четыре дня. Ожидается, что продажи игр серии могут вырасти с выходом фильма, однако это мнение остается на уровне предположений."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/f58b1610acc60/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-23T06:46:47.678566+00:00",
+    "category": "business",
+    "reason": "Nintendo раскрыла, что серия The Legend of Zelda преодолела отметку в 163 млн проданных копий — важный финансовый показатель на фоне запуска кинофраншизы.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-23T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-23T09:45:24.115917+03:00",
+    "updated_at": "2026-12-23T06:48:21.208297+00:00",
     "feedback": "auto"
   }
 ]

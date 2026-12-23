@@ -7774,5 +7774,41 @@
     "created_at": "2026-12-22T10:03:32.866956+03:00",
     "updated_at": "2026-12-22T15:00:44.861119+00:00",
     "feedback": "min interval: 0.0 min < 15"
+  },
+  {
+    "candidate": {
+      "id": "2b3f865f343f",
+      "title": "FTC sues Roblox over 'empty promises' about child safety",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
+      "published_at": "Tue, 22 Dec 2026 19:57:44 +0000",
+      "snippet": "The latest headache for Roblox and CEO David Baszucki alleges that despite its promises, the platform \"made deliberate design choices that prioritized user interaction and revenue over child safety.\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/YNHi59JkD3MbZAtUNyzFum-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "FTC подает иск к Roblox за недостаточную защиту детей и обман родителей",
+      "body": "Федеральная торговая комиссия США вместе с властями Пенсильвании и Юты подала иск к Roblox и её CEO Дэвиду Басзуке, обвиняя компанию в недостаточной защите детей от злоумышленников, введении в заблуждение родителей и нарушении Закона о защите конфиденциальности детей в интернете. В иске утверждается, что заявленные меры защиты, такие как безопасные настройки, фильтры чата и родительский контроль, названы «пустыми обещаниями», а дизайн платформы ставил взаимодействие пользователей и выручку выше безопасности детей. Басзука в ответ на иск отметил, что новые требования FTC могут перенаправить детей на менее безопасные платформы. Он предложил создать единый отраслевой стандарт, который будет включать проверку возраста и ограничения на общение взрослых с несовершеннолетними. Ранее Roblox уже сталкивалась с исками от отдельных штатов, а также с расследованием со стороны Сената."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/YNHi59JkD3MbZAtUNyzFum-2560-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-23T06:01:11.643445+00:00",
+    "category": "business",
+    "reason": "FTC подала иск к Roblox, обвиняя платформу в том, что она ставила выручку выше безопасности детей. Громкое юридическое разбирательство вокруг одной из самых популярных игровых платформ.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-23T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-23T09:00:28.586735+03:00",
+    "updated_at": "2026-12-23T06:03:29.890030+00:00",
+    "feedback": "auto"
   }
 ]

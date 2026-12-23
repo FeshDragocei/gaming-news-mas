@@ -1085,60 +1085,145 @@
       "published_at": "2026-12-22T15:00:44.856138+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/"
+  ],
   "rejected": [
-    {
-      "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
-      "rejected_at": "2026-12-22T06:00:32.554050+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/"
-    },
-    {
-      "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
-      "rejected_at": "2026-12-22T06:00:32.554050+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/"
-    },
     {
       "url": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/",
       "rejected_at": "2026-12-22T06:45:35.123581+00:00",
       "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/"
+    },
+    {
+      "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
+      "rejected_at": "2026-12-23T06:00:32.572749+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill"
+    },
+    {
+      "url": "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027",
+      "rejected_at": "2026-12-23T06:00:32.572749+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027"
+    },
+    {
+      "url": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
+      "rejected_at": "2026-12-23T06:00:32.572749+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/",
+      "rejected_at": "2026-12-23T06:00:32.572749+00:00",
+      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/"
+    },
+    {
+      "url": "https://dtf.ru/games/5490507-lara-kroft-v-gretsii-geympley-tomb-raider-legacy-of-atlantis?from=rss",
+      "rejected_at": "2026-12-23T06:00:32.572749+00:00",
+      "reason": "article too short"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksong-steelslayer-expansion-teased-free-dlc-arriving-in-2027",
+      "rejected_at": "2026-12-23T06:00:32.572749+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
+      "rejected_at": "2026-12-23T06:00:32.572749+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://insider-gaming.com/kotor-remake-why-development-changed-developers/",
+      "rejected_at": "2026-12-23T06:00:32.572749+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
+      "rejected_at": "2026-12-23T06:00:32.572749+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "25fd720f2660",
-        "title": "Bungie chief teases \"forever home for Guardians beyond Destiny 2,\" reports surprising Marathon boost",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/destiny/bungie-chief-teases-forever-home-for-guardians-beyond-destiny-2-reports-highest-in-game-satisfaction-ever-for-marathon-after-pve-update/",
-        "published_at": "Mon, 21 Dec 2026 21:44:47 +0000",
-        "snippet": "\"Our engagement spike was stronger than what we thought it would be\"",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/NYDrLbwGCaKmtKTvRuwqD-1920-80.jpg"
+        "id": "de0f3b0f8db8",
+        "title": "The Legend Of Zelda Series Has Now Sold Over 163 Million Copies Globally",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally",
+        "published_at": "Wed, 23 Dec 2026 00:55:00 GMT",
+        "snippet": "<p><strong>That's a lot of rupees.</strong></p><p>Nintendo has <em>finally</em> released a trailer for <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/legend-of-zelda-ocarina-of-time\">The Legend of Zelda</a> live-action movie, and while it said not to expect any game-related updates, t",
+        "image_url": "https://images.nintendolife.com/f58b1610acc60/large.jpg"
       },
-      "added_at": "2026-12-22T07:03:38.935135+00:00"
+      "added_at": "2026-12-23T06:00:32.572749+00:00"
     },
     {
       "candidate": {
-        "id": "a608addea8b2",
-        "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
-        "published_at": "Mon, 21 Dec 2026 20:04:30 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/close-up-of-Joanna-Dark-from-Perfect-Dark.jfif?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Beloved Doom and Quake developer id Software was heavily impacted by recent <a href=\"https://www.eurogamer.net/microsoft-xbox-layoffs-2026-double-fine-com",
-        "image_url": "https://assetsio.gnwcdn.com/close-up-of-Joanna-Dark-from-Perfect-Dark.jfif?width=690&quality=85&format=jpg&auto=webp"
+        "id": "8a757c63869c",
+        "title": "Shanks Re-Signs With Anyone’s Legend for the LPL 2027",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/shanks-stays-anyones-legend-lpl-2027/",
+        "published_at": "Tue, 22 Dec 2026 23:18:20 +0000",
+        "snippet": "<p>Anyone's Legend have confirmed the contract extension of Chinese midlaner Shanks ahead of the 2027 LPL season</p> <p>The post <a href=\"https://insider-gaming.com/shanks-stays-anyones-legend-lpl-2027/\">Shanks Re-Signs With Anyone&#8217;s Legend for the LPL 2027</a> appeared first on <a href=\"https",
+        "image_url": null
       },
-      "added_at": "2026-12-22T07:03:38.935135+00:00"
+      "added_at": "2026-12-23T06:00:32.572749+00:00"
     },
     {
       "candidate": {
-        "id": "c732e07a8a9a",
-        "title": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
-        "published_at": "Mon, 21 Dec 2026 13:04:00 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/bishop-in-aliens.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Lance Henriksen, the actor famed for playing Bishop in the Aliens film and Frank Black in Millennium, and who appeared in numerous video games, has died. He was 86 years old.</p> <",
-        "image_url": "https://assetsio.gnwcdn.com/bishop-in-aliens.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "id": "e97a2019b811",
+        "title": "С GitHub удалили более 2000 репозиториев, связанных с популярными неофициальными ПК-портами GTA VI",
+        "source": "DTF",
+        "url": "https://dtf.ru/gameindustry/5490758-udalenie-repozitoriev-s-github-gta-vi?from=rss",
+        "published_at": "Tue, 22 Dec 2026 23:03:40 +0300",
+        "snippet": "Все они получили страйки от правообладателя. <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/3f068cc7-af03-528f-ab90-6b675d2492fb/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/3f068cc7-af03-528f-ab90-6b675d2492fb/"
       },
-      "added_at": "2026-12-22T07:03:38.935135+00:00"
+      "added_at": "2026-12-23T06:00:32.572749+00:00"
+    },
+    {
+      "candidate": {
+        "id": "c32bc7806b43",
+        "title": "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever",
+        "source": "Polygon",
+        "url": "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/",
+        "published_at": "Tue, 22 Dec 2026 21:51:30 GMT",
+        "snippet": "Marvel is bringin Avengers: Doomsday to gaming in massive push that invades Fortnite, Marvel Rivals, and more",
+        "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-illustrated-poster.jpg"
+      },
+      "added_at": "2026-12-23T06:00:32.572749+00:00"
+    },
+    {
+      "candidate": {
+        "id": "a22a9a6b766e",
+        "title": "Lost Ark players, it's time to get ready for the big handover in January",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
+        "published_at": "Tue, 22 Dec 2026 21:10:20 +0000",
+        "snippet": "The MMO is changing hands in just a few weeks, and new publisher Smilegate wants everyone to know what to expect.",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/vrHSyeCAaUp3R3paJedNYC-1920-80.jpg"
+      },
+      "added_at": "2026-12-23T06:00:32.572749+00:00"
+    },
+    {
+      "candidate": {
+        "id": "4bd4f16a1d93",
+        "title": "Way of the Sword devs want more regular Onimusha releases",
+        "source": "VGC",
+        "url": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
+        "published_at": "Tue, 22 Dec 2026 12:44:52 +0000",
+        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/08/Onimusha-.jpg\" /> Capcom leads share vague ideas for what the next Onimusha game could look like",
+        "image_url": null
+      },
+      "added_at": "2026-12-23T06:00:32.572749+00:00"
+    },
+    {
+      "candidate": {
+        "id": "55dd7424cc7a",
+        "title": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
+        "published_at": "Tue, 22 Dec 2026 12:25:40 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/bioshock-big-daddy.jpeg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/games/bioshock\">BioShock</a> lead creator Ken Levine was apparently very briefly consulted about the BioShock Remake, he's revealed, despite n",
+        "image_url": "https://assetsio.gnwcdn.com/bioshock-big-daddy.jpeg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-23T06:00:32.572749+00:00"
     },
     {
       "candidate": {
@@ -1150,91 +1235,31 @@
         "snippet": "<p><strong>Switch 1 & 2 players can now adventure together.</strong></p><p>Last December, Larian Studios released a Switch 2 version of its critically acclaimed RPG <a href=\"https://www.nintendolife.com/games/switch-eshop/divinity_original_sin_2_-_definitive_edition\">Divinity: Original Sin 2 - Defin",
         "image_url": "https://images.nintendolife.com/5127b1ca03df0/large.jpg"
       },
-      "added_at": "2026-12-22T07:03:38.935135+00:00"
+      "added_at": "2026-12-23T06:00:32.572749+00:00"
     },
     {
       "candidate": {
-        "id": "2137a15004e0",
-        "title": "Gears of War creator Cliff Bleszinski says \"vast majority\" of devs are using AI, though \"nobody's willing to admit they're doing it\"",
+        "id": "92f15d09135d",
+        "title": "New satirical comedy based on Bungie's development of Halo in the works",
         "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it",
-        "published_at": "Mon, 21 Dec 2026 13:47:10 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2026-12-21-134357.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Gears of War creator Cliff Bleszinski has said that the \"vast majority\" of developers are using AI, though \"nobody's willing to admit they're doing it\".</p> <p><a href=",
-        "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-21-134357.png?width=690&quality=85&format=jpg&auto=webp"
+        "url": "https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works",
+        "published_at": "Tue, 22 Dec 2026 09:00:00 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/master-chief.webp?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>A satirical comedy film about Bungie's development of Halo has been announced, titled Halo'd.</p> <p><a href=\"https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-devel",
+        "image_url": "https://assetsio.gnwcdn.com/master-chief.webp?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-22T07:03:38.935135+00:00"
+      "added_at": "2026-12-23T06:00:32.572749+00:00"
     },
     {
       "candidate": {
-        "id": "1e51939ac607",
-        "title": "LoL Ranked Rush Explained: Start Date, Iron IV Reset and Timeless Victorious Skins",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/lol-ranked-rush-explained-iron-reset-timeless-victorious-skins/",
-        "published_at": "Mon, 21 Dec 2026 21:45:38 +0000",
-        "snippet": "<p>Riot Games has revealed more details about LoL Ranked Rush, including it's start date, how to get Timless Victorious skins and the Iron reset</p> <p>The post <a href=\"https://insider-gaming.com/lol-ranked-rush-explained-iron-reset-timeless-victorious-skins/\">LoL Ranked Rush Explained: Start Date,",
-        "image_url": null
-      },
-      "added_at": "2026-12-22T07:03:38.935135+00:00"
-    },
-    {
-      "candidate": {
-        "id": "beb22338237d",
-        "title": "\"Palworld fans want so much more content that they just want a new game at this point,\" lead says",
+        "id": "48e867f0c02b",
+        "title": "Red Dead Redemption 3 has \"probably\" been in the works \"for a while,\" says ex-GTA 5 dev",
         "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/survival/palworld-fans-want-so-much-more-content-that-they-just-want-a-new-game-at-this-point-lead-says-and-pocketpair-is-thinking-about-our-next-big-thing/",
-        "published_at": "Mon, 21 Dec 2026 18:45:20 +0000",
-        "snippet": "\"Is that going to be something Palworld, or is that going to be something not Palworld?\"",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/dLzVdrYHrfsZqiM5xJDJ73-1920-80.jpg"
+        "url": "https://www.gamesradar.com/games/red-dead/red-dead-redemption-3-has-probably-been-in-the-works-for-a-while-says-ex-gta-5-dev-who-thinks-rockstar-will-have-to-use-ai-to-fast-track-it/",
+        "published_at": "Tue, 22 Dec 2026 19:20:12 +0000",
+        "snippet": "\"If anybody's going to do it right, it's studios like Rockstar\"",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/BaNNcPeige7cis7S9EyHVU-1920-80.jpg"
       },
-      "added_at": "2026-12-22T07:03:38.935135+00:00"
-    },
-    {
-      "candidate": {
-        "id": "8e2309ba4c46",
-        "title": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
-        "published_at": "Mon, 21 Dec 2026 10:10:40 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/void-share.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Void Interactive has formed a new publishing label, expanding beyond its self-published tactical FPS Ready or Not to publish games developed by external studios, including original IP.</",
-        "image_url": "https://assetsio.gnwcdn.com/void-share.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-22T07:03:38.935135+00:00"
-    },
-    {
-      "candidate": {
-        "id": "13b6b29bb433",
-        "title": "8BitDo Teases Premium Controller With Interchangeable ABXY Layout",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/8bitdo-teases-premium-controller-with-interchangeable-abxy-layout",
-        "published_at": "Mon, 21 Dec 2026 15:30:00 GMT",
-        "snippet": "<p><strong>Full reveal coming in January.</strong></p><p>Accessory maker 8BitDo <a href=\"https://x.com/8BitDo/status/2133955698169909701\">has teased a new premium controller</a> with an interchangeable ABXY layout, with a full reveal coming in January.</p><p>Having created the excellent <a href=\"htt",
-        "image_url": "https://images.nintendolife.com/fcb1a2510eb66/large.jpg"
-      },
-      "added_at": "2026-12-22T07:03:38.935135+00:00"
-    },
-    {
-      "candidate": {
-        "id": "234162002ffc",
-        "title": "В сеть попали ранние анимации геймплея отменённой Mass Effect Universe",
-        "source": "DTF",
-        "url": "https://dtf.ru/games/5488503-ranie-animacii-gejmpleya-otmenennoy-mass-effect-universe?from=rss",
-        "published_at": "Mon, 21 Dec 2026 23:02:02 +0300",
-        "snippet": "Включая способности телепортироваться к противникам. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/af2ea9df-3c87-57bc-ba97-56555ee5e44f/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/af2ea9df-3c87-57bc-ba97-56555ee5e44f/"
-      },
-      "added_at": "2026-12-22T07:03:38.935135+00:00"
-    },
-    {
-      "candidate": {
-        "id": "fb7a43bd1724",
-        "title": "Lady Gaga Won’t Sing In The Witcher 4, But You’ll Be Impressed By Her Presence, Director Says",
-        "source": "GameSpot",
-        "url": "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/",
-        "published_at": "Mon, 21 Dec 2026 16:32:17 +0000",
-        "snippet": "<p class=\"wp-block-paragraph\"><a href=\"https://www.gamespot.com/games/the-witcher-4/\">The Witcher 4</a> features acclaimed singer-songwriter Lady Gaga as Aurelia, but will she sing in the highly anticipated RPG?</p> <p class=\"wp-block-paragraph\">Game director Sebastian Kalemba told <a href=\"https://",
-        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Witcher4LadyGaga.png?w=300"
-      },
-      "added_at": "2026-12-22T07:03:38.935135+00:00"
+      "added_at": "2026-12-23T06:00:32.572749+00:00"
     }
   ]
 }

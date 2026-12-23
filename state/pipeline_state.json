@@ -1227,6 +1227,11 @@
       "url": "https://www.videogameschronicle.com/features/arknights-endfield-devs-on-how-theyre-expanding-and-rethinking-gameplay-with-version-2-0/",
       "rejected_at": "2026-12-23T08:43:49.687536+00:00",
       "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/features/arknights-endfield-devs-on-how-theyre-expanding-and-rethinking-gameplay-with-version-2-0/"
+    },
+    {
+      "url": "https://dtf.ru/gameindustry/5491517-platinumgames-ostanovila-proizvodstvo-project-g-g?from=rss",
+      "rejected_at": "2026-12-23T09:00:49.004918+00:00",
+      "reason": "article too short"
     }
   ],
   "backlog": []

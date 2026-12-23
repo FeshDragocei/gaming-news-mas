@@ -7911,12 +7911,12 @@
     "approved_at": "2026-12-23T07:31:40.574430+00:00",
     "category": "update",
     "reason": "Официальный тизер второго бесплатного расширения Hollow Knight: Silksong с релизом в 2027 году — одна из самых ожидаемых игр индустрии, новость с большим охватом аудитории.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-23T12:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-23T10:31:12.173215+03:00",
-    "updated_at": "2026-12-23T07:32:06.133061+00:00",
+    "updated_at": "2026-12-23T09:45:28.446362+00:00",
     "feedback": "auto"
   },
   {
@@ -8061,6 +8061,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-23T11:43:45.832644+03:00",
     "updated_at": "2026-12-23T08:44:29.658626+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "5b390037e94b",
+      "title": "Story Of Seasons: Grand Bazaar Sales Surpass 1 Million",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/story-of-seasons-grand-bazaar-sales-surpass-1-million",
+      "published_at": "Wed, 23 Dec 2026 09:30:00 GMT",
+      "snippet": "<p><strong>Includes physical shipments and digital sales.</strong></p><p>Publisher Marvelous <a href=\"https://prtimes.com/main/html/rd/p/000002384.000016719.html\">has announced</a> that <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/story-of-seasons-grand-bazaar-nintendo-switch-2-edit",
+      "image_url": "https://images.nintendolife.com/d1abd0cb6afa4/large.jpg"
+    },
+    "draft": {
+      "headline": "Продажи Story of Seasons: Grand Bazaar превысили 1 миллион копий",
+      "body": "Издатель Marvelous сообщил, что совокупные поставки и цифровые продажи игры Story of Seasons: Grand Bazaar достигли более 1 миллиона единиц по всему миру. Игра была выпущена 27 августа 2025 года и является ремейком Harvest Moon DS: Grand Bazaar. В первый месяц после релиза было продано 500 тысяч копий. Версии для PS5 и Xbox Series X|S выйдут в марте 2026 года."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/d1abd0cb6afa4/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/story-of-seasons-grand-bazaar-sales-surpass-1-million"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-23T09:46:01.569223+00:00",
+    "category": "business",
+    "reason": "Продажи Story of Seasons: Grand Bazaar превысили 1 млн копий. Заметная веха для нишевой фермерской серии и показатель спроса на Switch 2.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-23T15:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-23T12:45:28.467354+03:00",
+    "updated_at": "2026-12-23T09:46:01.621927+00:00",
     "feedback": "auto"
   }
 ]

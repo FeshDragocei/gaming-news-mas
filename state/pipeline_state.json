@@ -220,7 +220,8 @@
     "https://www.polygon.com/arknights-endfields-major-new-update-bonkers/",
     "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
     "https://insider-gaming.com/kotor-remake-not-coming-to-game-pass-at-launch/",
-    "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally"
+    "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally",
+    "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027"
   ],
   "published": [
     {
@@ -1098,14 +1099,18 @@
     {
       "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally",
       "published_at": "2026-12-23T08:16:05.065087+00:00"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
+      "published_at": "2026-12-23T09:45:28.440763+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
     "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/",
     "https://dtf.ru/games/5491362-remeik-knights-of-the-old-republic-ii-saber?from=rss",
     "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month",
-    "https://dtf.ru/games/5491490-syuzhetnye-arki-kovira-i-tsentry-v-vedmake-4?from=rss"
+    "https://dtf.ru/games/5491490-syuzhetnye-arki-kovira-i-tsentry-v-vedmake-4?from=rss",
+    "https://www.nintendolife.com/news/2026/12/story-of-seasons-grand-bazaar-sales-surpass-1-million"
   ],
   "rejected": [
     {
@@ -1232,6 +1237,11 @@
       "url": "https://dtf.ru/gameindustry/5491517-platinumgames-ostanovila-proizvodstvo-project-g-g?from=rss",
       "rejected_at": "2026-12-23T09:00:49.004918+00:00",
       "reason": "article too short"
+    },
+    {
+      "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
+      "rejected_at": "2026-12-23T09:45:34.104313+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
     }
   ],
   "backlog": []

@@ -8098,5 +8098,41 @@
     "created_at": "2026-12-23T12:45:28.467354+03:00",
     "updated_at": "2026-12-23T09:46:01.621927+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "071b9b774b74",
+      "title": "Unsurprisingly, PlatinumGames Halts Development On Project G.G.",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g",
+      "published_at": "Wed, 23 Dec 2026 10:30:00 GMT",
+      "snippet": "<p><strong>Project G.G. A No-No.</strong></p><p><a href=\"https://www.platinumgames.com/official-blog/article/14112\">A new interview</a> with key executives at PlatinumGames reveals that the company has halted development on the mysterious <strong>Project G.G</strong>.</p><p>This shouldn't come as a ",
+      "image_url": "https://images.nintendolife.com/79aafa42a22ff/large.jpg"
+    },
+    "draft": {
+      "headline": "PlatinumGames подтвердила приостановку разработки Project G.G.",
+      "body": "В интервью Ацуши Инаба, президент и CEO PlatinumGames, было подтверждено, что разработка Project G.G. приостановлена, хотя публично об этом не объявляли. Инаба отметил, что проект создавался «по-старому», и при добавлении новых сложных задач проявилась хрупкость его основы, что и стало причиной остановки работы. Вице-президент Такао Ямане добавил, что одновременно появился другой проект, которому решили отдать приоритет, но подробностей о нем пока нет. Возобновление разработки Project G.G. в будущем не исключено, однако на данный момент никаких решений не принято. Проект возглавлял Хидэки Камия, который покинул студию в 2023 году."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/79aafa42a22ff/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-23T12:01:06.897743+00:00",
+    "category": "cancellation",
+    "reason": "PlatinumGames официально остановила разработку Project G.G., о чём сообщили руководители студии в интервью. Это значимая новость для индустрии: отмена проекта одной из самых известных японских студий.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-23T17:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-23T15:00:31.234514+03:00",
+    "updated_at": "2026-12-23T12:01:06.931488+00:00",
+    "feedback": "auto"
   }
 ]

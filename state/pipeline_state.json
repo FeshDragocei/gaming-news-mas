@@ -1118,7 +1118,8 @@
   "approved_urls": [
     "https://dtf.ru/games/5491362-remeik-knights-of-the-old-republic-ii-saber?from=rss",
     "https://dtf.ru/games/5491490-syuzhetnye-arki-kovira-i-tsentry-v-vedmake-4?from=rss",
-    "https://www.nintendolife.com/news/2026/12/story-of-seasons-grand-bazaar-sales-surpass-1-million"
+    "https://www.nintendolife.com/news/2026/12/story-of-seasons-grand-bazaar-sales-surpass-1-million",
+    "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g"
   ],
   "rejected": [
     {
@@ -1270,18 +1271,6 @@
   "backlog": [
     {
       "candidate": {
-        "id": "071b9b774b74",
-        "title": "Unsurprisingly, PlatinumGames Halts Development On Project G.G.",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g",
-        "published_at": "Wed, 23 Dec 2026 10:30:00 GMT",
-        "snippet": "<p><strong>Project G.G. A No-No.</strong></p><p><a href=\"https://www.platinumgames.com/official-blog/article/14112\">A new interview</a> with key executives at PlatinumGames reveals that the company has halted development on the mysterious <strong>Project G.G</strong>.</p><p>This shouldn't come as a ",
-        "image_url": "https://images.nintendolife.com/79aafa42a22ff/large.jpg"
-      },
-      "added_at": "2026-12-23T11:41:25.526499+00:00"
-    },
-    {
-      "candidate": {
         "id": "0496b60abf4d",
         "title": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
         "source": "Eurogamer",
@@ -1290,7 +1279,7 @@
         "snippet": "<img src=\"https://assetsio.gnwcdn.com/mortal-shell-2-headline_MfuFeXZ.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold, publisher Playstack has announced. The game, released in August on PC, PS5 and Xbox Series X/S,",
         "image_url": "https://assetsio.gnwcdn.com/mortal-shell-2-headline_MfuFeXZ.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2026-12-23T11:41:25.526499+00:00"
+      "added_at": "2026-12-23T12:00:36.596698+00:00"
     },
     {
       "candidate": {
@@ -1302,7 +1291,7 @@
         "snippet": "<img src=\"https://www.videogameschronicle.com/files/2020/08/Mass-Effect-2-a.jpg\" /> Saber says it has internally discussed the possibility of working on Mass Effect",
         "image_url": null
       },
-      "added_at": "2026-12-23T11:41:25.526499+00:00"
+      "added_at": "2026-12-23T12:00:36.596698+00:00"
     }
   ]
 }

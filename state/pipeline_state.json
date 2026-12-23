@@ -226,7 +226,8 @@
     "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month",
     "https://dtf.ru/games/5491490-syuzhetnye-arki-kovira-i-tsentry-v-vedmake-4?from=rss",
     "https://www.nintendolife.com/news/2026/12/story-of-seasons-grand-bazaar-sales-surpass-1-million",
-    "https://dtf.ru/games/5491362-remeik-knights-of-the-old-republic-ii-saber?from=rss"
+    "https://dtf.ru/games/5491362-remeik-knights-of-the-old-republic-ii-saber?from=rss",
+    "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g"
   ],
   "published": [
     {
@@ -1128,11 +1129,13 @@
     {
       "url": "https://dtf.ru/games/5491362-remeik-knights-of-the-old-republic-ii-saber?from=rss",
       "published_at": "2026-12-23T13:31:12.870880+00:00"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g",
+      "published_at": "2026-12-23T14:16:09.635567+00:00"
     }
   ],
-  "approved_urls": [
-    "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g"
-  ],
+  "approved_urls": [],
   "rejected": [
     {
       "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",

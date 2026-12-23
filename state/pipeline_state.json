@@ -1260,9 +1260,38 @@
       "url": "https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/",
       "rejected_at": "2026-12-23T11:16:11.873921+00:00",
       "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/"
+    },
+    {
+      "url": "https://www.gamesradar.com/games/action/hollow-knight-silksongs-second-dlc-steelslayer-is-coming-next-year-and-it-includes-an-enemy-fans-have-been-waiting-9-years-for/",
+      "rejected_at": "2026-12-23T11:41:25.526499+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
+    {
+      "candidate": {
+        "id": "071b9b774b74",
+        "title": "Unsurprisingly, PlatinumGames Halts Development On Project G.G.",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g",
+        "published_at": "Wed, 23 Dec 2026 10:30:00 GMT",
+        "snippet": "<p><strong>Project G.G. A No-No.</strong></p><p><a href=\"https://www.platinumgames.com/official-blog/article/14112\">A new interview</a> with key executives at PlatinumGames reveals that the company has halted development on the mysterious <strong>Project G.G</strong>.</p><p>This shouldn't come as a ",
+        "image_url": "https://images.nintendolife.com/79aafa42a22ff/large.jpg"
+      },
+      "added_at": "2026-12-23T11:41:25.526499+00:00"
+    },
+    {
+      "candidate": {
+        "id": "0496b60abf4d",
+        "title": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
+        "published_at": "Wed, 23 Dec 2026 11:36:40 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/mortal-shell-2-headline_MfuFeXZ.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold, publisher Playstack has announced. The game, released in August on PC, PS5 and Xbox Series X/S,",
+        "image_url": "https://assetsio.gnwcdn.com/mortal-shell-2-headline_MfuFeXZ.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-23T11:41:25.526499+00:00"
+    },
     {
       "candidate": {
         "id": "ed5f7889a23b",
@@ -1273,19 +1302,7 @@
         "snippet": "<img src=\"https://www.videogameschronicle.com/files/2020/08/Mass-Effect-2-a.jpg\" /> Saber says it has internally discussed the possibility of working on Mass Effect",
         "image_url": null
       },
-      "added_at": "2026-12-23T11:16:11.873921+00:00"
-    },
-    {
-      "candidate": {
-        "id": "40004ee5d339",
-        "title": "'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
-        "published_at": "Fri, 18 Dec 2026 16:45:00 GMT",
-        "snippet": "Masayoshi Yokoyama says he doesn’t want to pander to any gender, but for some reason singled out women in doing so.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blteea59a9ed415677f/6b25574b0f6dde296f47dc18/strangerthanheavensteam.jpg?width=720&quality=80&disable=upscale"
-      },
-      "added_at": "2026-12-23T11:16:11.873921+00:00"
+      "added_at": "2026-12-23T11:41:25.526499+00:00"
     }
   ]
 }

@@ -7839,12 +7839,12 @@
     "approved_at": "2026-12-23T06:46:27.119314+00:00",
     "category": "release",
     "reason": "Saber подтвердила, что ремейк Star Wars: KOTOR не выйдет в Xbox Game Pass в день релиза, несмотря на упоминание сервиса в утёкшем трейлере.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-23T10:31:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-23T09:45:24.115917+03:00",
-    "updated_at": "2026-12-23T06:48:21.195777+00:00",
+    "updated_at": "2026-12-23T07:31:12.154006+00:00",
     "feedback": "auto"
   },
   {
@@ -7881,6 +7881,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-23T09:45:24.115917+03:00",
     "updated_at": "2026-12-23T06:48:21.208297+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "cff2736db5c7",
+      "title": "Hollow Knight: Silksong's Second Free Expansion Teased, Arriving In 2027",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
+      "published_at": "Wed, 23 Dec 2026 05:30:00 GMT",
+      "snippet": "<p><strong>\"The sleeping blades have woken!\".</strong></p><p>Team Cherry might have only just released the <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/hollow-knight-silksong-sea-of-sorrow\">Sea of Sorrow</a> DLC for <a href=\"https://www.nintendolife.com/games/switch-eshop/hollow_kni",
+      "image_url": "https://images.nintendolife.com/56b6a0d028c10/large.jpg"
+    },
+    "draft": {
+      "headline": "Анонсировано второе бесплатное расширение Hollow Knight: Silksong, выход в 2027 году",
+      "body": "Команда Team Cherry анонсировала второе бесплатное расширение для Hollow Knight: Silksong под названием 'Steelslayer', которое выйдет в 2027 году. В новом дополнении игроки смогут столкнуться с новыми сложными боссами, использовать новые инструменты и насладиться музыкой от композитора Кристофера Ларкина. Важным персонажем дополнения станет Стальной Убийца Шарп, который был создан одним из бэкеров на Kickstarter. Это расширение станет продолжением недавно выпущенного DLC 'Sea of Sorrow', также бесплатного для всех игроков."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/56b6a0d028c10/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-23T07:31:40.574430+00:00",
+    "category": "update",
+    "reason": "Официальный тизер второго бесплатного расширения Hollow Knight: Silksong с релизом в 2027 году — одна из самых ожидаемых игр индустрии, новость с большим охватом аудитории.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-23T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-23T10:31:12.173215+03:00",
+    "updated_at": "2026-12-23T07:32:06.133061+00:00",
     "feedback": "auto"
   }
 ]

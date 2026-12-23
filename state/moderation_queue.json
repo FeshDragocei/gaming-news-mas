@@ -7875,12 +7875,12 @@
     "approved_at": "2026-12-23T06:46:47.678566+00:00",
     "category": "business",
     "reason": "Nintendo раскрыла, что серия The Legend of Zelda преодолела отметку в 163 млн проданных копий — важный финансовый показатель на фоне запуска кинофраншизы.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-23T11:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-23T09:45:24.115917+03:00",
-    "updated_at": "2026-12-23T06:48:21.208297+00:00",
+    "updated_at": "2026-12-23T08:16:05.069880+00:00",
     "feedback": "auto"
   },
   {
@@ -7917,6 +7917,114 @@
     "human_rewrites": 0,
     "created_at": "2026-12-23T10:31:12.173215+03:00",
     "updated_at": "2026-12-23T07:32:06.133061+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "c32bc7806b43",
+      "title": "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/",
+      "published_at": "Tue, 22 Dec 2026 21:51:30 GMT",
+      "snippet": "Marvel is bringin Avengers: Doomsday to gaming in massive push that invades Fortnite, Marvel Rivals, and more",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-illustrated-poster.jpg"
+    },
+    "draft": {
+      "headline": "Marvel запускает крупнейшую игровую инициативу с Avengers: Doomsday",
+      "body": "Marvel Games объявила о запуске крупнейшей театральной инициативы для своего игрового подразделения в связи с выходом фильма «Avengers: Doomsday». С момента релиза 18 декабря, Marvel активно сотрудничает с десятью популярными играми, предлагая игрокам оригинальные сюжеты, эпические битвы и пасхалки, связанные с фильмом. Цель этой инициативы — охватить сотни миллионов игроков по всему миру, позволяя им продлить опыт взаимодействия с киновселенной Marvel за пределами экранов."
+    },
+    "image": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-illustrated-poster.jpg?w=1600&h=900&fit=crop",
+      "source": "og",
+      "attribution": "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-23T08:16:53.867383+00:00",
+    "category": "other",
+    "reason": "Marvel запускает масштабную игровую кампанию к «Avengers: Doomsday» с коллаборациями в Fortnite и Marvel Rivals — заметный кросс-медийный проект с большим охватом.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-23T12:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-23T11:16:05.084587+03:00",
+    "updated_at": "2026-12-23T08:17:40.931228+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "4599e9645388",
+      "title": "«Более чем вероятно, что мы возьмёмся за него»: глава Saber о возможном ремейке Knights of the Old Republic II",
+      "source": "DTF",
+      "url": "https://dtf.ru/games/5491362-remeik-knights-of-the-old-republic-ii-saber?from=rss",
+      "published_at": "Wed, 23 Dec 2026 10:27:24 +0300",
+      "snippet": "Но сначала нужно выпустить переосмысление первой части, которое стало самым дорогим проектом компании. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/16a86f14-0c64-5698-882a-5d500d2ff9e2/-/resize/1300/\" width=\"1280\" />",
+      "image_url": "https://leonardo.osnova.io/16a86f14-0c64-5698-882a-5d500d2ff9e2/"
+    },
+    "draft": {
+      "headline": "Глава Saber Interactive заявил о вероятности ремейка Knights of the Old Republic II",
+      "body": "Глава Saber Interactive сообщил, что студия «более чем вероятно» займётся ремейком Knights of the Old Republic II. Он отметил, что это будет логичным шагом, учитывая усилия и затраты на переосмысление первой части, которая является самым дорогим проектом компании. Работа над первым ремейком началась ещё до подписания всех контрактов, и студии необходимо доказать свою способность реализовать этот проект. Также он добавил, что на данный момент никаких финансовых средств не было выделено."
+    },
+    "image": {
+      "url": "https://api.dtf.ru/v2.9/cover/fb/c/5491362/1798013815/cover.jpg",
+      "source": "og",
+      "attribution": "https://dtf.ru/games/5491362-remeik-knights-of-the-old-republic-ii-saber?from=rss"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-23T08:17:31.814566+00:00",
+    "category": "rumor",
+    "reason": "Глава Saber Interactive заявил, что студия «более чем вероятно» возьмётся за ремейк Knights of the Old Republic II — значимая новость для фанатов культовой RPG.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-23T13:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-23T11:16:05.084587+03:00",
+    "updated_at": "2026-12-23T08:17:40.947307+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "fe769e7be566",
+      "title": "Sonic Racing: CrossWorlds X Evangelion Year Two DLC Launches Next Month",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month",
+      "published_at": "Wed, 23 Dec 2026 03:45:00 GMT",
+      "snippet": "<p><strong>\"Drift through Tokyo-III\".</strong></p><p><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/sonic-racing-crossworlds-nintendo-switch-2-edition\">Sonic Racing: CrossWorlds</a> is already looking ahead to the new year with the announcement it will be releasing the \"<strong>Evange",
+      "image_url": "https://images.nintendolife.com/f653836494c83/large.jpg"
+    },
+    "draft": {
+      "headline": "Анонсировано DLC-кроссовер Sonic Racing: CrossWorlds с Evangelion на январь 2027 года",
+      "body": "Sonic Racing: CrossWorlds анонсировало выход нового DLC под названием \"Evangelion Pack\", который будет доступен с 12 января 2027 года. В дополнении появятся персонажи Рей Аянами и Асука Шикинами Лэнгли, новый трек Tokyo-III и возможность управлять EVA-машинами. Это дополнение станет частью платного контента \"Year Two\". Также в следующем году планируется продолжение второго сезона с кроссоверами с Sanrio, обновлением Segaland и персонажами из Final Fantasy и Persona."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/f653836494c83/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-23T08:17:40.900884+00:00",
+    "category": "release",
+    "reason": "Анонсировано второгодичное DLC-кроссовер Sonic Racing: CrossWorlds с Evangelion — заметная коллаборация для фанатов обеих франшиз.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-23T14:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-23T11:16:05.084587+03:00",
+    "updated_at": "2026-12-23T08:17:40.998416+00:00",
     "feedback": "auto"
   }
 ]

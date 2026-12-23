@@ -1104,7 +1104,8 @@
     "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
     "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/",
     "https://dtf.ru/games/5491362-remeik-knights-of-the-old-republic-ii-saber?from=rss",
-    "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month"
+    "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month",
+    "https://dtf.ru/games/5491490-syuzhetnye-arki-kovira-i-tsentry-v-vedmake-4?from=rss"
   ],
   "rejected": [
     {
@@ -1221,20 +1222,12 @@
       "url": "https://dtf.ru/games/5491406-predzakazy-dopolneniya-echoes-of-spencer-dlya-resident-evil-requiem?from=rss",
       "rejected_at": "2026-12-23T08:16:09.521177+00:00",
       "reason": "article too short"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/features/arknights-endfield-devs-on-how-theyre-expanding-and-rethinking-gameplay-with-version-2-0/",
+      "rejected_at": "2026-12-23T08:43:49.687536+00:00",
+      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/features/arknights-endfield-devs-on-how-theyre-expanding-and-rethinking-gameplay-with-version-2-0/"
     }
   ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "c713c629b2c2",
-        "title": "Arknights: Endfield devs on how they’re expanding and rethinking gameplay with Version 2.0",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/features/arknights-endfield-devs-on-how-theyre-expanding-and-rethinking-gameplay-with-version-2-0/",
-        "published_at": "Tue, 22 Dec 2026 11:31:04 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/vlcsnap-2026-12-22-11h12m54s365.jpg\" /> Arknights: Endfield's developers discuss what's next for the free-to-play RPG",
-        "image_url": null
-      },
-      "added_at": "2026-12-23T08:16:09.521177+00:00"
-    }
-  ]
+  "backlog": []
 }

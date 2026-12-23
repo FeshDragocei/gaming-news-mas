@@ -221,7 +221,8 @@
     "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
     "https://insider-gaming.com/kotor-remake-not-coming-to-game-pass-at-launch/",
     "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally",
-    "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027"
+    "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
+    "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/"
   ],
   "published": [
     {
@@ -1103,10 +1104,13 @@
     {
       "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
       "published_at": "2026-12-23T09:45:28.440763+00:00"
+    },
+    {
+      "url": "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/",
+      "published_at": "2026-12-23T10:31:13.102406+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/",
     "https://dtf.ru/games/5491362-remeik-knights-of-the-old-republic-ii-saber?from=rss",
     "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month",
     "https://dtf.ru/games/5491490-syuzhetnye-arki-kovira-i-tsentry-v-vedmake-4?from=rss",
@@ -1242,7 +1246,49 @@
       "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
       "rejected_at": "2026-12-23T09:45:34.104313+00:00",
       "reason": "article error: HTTP 403 for https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
+    },
+    {
+      "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
+      "rejected_at": "2026-12-23T10:31:17.892794+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/platinum-games-project-gg-suspended-development"
     }
   ],
-  "backlog": []
+  "backlog": [
+    {
+      "candidate": {
+        "id": "e5a6c2b3e4aa",
+        "title": "Platinum boss has ‘no regrets’ over major departures, confirms Project GG ‘on hold’",
+        "source": "VGC",
+        "url": "https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/",
+        "published_at": "Wed, 23 Dec 2026 10:16:00 +0000",
+        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/DSC6415_s-1024x541-1.jpg\" /> Platinum's CEO says the company has shifted gears from ‘making games we wanted to make’",
+        "image_url": null
+      },
+      "added_at": "2026-12-23T10:31:17.892794+00:00"
+    },
+    {
+      "candidate": {
+        "id": "e031df812111",
+        "title": "Microsoft Getting Rid Of Dishonored Studio Didn’t Surprise BioShock Creator",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
+        "published_at": "Mon, 21 Dec 2026 18:57:56 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">One of the biggest stories in gaming this year was the Xbox \"reset,\" which included mass layoffs, game cancellations, and studio divestitures. One studio that Microsoft is getting rid of is Arkane Lyon, the team best known for the Dishonored series. Microsoft dumping Ar",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/dishonored.png?w=300"
+      },
+      "added_at": "2026-12-23T10:31:17.892794+00:00"
+    },
+    {
+      "candidate": {
+        "id": "665505d0c393",
+        "title": "BioShock Creator Was Asked About Things He’d Fix In Remake, But He’s Not Very Involved",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
+        "published_at": "Mon, 21 Dec 2026 19:52:50 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">A BioShock remake was <a href=\"https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/\">announced at The Game Awards</a>, and one of the questions people had was if the franchise's creator, Ken Levine, is involved. </p> <p class=\"",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/bioshockremake.png?w=300"
+      },
+      "added_at": "2026-12-23T10:31:17.892794+00:00"
+    }
+  ]
 }

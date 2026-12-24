@@ -8134,5 +8134,113 @@
     "created_at": "2026-12-23T15:00:31.234514+03:00",
     "updated_at": "2026-12-23T14:16:09.640941+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "d1820cbb5cb3",
+      "title": "Ninjas in Pyjamas and Oh My God Leave the LPL",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/ninjas-in-pyjamas-and-oh-my-god-leave-lpl/",
+      "published_at": "Wed, 23 Dec 2026 16:52:17 +0000",
+      "snippet": "<p>Ninjas in Pyjamas have dropped out of LoL esports once again as have long-running LPL team OMG after a 14-year run in the League</p> <p>The post <a href=\"https://insider-gaming.com/ninjas-in-pyjamas-and-oh-my-god-leave-lpl/\">Ninjas in Pyjamas and Oh My God Leave the LPL</a> appeared first on <a h",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Ninjas in Pyjamas и Oh My God покидают LPL",
+      "body": "Команды Ninjas in Pyjamas и Oh My God официально объявили о приостановке своих операций в LPL в 2027 году. OMG, одна из старейших команд лиги, была её основателем в 2013 году, но за последние два года занимала последние места в регулярных сезонах. Ninjas in Pyjamas присоединились к LPL в 2023 году, но не смогли зарекомендовать себя. Обе организации указали на \"внутренние изменения\" и пересмотр \"операционных планов\" как причины своего решения. OMG подчеркнули, что это временная мера и они надеются вернуться в League of Legends в будущем. Слухи утверждают, что их места в лиге займут Trace Esports и Xi Lai Gaming."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/15326232487_c613a60db3_k.jpg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/ninjas-in-pyjamas-and-oh-my-god-leave-lpl/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-24T06:01:06.571202+00:00",
+    "category": "esports",
+    "reason": "Ninjas in Pyjamas и OMG покидают LPL — заметное изменение в составе участников одной из главных лиг League of Legends.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-24T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-24T09:00:36.067215+03:00",
+    "updated_at": "2026-12-24T06:02:12.291788+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "5de548708c2b",
+      "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+      "published_at": "Wed, 23 Dec 2026 19:48:39 +0000",
+      "snippet": "The suspension is temporary, but going forward Brotato mods will have to be approved by the game's developers before they're made available to the public.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ZFZ3aYNCYqBPiexXcko4za-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Valve приостановила добавление новых модов в Steam Workshop Brotato из-за вредоносных модов",
+      "body": "Valve по многочисленным жалобам разработчика Evil Empire временно приостановила добавление новых модов в Steam Workshop игры Brotato. Причиной этого решения стал рост числа вредоносных модов, создаваемых с помощью искусственного интеллекта. В дальнейшем моды будут требовать одобрения разработчиков перед загрузкой игроками. Из-за праздничного перерыва новые моды и обновления (кроме названий, описаний и изображений) не будут доступны до возвращения студии."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/ZFZ3aYNCYqBPiexXcko4za-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-24T06:01:26.518339+00:00",
+    "category": "update",
+    "reason": "Brotato временно отключил Steam Workshop из-за вредоносных модов, созданных с помощью ИИ, — важный прецедент для моддинга и безопасности игроков.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-24T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-24T09:00:36.067215+03:00",
+    "updated_at": "2026-12-24T06:02:12.306910+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "e54d7f2513d3",
+      "title": "Jurassic Park: Survival \"has to blow people away,\" says Saber boss, but \"it's taken a long time\"",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/survival-horror/jurassic-park-survival-has-to-blow-people-away-says-saber-boss-and-although-its-taken-a-long-time-the-devs-now-feel-really-really-good-about-where-were-going/",
+      "published_at": "Thu, 24 Dec 2026 00:39:44 +0000",
+      "snippet": "It's been about \"making sure that whatever we did had a zero chance—or a low chance—of disappointing anybody\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/s4Xq7XZ4GZfGiq3CedVTBJ-1920-80.png"
+    },
+    "draft": {
+      "headline": "Глава Saber рассказал о долгой разработке Jurassic Park: Survival и ожиданиях от игры",
+      "body": "Jurassic Park: Survival — это однопользовательский survival horror, действие которого разворачивается после событий фильма 1993 года. Глава Saber Interactive, Мэтт Карч, сообщил, что разработка игры занимает много времени из-за необходимости прототипирования и экспериментов, а также согласования сюжета с Amblin Entertainment. Игра была анонсирована на The Game Awards 2023, но точная дата выхода до сих пор не известна. Карч отметил, что он был недоволен скоростью и стоимостью разработки, однако добавил: «Мы больше не находимся в пяти годах от релиза». Также он пообещал, что скоро будут объявлены актеры, участвующие в проекте."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/s4Xq7XZ4GZfGiq3CedVTBJ-1920-80.png",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/survival-horror/jurassic-park-survival-has-to-blow-people-away-says-saber-boss-and-although-its-taken-a-long-time-the-devs-now-feel-really-really-good-about-where-were-going/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-24T06:01:44.782628+00:00",
+    "category": "other",
+    "reason": "Глава Saber высказался о затянувшейся разработке Jurassic Park: Survival и высоких ожиданиях от проекта — свежий комментарий по крупной лицензионной игре.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-24T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-24T09:00:36.067215+03:00",
+    "updated_at": "2026-12-24T06:02:12.321540+00:00",
+    "feedback": "auto"
   }
 ]

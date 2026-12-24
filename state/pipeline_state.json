@@ -228,7 +228,8 @@
     "https://www.nintendolife.com/news/2026/12/story-of-seasons-grand-bazaar-sales-surpass-1-million",
     "https://dtf.ru/games/5491362-remeik-knights-of-the-old-republic-ii-saber?from=rss",
     "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g",
-    "https://insider-gaming.com/ninjas-in-pyjamas-and-oh-my-god-leave-lpl/"
+    "https://insider-gaming.com/ninjas-in-pyjamas-and-oh-my-god-leave-lpl/",
+    "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/"
   ],
   "published": [
     {
@@ -1138,42 +1139,21 @@
     {
       "url": "https://insider-gaming.com/ninjas-in-pyjamas-and-oh-my-god-leave-lpl/",
       "published_at": "2026-12-24T06:45:40.996860+00:00"
+    },
+    {
+      "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+      "published_at": "2026-12-24T07:31:13.751285+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
     "https://www.gamesradar.com/games/survival-horror/jurassic-park-survival-has-to-blow-people-away-says-saber-boss-and-although-its-taken-a-long-time-the-devs-now-feel-really-really-good-about-where-were-going/",
     "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
     "https://insider-gaming.com/fortnite-refund-claims-ftc/",
     "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-latest-update-is-now-live-here-are-the-full-patch-notes",
-    "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/"
+    "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
+    "https://www.gamesradar.com/games/steam-review-study-finds-players-reject-gen-ai-focused-on-what-it-can-automate-rather-than-on-what-players-need-and-are-quick-to-call-out-slop/"
   ],
   "rejected": [
-    {
-      "url": "https://dtf.ru/cinema/5286898-trejler-filma-the-legend-of-zelda?from=rss",
-      "rejected_at": "2026-12-23T07:31:15.617922+00:00",
-      "reason": "article too short"
-    },
-    {
-      "url": "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
-      "rejected_at": "2026-12-23T07:31:15.617922+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories"
-    },
-    {
-      "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
-      "rejected_at": "2026-12-23T07:31:15.617922+00:00",
-      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/"
-    },
-    {
-      "url": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
-      "rejected_at": "2026-12-23T07:31:15.617922+00:00",
-      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/"
-    },
-    {
-      "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update",
-      "rejected_at": "2026-12-23T07:31:15.617922+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/",
       "rejected_at": "2026-12-23T08:16:09.521177+00:00",
@@ -1248,44 +1228,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2",
       "rejected_at": "2026-12-24T06:00:39.575171+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+      "rejected_at": "2026-12-24T07:31:18.418088+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance"
+    },
+    {
+      "url": "https://dtf.ru/gameindustry/5493305-activision-prokommentirovala-prodazhi-modern-warfare-4?from=rss",
+      "rejected_at": "2026-12-24T07:31:18.418088+00:00",
+      "reason": "editor rejected"
     }
   ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "0f348f98bfd5",
-        "title": "LEGO The Incredibles Disappears From The Switch eShop",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/lego-the-incredibles-disappears-from-the-switch-eshop",
-        "published_at": "Thu, 24 Dec 2026 04:30:00 GMT",
-        "snippet": "<p><strong>Uh oh.</strong></p><p>In some not-so-incredible news today, the superhero game <a href=\"https://www.nintendolife.com/games/nintendo-switch/lego_the_incredibles\">LEGO The Incredibles</a> has disappeared from the Switch eShop and other digital storefronts.</p><p>Normally developers provide ",
-        "image_url": "https://images.nintendolife.com/688ad093ec835/large.jpg"
-      },
-      "added_at": "2026-12-24T06:45:47.001916+00:00"
-    },
-    {
-      "candidate": {
-        "id": "bbcbe76d73a7",
-        "title": "Minecraft sushi collab lets players eat grass blocks with a diamond shovel",
-        "source": "Dexerto",
-        "url": "https://www.dexerto.com/minecraft/minecraft-sushi-collab-lets-players-eat-grass-blocks-with-a-diamond-shovel-3439080/",
-        "published_at": "Wed, 23 Dec 2026 18:19:16 GMT",
-        "snippet": "Japanese chain Kura Sushi is launching a Minecraft collab with an edible grass block, Nether-themed salmon sushi, and potatoes served with a shovel.",
-        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/23/minecraft-kura-sushi-grass-block.jpg?width=1080&quality=75&format=auto"
-      },
-      "added_at": "2026-12-24T06:45:47.001916+00:00"
-    },
-    {
-      "candidate": {
-        "id": "268295e5c582",
-        "title": "ICYMI: Here's A Look At The Legend Of Zelda's Movie Poster",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/icymi-heres-a-look-at-the-legend-of-zeldas-movie-poster",
-        "published_at": "Thu, 24 Dec 2026 01:55:00 GMT",
-        "snippet": "<p><strong>Link's live-action debut.</strong></p><p></p><p>Alongside the <a class=\"external\" href=\"https://youtu.be/yW3DHx51x-o?t=78\">first trailer</a> for <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/legend-of-zelda-ocarina-of-time\">The Legend of Zelda</a> movie this week, Nintendo",
-        "image_url": "https://images.nintendolife.com/2c7cdb6b98a92/large.jpg"
-      },
-      "added_at": "2026-12-24T06:45:47.001916+00:00"
-    }
-  ]
+  "backlog": []
 }

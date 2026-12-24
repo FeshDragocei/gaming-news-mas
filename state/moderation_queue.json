@@ -8199,12 +8199,12 @@
     "approved_at": "2026-12-24T06:01:26.518339+00:00",
     "category": "update",
     "reason": "Brotato временно отключил Steam Workshop из-за вредоносных модов, созданных с помощью ИИ, — важный прецедент для моддинга и безопасности игроков.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-24T09:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-24T09:00:36.067215+03:00",
-    "updated_at": "2026-12-24T06:02:12.306910+00:00",
+    "updated_at": "2026-12-24T07:31:13.756536+00:00",
     "feedback": "auto"
   },
   {
@@ -8237,11 +8237,11 @@
     "reason": "Глава Saber высказался о затянувшейся разработке Jurassic Park: Survival и высоких ожиданиях от проекта — свежий комментарий по крупной лицензионной игре.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-24T10:31:00+03:00",
+    "scheduled_at": "2026-12-24T14:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-24T09:00:36.067215+03:00",
-    "updated_at": "2026-12-24T06:02:12.321540+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-24T07:31:13.776328+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {
@@ -8385,6 +8385,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-24T09:45:41.025371+03:00",
     "updated_at": "2026-12-24T06:47:36.484320+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "48f7ccbf0bb3",
+      "title": "Steam review study finds players reject gen AI that misses \"what players need\"",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/steam-review-study-finds-players-reject-gen-ai-focused-on-what-it-can-automate-rather-than-on-what-players-need-and-are-quick-to-call-out-slop/",
+      "published_at": "Wed, 23 Dec 2026 21:24:05 +0000",
+      "snippet": "The study singles out \"what makes development cheaper\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/e9BjePmSgrZEco3CobRWCU-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Исследование: игроки в Steam отвергают ИИ-контент, созданный ради экономии",
+      "body": "По результатам исследования, проведенного учеными из Северо-восточного университета, большинство проанализированных отзывов в Steam, где явно упоминается генеративный ИИ, отвергают контент, который выглядит внедрённым ради снижения затрат, а не для удовлетворения потребностей игроков. В исследовании, охватившем более полумиллиона отзывов, отмечается, что пользователи предпочитают контент, созданный людьми, так как он воспринимается как более качественный и продуманный. В отличие от генеративного ИИ, который часто не понимает человеческий контекст и не помогает игрокам интерпретировать свои результаты, процедурная генерация контента уже давно успешно используется в играх, таких как roguelikes и RPG. Авторы исследования подчеркивают, что ИИ может быть полезен в тех областях, где он может предложить уникальные возможности, такие как динамические сюжеты и отзывчивые диалоги, которые невозможно создать традиционными методами."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/e9BjePmSgrZEco3CobRWCU-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/steam-review-study-finds-players-reject-gen-ai-focused-on-what-it-can-automate-rather-than-on-what-players-need-and-are-quick-to-call-out-slop/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-24T07:33:29.197864+00:00",
+    "category": "other",
+    "reason": "Исследование о реакции игроков на генеративный ИИ в Steam затрагивает одну из ключевых тем индустрии и показывает, что аудитория отвергает «слоп».",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-24T15:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-24T10:31:13.795155+03:00",
+    "updated_at": "2026-12-24T07:33:29.429720+00:00",
     "feedback": "auto"
   }
 ]

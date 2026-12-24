@@ -227,7 +227,8 @@
     "https://dtf.ru/games/5491490-syuzhetnye-arki-kovira-i-tsentry-v-vedmake-4?from=rss",
     "https://www.nintendolife.com/news/2026/12/story-of-seasons-grand-bazaar-sales-surpass-1-million",
     "https://dtf.ru/games/5491362-remeik-knights-of-the-old-republic-ii-saber?from=rss",
-    "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g"
+    "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g",
+    "https://insider-gaming.com/ninjas-in-pyjamas-and-oh-my-god-leave-lpl/"
   ],
   "published": [
     {
@@ -1133,49 +1134,21 @@
     {
       "url": "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g",
       "published_at": "2026-12-23T14:16:09.635567+00:00"
+    },
+    {
+      "url": "https://insider-gaming.com/ninjas-in-pyjamas-and-oh-my-god-leave-lpl/",
+      "published_at": "2026-12-24T06:45:40.996860+00:00"
     }
   ],
   "approved_urls": [
-    "https://insider-gaming.com/ninjas-in-pyjamas-and-oh-my-god-leave-lpl/",
     "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
-    "https://www.gamesradar.com/games/survival-horror/jurassic-park-survival-has-to-blow-people-away-says-saber-boss-and-although-its-taken-a-long-time-the-devs-now-feel-really-really-good-about-where-were-going/"
+    "https://www.gamesradar.com/games/survival-horror/jurassic-park-survival-has-to-blow-people-away-says-saber-boss-and-although-its-taken-a-long-time-the-devs-now-feel-really-really-good-about-where-were-going/",
+    "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
+    "https://insider-gaming.com/fortnite-refund-claims-ftc/",
+    "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-latest-update-is-now-live-here-are-the-full-patch-notes",
+    "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/"
   ],
   "rejected": [
-    {
-      "url": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/",
-      "rejected_at": "2026-12-23T06:45:28.287078+00:00",
-      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/"
-    },
-    {
-      "url": "https://dtf.ru/games/5491320-team-cherry-anonsirovala-rasshirenie-steelslayer?from=rss",
-      "rejected_at": "2026-12-23T06:45:28.287078+00:00",
-      "reason": "article too short"
-    },
-    {
-      "url": "https://dtf.ru/gameindustry/5490758-udalenie-repozitoriev-s-github-gta-vi?from=rss",
-      "rejected_at": "2026-12-23T06:45:28.287078+00:00",
-      "reason": "article too short"
-    },
-    {
-      "url": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
-      "rejected_at": "2026-12-23T06:45:28.287078+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k"
-    },
-    {
-      "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
-      "rejected_at": "2026-12-23T06:45:28.287078+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://insider-gaming.com/shanks-stays-anyones-legend-lpl-2027/",
-      "rejected_at": "2026-12-23T06:45:28.287078+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-sent-boobie-ikes-actor-hate-messages-and-death-threats-because-his-character-is-very-disrespectful-to-lucia/",
-      "rejected_at": "2026-12-23T06:45:28.287078+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://dtf.ru/cinema/5286898-trejler-filma-the-legend-of-zelda?from=rss",
       "rejected_at": "2026-12-23T07:31:15.617922+00:00",
@@ -1280,54 +1253,6 @@
   "backlog": [
     {
       "candidate": {
-        "id": "54dc1e8c31d4",
-        "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
-        "published_at": "Wed, 23 Dec 2026 18:29:09 +0000",
-        "snippet": "Steelslayer, like Sea of Sorrow before it, will be free for all players.",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/XhzM96SBnwvZNqobaFNQVY-1920-80.jpg"
-      },
-      "added_at": "2026-12-24T06:00:39.575171+00:00"
-    },
-    {
-      "candidate": {
-        "id": "48f7ccbf0bb3",
-        "title": "Steam review study finds players reject gen AI that misses \"what players need\"",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/steam-review-study-finds-players-reject-gen-ai-focused-on-what-it-can-automate-rather-than-on-what-players-need-and-are-quick-to-call-out-slop/",
-        "published_at": "Wed, 23 Dec 2026 21:24:05 +0000",
-        "snippet": "The study singles out \"what makes development cheaper\"",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/e9BjePmSgrZEco3CobRWCU-1920-80.jpg"
-      },
-      "added_at": "2026-12-24T06:00:39.575171+00:00"
-    },
-    {
-      "candidate": {
-        "id": "fcceffb2f5f7",
-        "title": "Hollow Knight: Silksong's Latest Update Is Now Live, Here Are The Full Patch Notes",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-latest-update-is-now-live-here-are-the-full-patch-notes",
-        "published_at": "Wed, 23 Dec 2026 16:45:00 GMT",
-        "snippet": "<p><strong>Pharloom and Away.</strong></p><p>If the news of <a href=\"https://www.nintendolife.com/games/switch-eshop/hollow_knight_silksong\">Hollow Knight: Silksong</a>'s <a href=\"https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027\">next ex",
-        "image_url": "https://images.nintendolife.com/8efa469517556/large.jpg"
-      },
-      "added_at": "2026-12-24T06:00:39.575171+00:00"
-    },
-    {
-      "candidate": {
-        "id": "1b97fc92260c",
-        "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
-        "published_at": "Wed, 23 Dec 2026 23:59:30 +0000",
-        "snippet": "It had 87% positive user reviews, so it was probably one of the good ones.",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/ow87x43UfLhj9G4EbyBbGZ-1920-80.jpg"
-      },
-      "added_at": "2026-12-24T06:00:39.575171+00:00"
-    },
-    {
-      "candidate": {
         "id": "0f348f98bfd5",
         "title": "LEGO The Incredibles Disappears From The Switch eShop",
         "source": "Nintendo Life",
@@ -1336,7 +1261,19 @@
         "snippet": "<p><strong>Uh oh.</strong></p><p>In some not-so-incredible news today, the superhero game <a href=\"https://www.nintendolife.com/games/nintendo-switch/lego_the_incredibles\">LEGO The Incredibles</a> has disappeared from the Switch eShop and other digital storefronts.</p><p>Normally developers provide ",
         "image_url": "https://images.nintendolife.com/688ad093ec835/large.jpg"
       },
-      "added_at": "2026-12-24T06:00:39.575171+00:00"
+      "added_at": "2026-12-24T06:45:47.001916+00:00"
+    },
+    {
+      "candidate": {
+        "id": "bbcbe76d73a7",
+        "title": "Minecraft sushi collab lets players eat grass blocks with a diamond shovel",
+        "source": "Dexerto",
+        "url": "https://www.dexerto.com/minecraft/minecraft-sushi-collab-lets-players-eat-grass-blocks-with-a-diamond-shovel-3439080/",
+        "published_at": "Wed, 23 Dec 2026 18:19:16 GMT",
+        "snippet": "Japanese chain Kura Sushi is launching a Minecraft collab with an edible grass block, Nether-themed salmon sushi, and potatoes served with a shovel.",
+        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/23/minecraft-kura-sushi-grass-block.jpg?width=1080&quality=75&format=auto"
+      },
+      "added_at": "2026-12-24T06:45:47.001916+00:00"
     },
     {
       "candidate": {
@@ -1348,19 +1285,7 @@
         "snippet": "<p><strong>Link's live-action debut.</strong></p><p></p><p>Alongside the <a class=\"external\" href=\"https://youtu.be/yW3DHx51x-o?t=78\">first trailer</a> for <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/legend-of-zelda-ocarina-of-time\">The Legend of Zelda</a> movie this week, Nintendo",
         "image_url": "https://images.nintendolife.com/2c7cdb6b98a92/large.jpg"
       },
-      "added_at": "2026-12-24T06:00:39.575171+00:00"
-    },
-    {
-      "candidate": {
-        "id": "2e07a082035d",
-        "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
-        "published_at": "Wed, 23 Dec 2026 20:58:00 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/chadley-ff7.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>To make amends for anyone who had to suffer through two long games worth of Chadley - the <a href=\"https://www.eurogamer.net/final-fantasy-7-remake-review-a-faithful-remake-with-a-few-m",
-        "image_url": "https://assetsio.gnwcdn.com/chadley-ff7.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-24T06:00:39.575171+00:00"
+      "added_at": "2026-12-24T06:45:47.001916+00:00"
     }
   ]
 }

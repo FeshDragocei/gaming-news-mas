@@ -8163,12 +8163,12 @@
     "approved_at": "2026-12-24T06:01:06.571202+00:00",
     "category": "esports",
     "reason": "Ninjas in Pyjamas и OMG покидают LPL — заметное изменение в составе участников одной из главных лиг League of Legends.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-24T09:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-24T09:00:36.067215+03:00",
-    "updated_at": "2026-12-24T06:02:12.291788+00:00",
+    "updated_at": "2026-12-24T06:45:41.003122+00:00",
     "feedback": "auto"
   },
   {
@@ -8241,6 +8241,150 @@
     "human_rewrites": 0,
     "created_at": "2026-12-24T09:00:36.067215+03:00",
     "updated_at": "2026-12-24T06:02:12.321540+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "54dc1e8c31d4",
+      "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
+      "published_at": "Wed, 23 Dec 2026 18:29:09 +0000",
+      "snippet": "Steelslayer, like Sea of Sorrow before it, will be free for all players.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/XhzM96SBnwvZNqobaFNQVY-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Team Cherry анонсировала бесплатное дополнение Steelslayer для Silksong на 2027 год",
+      "body": "Команда разработчиков Team Cherry объявила о работе над новым бесплатным дополнением Steelslayer для Hollow Knight: Silksong, которое ожидается в 2027 году. В этом дополнении игроки встретят нового персонажа — Steel Assassin Sharpe, а также получат новые опасные бои с боссами и расширение арсенала. Анонс вызвал большой интерес: всего через 12 часов после публикации видео на YouTube оно собрало более 3,1 миллиона просмотров. Кроме того, был выпущен небольшой патч для уже доступного дополнения Sea of Sorrow, который улучшает игровой процесс. Team Cherry также обещает множество других новинок в 2027 году."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/XhzM96SBnwvZNqobaFNQVY-2560-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-24T06:46:48.298445+00:00",
+    "category": "update",
+    "reason": "Анонс новой бесплатной экспансии Steelslayer для Silksong на следующий год — крупная новость для одной из самых ожидаемых игр инди-сегмента.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-24T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-24T09:45:41.025371+03:00",
+    "updated_at": "2026-12-24T06:47:36.424486+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "2c27210194ef",
+      "title": "How to Get the Fortnite Refund Claims From the FTC",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/fortnite-refund-claims-ftc/",
+      "published_at": "Wed, 23 Dec 2026 17:11:38 +0000",
+      "snippet": "<p>The FTC has started Round 3 of the Fortnite refund claims, and here is everything you need to know about how to claim it.</p> <p>The post <a href=\"https://insider-gaming.com/fortnite-refund-claims-ftc/\">How to Get the Fortnite Refund Claims From the FTC</a> appeared first on <a href=\"https://insi",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "FTC запустила третий раунд выплат по возвратам за Fortnite с общим фондом более 48 миллионов долларов",
+      "body": "Федеральная торговая комиссия США начала третий раунд выплат по возвратам за Fortnite в декабре 2026 года, выделив более 48 миллионов долларов. В этом раунде предусмотрено 669 977 выплат, средний размер которых составляет около 72 долларов, однако сумма может варьироваться в зависимости от индивидуальных потерь игроков. Выплаты осуществляются через выбранный способ, и игроки должны следить за сроками, чтобы получить свои деньги.\n\nЗаявки на третий раунд больше не принимаются, так как срок подачи истек 9 июля 2025 года. В предыдущих раундах, начиная с декабря 2024 года, было выплачено более 72 миллионов долларов и 126 миллионов долларов соответственно. Напомним, что Epic Games согласилась на выплату 520 миллионов долларов в рамках судебного разбирательства, из которых 245 миллионов предназначены для возвратов игрокам."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/Fortnite-refund-claims-from-the-FTC.jpg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/fortnite-refund-claims-ftc/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-24T06:46:58.599477+00:00",
+    "category": "business",
+    "reason": "FTC запустила третий раунд выплат по возвратам за Fortnite — прямое финансовое последствие судебного дела, затрагивающее большую аудиторию игроков.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-24T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-24T09:45:41.025371+03:00",
+    "updated_at": "2026-12-24T06:47:36.444346+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "fcceffb2f5f7",
+      "title": "Hollow Knight: Silksong's Latest Update Is Now Live, Here Are The Full Patch Notes",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-latest-update-is-now-live-here-are-the-full-patch-notes",
+      "published_at": "Wed, 23 Dec 2026 16:45:00 GMT",
+      "snippet": "<p><strong>Pharloom and Away.</strong></p><p>If the news of <a href=\"https://www.nintendolife.com/games/switch-eshop/hollow_knight_silksong\">Hollow Knight: Silksong</a>'s <a href=\"https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027\">next ex",
+      "image_url": "https://images.nintendolife.com/8efa469517556/large.jpg"
+    },
+    "draft": {
+      "headline": "Вышло обновление для Hollow Knight: Silksong, исправляющее ошибки",
+      "body": "Команда Team Cherry выпустила обновление версии 1.1.33502 для Hollow Knight: Silksong, направленное на исправление ошибок в игре. Хотя это обновление не добавляет нового контента, оно включает множество исправлений, касающихся недавнего дополнения Sea of Sorrow и некоторых изменений в базовой игре. Полные примечания к обновлению опубликованы на странице игры в Steam. Ожидается, что второе бесплатное дополнение Steelslayer выйдет в 2027 году и будет сосредоточено на персонаже Steel Assassin Sharpe, который представит новые битвы с боссами и инструменты."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/8efa469517556/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-latest-update-is-now-live-here-are-the-full-patch-notes"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-24T06:47:07.313003+00:00",
+    "category": "update",
+    "reason": "Свежий патч для Hollow Knight: Silksong с полными примечаниями к обновлению — заметное событие для очень массовой аудитории игры.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-24T12:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-24T09:45:41.025371+03:00",
+    "updated_at": "2026-12-24T06:47:36.464253+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "1b97fc92260c",
+      "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
+      "published_at": "Wed, 23 Dec 2026 23:59:30 +0000",
+      "snippet": "It had 87% positive user reviews, so it was probably one of the good ones.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ow87x43UfLhj9G4EbyBbGZ-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Игра Lego: The Incredibles удалена из Steam во время зимней распродажи",
+      "body": "Игра Lego: The Incredibles была удалена из Steam без предупреждения в разгар зимней распродажи, где она продавалась со скидкой 95%. Распродажа продолжается до 4 января, однако владельцы игры по-прежнему могут её загружать и играть. Ранее аналогичные случаи происходили с играми по мотивам Властелина колец и Хоббита, которые также были удалены без предупреждения, но вернулись в Steam в 2020 году. По мнению автора PC Gamer, возможно, Lego: The Incredibles появится снова к выходу Incredibles 3 в 2028 году. В прошлом также удалялись игры с онлайн-режимом, такие как Lego Universe, Lego Minifigures Online и Lego 2K Drive, но о закрытии последней в этом году игрокам сообщили заранее."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/ow87x43UfLhj9G4EbyBbGZ-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-24T06:47:36.388662+00:00",
+    "category": "business",
+    "reason": "LEGO The Incredibles делистинговали из Steam прямо посреди распродажи со скидкой 95% — примечательный случай снятия игры с продажи.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-24T13:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-24T09:45:41.025371+03:00",
+    "updated_at": "2026-12-24T06:47:36.484320+00:00",
     "feedback": "auto"
   }
 ]

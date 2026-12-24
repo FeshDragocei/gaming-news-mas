@@ -8343,12 +8343,12 @@
     "approved_at": "2026-12-24T06:47:07.313003+00:00",
     "category": "update",
     "reason": "Свежий патч для Hollow Knight: Silksong с полными примечаниями к обновлению — заметное событие для очень массовой аудитории игры.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-24T17:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-24T09:45:41.025371+03:00",
-    "updated_at": "2026-12-24T09:50:26.218244+00:00",
+    "updated_at": "2026-12-24T14:16:05.967917+00:00",
     "feedback": "min interval: 4.8 min < 15"
   },
   {

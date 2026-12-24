@@ -8271,12 +8271,12 @@
     "approved_at": "2026-12-24T06:46:48.298445+00:00",
     "category": "update",
     "reason": "Анонс новой бесплатной экспансии Steelslayer для Silksong на следующий год — крупная новость для одной из самых ожидаемых игр инди-сегмента.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-24T11:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-24T09:45:41.025371+03:00",
-    "updated_at": "2026-12-24T06:47:36.424486+00:00",
+    "updated_at": "2026-12-24T08:16:09.145866+00:00",
     "feedback": "auto"
   },
   {
@@ -8421,6 +8421,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-24T10:31:13.795155+03:00",
     "updated_at": "2026-12-24T07:33:29.429720+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "0f348f98bfd5",
+      "title": "LEGO The Incredibles Disappears From The Switch eShop",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/lego-the-incredibles-disappears-from-the-switch-eshop",
+      "published_at": "Thu, 24 Dec 2026 04:30:00 GMT",
+      "snippet": "<p><strong>Uh oh.</strong></p><p>In some not-so-incredible news today, the superhero game <a href=\"https://www.nintendolife.com/games/nintendo-switch/lego_the_incredibles\">LEGO The Incredibles</a> has disappeared from the Switch eShop and other digital storefronts.</p><p>Normally developers provide ",
+      "image_url": "https://images.nintendolife.com/688ad093ec835/large.jpg"
+    },
+    "draft": {
+      "headline": "LEGO The Incredibles исчезла из eShop Nintendo Switch без предупреждения",
+      "body": "Игра LEGO The Incredibles была неожиданно удалена из цифрового магазина eShop Nintendo Switch и других платформ. Обычно разработчики заранее уведомляют о снятии игры, однако в данном случае не было никакого предупреждения. Причиной удаления могут быть вопросы лицензирования. Пользователи, уже купившие цифровую копию, смогут продолжать загрузку игры через eShop. Игра была выпущена на Switch в 2018 году и получила оценку 7 из 10. Это событие произошло на фоне недавнего удаления другой игры, Power Rangers: Battle for the Grid, что также связано с закрытием студии-разработчика."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/688ad093ec835/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/lego-the-incredibles-disappears-from-the-switch-eshop"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-24T08:16:33.418497+00:00",
+    "category": "business",
+    "reason": "Свежая новость индустрии: LEGO The Incredibles неожиданно сняли с цифровых магазинов прямо посреди новогодних распродаж, что важно для владельцев Switch и других платформ.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-24T15:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-24T11:16:09.162599+03:00",
+    "updated_at": "2026-12-24T08:16:33.447369+00:00",
     "feedback": "auto"
   }
 ]

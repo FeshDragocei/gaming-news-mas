@@ -1233,80 +1233,12 @@
       "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
       "rejected_at": "2026-12-24T08:46:14.922930+00:00",
       "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/"
+    },
+    {
+      "url": "https://dtf.ru/games/5493483-persona-4-revival-sobrala-dva-milliona-zhelayemykh-pokupok?from=rss",
+      "rejected_at": "2026-12-24T09:00:31.080245+00:00",
+      "reason": "article too short"
     }
   ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "9c1c927be635",
-        "title": "Nintendo reveals the first trailer from The Legend of Zelda movie",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/",
-        "published_at": "Tue, 22 Dec 2026 14:11:45 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/12/zelda-movie-1.jpg\" /> The film is set to release in April",
-        "image_url": null
-      },
-      "added_at": "2026-12-24T08:46:14.922930+00:00"
-    },
-    {
-      "candidate": {
-        "id": "35eeaaafe371",
-        "title": "Mass Effect 5 footage appears online, showing planned features",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/",
-        "published_at": "Tue, 22 Dec 2026 12:07:26 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2022/11/mass-effect-4-teaser.jpg\" /> Former BioWare animator showcases new combat features planned for cancelled Mass Effect Universe",
-        "image_url": null
-      },
-      "added_at": "2026-12-24T08:46:14.922930+00:00"
-    },
-    {
-      "candidate": {
-        "id": "29742465bb70",
-        "title": "NetEase live-service title Destiny: Rising to \"cease operations\" in February 2027",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027",
-        "published_at": "Tue, 22 Dec 2026 11:00:00 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/destiny-rising_V6LnbB9.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>NetEase's live-service mobile spin-off Destiny: Rising will \"cease operations\" on February 21, 2027.</p> <p><a href=\"https://www.gamesindustry.biz/netease-live-service-title-",
-        "image_url": "https://assetsio.gnwcdn.com/destiny-rising_V6LnbB9.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-24T08:46:14.922930+00:00"
-    },
-    {
-      "candidate": {
-        "id": "7a7aa5028f71",
-        "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
-        "published_at": "Tue, 22 Dec 2026 23:45:57 GMT",
-        "snippet": "Valve's cancellation of the next Steam Next Fest does not mean they are opening the door for third-parties to simply run their own, the store owner says.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt91768c3aee8ad175/69b1932cfd0e3ca077f3f689/Steam_Header.png?width=720&quality=80&disable=upscale"
-      },
-      "added_at": "2026-12-24T08:46:14.922930+00:00"
-    },
-    {
-      "candidate": {
-        "id": "449399dc7f6a",
-        "title": "Judge rules Sony has no obligation to pay tariff refunds back to customers",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
-        "published_at": "Tue, 22 Dec 2026 17:35:50 GMT",
-        "snippet": "A lawsuit that sought to force Sony to refund customers who paid tariff prices for PlayStation 5 consoles has been dismissed by a US judge.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltaf4636cf2bec4c65/6ac545181ba7959435dbc244/ps5profeatured.jpg?width=720&quality=80&disable=upscale"
-      },
-      "added_at": "2026-12-24T08:46:14.922930+00:00"
-    },
-    {
-      "candidate": {
-        "id": "ee6a755dd3c4",
-        "title": "Persona 4 Revival добавили в список желаемого два миллиона раз",
-        "source": "DTF",
-        "url": "https://dtf.ru/games/5493483-persona-4-revival-sobrala-dva-milliona-zhelayemykh-pokupok?from=rss",
-        "published_at": "Thu, 24 Dec 2026 11:17:42 +0300",
-        "snippet": "Релиз уже скоро. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/475b16ed-bbfa-5fdc-a911-0de28382db24/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/475b16ed-bbfa-5fdc-a911-0de28382db24/"
-      },
-      "added_at": "2026-12-24T08:46:14.922930+00:00"
-    }
-  ]
+  "backlog": []
 }

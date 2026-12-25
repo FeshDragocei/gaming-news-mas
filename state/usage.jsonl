@@ -1540,3 +1540,5 @@
 {"ts":"2026-12-25T08:57:32.703939+00:00","stage":"curator","model":"deepseek/deepseek-v4.1-flash-1017","input_tokens":9750,"output_tokens":1146,"cost_usd":0.000522}
 {"ts":"2026-12-25T09:01:20.918126+00:00","stage":"curator","model":"deepseek/deepseek-v4.1-flash-1017","input_tokens":9484,"output_tokens":8000,"cost_usd":0.001885}
 {"ts":"2026-12-25T09:01:33.169228+00:00","stage":"curator","model":"deepseek/deepseek-v4.1-flash-1017","input_tokens":9506,"output_tokens":2437,"cost_usd":0.000773}
+{"ts":"2026-12-25T09:46:07.911355+00:00","stage":"curator","model":"deepseek/deepseek-v4.1-flash-1017","input_tokens":10287,"output_tokens":8000,"cost_usd":0.001909}
+{"ts":"2026-12-25T09:46:21.877067+00:00","stage":"curator","model":"deepseek/deepseek-v4.1-flash-1017","input_tokens":10265,"output_tokens":1948,"cost_usd":0.000698}

@@ -1316,6 +1316,11 @@
       "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
       "rejected_at": "2026-12-25T13:31:19.282685+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
+      "rejected_at": "2026-12-25T14:16:06.356317+00:00",
+      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/"
     }
   ],
   "backlog": []

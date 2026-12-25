@@ -1185,23 +1185,14 @@
       "published_at": "2026-12-24T15:45:45.946898+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+    "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+    "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
+    "https://www.dexerto.com/gaming/steam-players-are-rejecting-lazy-and-soulless-generative-ai-games-study-finds-3439196/",
+    "https://insider-gaming.com/tarkov-arena-expansion-hub-coming/"
+  ],
   "rejected": [
-    {
-      "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
-      "rejected_at": "2026-12-23T10:31:17.892794+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/platinum-games-project-gg-suspended-development"
-    },
-    {
-      "url": "https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/",
-      "rejected_at": "2026-12-23T11:16:11.873921+00:00",
-      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/"
-    },
-    {
-      "url": "https://www.gamesradar.com/games/action/hollow-knight-silksongs-second-dlc-steelslayer-is-coming-next-year-and-it-includes-an-enemy-fans-have-been-waiting-9-years-for/",
-      "rejected_at": "2026-12-23T11:41:25.526499+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
       "rejected_at": "2026-12-24T06:00:39.575171+00:00",
@@ -1256,44 +1247,22 @@
       "url": "https://dtf.ru/games/5493483-persona-4-revival-sobrala-dva-milliona-zhelayemykh-pokupok?from=rss",
       "rejected_at": "2026-12-24T09:00:31.080245+00:00",
       "reason": "article too short"
+    },
+    {
+      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+      "rejected_at": "2026-12-25T06:00:37.147260+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo"
+    },
+    {
+      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+      "rejected_at": "2026-12-25T06:00:37.147260+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods"
+    },
+    {
+      "url": "https://dtf.ru/games/5493567-razrabotka-konsolnykh-versii-euro-truck-simulator-2?from=rss",
+      "rejected_at": "2026-12-25T06:00:37.147260+00:00",
+      "reason": "article too short"
     }
   ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "ae5ca95ec40f",
-        "title": "Авторы Euro Truck Simulator 2 и American Truck Simulator надеются выпустить консольные версии в 2027 году",
-        "source": "DTF",
-        "url": "https://dtf.ru/games/5493567-razrabotka-konsolnykh-versii-euro-truck-simulator-2?from=rss",
-        "published_at": "Thu, 24 Dec 2026 12:04:33 +0300",
-        "snippet": "Работа идёт. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/e56bc83a-d0c1-5b90-916a-60f8f2bfcd31/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/e56bc83a-d0c1-5b90-916a-60f8f2bfcd31/"
-      },
-      "added_at": "2026-12-24T09:45:41.657264+00:00"
-    },
-    {
-      "candidate": {
-        "id": "9a98c3316428",
-        "title": "Руководство Saber обсуждало возможность работы над Mass Effect",
-        "source": "DTF",
-        "url": "https://dtf.ru/gameindustry/5493620-saber-obshchayetsya-o-razrabotke-mass-effect?from=rss",
-        "published_at": "Thu, 24 Dec 2026 12:14:57 +0300",
-        "snippet": "Пыталась ли компания связаться с EA, неизвестно. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/f4cd18c3-5ec3-5be5-965e-bdf0c73b5ec2/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/f4cd18c3-5ec3-5be5-965e-bdf0c73b5ec2/"
-      },
-      "added_at": "2026-12-24T09:45:41.657264+00:00"
-    },
-    {
-      "candidate": {
-        "id": "1ed09806c1d6",
-        "title": "Rockstar reveals why GTA 6 players are stuck with the “worst” safe house after finishing the story",
-        "source": "Dexerto",
-        "url": "https://www.dexerto.com/gta/rockstar-reveals-why-gta-6-players-are-stuck-with-the-worst-safe-house-after-finishing-the-story-3439129/",
-        "published_at": "Wed, 23 Dec 2026 20:57:46 GMT",
-        "snippet": "Rockstar has explained why Jason and Lucia are stuck living in a controversial penthouse even after GTA 6 players beat the game and get the best ending.",
-        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/23/gta-6-ending-worst-safe-house.jpg?width=1080&quality=75&format=auto"
-      },
-      "added_at": "2026-12-24T09:45:41.657264+00:00"
-    }
-  ]
+  "backlog": []
 }

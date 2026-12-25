@@ -8494,5 +8494,185 @@
     "created_at": "2026-12-24T12:45:38.597992+03:00",
     "updated_at": "2026-12-24T15:45:45.951861+00:00",
     "feedback": "min interval: 0.0 min < 15"
+  },
+  {
+    "candidate": {
+      "id": "f72eed4c0bdb",
+      "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+      "published_at": "Thu, 24 Dec 2026 21:55:31 +0000",
+      "snippet": "The ambitious remake of the classic RPG might now actually come out within our lifetimes.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "CEO Saber объяснил пятилетнюю паузу вокруг ремейка KOTOR: проект был слишком велик для Aspyr",
+      "body": "В 2022 году, по данным Bloomberg, руководство Aspyr осталось недовольно демо ремейка Knights of the Old Republic и отложило игру на неопределённый срок. Позже проект передали Mad Head Studios, ныне Saber Serbia. Генеральный директор Saber, Мэтт Карч, заявил, что ремейк «был слишком большим для их внутренних возможностей» и Aspyr «упёрлась в стену». Mad Head выбрали благодаря увлечённости Star Wars и удобному расположению. Карч также отметил, что игра является «самым большим ремейком» и самой дорогой в истории Saber. На данный момент дата выхода не объявлена, а Стив Эллисон из Saber сказал, что надеется на 2028 год."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-25T06:02:09.074483+00:00",
+    "category": "release",
+    "reason": "Saber наконец объяснила пятилетнюю паузу вокруг ремейка KOTOR; проект по-прежнему важен для индустрии и фанатов.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-25T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-25T09:00:32.082132+03:00",
+    "updated_at": "2026-12-25T06:03:40.182058+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "068950fb555e",
+      "title": "Fortnite players get another $48 million in refunds from the US government",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+      "published_at": "Thu, 24 Dec 2026 19:33:04 +0000",
+      "snippet": "The payout is the latest round of refunds to emerge from Epic's settlement with the FTC over COPPA violations and \"dark patterns.\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/wovx5y8i2dkyKRYRYwnggZ-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "FTC разослала более $48 млн игрокам Fortnite в США в рамках соглашения с Epic Games",
+      "body": "Федеральная торговая комиссия США (FTC) разослала более $48 млн (669 977 выплат) игрокам Fortnite в США. Это очередной раунд возвратов по соглашению с Epic Games, достигнутому в декабре 2022 года. Возвраты связаны с обвинениями в навязывании покупок, осуществлении покупок детьми без ведома родителей и блокировке аккаунтов пользователей, оспоривших платежи. В рамках соглашения Epic согласилась выплатить в общей сложности $520 млн, из которых $275 млн составил штраф за нарушение Закона о защите конфиденциальности детей в интернете (COPPA), а $245 млн предназначены для компенсаций игрокам. Предыдущие раунды возвратов в декабре 2024 и июне 2025 годов составили более $183 млн, что в сумме дает $231 млн выплаченных компенсаций. Прием заявок на возврат закрылся 9 июля 2025 года, и выплаты доступны только для игроков из США. Некоторые игроки все еще ожидают свои выплаты, и неизвестно, будет ли еще один раунд возвратов."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/wovx5y8i2dkyKRYRYwnggZ-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-25T06:02:49.363741+00:00",
+    "category": "business",
+    "reason": "Epic выплачивает ещё $48 млн компенсаций по делу FTC — заметное юридическое и финансовое последствие для Fortnite.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-25T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-25T09:00:32.082132+03:00",
+    "updated_at": "2026-12-25T06:03:40.203006+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "47062ab48d6a",
+      "title": "Activision Shares Statement As Call Of Duty Struggles Against Tough Competition",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
+      "published_at": "Thu, 24 Dec 2026 10:45:00 GMT",
+      "snippet": "<p><strong>I COD believe it.</strong></p><p>Recent figures from analytics company <a href=\"https://www.circana.com/post/top-10-video-games\">Circana</a> reveal that <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/call-of-duty-modern-warfare-4\">Call of Duty: Modern Warfare 4</a> is curre",
+      "image_url": "https://images.nintendolife.com/c941a9e5781ec/large.jpg"
+    },
+    "draft": {
+      "headline": "Activision комментирует слабые продажи Call of Duty на фоне конкуренции",
+      "body": "По данным аналитической компании Circana, игра Call of Duty: Modern Warfare 4 занимает лишь пятое место среди самых продаваемых игр 2026 года, уступая таким проектам, как GTA 6 и NBA 2K27. Ранее франшиза Call of Duty стабильно занимала первые позиции в продажах с 2009 по 2024 год, однако снижение интереса к серии и неудачные релизы, такие как Modern Warfare 3 и Black Ops 7, негативно сказались на её успехе. Несмотря на это, Activision заявляет, что Modern Warfare 4 демонстрирует рост по сравнению с предыдущими годами и остается их наиболее высоко оцененным проектом за последнее десятилетие. Компания также анонсировала значительное обновление контента для игры в ближайшем будущем."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/c941a9e5781ec/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-25T06:03:00.622555+00:00",
+    "category": "business",
+    "reason": "Activision публично комментирует слабые показатели Call of Duty на фоне конкуренции — важный сигнал для крупнейшей франшизы.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-25T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-25T09:00:32.082132+03:00",
+    "updated_at": "2026-12-25T06:03:40.223830+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "6370a3624cb7",
+      "title": "Steam players are rejecting “lazy” and “soulless” generative AI games, study finds",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/gaming/steam-players-are-rejecting-lazy-and-soulless-generative-ai-games-study-finds-3439196/",
+      "published_at": "Thu, 24 Dec 2026 16:23:23 GMT",
+      "snippet": "A Steam review study found that over half of reviews mentioning generative AI are negative, with players thinking of it as “lazy” and “soulless.”",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/07/08/Steam-thrives-because-of-backlogs-claims-analyst-.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "Исследование: Игроки Steam негативно относятся к играм с генеративным ИИ",
+      "body": "Исследование, проведенное Университетом Нортестера, проанализировало более полумиллиона отзывов на Steam и выявило, что игры с раскрытым использованием генеративного ИИ имеют долю рекомендаций 68,4%, в то время как у игр с процедурной генерацией этот показатель составляет 86,3%. 63,7% отзывов, в которых упоминается генеративный ИИ, были негативными. Игроки жалуются на «ленивое» и «бездушное» качество контента, отмечая проблемы, такие как лишние пальцы и неестественные голоса. Некоторые рецензенты выражают негативные оценки на этических основаниях, несмотря на положительное восприятие игры. Исследование не установило, что использование ИИ является единственной причиной низких оценок, однако разработчикам рекомендуется сосредоточиться на том, что ИИ может предложить игрокам, а не на снижении затрат на производство."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/07/08/Steam-thrives-because-of-backlogs-claims-analyst-.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/gaming/steam-players-are-rejecting-lazy-and-soulless-generative-ai-games-study-finds-3439196/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-25T06:03:23.014110+00:00",
+    "category": "other",
+    "reason": "Исследование показывает, что игроки в Steam в основном негативно относятся к генеративному ИИ — заметный тренд для индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-25T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-25T09:00:32.082132+03:00",
+    "updated_at": "2026-12-25T06:03:40.288485+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "0892c872d0e7",
+      "title": "Escape from Tarkov: Arena is Getting Its Own Expansion Hub",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/tarkov-arena-expansion-hub-coming/",
+      "published_at": "Thu, 24 Dec 2026 22:28:16 +0000",
+      "snippet": "<p>In a few days, Escape from Tarkov: Arena is getting an expansion hub, allowing you to spend TarCoins in exchange for various items.</p> <p>The post <a href=\"https://insider-gaming.com/tarkov-arena-expansion-hub-coming/\">Escape from Tarkov: Arena is Getting Its Own Expansion Hub</a> appeared first",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Escape from Tarkov: Arena получит собственный Expansion Hub с обновлением 0.7.0",
+      "body": "26 декабря с выходом патча 0.7.0 в Escape from Tarkov: Arena появится собственный Expansion Hub, где игроки смогут тратить TarCoins. Баланс TarCoins будет общим для Arena и Escape from Tarkov. В новом хабе до 11 января будут доступны наборы одежды из прошлых сезонов, а также наборы боевого пропуска, тактические карты и battle points. Наборы одежды также можно будет получить в Escape from Tarkov через Ref Specials. Это обновление расширяет возможности игроков и предоставляет доступ к контенту, который они могли пропустить ранее."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/Wallpaper_shoulder-by-shoulder_3840x2160_BSG_EFT-scaled.jpg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/tarkov-arena-expansion-hub-coming/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-25T06:03:40.145869+00:00",
+    "category": "update",
+    "reason": "Escape from Tarkov: Arena получит собственный хаб расширения с тратой TarCoins — ощутимое обновление для активной аудитории игры.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-25T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-25T09:00:32.082132+03:00",
+    "updated_at": "2026-12-25T06:03:40.309280+00:00",
+    "feedback": "auto"
   }
 ]

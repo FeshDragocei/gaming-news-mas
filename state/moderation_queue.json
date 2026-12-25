@@ -8523,12 +8523,12 @@
     "approved_at": "2026-12-25T06:02:09.074483+00:00",
     "category": "release",
     "reason": "Saber наконец объяснила пятилетнюю паузу вокруг ремейка KOTOR; проект по-прежнему важен для индустрии и фанатов.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-25T09:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-25T09:00:32.082132+03:00",
-    "updated_at": "2026-12-25T06:03:40.182058+00:00",
+    "updated_at": "2026-12-25T06:45:26.142695+00:00",
     "feedback": "auto"
   },
   {
@@ -8673,6 +8673,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-25T09:00:32.082132+03:00",
     "updated_at": "2026-12-25T06:03:40.309280+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "938f99cf0c41",
+      "title": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
+      "published_at": "Thu, 24 Dec 2026 13:45:00 GMT",
+      "snippet": "<p><strong>Like the old days?</strong></p><p>A new gameplay video for <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/tomb-raider-legacy-of-atlantis\">Tomb Raider: Legacy of Atlantis</a> has been getting mixed reception from viewers ahead of the game's expected release on <strong>12th F",
+      "image_url": "https://images.nintendolife.com/e918631adbcdf/large.jpg"
+    },
+    "draft": {
+      "headline": "Показан новый геймплей Tomb Raider: Legacy of Atlantis, релиз 12 февраля 2027",
+      "body": "Вышел новый геймплей Tomb Raider: Legacy of Atlantis, релиз которого ожидается 12 февраля 2027 года. Видео опубликовано Game Informer и демонстрирует локацию в Греции, где показаны элементы исследования и боёвка ближе к концу. Реакция зрителей на геймплей смешанная: многие отмечают слабую анимацию и сильное размытие движения, а издание Push Square охарактеризовало ИИ врагов как «braindead». Следует отметить, что геймплей был записан минимум пару месяцев назад, и некоторые недостатки могли быть исправлены. Игра является пересказом оригинальной Tomb Raider, плавание под водой напоминает игры Core Design 90-х годов, а боевая система делает акцент на агрессивный бой с минимумом стрельбы из укрытий. Автор надеется, что игра оправдает ещё одно возрождение серии до выхода Catalyst в 2028 году."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/e918631adbcdf/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-25T06:46:06.298561+00:00",
+    "category": "release",
+    "reason": "Показан новый геймплей Tomb Raider: Legacy of Atlantis — крупная франшиза с релизом 12 февраля, реакция аудитории уже обсуждается.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-25T12:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-25T09:45:26.165531+03:00",
+    "updated_at": "2026-12-25T06:47:12.948546+00:00",
     "feedback": "auto"
   }
 ]

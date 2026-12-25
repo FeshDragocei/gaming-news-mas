@@ -246,7 +246,8 @@
     "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-lets-you-tone-down-chadleys-ai-helper-after-players-told-the-devs-she-was-too-much-some-prefer-minimal-guidance/",
     "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
     "https://dtf.ru/games/5494760-simulyator-srednevekovogo-vracha-ekshen-o-bogatyryah-i-vizualnaya-novella-ot-narrativnogo-direktora-atomic-heart-chto-pokazali-na-zimnem-shou-nashy-igry-2026?from=rss",
-    "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool"
+    "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
+    "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements"
   ],
   "published": [
     {
@@ -1228,11 +1229,13 @@
     {
       "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
       "published_at": "2026-12-25T13:31:15.865183+00:00"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
+      "published_at": "2026-12-25T15:45:40.288072+00:00"
     }
   ],
-  "approved_urls": [
-    "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements"
-  ],
+  "approved_urls": [],
   "rejected": [
     {
       "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",

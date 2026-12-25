@@ -8703,12 +8703,12 @@
     "approved_at": "2026-12-25T06:46:06.298561+00:00",
     "category": "release",
     "reason": "Показан новый геймплей Tomb Raider: Legacy of Atlantis — крупная франшиза с релизом 12 февраля, реакция аудитории уже обсуждается.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-25T16:31:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-25T09:45:26.165531+03:00",
-    "updated_at": "2026-12-25T10:31:17.572973+00:00",
+    "updated_at": "2026-12-25T13:31:15.870420+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {

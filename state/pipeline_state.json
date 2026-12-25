@@ -241,7 +241,8 @@
     "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
     "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
     "https://www.dexerto.com/gaming/steam-players-are-rejecting-lazy-and-soulless-generative-ai-games-study-finds-3439196/",
-    "https://insider-gaming.com/tarkov-arena-expansion-hub-coming/"
+    "https://insider-gaming.com/tarkov-arena-expansion-hub-coming/",
+    "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition"
   ],
   "published": [
     {
@@ -1203,10 +1204,13 @@
     {
       "url": "https://insider-gaming.com/tarkov-arena-expansion-hub-coming/",
       "published_at": "2026-12-25T09:45:34.445819+00:00"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
+      "published_at": "2026-12-25T10:31:17.549560+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
     "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
     "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-lets-you-tone-down-chadleys-ai-helper-after-players-told-the-devs-she-was-too-much-some-prefer-minimal-guidance/",
     "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
@@ -1274,18 +1278,5 @@
       "reason": "article error: HTTP 403 for https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success"
     }
   ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "a156e2a66f4f",
-        "title": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
-        "published_at": "Thu, 24 Dec 2026 15:00:00 GMT",
-        "snippet": "<p><strong>Rhythm Heaven Groove is back on top.</strong></p><p><a href=\"https://www.famitsu.com/article/202612/98457\">Famitsu</a> has published the latest boxed charts for Japan, and with <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/professor-layton-and-the-new-world-of-steam\">Profe",
-        "image_url": "https://images.nintendolife.com/d0d5f411c62a2/large.jpg"
-      },
-      "added_at": "2026-12-25T09:45:38.213083+00:00"
-    }
-  ]
+  "backlog": []
 }

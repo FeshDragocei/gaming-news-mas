@@ -8818,5 +8818,41 @@
     "created_at": "2026-12-25T10:31:26.494655+03:00",
     "updated_at": "2026-12-25T13:03:07.369515+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "7a7aa5028f71",
+      "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
+      "source": "Game Developer",
+      "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
+      "published_at": "Tue, 22 Dec 2026 23:45:57 GMT",
+      "snippet": "Valve's cancellation of the next Steam Next Fest does not mean they are opening the door for third-parties to simply run their own, the store owner says.",
+      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt91768c3aee8ad175/69b1932cfd0e3ca077f3f689/Steam_Header.png?width=720&quality=80&disable=upscale"
+    },
+    "draft": {
+      "headline": "Valve ужесточает правила для сторонних событий в Steam после отмены Next Fest",
+      "body": "Компания Valve сообщила о том, что не будет одобрять заявки на проведение сторонних мероприятий в Steam, которые могли бы заменить отменённый Next Fest, запланированный на февраль 2027 года. Это решение связано с тем, что такие события сталкиваются с теми же проблемами, что и отменённый фестиваль, включая перегрузку системы подачи заявок. Valve также уточнила, что новые правила направлены на улучшение опыта разработчиков и пользователей, требуя от сторонних мероприятий более четкой тематики для лучшей категоризации и отображения на платформе. Как эти изменения повлияют на видимость инди-игр, пока неясно."
+    },
+    "image": {
+      "url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt91768c3aee8ad175/69b1932cfd0e3ca077f3f689/Steam_Header.png?disable=upscale&width=1200&height=630&fit=crop",
+      "source": "og",
+      "attribution": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-25T15:00:52.548206+00:00",
+    "category": "business",
+    "reason": "Valve ужесточает правила проведения сторонних событий в Steam и не разрешает заменять отменённый Next Fest — это напрямую бьёт по видимости инди-игр и планам сотен студий. Платформенное решение с широким охватом, а не разовая новость про одну игру.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-25T18:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-25T18:00:26.974347+03:00",
+    "updated_at": "2026-12-25T15:00:52.584682+00:00",
+    "feedback": "auto"
   }
 ]

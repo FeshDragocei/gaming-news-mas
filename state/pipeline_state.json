@@ -238,7 +238,8 @@
     "https://www.nintendolife.com/news/2026/12/lego-the-incredibles-disappears-from-the-switch-eshop",
     "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-latest-update-is-now-live-here-are-the-full-patch-notes",
     "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
-    "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/"
+    "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+    "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/"
   ],
   "published": [
     {
@@ -1188,26 +1189,22 @@
     {
       "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
       "published_at": "2026-12-25T06:45:26.136884+00:00"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+      "published_at": "2026-12-25T07:31:26.458243+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
     "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
     "https://www.dexerto.com/gaming/steam-players-are-rejecting-lazy-and-soulless-generative-ai-games-study-finds-3439196/",
     "https://insider-gaming.com/tarkov-arena-expansion-hub-coming/",
-    "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool"
+    "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
+    "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-lets-you-tone-down-chadleys-ai-helper-after-players-told-the-devs-she-was-too-much-some-prefer-minimal-guidance/",
+    "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
+    "https://dtf.ru/games/5494760-simulyator-srednevekovogo-vracha-ekshen-o-bogatyryah-i-vizualnaya-novella-ot-narrativnogo-direktora-atomic-heart-chto-pokazali-na-zimnem-shou-nashy-igry-2026?from=rss"
   ],
   "rejected": [
-    {
-      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
-      "rejected_at": "2026-12-24T07:31:18.418088+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance"
-    },
-    {
-      "url": "https://dtf.ru/gameindustry/5493305-activision-prokommentirovala-prodazhi-modern-warfare-4?from=rss",
-      "rejected_at": "2026-12-24T07:31:18.418088+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
       "rejected_at": "2026-12-24T08:46:14.922930+00:00",
@@ -1252,81 +1249,14 @@
       "url": "https://www.polygon.com/prison-of-husks-fyi/",
       "rejected_at": "2026-12-25T06:45:29.967499+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
+      "rejected_at": "2026-12-25T07:31:30.504848+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
-    {
-      "candidate": {
-        "id": "4948fa274d3c",
-        "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
-        "published_at": "Thu, 24 Dec 2026 22:17:16 +0000",
-        "snippet": "What could possibly go wrong?",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/qprKfUiH7Z4kCRzH9MV8tT-1920-80.jpg"
-      },
-      "added_at": "2026-12-25T06:45:29.967499+00:00"
-    },
-    {
-      "candidate": {
-        "id": "90225cd0d364",
-        "title": "Симулятор средневекового врача, экшен о богатырях и визуальная новелла от нарративного директора Atomic Heart: что показали на зимнем шоу «Нашы Игры 2026»",
-        "source": "DTF",
-        "url": "https://dtf.ru/games/5494760-simulyator-srednevekovogo-vracha-ekshen-o-bogatyryah-i-vizualnaya-novella-ot-narrativnogo-direktora-atomic-heart-chto-pokazali-na-zimnem-shou-nashy-igry-2026?from=rss",
-        "published_at": "Fri, 25 Dec 2026 01:37:02 +0300",
-        "snippet": "«„Нашей“ игрой года» назвали Active Matter. <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/39eacf82-4a20-5aac-bb27-b2eca4951600/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/39eacf82-4a20-5aac-bb27-b2eca4951600/"
-      },
-      "added_at": "2026-12-25T06:45:29.967499+00:00"
-    },
-    {
-      "candidate": {
-        "id": "47bf89a19ef1",
-        "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
-        "published_at": "Thu, 24 Dec 2026 12:41:10 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/capcom-q1.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games.</p",
-        "image_url": "https://assetsio.gnwcdn.com/capcom-q1.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-25T06:45:29.967499+00:00"
-    },
-    {
-      "candidate": {
-        "id": "d9f262f277a8",
-        "title": "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
-        "source": "Polygon",
-        "url": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
-        "published_at": "Fri, 25 Dec 2026 00:30:17 GMT",
-        "snippet": "Leon Kennedy's past heroics posed a challenge for Capcom's team as it went to work on Resident Evil: Requiem.",
-        "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/resident-evil-requiem-mods.jpg"
-      },
-      "added_at": "2026-12-25T06:45:29.967499+00:00"
-    },
-    {
-      "candidate": {
-        "id": "4ba213cf90bb",
-        "title": "Final Fantasy 7 Revelation lets you tone down MAI after players told the devs she was too much",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-lets-you-tone-down-chadleys-ai-helper-after-players-told-the-devs-she-was-too-much-some-prefer-minimal-guidance/",
-        "published_at": "Thu, 24 Dec 2026 22:00:00 +0000",
-        "snippet": "Gamescom 2026 was an illuminating experience",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/QqgtkTtNVufqG4gL5L9mKc-1920-80.jpg"
-      },
-      "added_at": "2026-12-25T06:45:29.967499+00:00"
-    },
-    {
-      "candidate": {
-        "id": "a156e2a66f4f",
-        "title": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
-        "published_at": "Thu, 24 Dec 2026 15:00:00 GMT",
-        "snippet": "<p><strong>Rhythm Heaven Groove is back on top.</strong></p><p><a href=\"https://www.famitsu.com/article/202612/98457\">Famitsu</a> has published the latest boxed charts for Japan, and with <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/professor-layton-and-the-new-world-of-steam\">Profe",
-        "image_url": "https://images.nintendolife.com/d0d5f411c62a2/large.jpg"
-      },
-      "added_at": "2026-12-25T06:45:29.967499+00:00"
-    },
     {
       "candidate": {
         "id": "f0cad14627cc",
@@ -1337,79 +1267,7 @@
         "snippet": "Мрачно, но с новогодней атмосферой. <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/117883df-3f2e-5149-9ede-e343a89fa923/-/resize/1300/\" width=\"1280\" />",
         "image_url": null
       },
-      "added_at": "2026-12-25T06:45:29.967499+00:00"
-    },
-    {
-      "candidate": {
-        "id": "d5b57d22ae52",
-        "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
-        "published_at": "Thu, 24 Dec 2026 22:02:10 +0000",
-        "snippet": "That sounds like a challenge.",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/YSjyPZL7dv2CCF7otEJNSQ-1920-80.jpg"
-      },
-      "added_at": "2026-12-25T06:45:29.967499+00:00"
-    },
-    {
-      "candidate": {
-        "id": "e7541a889438",
-        "title": "Of all the GTA 6 details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites/",
-        "published_at": "Thu, 24 Dec 2026 19:00:00 +0000",
-        "snippet": "\"You can do this thing with dog s***\"",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/2DieKQqcS5yobuLfWXm93e-1920-80.jpg"
-      },
-      "added_at": "2026-12-25T06:45:29.967499+00:00"
-    },
-    {
-      "candidate": {
-        "id": "1af8a3eaefb7",
-        "title": "Invincible VS developer isn't worried about all the great tag-team fighting games out there",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/fighting/invincible-vs-developer-isnt-worried-about-all-the-great-tag-team-fighting-games-out-there-i-love-fighting-games-so-the-more-the-merrier/",
-        "published_at": "Thu, 24 Dec 2026 21:00:00 +0000",
-        "snippet": "Year in Review 2026 | Producer Mike Willette believes in empowering your team and bringing \"something new to the table\"",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/9U6wwgh69jZ5gviLwBWYzU-1920-80.jpg"
-      },
-      "added_at": "2026-12-25T06:45:29.967499+00:00"
-    },
-    {
-      "candidate": {
-        "id": "c9755e9027c6",
-        "title": "GTA San Andreas technical director: \"We were just trying to stay ahead of the pack\"",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/grand-theft-auto/quote-of-the-day-from-gta-san-andreas-technical-director-we-were-just-trying-to-stay-ahead-of-the-pack/",
-        "published_at": "Thu, 24 Dec 2026 18:00:00 +0000",
-        "snippet": "Obbe Vermeij doesn't think Rockstar was an industry leader in the early '00s",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/JztZWsGXcwVZkUnRMdgT2V-1920-80.jpg"
-      },
-      "added_at": "2026-12-25T06:45:29.967499+00:00"
-    },
-    {
-      "candidate": {
-        "id": "d1c1b4eca7f0",
-        "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
-        "published_at": "Thu, 24 Dec 2026 15:34:00 GMT",
-        "snippet": "From Wordle to Connections to Crossplay, the New York Times has made brain games a part of their media business.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blta120712b4d060815/6b257f2abcb6ea62faeb12b7/12_15_B_Crossplay.png?width=720&quality=80&disable=upscale"
-      },
-      "added_at": "2026-12-25T06:45:29.967499+00:00"
-    },
-    {
-      "candidate": {
-        "id": "ce8a29bc5b9e",
-        "title": "John and Brenda Romero on the games industry crisis | Best of 2026",
-        "source": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
-        "published_at": "Thu, 24 Dec 2026 13:17:00 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/Brenda-and-John-Romero.jpeg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><em>GamesIndustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the si",
-        "image_url": "https://assetsio.gnwcdn.com/Brenda-and-John-Romero.jpeg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-25T06:45:29.967499+00:00"
+      "added_at": "2026-12-25T07:31:30.504848+00:00"
     }
   ]
 }

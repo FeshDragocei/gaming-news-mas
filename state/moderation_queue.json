@@ -8559,12 +8559,12 @@
     "approved_at": "2026-12-25T06:02:49.363741+00:00",
     "category": "business",
     "reason": "Epic выплачивает ещё $48 млн компенсаций по делу FTC — заметное юридическое и финансовое последствие для Fortnite.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-25T09:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-25T09:00:32.082132+03:00",
-    "updated_at": "2026-12-25T06:03:40.203006+00:00",
+    "updated_at": "2026-12-25T07:31:26.462878+00:00",
     "feedback": "auto"
   },
   {
@@ -8597,11 +8597,11 @@
     "reason": "Activision публично комментирует слабые показатели Call of Duty на фоне конкуренции — важный сигнал для крупнейшей франшизы.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-25T10:31:00+03:00",
+    "scheduled_at": "2026-12-25T13:31:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-25T09:00:32.082132+03:00",
-    "updated_at": "2026-12-25T06:03:40.223830+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-25T07:31:26.479503+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {
@@ -8709,6 +8709,114 @@
     "human_rewrites": 0,
     "created_at": "2026-12-25T09:45:26.165531+03:00",
     "updated_at": "2026-12-25T06:47:12.948546+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "4ba213cf90bb",
+      "title": "Final Fantasy 7 Revelation lets you tone down MAI after players told the devs she was too much",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-lets-you-tone-down-chadleys-ai-helper-after-players-told-the-devs-she-was-too-much-some-prefer-minimal-guidance/",
+      "published_at": "Thu, 24 Dec 2026 22:00:00 +0000",
+      "snippet": "Gamescom 2026 was an illuminating experience",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/QqgtkTtNVufqG4gL5L9mKc-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Final Fantasy 7 Revelation добавит настройки для ИИ-помощника MAI по отзывам игроков",
+      "body": "В Final Fantasy 7 Revelation разработчики учли отзывы игроков, полученные на демо-версии игры на Gamescom 2026. Игроки отметили, что ИИ-помощник MAI слишком часто вмешивался в геймплей, что вызывало дискомфорт. В ответ на это в игре будут добавлены опции настройки частоты подсказок и объема информации о новом контенте. Режиссер игры Наоки Хамагучи заявил, что основная роль MAI как помощника не изменилась, но теперь игроки смогут выбирать, как именно взаимодействовать с ней. Игра выйдет 8 апреля, и изменения в поведении MAI должны улучшить игровой опыт."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/QqgtkTtNVufqG4gL5L9mKc-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-lets-you-tone-down-chadleys-ai-helper-after-players-told-the-devs-she-was-too-much-some-prefer-minimal-guidance/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-25T07:32:06.159691+00:00",
+    "category": "update",
+    "reason": "Обновление Final Fantasy 7 Revelation добавляет настройку ИИ-помощника MAI в ответ на жалобы игроков — заметное изменение для аудитории крупной RPG.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-25T14:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-25T10:31:26.494655+03:00",
+    "updated_at": "2026-12-25T07:33:31.811737+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "d9f262f277a8",
+      "title": "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
+      "published_at": "Fri, 25 Dec 2026 00:30:17 GMT",
+      "snippet": "Leon Kennedy's past heroics posed a challenge for Capcom's team as it went to work on Resident Evil: Requiem.",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/resident-evil-requiem-mods.jpg"
+    },
+    "draft": {
+      "headline": "Capcom объединяет хоррор и экшен в Resident Evil: Requiem с помощью двух протагонистов",
+      "body": "Разработчики Capcom решили совместить элементы хоррора и экшена в игре Resident Evil: Requiem. Леон Кеннеди и Раккун-Сити играют важную роль в сюжете, однако, чтобы усилить атмосферу страха, был введен новый персонаж — Грейс, созданный специально для этого. Как отметил продюсер Масато Кумазава, команда не считала, что фанаты хотят видеть испуганного Леона, поэтому его сильные стороны были показаны через восприятие Грейс. Это позволило сохранить привлекательность Леона, одновременно добавив элементы ужаса. Игра была номинирована на The Game Awards 2026 в категориях Game of the Year, Best Game Direction, Best Narrative и Best Action/Adventure, но не получила ни одной награды."
+    },
+    "image": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/resident-evil-requiem-mods.jpg?w=1600&h=900&fit=crop",
+      "source": "og",
+      "attribution": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-25T07:32:25.400335+00:00",
+    "category": "other",
+    "reason": "Capcom раскрывает подход к образу Леона в Resident Evil: Requiem — детали одной из самых ожидаемых игр франшизы.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-25T15:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-25T10:31:26.494655+03:00",
+    "updated_at": "2026-12-25T07:33:31.827751+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "90225cd0d364",
+      "title": "Симулятор средневекового врача, экшен о богатырях и визуальная новелла от нарративного директора Atomic Heart: что показали на зимнем шоу «Нашы Игры 2026»",
+      "source": "DTF",
+      "url": "https://dtf.ru/games/5494760-simulyator-srednevekovogo-vracha-ekshen-o-bogatyryah-i-vizualnaya-novella-ot-narrativnogo-direktora-atomic-heart-chto-pokazali-na-zimnem-shou-nashy-igry-2026?from=rss",
+      "published_at": "Fri, 25 Dec 2026 01:37:02 +0300",
+      "snippet": "«„Нашей“ игрой года» назвали Active Matter. <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/39eacf82-4a20-5aac-bb27-b2eca4951600/-/resize/1300/\" width=\"1280\" />",
+      "image_url": "https://leonardo.osnova.io/39eacf82-4a20-5aac-bb27-b2eca4951600/"
+    },
+    "draft": {
+      "headline": "Итоги зимнего шоу «Нашы Игры 2026»: анонсы и игра года Active Matter",
+      "body": "24 декабря Дарья Островская и Виталий Казунов провели новогоднюю трансляцию «Нашы Игры 2026», на которой объявили, что «Нашей» игрой года стала Active Matter. В рамках шоу были представлены трейлеры различных игр, включая симулятор средневекового врача, релиз которого запланирован на 10 марта 2027 года, и кооперативный хоррор, действие которого разворачивается в Антарктиде, с выходом 20 января 2027 года. Также анонсирована игра «Война миров: Сибирь», релиз которой ожидается в 2027 году. В ходе трансляции был объявлен топ-5 игр 2026 года, составленный по зрительскому голосованию."
+    },
+    "image": {
+      "url": "https://api.dtf.ru/v2.9/cover/fb/c/5494760/1798183982/cover.jpg",
+      "source": "og",
+      "attribution": "https://dtf.ru/games/5494760-simulyator-srednevekovogo-vracha-ekshen-o-bogatyryah-i-vizualnaya-novella-ot-narrativnogo-direktora-atomic-heart-chto-pokazali-na-zimnem-shou-nashy-igry-2026?from=rss"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-25T07:33:31.782022+00:00",
+    "category": "other",
+    "reason": "Итоги зимнего шоу «Нашы Игры 2026» с объявлением игры года Active Matter — актуально для русскоязычной аудитории канала.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-25T15:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-25T10:31:26.494655+03:00",
+    "updated_at": "2026-12-25T07:33:31.843338+00:00",
     "feedback": "auto"
   }
 ]

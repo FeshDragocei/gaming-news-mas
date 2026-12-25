@@ -244,7 +244,8 @@
     "https://insider-gaming.com/tarkov-arena-expansion-hub-coming/",
     "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
     "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-lets-you-tone-down-chadleys-ai-helper-after-players-told-the-devs-she-was-too-much-some-prefer-minimal-guidance/",
-    "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/"
+    "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
+    "https://dtf.ru/games/5494760-simulyator-srednevekovogo-vracha-ekshen-o-bogatyryah-i-vizualnaya-novella-ot-narrativnogo-direktora-atomic-heart-chto-pokazali-na-zimnem-shou-nashy-igry-2026?from=rss"
   ],
   "published": [
     {
@@ -1218,11 +1219,14 @@
     {
       "url": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
       "published_at": "2026-12-25T12:45:32.976852+00:00"
+    },
+    {
+      "url": "https://dtf.ru/games/5494760-simulyator-srednevekovogo-vracha-ekshen-o-bogatyryah-i-vizualnaya-novella-ot-narrativnogo-direktora-atomic-heart-chto-pokazali-na-zimnem-shou-nashy-igry-2026?from=rss",
+      "published_at": "2026-12-25T13:03:07.362925+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
-    "https://dtf.ru/games/5494760-simulyator-srednevekovogo-vracha-ekshen-o-bogatyryah-i-vizualnaya-novella-ot-narrativnogo-direktora-atomic-heart-chto-pokazali-na-zimnem-shou-nashy-igry-2026?from=rss"
+    "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool"
   ],
   "rejected": [
     {
@@ -1306,66 +1310,5 @@
       "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/"
     }
   ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "665505d0c393",
-        "title": "BioShock Creator Was Asked About Things He’d Fix In Remake, But He’s Not Very Involved",
-        "source": "GameSpot",
-        "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
-        "published_at": "Mon, 21 Dec 2026 19:52:50 +0000",
-        "snippet": "<p class=\"wp-block-paragraph\">A BioShock remake was <a href=\"https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/\">announced at The Game Awards</a>, and one of the questions people had was if the franchise's creator, Ken Levine, is involved. </p> <p class=\"",
-        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/bioshockremake.png?w=300"
-      },
-      "added_at": "2026-12-25T12:45:36.820714+00:00"
-    },
-    {
-      "candidate": {
-        "id": "972e4b5b3b68",
-        "title": "007 First Light sequel announced in conjunction with Amazon MGM",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
-        "published_at": "Fri, 18 Dec 2026 19:30:00 GMT",
-        "snippet": "A sequel to the 2026 title has already been announced, developed by IO Interactive in cooperation with Amazon MGM.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltd76e7ed3de3b8f61/6a214566205cd54cfb80721b/First_Light_Header.png?width=720&quality=80&disable=upscale"
-      },
-      "added_at": "2026-12-25T12:45:36.820714+00:00"
-    },
-    {
-      "candidate": {
-        "id": "7a7aa5028f71",
-        "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
-        "published_at": "Tue, 22 Dec 2026 23:45:57 GMT",
-        "snippet": "Valve's cancellation of the next Steam Next Fest does not mean they are opening the door for third-parties to simply run their own, the store owner says.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt91768c3aee8ad175/69b1932cfd0e3ca077f3f689/Steam_Header.png?width=720&quality=80&disable=upscale"
-      },
-      "added_at": "2026-12-25T12:45:36.820714+00:00"
-    },
-    {
-      "candidate": {
-        "id": "449399dc7f6a",
-        "title": "Judge rules Sony has no obligation to pay tariff refunds back to customers",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
-        "published_at": "Tue, 22 Dec 2026 17:35:50 GMT",
-        "snippet": "A lawsuit that sought to force Sony to refund customers who paid tariff prices for PlayStation 5 consoles has been dismissed by a US judge.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltaf4636cf2bec4c65/6ac545181ba7959435dbc244/ps5profeatured.jpg?width=720&quality=80&disable=upscale"
-      },
-      "added_at": "2026-12-25T12:45:36.820714+00:00"
-    },
-    {
-      "candidate": {
-        "id": "ed5f7889a23b",
-        "title": "Star Wars: KoTOR remake publisher Saber open to Mass Effect revival",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/",
-        "published_at": "Wed, 23 Dec 2026 11:05:24 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2020/08/Mass-Effect-2-a.jpg\" /> Saber says it has internally discussed the possibility of working on Mass Effect",
-        "image_url": null
-      },
-      "added_at": "2026-12-25T12:45:36.820714+00:00"
-    }
-  ]
+  "backlog": []
 }

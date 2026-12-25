@@ -1263,7 +1263,37 @@
       "url": "https://dtf.ru/gameindustry/5495757-devolver-digital-raskritikovali-za-sotrudnichestvo-s-ii-platformoi-dlya-zapuska-igr-v-brauzere?from=rss",
       "rejected_at": "2026-12-25T08:57:28.560076+00:00",
       "reason": "article too short"
+    },
+    {
+      "url": "https://dtf.ru/games/5495020-team-clout-pokazala-kinematografichnyi-tizer-survival-horrora-ill-priurochennyi-k-zimnim-prazdnikam?from=rss",
+      "rejected_at": "2026-12-25T09:00:27.841521+00:00",
+      "reason": "article too short"
     }
   ],
-  "backlog": []
+  "backlog": [
+    {
+      "candidate": {
+        "id": "834486184c18",
+        "title": "Year In Review: Capcom May Have Had The Best 2026 of Anyone",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/capcom-had-best-2026/",
+        "published_at": "Thu, 24 Dec 2026 16:00:00 +0000",
+        "snippet": "<p>In a year full of excellent video game releases, the one team that delivered hit after hit was Capcom. Did they have the best 2026?</p> <p>The post <a href=\"https://insider-gaming.com/capcom-had-best-2026/\">Year In Review: Capcom May Have Had The Best 2026 of Anyone</a> appeared first on <a href=",
+        "image_url": null
+      },
+      "added_at": "2026-12-25T09:00:27.841521+00:00"
+    },
+    {
+      "candidate": {
+        "id": "47bf89a19ef1",
+        "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
+        "published_at": "Thu, 24 Dec 2026 12:41:10 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/capcom-q1.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games.</p",
+        "image_url": "https://assetsio.gnwcdn.com/capcom-q1.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-25T09:00:27.841521+00:00"
+    }
+  ]
 }

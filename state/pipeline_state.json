@@ -239,7 +239,8 @@
     "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-latest-update-is-now-live-here-are-the-full-patch-notes",
     "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
     "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
-    "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/"
+    "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+    "https://www.dexerto.com/gaming/steam-players-are-rejecting-lazy-and-soulless-generative-ai-games-study-finds-3439196/"
   ],
   "published": [
     {
@@ -1193,11 +1194,14 @@
     {
       "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
       "published_at": "2026-12-25T07:31:26.458243+00:00"
+    },
+    {
+      "url": "https://www.dexerto.com/gaming/steam-players-are-rejecting-lazy-and-soulless-generative-ai-games-study-finds-3439196/",
+      "published_at": "2026-12-25T08:16:05.145588+00:00"
     }
   ],
   "approved_urls": [
     "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
-    "https://www.dexerto.com/gaming/steam-players-are-rejecting-lazy-and-soulless-generative-ai-games-study-finds-3439196/",
     "https://insider-gaming.com/tarkov-arena-expansion-hub-coming/",
     "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
     "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-lets-you-tone-down-chadleys-ai-helper-after-players-told-the-devs-she-was-too-much-some-prefer-minimal-guidance/",
@@ -1254,20 +1258,73 @@
       "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
       "rejected_at": "2026-12-25T07:31:30.504848+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/",
+      "rejected_at": "2026-12-25T08:16:11.894540+00:00",
+      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "f0cad14627cc",
-        "title": "Team Clout показала кинематографичный тизер survival-хоррора ILL, приуроченный к зимним праздникам",
-        "source": "DTF",
-        "url": "https://dtf.ru/games/5495020-team-clout-pokazala-kinematografichnyi-tizer-survival-horrora-ill-priurochennyi-k-zimnim-prazdnikam?from=rss",
-        "published_at": "Thu, 24 Dec 2026 23:17:06 +0300",
-        "snippet": "Мрачно, но с новогодней атмосферой. <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/117883df-3f2e-5149-9ede-e343a89fa923/-/resize/1300/\" width=\"1280\" />",
+        "id": "7a7aa5028f71",
+        "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
+        "source": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
+        "published_at": "Tue, 22 Dec 2026 23:45:57 GMT",
+        "snippet": "Valve's cancellation of the next Steam Next Fest does not mean they are opening the door for third-parties to simply run their own, the store owner says.",
+        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt91768c3aee8ad175/69b1932cfd0e3ca077f3f689/Steam_Header.png?width=720&quality=80&disable=upscale"
+      },
+      "added_at": "2026-12-25T08:16:11.894540+00:00"
+    },
+    {
+      "candidate": {
+        "id": "449399dc7f6a",
+        "title": "Judge rules Sony has no obligation to pay tariff refunds back to customers",
+        "source": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
+        "published_at": "Tue, 22 Dec 2026 17:35:50 GMT",
+        "snippet": "A lawsuit that sought to force Sony to refund customers who paid tariff prices for PlayStation 5 consoles has been dismissed by a US judge.",
+        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltaf4636cf2bec4c65/6ac545181ba7959435dbc244/ps5profeatured.jpg?width=720&quality=80&disable=upscale"
+      },
+      "added_at": "2026-12-25T08:16:11.894540+00:00"
+    },
+    {
+      "candidate": {
+        "id": "29742465bb70",
+        "title": "NetEase live-service title Destiny: Rising to \"cease operations\" in February 2027",
+        "source": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027",
+        "published_at": "Tue, 22 Dec 2026 11:00:00 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/destiny-rising_V6LnbB9.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>NetEase's live-service mobile spin-off Destiny: Rising will \"cease operations\" on February 21, 2027.</p> <p><a href=\"https://www.gamesindustry.biz/netease-live-service-title-",
+        "image_url": "https://assetsio.gnwcdn.com/destiny-rising_V6LnbB9.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-25T08:16:11.894540+00:00"
+    },
+    {
+      "candidate": {
+        "id": "665505d0c393",
+        "title": "BioShock Creator Was Asked About Things He’d Fix In Remake, But He’s Not Very Involved",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
+        "published_at": "Mon, 21 Dec 2026 19:52:50 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">A BioShock remake was <a href=\"https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/\">announced at The Game Awards</a>, and one of the questions people had was if the franchise's creator, Ken Levine, is involved. </p> <p class=\"",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/bioshockremake.png?w=300"
+      },
+      "added_at": "2026-12-25T08:16:11.894540+00:00"
+    },
+    {
+      "candidate": {
+        "id": "ed5f7889a23b",
+        "title": "Star Wars: KoTOR remake publisher Saber open to Mass Effect revival",
+        "source": "VGC",
+        "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/",
+        "published_at": "Wed, 23 Dec 2026 11:05:24 +0000",
+        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2020/08/Mass-Effect-2-a.jpg\" /> Saber says it has internally discussed the possibility of working on Mass Effect",
         "image_url": null
       },
-      "added_at": "2026-12-25T07:31:30.504848+00:00"
+      "added_at": "2026-12-25T08:16:11.894540+00:00"
     }
   ]
 }

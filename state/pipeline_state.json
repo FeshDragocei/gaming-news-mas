@@ -250,7 +250,8 @@
     "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
     "https://insider-gaming.com/escape-from-tarkov-1-4-untar-control-update-patch-notes/",
     "https://insider-gaming.com/escape-from-tarkov-arenas-huge-0-7-update-adds-two-new-locations/",
-    "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers"
+    "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
+    "https://insider-gaming.com/all-escape-from-tarkov-season-2-modifiers-explained/"
   ],
   "published": [
     {
@@ -1248,11 +1249,13 @@
     {
       "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
       "published_at": "2026-12-26T09:00:32.945825+00:00"
+    },
+    {
+      "url": "https://insider-gaming.com/all-escape-from-tarkov-season-2-modifiers-explained/",
+      "published_at": "2026-12-26T09:45:27.242310+00:00"
     }
   ],
-  "approved_urls": [
-    "https://insider-gaming.com/all-escape-from-tarkov-season-2-modifiers-explained/"
-  ],
+  "approved_urls": [],
   "rejected": [
     {
       "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",

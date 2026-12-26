@@ -1255,23 +1255,10 @@
       "published_at": "2026-12-26T09:45:27.242310+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.dexerto.com/fortnite/fortnite-players-receive-another-48-million-in-refunds-from-epic-games-settlement-3439292/"
+  ],
   "rejected": [
-    {
-      "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
-      "rejected_at": "2026-12-25T11:16:25.978616+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/"
-    },
-    {
-      "url": "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027",
-      "rejected_at": "2026-12-25T11:41:10.650402+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027"
-    },
-    {
-      "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
-      "rejected_at": "2026-12-25T12:00:31.814056+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/",
       "rejected_at": "2026-12-25T12:45:36.820714+00:00",
@@ -1331,6 +1318,16 @@
       "url": "https://dtf.ru/games/5497917-novyj-sezon-escape-from-tarkov-untar-control?from=rss",
       "rejected_at": "2026-12-26T10:31:16.077996+00:00",
       "reason": "article too short"
+    },
+    {
+      "url": "https://dtf.ru/gameindustry/5498065-zakrytie-studii-liquid-swords-i-sudba-igry-samson?from=rss",
+      "rejected_at": "2026-12-26T12:00:45.521170+00:00",
+      "reason": "article too short"
+    },
+    {
+      "url": "https://www.dexerto.com/uncategorized/mizkif-says-hell-never-return-to-twitch-as-he-confirms-emiru-lawsuit-is-going-to-trial-3439295/",
+      "rejected_at": "2026-12-26T12:00:45.521170+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": []

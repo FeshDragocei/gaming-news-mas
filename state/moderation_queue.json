@@ -8998,5 +8998,41 @@
     "created_at": "2026-12-26T11:36:01.937796+03:00",
     "updated_at": "2026-12-26T09:45:27.248759+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "1304a6bfcbb5",
+      "title": "Fortnite players receive another $48 million in refunds from Epic Games settlement",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/fortnite/fortnite-players-receive-another-48-million-in-refunds-from-epic-games-settlement-3439292/",
+      "published_at": "Sat, 26 Dec 2026 10:44:38 GMT",
+      "snippet": "Fortnite players in the US are receiving another $48 million in refunds as part of Epic Games’ settlement with the Federal Trade Commission (FTC).",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/06/25/Fortnite-Paypal-Refunds.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "Игроки Fortnite получат еще 48 миллионов долларов в рамках соглашения Epic Games с FTC",
+      "body": "Игроки Fortnite в США получат дополнительные 48 миллионов долларов в качестве возвратов по соглашению Epic Games с Федеральной торговой комиссией (FTC). Это решение стало частью более широкого соглашения, заключенного в декабре 2022 года, когда Epic согласилась выплатить 520 миллионов долларов за нарушения законов о конфиденциальности детей и использование обманчивых методов, которые заставляли игроков совершать нежелательные покупки. С момента начала выплат FTC уже распределила более 183 миллионов долларов среди игроков Fortnite в двух предыдущих раундах возвратов. В последнем обновлении FTC подтвердило, что будет выдано еще 669,977 выплат, что увеличивает общую сумму возвратов до более чем 231 миллиона долларов. Однако срок подачи заявок на возврат истек 9 июля 2025 года, и новые заявки больше не принимаются."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/06/25/Fortnite-Paypal-Refunds.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/fortnite/fortnite-players-receive-another-48-million-in-refunds-from-epic-games-settlement-3439292/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-26T12:01:21.497719+00:00",
+    "category": "business",
+    "reason": "Epic выплачивает игрокам Fortnite ещё 48 млн долларов возвратов в рамках соглашения с FTC — крупное финансово-юридическое событие с большим охватом.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-26T15:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-26T15:00:41.479303+03:00",
+    "updated_at": "2026-12-26T12:02:00.975201+00:00",
+    "feedback": "auto"
   }
 ]

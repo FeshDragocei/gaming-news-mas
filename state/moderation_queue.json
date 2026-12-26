@@ -8883,12 +8883,12 @@
     "approved_at": "2026-12-26T07:29:10.016562+00:00",
     "category": "update",
     "reason": "Крупное обновление 1.4 (UNTAR Control) для Escape from Tarkov с новым контентом и полными патчноутами — значимое событие для большой аудитории шутера.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-26T10:29:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-26T10:28:12.048004+03:00",
-    "updated_at": "2026-12-26T07:29:24.482760+00:00",
+    "updated_at": "2026-12-26T07:31:08.534318+00:00",
     "feedback": "auto"
   },
   {
@@ -8925,6 +8925,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-26T10:28:12.048004+03:00",
     "updated_at": "2026-12-26T07:29:24.504657+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "449399dc7f6a",
+      "title": "Judge rules Sony has no obligation to pay tariff refunds back to customers",
+      "source": "Game Developer",
+      "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
+      "published_at": "Tue, 22 Dec 2026 17:35:50 GMT",
+      "snippet": "A lawsuit that sought to force Sony to refund customers who paid tariff prices for PlayStation 5 consoles has been dismissed by a US judge.",
+      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltaf4636cf2bec4c65/6ac545181ba7959435dbc244/ps5profeatured.jpg?width=720&quality=80&disable=upscale"
+    },
+    "draft": {
+      "headline": "Суд отклонил иск к Sony о передаче покупателям PS5 возвращённых пошлин",
+      "body": "Судья Чарльз Брайер из Северного округа Калифорнии отклонил коллективный иск против Sony, в котором истцы требовали вернуть часть денег, полученных компанией от правительства США в виде возврата пошлин на консоли PS5. Верховный суд ранее признал применение этих пошлин неконституционным, и правительство должно вернуть около 130 миллиардов долларов пострадавшим компаниям, из которых Sony оценивает свою долю в 500 миллионов долларов. Судья отметил, что истцы не имеют права на часть этих возвратов, поскольку они предназначены для импортёров. Это решение может ослабить позиции истцов в аналогичных исках против Nintendo и Microsoft, которые также сталкиваются с требованиями о возврате. Nintendo уже заявила, что повышение цен не даёт права на возврат средств."
+    },
+    "image": {
+      "url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltaf4636cf2bec4c65/6ac545181ba7959435dbc244/ps5profeatured.jpg?disable=upscale&width=1200&height=630&fit=crop",
+      "source": "og",
+      "attribution": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-26T07:32:38.223076+00:00",
+    "category": "business",
+    "reason": "Суд США отклонил иск, требовавший от Sony вернуть покупателям PS5 разницу из-за пошлин — заметное юридическое решение, влияющее на ценовые споры вокруг консолей.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-26T11:59:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-26T10:31:08.547336+03:00",
+    "updated_at": "2026-12-26T07:32:38.246905+00:00",
     "feedback": "auto"
   }
 ]

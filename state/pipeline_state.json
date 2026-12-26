@@ -249,7 +249,8 @@
     "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
     "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
     "https://insider-gaming.com/escape-from-tarkov-1-4-untar-control-update-patch-notes/",
-    "https://insider-gaming.com/escape-from-tarkov-arenas-huge-0-7-update-adds-two-new-locations/"
+    "https://insider-gaming.com/escape-from-tarkov-arenas-huge-0-7-update-adds-two-new-locations/",
+    "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers"
   ],
   "published": [
     {
@@ -1243,23 +1244,16 @@
     {
       "url": "https://insider-gaming.com/escape-from-tarkov-arenas-huge-0-7-update-adds-two-new-locations/",
       "published_at": "2026-12-26T08:16:07.840431+00:00"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
+      "published_at": "2026-12-26T09:00:32.945825+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
     "https://insider-gaming.com/all-escape-from-tarkov-season-2-modifiers-explained/"
   ],
   "rejected": [
-    {
-      "url": "https://dtf.ru/gameindustry/5495757-devolver-digital-raskritikovali-za-sotrudnichestvo-s-ii-platformoi-dlya-zapuska-igr-v-brauzere?from=rss",
-      "rejected_at": "2026-12-25T08:57:28.560076+00:00",
-      "reason": "article too short"
-    },
-    {
-      "url": "https://dtf.ru/games/5495020-team-clout-pokazala-kinematografichnyi-tizer-survival-horrora-ill-priurochennyi-k-zimnim-prazdnikam?from=rss",
-      "rejected_at": "2026-12-25T09:00:27.841521+00:00",
-      "reason": "article too short"
-    },
     {
       "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
       "rejected_at": "2026-12-25T09:45:38.213083+00:00",

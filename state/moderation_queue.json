@@ -9063,12 +9063,12 @@
     "approved_at": "2026-12-26T12:46:22.020783+00:00",
     "category": "hardware",
     "reason": "Объявлен лучший игровой портатив 2026 года по версии PC Gamer — Acer Predator Atlas 8; актуально для аудитории, следящей за железом и новыми чипами Intel.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-26T16:31:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-26T15:45:27.879978+03:00",
-    "updated_at": "2026-12-26T12:46:55.214911+00:00",
+    "updated_at": "2026-12-26T13:31:10.053801+00:00",
     "feedback": "auto"
   }
 ]

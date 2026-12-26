@@ -252,7 +252,8 @@
     "https://insider-gaming.com/escape-from-tarkov-arenas-huge-0-7-update-adds-two-new-locations/",
     "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
     "https://insider-gaming.com/all-escape-from-tarkov-season-2-modifiers-explained/",
-    "https://www.dexerto.com/fortnite/fortnite-players-receive-another-48-million-in-refunds-from-epic-games-settlement-3439292/"
+    "https://www.dexerto.com/fortnite/fortnite-players-receive-another-48-million-in-refunds-from-epic-games-settlement-3439292/",
+    "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/"
   ],
   "published": [
     {
@@ -1258,17 +1259,14 @@
     {
       "url": "https://www.dexerto.com/fortnite/fortnite-players-receive-another-48-million-in-refunds-from-epic-games-settlement-3439292/",
       "published_at": "2026-12-26T12:45:27.850773+00:00"
+    },
+    {
+      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/",
+      "published_at": "2026-12-26T13:31:10.045810+00:00"
     }
   ],
-  "approved_urls": [
-    "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/"
-  ],
+  "approved_urls": [],
   "rejected": [
-    {
-      "url": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/",
-      "rejected_at": "2026-12-25T12:45:36.820714+00:00",
-      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/"
-    },
     {
       "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
       "rejected_at": "2026-12-25T13:31:19.282685+00:00",
@@ -1342,6 +1340,21 @@
     {
       "url": "https://dtf.ru/games/5496963-russkij-dublazh-star-wars-knights-of-the-old-republic?from=rss",
       "rejected_at": "2026-12-26T12:45:33.332043+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
+      "rejected_at": "2026-12-26T13:31:14.170298+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/"
+    },
+    {
+      "url": "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027",
+      "rejected_at": "2026-12-26T13:31:14.170298+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027"
+    },
+    {
+      "url": "https://www.gamesradar.com/games/persona/persona-and-metaphor-refantazio-director-says-his-next-game-is-still-some-time-away-but-hes-hoping-to-evolve-the-jrpg-genre/",
+      "rejected_at": "2026-12-26T13:31:14.170298+00:00",
       "reason": "editor rejected"
     }
   ],

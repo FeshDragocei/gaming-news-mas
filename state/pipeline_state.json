@@ -256,7 +256,8 @@
     "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/",
     "https://www.gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm/",
     "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
-    "https://www.polygon.com/fortnite-lord-of-the-rings-announcement-trailer-lotr-collab/"
+    "https://www.polygon.com/fortnite-lord-of-the-rings-announcement-trailer-lotr-collab/",
+    "https://www.dexerto.com/twitch/mizkif-says-hell-never-return-to-twitch-as-he-confirms-emiru-lawsuit-is-going-to-trial-3439295/"
   ],
   "published": [
     {
@@ -1278,11 +1279,13 @@
     {
       "url": "https://www.polygon.com/fortnite-lord-of-the-rings-announcement-trailer-lotr-collab/",
       "published_at": "2026-12-26T16:50:27.239431+00:00"
+    },
+    {
+      "url": "https://www.dexerto.com/twitch/mizkif-says-hell-never-return-to-twitch-as-he-confirms-emiru-lawsuit-is-going-to-trial-3439295/",
+      "published_at": "2026-12-26T18:00:28.375466+00:00"
     }
   ],
-  "approved_urls": [
-    "https://www.dexerto.com/twitch/mizkif-says-hell-never-return-to-twitch-as-he-confirms-emiru-lawsuit-is-going-to-trial-3439295/"
-  ],
+  "approved_urls": [],
   "rejected": [
     {
       "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",

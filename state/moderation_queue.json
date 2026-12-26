@@ -9171,12 +9171,12 @@
     "approved_at": "2026-12-26T15:01:04.186771+00:00",
     "category": "business",
     "reason": "Громкий судебный конфликт между крупными стримерами и заявление о невозвращении на Twitch — заметная история для стримингового и игрового сообщества.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-26T20:17:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-26T18:00:24.289642+03:00",
-    "updated_at": "2026-12-26T15:54:48.301625+00:00",
+    "updated_at": "2026-12-26T18:00:28.382215+00:00",
     "feedback": "min interval: 9.4 min < 15"
   },
   {

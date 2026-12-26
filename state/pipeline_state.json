@@ -1238,41 +1238,6 @@
   "approved_urls": [],
   "rejected": [
     {
-      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-      "rejected_at": "2026-12-25T06:00:37.147260+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo"
-    },
-    {
-      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
-      "rejected_at": "2026-12-25T06:00:37.147260+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods"
-    },
-    {
-      "url": "https://dtf.ru/games/5493567-razrabotka-konsolnykh-versii-euro-truck-simulator-2?from=rss",
-      "rejected_at": "2026-12-25T06:00:37.147260+00:00",
-      "reason": "article too short"
-    },
-    {
-      "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
-      "rejected_at": "2026-12-25T06:45:29.967499+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns"
-    },
-    {
-      "url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
-      "rejected_at": "2026-12-25T06:45:29.967499+00:00",
-      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/"
-    },
-    {
-      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
-      "rejected_at": "2026-12-25T06:45:29.967499+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.polygon.com/prison-of-husks-fyi/",
-      "rejected_at": "2026-12-25T06:45:29.967499+00:00",
-      "reason": "editor rejected"
-    },
-    {
       "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
       "rejected_at": "2026-12-25T07:31:30.504848+00:00",
       "reason": "editor rejected"
@@ -1326,6 +1291,21 @@
       "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
       "rejected_at": "2026-12-25T14:16:06.356317+00:00",
       "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/"
+    },
+    {
+      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+      "rejected_at": "2026-12-26T06:45:34.972908+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo"
+    },
+    {
+      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+      "rejected_at": "2026-12-26T06:45:34.972908+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
+      "rejected_at": "2026-12-26T06:45:34.972908+00:00",
+      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/"
     }
   ],
   "backlog": []

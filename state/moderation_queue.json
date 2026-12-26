@@ -8919,12 +8919,12 @@
     "approved_at": "2026-12-26T07:29:24.445428+00:00",
     "category": "update",
     "reason": "Масштабный патч 0.7 для Escape from Tarkov: Arena добавляет две новые локации и переработку освещения — заметное обновление спин-оффа.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-26T11:14:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-26T10:28:12.048004+03:00",
-    "updated_at": "2026-12-26T07:29:24.504657+00:00",
+    "updated_at": "2026-12-26T08:16:07.846066+00:00",
     "feedback": "auto"
   },
   {

@@ -248,7 +248,8 @@
     "https://dtf.ru/games/5494760-simulyator-srednevekovogo-vracha-ekshen-o-bogatyryah-i-vizualnaya-novella-ot-narrativnogo-direktora-atomic-heart-chto-pokazali-na-zimnem-shou-nashy-igry-2026?from=rss",
     "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
     "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
-    "https://insider-gaming.com/escape-from-tarkov-1-4-untar-control-update-patch-notes/"
+    "https://insider-gaming.com/escape-from-tarkov-1-4-untar-control-update-patch-notes/",
+    "https://insider-gaming.com/escape-from-tarkov-arenas-huge-0-7-update-adds-two-new-locations/"
   ],
   "published": [
     {
@@ -1238,23 +1239,16 @@
     {
       "url": "https://insider-gaming.com/escape-from-tarkov-1-4-untar-control-update-patch-notes/",
       "published_at": "2026-12-26T07:31:08.530047+00:00"
+    },
+    {
+      "url": "https://insider-gaming.com/escape-from-tarkov-arenas-huge-0-7-update-adds-two-new-locations/",
+      "published_at": "2026-12-26T08:16:07.840431+00:00"
     }
   ],
   "approved_urls": [
-    "https://insider-gaming.com/escape-from-tarkov-arenas-huge-0-7-update-adds-two-new-locations/",
     "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers"
   ],
   "rejected": [
-    {
-      "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
-      "rejected_at": "2026-12-25T07:31:30.504848+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/",
-      "rejected_at": "2026-12-25T08:16:11.894540+00:00",
-      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/"
-    },
     {
       "url": "https://dtf.ru/gameindustry/5495757-devolver-digital-raskritikovali-za-sotrudnichestvo-s-ii-platformoi-dlya-zapuska-igr-v-brauzere?from=rss",
       "rejected_at": "2026-12-25T08:57:28.560076+00:00",
@@ -1324,20 +1318,22 @@
       "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/",
       "rejected_at": "2026-12-26T07:31:13.687967+00:00",
       "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/",
+      "rejected_at": "2026-12-26T08:16:13.864903+00:00",
+      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
+      "rejected_at": "2026-12-26T08:16:13.864903+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
+      "rejected_at": "2026-12-26T08:16:13.864903+00:00",
+      "reason": "editor rejected"
     }
   ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "972e4b5b3b68",
-        "title": "007 First Light sequel announced in conjunction with Amazon MGM",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
-        "published_at": "Fri, 18 Dec 2026 19:30:00 GMT",
-        "snippet": "A sequel to the 2026 title has already been announced, developed by IO Interactive in cooperation with Amazon MGM.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltd76e7ed3de3b8f61/6a214566205cd54cfb80721b/First_Light_Header.png?width=720&quality=80&disable=upscale"
-      },
-      "added_at": "2026-12-26T07:31:13.687967+00:00"
-    }
-  ]
+  "backlog": []
 }

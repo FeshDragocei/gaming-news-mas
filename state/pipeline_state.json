@@ -1258,11 +1258,6 @@
   "approved_urls": [],
   "rejected": [
     {
-      "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
-      "rejected_at": "2026-12-25T09:45:38.213083+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success"
-    },
-    {
       "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
       "rejected_at": "2026-12-25T11:16:25.978616+00:00",
       "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/"
@@ -1331,6 +1326,11 @@
       "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
       "rejected_at": "2026-12-26T08:16:13.864903+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://dtf.ru/games/5497917-novyj-sezon-escape-from-tarkov-untar-control?from=rss",
+      "rejected_at": "2026-12-26T10:31:16.077996+00:00",
+      "reason": "article too short"
     }
   ],
   "backlog": []

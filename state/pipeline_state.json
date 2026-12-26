@@ -251,7 +251,8 @@
     "https://insider-gaming.com/escape-from-tarkov-1-4-untar-control-update-patch-notes/",
     "https://insider-gaming.com/escape-from-tarkov-arenas-huge-0-7-update-adds-two-new-locations/",
     "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
-    "https://insider-gaming.com/all-escape-from-tarkov-season-2-modifiers-explained/"
+    "https://insider-gaming.com/all-escape-from-tarkov-season-2-modifiers-explained/",
+    "https://www.dexerto.com/fortnite/fortnite-players-receive-another-48-million-in-refunds-from-epic-games-settlement-3439292/"
   ],
   "published": [
     {
@@ -1253,10 +1254,14 @@
     {
       "url": "https://insider-gaming.com/all-escape-from-tarkov-season-2-modifiers-explained/",
       "published_at": "2026-12-26T09:45:27.242310+00:00"
+    },
+    {
+      "url": "https://www.dexerto.com/fortnite/fortnite-players-receive-another-48-million-in-refunds-from-epic-games-settlement-3439292/",
+      "published_at": "2026-12-26T12:45:27.850773+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.dexerto.com/fortnite/fortnite-players-receive-another-48-million-in-refunds-from-epic-games-settlement-3439292/"
+    "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/"
   ],
   "rejected": [
     {
@@ -1327,6 +1332,16 @@
     {
       "url": "https://www.dexerto.com/uncategorized/mizkif-says-hell-never-return-to-twitch-as-he-confirms-emiru-lawsuit-is-going-to-trial-3439295/",
       "rejected_at": "2026-12-26T12:00:45.521170+00:00",
+      "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026",
+      "rejected_at": "2026-12-26T12:45:33.332043+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026"
+    },
+    {
+      "url": "https://dtf.ru/games/5496963-russkij-dublazh-star-wars-knights-of-the-old-republic?from=rss",
+      "rejected_at": "2026-12-26T12:45:33.332043+00:00",
       "reason": "editor rejected"
     }
   ],

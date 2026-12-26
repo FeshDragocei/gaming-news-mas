@@ -1235,7 +1235,10 @@
       "published_at": "2026-12-25T15:45:40.288072+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://insider-gaming.com/escape-from-tarkov-1-4-untar-control-update-patch-notes/",
+    "https://insider-gaming.com/escape-from-tarkov-arenas-huge-0-7-update-adds-two-new-locations/"
+  ],
   "rejected": [
     {
       "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",

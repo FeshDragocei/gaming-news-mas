@@ -1571,3 +1571,13 @@
 {"ts":"2026-12-26T06:00:42.767540+00:00","stage":"curator","model":"deepseek/deepseek-v4.1-flash-1017","input_tokens":10870,"output_tokens":3705,"cost_usd":0.001067}
 {"ts":"2026-12-26T06:46:11.954604+00:00","stage":"curator","model":"deepseek/deepseek-v4.1-flash-1017","input_tokens":11491,"output_tokens":8000,"cost_usd":0.001945}
 {"ts":"2026-12-26T06:46:28.090812+00:00","stage":"curator","model":"deepseek/deepseek-v4.1-flash-1017","input_tokens":11513,"output_tokens":5108,"cost_usd":0.001367}
+{"ts":"2026-12-26T07:28:43.639364+00:00","stage":"curator","model":"deepseek/deepseek-v4.1-flash-1017","input_tokens":10862,"output_tokens":4856,"cost_usd":0.001297}
+{"ts":"2026-12-26T07:28:46.943184+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":1288,"output_tokens":167,"cost_usd":0.000293}
+{"ts":"2026-12-26T07:28:54.271752+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":2513,"output_tokens":893,"cost_usd":0.013956}
+{"ts":"2026-12-26T07:28:59.570540+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":1549,"output_tokens":303,"cost_usd":0.000414}
+{"ts":"2026-12-26T07:29:04.509044+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":1581,"output_tokens":279,"cost_usd":0.000405}
+{"ts":"2026-12-26T07:29:10.016289+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":2675,"output_tokens":778,"cost_usd":0.01313}
+{"ts":"2026-12-26T07:29:13.691596+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":995,"output_tokens":193,"cost_usd":0.000265}
+{"ts":"2026-12-26T07:29:19.674976+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":2082,"output_tokens":679,"cost_usd":0.010954}
+{"ts":"2026-12-26T07:29:23.502382+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":1223,"output_tokens":219,"cost_usd":0.000315}
+{"ts":"2026-12-26T07:29:24.445165+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":2129,"output_tokens":24,"cost_usd":0.004498}

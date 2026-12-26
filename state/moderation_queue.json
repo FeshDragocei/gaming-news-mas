@@ -8854,5 +8854,77 @@
     "created_at": "2026-12-25T18:00:26.974347+03:00",
     "updated_at": "2026-12-25T15:45:40.295122+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "53310f5cd587",
+      "title": "Escape from Tarkov 1.4 Update—Full Patch Notes and New Features",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/escape-from-tarkov-1-4-untar-control-update-patch-notes/",
+      "published_at": "Sat, 26 Dec 2026 07:01:00 +0000",
+      "snippet": "<p>Escape from Tarkov's UNTAR Control update is here and it looks superb. Get the full patch notes and all the information here.</p> <p>The post <a href=\"https://insider-gaming.com/escape-from-tarkov-1-4-untar-control-update-patch-notes/\">Escape from Tarkov 1.4 Update—Full Patch Notes and New Featur",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "В Escape from Tarkov вышло обновление 1.4 UNTAR Control: второй сезон и карта End of the Line",
+      "body": "Обновление 1.4 UNTAR Control для Escape from Tarkov представило новый сезон и карту End of the Line. В игре теперь действуют патрули ООН на всех картах, а некоторые зоны помечены как «Sealed by the UN», где игроки будут подвергаться огню на поражение. Также появились охраняемые тайники ООН, доступ к которым возможен только после преодоления охраны.\n\nВ обновлении ограничен ассортимент медицинских предметов, провизии и взрывчатки у трейдеров. Страховка отключена, а авиасбросы по флейрам также недоступны; вместо этого ООН самостоятельно сбрасывает припасы на карту. Блошиный рынок будет доступен только после выполнения квеста у Миротворца и только для торговли в евро.\n\nНекоторые выходы теперь закрываются по времени или доступны только для соло-игроков. Новая карта End of the Line содержит нового босса по имени Povodyr, который представляет собой бывшего российского спецназовца, охраняемого опытными бывшими ПМЦ."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/SEASON_2_ART-scaled.jpg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/escape-from-tarkov-1-4-untar-control-update-patch-notes/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-26T07:29:10.016562+00:00",
+    "category": "update",
+    "reason": "Крупное обновление 1.4 (UNTAR Control) для Escape from Tarkov с новым контентом и полными патчноутами — значимое событие для большой аудитории шутера.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-26T10:29:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-26T10:28:12.048004+03:00",
+    "updated_at": "2026-12-26T07:29:24.482760+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "4d44f0b6161d",
+      "title": "Escape from Tarkov: Arena’s Huge 0.7 Update Adds Two New Locations",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/escape-from-tarkov-arenas-huge-0-7-update-adds-two-new-locations/",
+      "published_at": "Sat, 26 Dec 2026 07:15:00 +0000",
+      "snippet": "<p>Battlestate Games has introduced the 0.7 patch to Escape from Tarkov: Arena, the session-based multiplayer spin-off of the core extraction product that continues to evolve. This supersized update ushers in a new year for the shooter, introducing two new locations, a lighting overhaul, and a bunch",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Патч 0.7 для Escape from Tarkov: Arena добавляет две новые локации и улучшения освещения",
+      "body": "Battlestate Games выпустила патч 0.7 для Escape from Tarkov: Arena, который открывает новый год для игры. В обновлении добавлены две новые локации и переработка освещения с переходом на RenderStack. Это улучшает тени, механизмы LOD и объёмное освещение, а также снижает нагрузку на CPU и GPU. Кроме того, в патче улучшен DLSS и оптимизированы элементы FSR.\n\nТакже представлены новые задания, в которых игроки могут получить камуфляжи для оружия. Уникальные серийные номера для каждого оружия получат только первые 1000 игроков, завершивших эти задания. Ранее в игре были внедрены изменения в матчмейкинге, добавлены AI-боты и обновлён звуковой движок."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/ARENA_REGULAR_ART-1024x576.png",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/escape-from-tarkov-arenas-huge-0-7-update-adds-two-new-locations/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-26T07:29:24.445428+00:00",
+    "category": "update",
+    "reason": "Масштабный патч 0.7 для Escape from Tarkov: Arena добавляет две новые локации и переработку освещения — заметное обновление спин-оффа.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-26T11:14:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-26T10:28:12.048004+03:00",
+    "updated_at": "2026-12-26T07:29:24.504657+00:00",
+    "feedback": "auto"
   }
 ]

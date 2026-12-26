@@ -9135,12 +9135,12 @@
     "approved_at": "2026-12-26T14:17:10.013137+00:00",
     "category": "hardware",
     "reason": "PC Gamer назвал лучший игровой CPU 2026 года — Intel Core Ultra 7 270K Plus. Полезный железный итог года для аудитории канала.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-26T18:02:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-26T17:16:05.254881+03:00",
-    "updated_at": "2026-12-26T14:17:10.063919+00:00",
+    "updated_at": "2026-12-26T15:45:25.714729+00:00",
     "feedback": "auto"
   },
   {
@@ -9177,6 +9177,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-26T18:00:24.289642+03:00",
     "updated_at": "2026-12-26T15:01:04.221008+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "dea4ad2bacb1",
+      "title": "Fortnite Officially Announces Lord of the Rings Crossover with Epic Trailer",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/fortnite-lord-of-the-rings-announcement-trailer-lotr-collab/",
+      "published_at": "Sat, 26 Dec 2026 15:13:35 GMT",
+      "snippet": "Fans can get a first look at the upcoming Lord of the Rings x Fortnite collaboration in the first official teaser.",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gandalf-the-white-fortnite.jpg"
+    },
+    "draft": {
+      "headline": "Epic Games анонсировала кроссовер Fortnite с «Властелином колец»",
+      "body": "Epic Games официально подтвердила кроссовер Fortnite с «Властелином колец», выпустив трейлер, в котором показаны персонажи, такие как Гендальф, Арагорн, Саурон, Legolas и Голлум. Трейлер демонстрирует силы Саурона, нападающие на остров Battle Royale, и механики, связанные с кольцом. По информации датамайнера iFireMonkey, 26 декабря в 9:00 по восточному времени будут расшифрованы все предметы кроссовера, а в магазине их ожидают 27 декабря в 19:00 по восточному времени."
+    },
+    "image": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gandalf-the-white-fortnite.jpg?w=1600&h=900&fit=crop",
+      "source": "og",
+      "attribution": "https://www.polygon.com/fortnite-lord-of-the-rings-announcement-trailer-lotr-collab/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-26T15:46:02.075119+00:00",
+    "category": "update",
+    "reason": "Официальный анонс крупного кроссовера Fortnite с «Властелином колец» — значимое событие для одной из самых популярных игр, подтверждённое трейлером.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-26T19:32:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-26T18:45:25.732583+03:00",
+    "updated_at": "2026-12-26T15:46:02.106555+00:00",
     "feedback": "auto"
   }
 ]

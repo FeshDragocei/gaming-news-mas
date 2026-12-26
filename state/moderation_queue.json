@@ -9142,5 +9142,41 @@
     "created_at": "2026-12-26T17:16:05.254881+03:00",
     "updated_at": "2026-12-26T14:17:10.063919+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "2537ab0afc16",
+      "title": "Mizkif says he’ll never return to Twitch as he confirms Emiru lawsuit is going to trial",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/twitch/mizkif-says-hell-never-return-to-twitch-as-he-confirms-emiru-lawsuit-is-going-to-trial-3439295/",
+      "published_at": "Sat, 26 Dec 2026 11:45:55 GMT",
+      "snippet": "Mizkif has revealed that his defamation lawsuit against Emiru is set to go to trial in December 2027, and has said he will never return to Twitch again.",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/mizkif-twitch.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "Суд по иску Mizkif о клевете против Emiru назначен на 6 декабря 2027 года",
+      "body": "Mizkif подтвердил, что судебный процесс по его иску о клевете против Emiru назначен на 6 декабря 2027 года. В октябре 2025 года Emiru обвинила его в сексуальном насилии, психологическом и домашнем насилии, преследовании, харассменте и угрозах шантажа, на что Mizkif ответил отрицанием всех обвинений. Судебное разбирательство продолжается, и пока не установлено, были ли обвинения ложными.\n\nMizkif также заявил, что его бывшая организация OTK удерживает выплату в 277 000 долларов за его акции и требует вернуть 296 000 долларов. Он утверждает, что OTK уведомила его о своих действиях незадолго до того, как Emiru обнародовала свои обвинения, в то время как OTK ранее заявляла, что их решение не связано с этими обвинениями.\n\nСтример отметил, что больше не вернется на Twitch и не может смотреть на сайт, потому что там «только грусть». Mizkif планирует выпустить серию видео о своей жизни и карьере в стриминге."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/mizkif-twitch.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/twitch/mizkif-says-hell-never-return-to-twitch-as-he-confirms-emiru-lawsuit-is-going-to-trial-3439295/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-26T15:01:04.186771+00:00",
+    "category": "business",
+    "reason": "Громкий судебный конфликт между крупными стримерами и заявление о невозвращении на Twitch — заметная история для стримингового и игрового сообщества.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-26T18:47:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-26T18:00:24.289642+03:00",
+    "updated_at": "2026-12-26T15:01:04.221008+00:00",
+    "feedback": "auto"
   }
 ]

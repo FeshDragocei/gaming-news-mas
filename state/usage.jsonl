@@ -1598,3 +1598,4 @@
 {"ts":"2026-12-26T08:36:18.942569+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":760,"output_tokens":148,"cost_usd":0.000203}
 {"ts":"2026-12-26T08:36:25.123539+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":1679,"output_tokens":691,"cost_usd":0.010268}
 {"ts":"2026-12-26T09:00:51.659649+00:00","stage":"curator","model":"deepseek/deepseek-v4.1-flash-1017","input_tokens":9318,"output_tokens":3683,"cost_usd":0.001016}
+{"ts":"2026-12-26T09:26:04.370729+00:00","stage":"curator","model":"deepseek/deepseek-v4.1-flash-1017","input_tokens":9284,"output_tokens":1086,"cost_usd":0.000496}

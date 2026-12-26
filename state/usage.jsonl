@@ -1594,3 +1594,6 @@
 {"ts":"2026-12-26T08:16:59.818508+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":1818,"output_tokens":801,"cost_usd":0.011646}
 {"ts":"2026-12-26T08:17:02.718890+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":954,"output_tokens":146,"cost_usd":0.000231}
 {"ts":"2026-12-26T08:17:09.310694+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":1790,"output_tokens":829,"cost_usd":0.01187}
+{"ts":"2026-12-26T08:36:15.928568+00:00","stage":"curator","model":"deepseek/deepseek-v4.1-flash-1017","input_tokens":9521,"output_tokens":1835,"cost_usd":0.000653}
+{"ts":"2026-12-26T08:36:18.942569+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":760,"output_tokens":148,"cost_usd":0.000203}
+{"ts":"2026-12-26T08:36:25.123539+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":1679,"output_tokens":691,"cost_usd":0.010268}

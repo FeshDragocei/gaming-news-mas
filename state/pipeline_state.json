@@ -1265,18 +1265,11 @@
       "published_at": "2026-12-26T13:31:10.045810+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm/",
+    "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/"
+  ],
   "rejected": [
-    {
-      "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
-      "rejected_at": "2026-12-25T13:31:19.282685+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
-      "rejected_at": "2026-12-25T14:16:06.356317+00:00",
-      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/"
-    },
     {
       "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
       "rejected_at": "2026-12-26T06:45:34.972908+00:00",
@@ -1358,5 +1351,54 @@
       "reason": "editor rejected"
     }
   ],
-  "backlog": []
+  "backlog": [
+    {
+      "candidate": {
+        "id": "47bf89a19ef1",
+        "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
+        "published_at": "Thu, 24 Dec 2026 12:41:10 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/capcom-q1.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games.</p",
+        "image_url": "https://assetsio.gnwcdn.com/capcom-q1.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "added_at": "2026-12-26T14:16:09.509044+00:00"
+    },
+    {
+      "candidate": {
+        "id": "9670ae7e7dff",
+        "title": "After years of delays, will Playground’s Fable deliver the same magic as Lionhead’s classics?",
+        "source": "VGC",
+        "url": "https://www.videogameschronicle.com/features/fable-2027/",
+        "published_at": "Sat, 26 Dec 2026 14:00:32 +0000",
+        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/08/FABLE_Gamescom2026_OfficialQuestGameplay_Screenshot_Clocktower_4K-b2e38a027c63f036b4d6-1536x864-1.jpg\" /> 2027 Preview: After numerous delays Fable is finally, definitely, probably coming in February",
+        "image_url": null
+      },
+      "added_at": "2026-12-26T14:16:09.509044+00:00"
+    },
+    {
+      "candidate": {
+        "id": "ced303880ba5",
+        "title": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory",
+        "source": "VGC",
+        "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
+        "published_at": "Fri, 25 Dec 2026 14:00:07 +0000",
+        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/09/the-witcher-3-songs-of-the-past.jpg\" /> 2027 Preview: CD Projekt Red is going all-in on its expansion, which bodes well for fans",
+        "image_url": null
+      },
+      "added_at": "2026-12-26T14:16:09.509044+00:00"
+    },
+    {
+      "candidate": {
+        "id": "a37f4f4c4197",
+        "title": "‘We Just Killed God…’: Inside the Development of 2026’s Most Exciting Game Reveal",
+        "source": "Polygon",
+        "url": "https://www.polygon.com/veera-visai-games-interview/",
+        "published_at": "Sat, 26 Dec 2026 13:00:18 GMT",
+        "snippet": "Visai Games reveals how its latest game, the perspective-shifting Veera, was born from a love of Captain Toad and Indian history.",
+        "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-child-and-adult.jpg"
+      },
+      "added_at": "2026-12-26T14:16:09.509044+00:00"
+    }
+  ]
 }

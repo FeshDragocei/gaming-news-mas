@@ -9070,5 +9070,77 @@
     "created_at": "2026-12-26T15:45:27.879978+03:00",
     "updated_at": "2026-12-26T13:31:10.053801+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "99b4859b7944",
+      "title": "Rockstar Games raises hopes for GTA 6 Online's RP servers after trademarking \"SixM\"",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm/",
+      "published_at": "Sat, 26 Dec 2026 13:50:19 +0000",
+      "snippet": "Potentially a follow-up to GTA Online's FiveM",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/kXxRcs5m5M3ZTbzPSUWyRD-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Take-Two подала заявку на товарный знак «SixM» — возможно, это RP-платформа для GTA 6",
+      "body": "Компания Take-Two Interactive, владелец Rockstar Games, подала заявку на товарный знак «SixM», что может указывать на создание RP-серверов для GTA 6 Online. Заявки были поданы как в Великобритании, так и в США, и в британской заявке упоминается, что это связано с «компьютерным программным обеспечением для администрирования онлайн-игр». RP-серверы, такие как FiveM и RedM, предоставляют игрокам возможность участвовать в модифицированных многопользовательских играх, что значительно расширяет игровой опыт. В 2023 году Rockstar Games приобрела команду Cfx.re, разработчиков популярных платформ, но пока не анонсировала никаких деталей о многопользовательском режиме GTA 6. Однако слухи о возможных RP-серверах активизировались с появлением товарного знака, хотя официальный статус многопользовательского режима остается неясным."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/kXxRcs5m5M3ZTbzPSUWyRD-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-26T14:16:47.243256+00:00",
+    "category": "rumor",
+    "reason": "Rockstar и Take-Two зарегистрировали товарный знак «SixM», что намекает на RP-серверы для GTA 6 Online. Тема вокруг самой ожидаемой игры индустрии, но статус слуха — требует пометки.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-26T17:17:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-26T17:16:05.254881+03:00",
+    "updated_at": "2026-12-26T14:17:10.045067+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "d2e5c20be081",
+      "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
+      "published_at": "Sat, 26 Dec 2026 14:00:00 +0000",
+      "snippet": "Yes, really, an Intel chip.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/c3m2Y3F67GkjA3BBWtchAX-1920-80.png"
+    },
+    "draft": {
+      "headline": "PC Gamer выбрал процессор Intel Core Ultra 7 270K Plus лучшим в 2026 году за сочетание цены и производительности",
+      "body": "Издание PC Gamer назвало процессор Intel Core Ultra 7 270K Plus лучшим процессором 2026 года благодаря оптимальному соотношению цены и производительности. Он стоит $299, что значительно ниже, чем у моделей Core Ultra 9 285K (около $600) и Core Ultra 7 265K (около $400). Процессор имеет 8+16 ядер и может разгоняться до 5,5 ГГц. В играх, использующих технологию 3D V-Cache, лидирует AMD Ryzen 7 9800X3D, однако Core Ultra 7 270K Plus демонстрирует лучшие результаты в рабочих задачах благодаря 24 потокам. Следует отметить, что платформа LGA 1851, на которой основан 270K Plus, является тупиковой, так как будущие процессоры Nova Lake потребуют новых материнских плат."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/c3m2Y3F67GkjA3BBWtchAX-1920-80.png",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-26T14:17:10.013137+00:00",
+    "category": "hardware",
+    "reason": "PC Gamer назвал лучший игровой CPU 2026 года — Intel Core Ultra 7 270K Plus. Полезный железный итог года для аудитории канала.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-26T18:02:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-26T17:16:05.254881+03:00",
+    "updated_at": "2026-12-26T14:17:10.063919+00:00",
+    "feedback": "auto"
   }
 ]

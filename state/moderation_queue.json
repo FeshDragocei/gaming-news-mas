@@ -9315,12 +9315,12 @@
     "approved_at": "2026-12-27T07:31:48.689179+00:00",
     "category": "release",
     "reason": "Появление в магазинах аксессуар-пака Marvel Rivals для Switch 2 указывает на скорый выход популярного free-to-play экшена на новой платформе Nintendo — значимая платформенная новость для игроков.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-27T11:17:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-27T10:31:11.079705+03:00",
-    "updated_at": "2026-12-27T07:31:58.150502+00:00",
+    "updated_at": "2026-12-27T09:00:27.597031+00:00",
     "feedback": "auto"
   },
   {
@@ -9357,6 +9357,78 @@
     "human_rewrites": 0,
     "created_at": "2026-12-27T10:31:11.079705+03:00",
     "updated_at": "2026-12-27T07:31:58.177110+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "12f776011b54",
+      "title": "Final Fantasy 7 Revelation's ending resolves \"one mystery\" the original JRPG left hanging",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelations-ending-resolves-one-mystery-the-original-jrpg-left-hanging-lead-says/",
+      "published_at": "Sat, 26 Dec 2026 15:14:22 +0000",
+      "snippet": "Tying up loose threads",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/u4VJrdiLWTwGdLq4vS9STK-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Final Fantasy 7 Revelation закроет неразрешённую загадку оригинала по словам Тэцуи Номуры",
+      "body": "Творческий директор Тэцуя Номура заявил, что финал игры Final Fantasy 7 Revelation закроет одну из неразрешённых загадок, оставшихся в конце оригинальной игры. Он отметил, что давно хотел решить этот вопрос и считает, что в новом финале это удалось, однако саму загадку не назвал. Издание предполагает, что речь может идти о судьбе человечества, учитывая эпилог с персонажем Red 13, который бежит по миру, лишённому людей, и смотрит на руины Мидгара через 500 лет. Сценарист Казушиге Нодзима добавил, что концовку ремейк-трилогии планировали с самого начала. Финал игры выйдет в следующем году."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/u4VJrdiLWTwGdLq4vS9STK-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelations-ending-resolves-one-mystery-the-original-jrpg-left-hanging-lead-says/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-27T09:01:10.876632+00:00",
+    "category": "other",
+    "reason": "Новость по одной из самых крупных JRPG-франшиз: ведущий разработчик подтверждает, что финал Final Fantasy 7 Revelation закрывает одну из загадок оригинала. Интересно широкой аудитории фанатов серии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-27T12:47:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-27T12:00:27.611413+03:00",
+    "updated_at": "2026-12-27T09:01:59.625551+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "201d617ee6e0",
+      "title": "PlayStation tells fans to throw away their PS5 box but its own returns policy says otherwise",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/gaming/playstation-tells-fans-to-throw-away-their-ps5-box-but-its-own-returns-policy-says-otherwise-3439384/",
+      "published_at": "Sat, 26 Dec 2026 17:56:35 GMT",
+      "snippet": "PlayStation UK’s advice about old PS5 boxes got a Community Note pointing to its own returns page.",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/Playstation-5-packaging.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "PlayStation UK советует выбросить коробку от PS5, но это противоречит политике возврата",
+      "body": "Британское подразделение PlayStation сообщило пользователям, что они могут выбросить коробку от консоли PS5. Однако на странице поддержки компании указано, что для возврата устройства требуется оригинальная упаковка, а также руководства, кабели и аксессуары. Пост на платформе X, опубликованный 26 декабря, набрал более 830 тысяч просмотров и вызвал много обсуждений. Под ним появилась Community Note, в которой пользователям советуют сохранить упаковку до тех пор, пока не станет ясно, что консоль не будет возвращена. В комментариях также упоминались планы Sony прекратить выпуск дисков для новых игр с января 2028 года. Подобное сообщение от PlayStation UK уже публиковалось в мае 2023 года и также вызвало негативную реакцию среди пользователей."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/Playstation-5-packaging.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/gaming/playstation-tells-fans-to-throw-away-their-ps5-box-but-its-own-returns-policy-says-otherwise-3439384/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-27T09:01:27.168903+00:00",
+    "category": "hardware",
+    "reason": "Платформенная история вокруг PlayStation: совет британского подразделения выбросить коробку от PS5 противоречит собственной политике возврата. Затрагивает интересы владельцев консоли.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-27T13:32:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-27T12:00:27.611413+03:00",
+    "updated_at": "2026-12-27T09:01:59.638545+00:00",
     "feedback": "auto"
   }
 ]

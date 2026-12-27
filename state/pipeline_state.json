@@ -259,7 +259,8 @@
     "https://www.polygon.com/fortnite-lord-of-the-rings-announcement-trailer-lotr-collab/",
     "https://www.dexerto.com/twitch/mizkif-says-hell-never-return-to-twitch-as-he-confirms-emiru-lawsuit-is-going-to-trial-3439295/",
     "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
-    "https://www.nintendolife.com/news/2026/12/mega-man-team-hopes-to-celebrate-series-40th-anniversary-with-lots-of-good-news"
+    "https://www.nintendolife.com/news/2026/12/mega-man-team-hopes-to-celebrate-series-40th-anniversary-with-lots-of-good-news",
+    "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores"
   ],
   "published": [
     {
@@ -1293,11 +1294,16 @@
     {
       "url": "https://www.nintendolife.com/news/2026/12/mega-man-team-hopes-to-celebrate-series-40th-anniversary-with-lots-of-good-news",
       "published_at": "2026-12-27T07:31:11.049264+00:00"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
+      "published_at": "2026-12-27T09:00:27.592422+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
-    "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential"
+    "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
+    "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelations-ending-resolves-one-mystery-the-original-jrpg-left-hanging-lead-says/",
+    "https://www.dexerto.com/gaming/playstation-tells-fans-to-throw-away-their-ps5-box-but-its-own-returns-policy-says-otherwise-3439384/"
   ],
   "rejected": [
     {
@@ -1364,7 +1370,30 @@
       "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
       "rejected_at": "2026-12-27T06:00:31.963152+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
+      "rejected_at": "2026-12-27T09:00:32.600697+00:00",
+      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
+      "rejected_at": "2026-12-27T09:00:32.600697+00:00",
+      "reason": "editor rejected"
     }
   ],
-  "backlog": []
+  "backlog": [
+    {
+      "candidate": {
+        "id": "208badb36903",
+        "title": "Why GTA 6 is the ultimate argument against AI, according to devs: \"Can only be made by humans\"",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/why-gta-6-is-the-ultimate-argument-against-ai-according-to-devs-a-game-like-this-can-only-be-made-by-humans/",
+        "published_at": "Sat, 26 Dec 2026 17:00:00 +0000",
+        "snippet": "Game developers examine the long-term impact of Grand Theft Auto 6 on games",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/STwJ4Uwt5q6Ra52GeeQJ7T-1920-80.jpg"
+      },
+      "added_at": "2026-12-27T09:00:32.600697+00:00"
+    }
+  ]
 }

@@ -9351,12 +9351,12 @@
     "approved_at": "2026-12-27T07:31:58.109802+00:00",
     "category": "hardware",
     "reason": "Продюсер Zelda Эйiji Aonuma говорит о нераскрытом потенциале Switch 2, что важно для понимания дальнейших планов Nintendo по развитию консоли.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-27T12:02:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-27T10:31:11.079705+03:00",
-    "updated_at": "2026-12-27T07:31:58.177110+00:00",
+    "updated_at": "2026-12-27T09:45:25.609490+00:00",
     "feedback": "auto"
   },
   {
@@ -9429,6 +9429,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-27T12:00:27.611413+03:00",
     "updated_at": "2026-12-27T09:01:59.638545+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "972e4b5b3b68",
+      "title": "007 First Light sequel announced in conjunction with Amazon MGM",
+      "source": "Game Developer",
+      "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
+      "published_at": "Fri, 18 Dec 2026 19:30:00 GMT",
+      "snippet": "A sequel to the 2026 title has already been announced, developed by IO Interactive in cooperation with Amazon MGM.",
+      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltd76e7ed3de3b8f61/6a214566205cd54cfb80721b/First_Light_Header.png?width=720&quality=80&disable=upscale"
+    },
+    "draft": {
+      "headline": "Анонсирован сиквел 007 First Light от IO Interactive и Amazon",
+      "body": "IO Interactive объявила о начале работы над сиквелом 007 First Light совместно с Amazon. Первая игра вышла в 2026 году и получила высокие оценки критиков. Вскоре после релиза глава Amazon Games Джефф Гаттис говорил, что Amazon, которой теперь принадлежит лицензия на Джеймса Бонда, будет участвовать в новой игре, возможно, даже разрабатывая её внутри компании. Теперь стороны, судя по всему, договорились; возможной причиной называют продажи First Light в пять миллионов копий."
+    },
+    "image": {
+      "url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltd76e7ed3de3b8f61/6a214566205cd54cfb80721b/First_Light_Header.png?disable=upscale&width=1200&height=630&fit=crop",
+      "source": "og",
+      "attribution": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-27T09:46:00.124127+00:00",
+    "category": "release",
+    "reason": "Официально анонсировано продолжение 007 First Light в партнёрстве с Amazon MGM — заметная бизнес-новость о крупной игровой франшизе.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-27T14:17:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-27T12:45:25.632639+03:00",
+    "updated_at": "2026-12-27T09:46:00.211322+00:00",
     "feedback": "auto"
   }
 ]

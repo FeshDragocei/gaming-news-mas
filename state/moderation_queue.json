@@ -9495,12 +9495,12 @@
     "approved_at": "2026-12-27T14:16:33.843293+00:00",
     "category": "release",
     "reason": "Сообщение о возможном релизе Intergalactic: The Heretic Prophet в конце 2027 года касается первой новой игры Naughty Dog для PS5 и вызывает большой интерес аудитории.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-27T17:17:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-27T17:16:03.656366+03:00",
-    "updated_at": "2026-12-27T14:16:39.016124+00:00",
+    "updated_at": "2026-12-27T15:00:28.472059+00:00",
     "feedback": "auto"
   },
   {
@@ -9537,6 +9537,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-27T17:16:03.656366+03:00",
     "updated_at": "2026-12-27T14:16:39.031993+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "07a81bbd29c9",
+      "title": "Don't Expect A Metaphor: ReFantazio Follow Up Announcement Anytime Soon",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/metaphor-refantazio-director-new-project/",
+      "published_at": "Sun, 27 Dec 2026 14:37:25 GMT",
+      "snippet": "Katsura Hashino confirmed he's directing a new RPG, but he isn't ready to announce it just yet",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/ar6kim-1.jpg"
+    },
+    "draft": {
+      "headline": "Кацура Хасино подтвердил работу над новой RPG, анонс не ожидается в ближайшее время",
+      "body": "Кацура Хасино, директор игры Metaphor: ReFantazio, в интервью изданию Famitsu подтвердил, что работает над новой JRPG. Он отметил, что до анонса проекта ещё есть время. Хасино также выразил надежду создать «JRPG 3.0», которая сможет увлечь игроков сильнее, чем когда-либо прежде. Напомним, что Metaphor: ReFantazio был анонсирован в 2016 году под названием Project Re:Fantasy и вышел в 2024 году. По мнению автора Polygon, разработка новой игры может быть далека от завершения."
+    },
+    "image": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/ar6kim-1.jpg?w=1600&h=900&fit=crop",
+      "source": "og",
+      "attribution": "https://www.polygon.com/metaphor-refantazio-director-new-project/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-27T15:01:08.090319+00:00",
+    "category": "other",
+    "reason": "Кацура Хасино подтвердил, что уже работает над новой RPG — после Metaphor: ReFantazio это заметное событие для индустрии, даже без анонса. В суточном окне это единственная новость с реальным весом, остальное — подборки, опросы и гайды.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-27T18:47:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-27T18:00:28.490568+03:00",
+    "updated_at": "2026-12-27T15:01:08.124328+00:00",
     "feedback": "auto"
   }
 ]

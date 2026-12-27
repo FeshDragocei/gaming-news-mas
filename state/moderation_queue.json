@@ -9459,12 +9459,12 @@
     "approved_at": "2026-12-27T09:46:00.124127+00:00",
     "category": "release",
     "reason": "Официально анонсировано продолжение 007 First Light в партнёрстве с Amazon MGM — заметная бизнес-новость о крупной игровой франшизе.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-27T15:47:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-27T12:45:25.632639+03:00",
-    "updated_at": "2026-12-27T11:18:49.514691+00:00",
+    "updated_at": "2026-12-27T13:31:09.375774+00:00",
     "feedback": "min interval: 2.7 min < 15"
   }
 ]

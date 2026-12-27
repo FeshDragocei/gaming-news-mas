@@ -9466,5 +9466,77 @@
     "created_at": "2026-12-27T12:45:25.632639+03:00",
     "updated_at": "2026-12-27T13:31:09.375774+00:00",
     "feedback": "min interval: 2.7 min < 15"
+  },
+  {
+    "candidate": {
+      "id": "7fafbf02aee9",
+      "title": "Naughty Dog reportedly eyes up a late 2027 release window for Intergalactic: The Heretic Prophet",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/action/naughty-dog-reportedly-eyes-up-a-late-2027-release-window-for-intergalactic-the-heretic-prophet-its-first-new-game-of-the-ps5-generation/",
+      "published_at": "Sun, 27 Dec 2026 13:27:53 +0000",
+      "snippet": "Strap in",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/RY7b5eee4osmEBUTzrx9jd-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Слух: Intergalactic: The Heretic Prophet от Naughty Dog может выйти осенью 2027 года",
+      "body": "Согласно информации от Bonus XP, ссылающегося на анонимные источники, разработчик Naughty Dog планирует выпустить игру Intergalactic: The Heretic Prophet в период с сентября по декабрь 2027 года. Официальной даты релиза пока не названо. Режиссёр игры Нил Дракман сообщил, что проект находится на поздней стадии производства: в него уже можно играть, и команда занимается доработкой и полировкой. Сюжет игры рассказывает о охотнице за головами, которая должна уничтожить преступный синдикат, а затем терпит крушение на опасной инопланетной планете, оказавшись в одиночестве и отрезанной от остального галактического пространства."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/RY7b5eee4osmEBUTzrx9jd-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/action/naughty-dog-reportedly-eyes-up-a-late-2027-release-window-for-intergalactic-the-heretic-prophet-its-first-new-game-of-the-ps5-generation/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-27T14:16:33.843293+00:00",
+    "category": "release",
+    "reason": "Сообщение о возможном релизе Intergalactic: The Heretic Prophet в конце 2027 года касается первой новой игры Naughty Dog для PS5 и вызывает большой интерес аудитории.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-27T17:17:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-27T17:16:03.656366+03:00",
+    "updated_at": "2026-12-27T14:16:39.016124+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "0d1ac1975daa",
+      "title": "Devil May Cry and Dragon's Dogma director Hideaki Itsuno hopes to announce his new game in 2027",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/devil-may-cry/after-leaving-capcom-devil-may-cry-and-dragons-dogma-director-hideaki-itsuno-hopes-to-announce-his-all-new-action-game-in-2027/",
+      "published_at": "Sun, 27 Dec 2026 14:09:37 +0000",
+      "snippet": "\"I'll do my best\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/nz6Hc7fHYZm4A4hpLvVQqT-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Хидэаки Ицуно планирует анонс новой игры в 2027 году",
+      "body": "Хидэаки Ицуно, известный разработчик, работавший над сериями Devil May Cry и Dragon's Dogma, надеется анонсировать свою новую игру в 2027 году. В 2024 году он покинул Capcom и основал LightSpeed Japan Studio в сотрудничестве с Tencent. В интервью он отметил, что разработка нового экшн-проекта идет успешно, и персонажи уже начинают обретать форму. Ицуно стремится создать инновационные игровые элементы, которые предложат игрокам уникальный опыт."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/nz6Hc7fHYZm4A4hpLvVQqT-1280-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/devil-may-cry/after-leaving-capcom-devil-may-cry-and-dragons-dogma-director-hideaki-itsuno-hopes-to-announce-his-all-new-action-game-in-2027/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-27T14:16:38.891037+00:00",
+    "category": "other",
+    "reason": "Хидэаки Ицуно, известный по Devil May Cry и Dragon's Dogma, надеется анонсировать новую экшн-игру в 2027 году — это значимая фигура индустрии и заметный повод для публикации.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-27T18:02:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-27T17:16:03.656366+03:00",
+    "updated_at": "2026-12-27T14:16:39.031993+00:00",
+    "feedback": "auto"
   }
 ]

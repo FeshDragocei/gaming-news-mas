@@ -1320,23 +1320,11 @@
       "published_at": "2026-12-27T13:31:09.368166+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.gamesradar.com/games/action/naughty-dog-reportedly-eyes-up-a-late-2027-release-window-for-intergalactic-the-heretic-prophet-its-first-new-game-of-the-ps5-generation/",
+    "https://www.gamesradar.com/games/devil-may-cry/after-leaving-capcom-devil-may-cry-and-dragons-dogma-director-hideaki-itsuno-hopes-to-announce-his-all-new-action-game-in-2027/"
+  ],
   "rejected": [
-    {
-      "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
-      "rejected_at": "2026-12-26T13:31:14.170298+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/"
-    },
-    {
-      "url": "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027",
-      "rejected_at": "2026-12-26T13:31:14.170298+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027"
-    },
-    {
-      "url": "https://www.gamesradar.com/games/persona/persona-and-metaphor-refantazio-director-says-his-next-game-is-still-some-time-away-but-hes-hoping-to-evolve-the-jrpg-genre/",
-      "rejected_at": "2026-12-26T13:31:14.170298+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.videogameschronicle.com/features/fable-2027/",
       "rejected_at": "2026-12-26T14:22:02.704369+00:00",

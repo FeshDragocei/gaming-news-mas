@@ -257,7 +257,8 @@
     "https://www.gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm/",
     "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
     "https://www.polygon.com/fortnite-lord-of-the-rings-announcement-trailer-lotr-collab/",
-    "https://www.dexerto.com/twitch/mizkif-says-hell-never-return-to-twitch-as-he-confirms-emiru-lawsuit-is-going-to-trial-3439295/"
+    "https://www.dexerto.com/twitch/mizkif-says-hell-never-return-to-twitch-as-he-confirms-emiru-lawsuit-is-going-to-trial-3439295/",
+    "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/"
   ],
   "published": [
     {
@@ -1283,10 +1284,13 @@
     {
       "url": "https://www.dexerto.com/twitch/mizkif-says-hell-never-return-to-twitch-as-he-confirms-emiru-lawsuit-is-going-to-trial-3439295/",
       "published_at": "2026-12-26T18:00:28.375466+00:00"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+      "published_at": "2026-12-27T06:45:25.817445+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
     "https://www.nintendolife.com/news/2026/12/mega-man-team-hopes-to-celebrate-series-40th-anniversary-with-lots-of-good-news"
   ],
   "rejected": [
@@ -1396,30 +1400,5 @@
       "reason": "editor rejected"
     }
   ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "12f776011b54",
-        "title": "Final Fantasy 7 Revelation's ending resolves \"one mystery\" the original JRPG left hanging",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelations-ending-resolves-one-mystery-the-original-jrpg-left-hanging-lead-says/",
-        "published_at": "Sat, 26 Dec 2026 15:14:22 +0000",
-        "snippet": "Tying up loose threads",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/u4VJrdiLWTwGdLq4vS9STK-1920-80.jpg"
-      },
-      "added_at": "2026-12-27T06:00:31.963152+00:00"
-    },
-    {
-      "candidate": {
-        "id": "0f6d07597583",
-        "title": "Virtua Fighter Crossroads looks like the fighting game to watch in 2027",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
-        "published_at": "Sat, 26 Dec 2026 16:00:54 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/06/Virtua-Fighter-Crossroads-10.jpg\" /> 2027 Preview: Virtua Fighter Crossroads is set to be the freshest fighting game in years",
-        "image_url": null
-      },
-      "added_at": "2026-12-27T06:00:31.963152+00:00"
-    }
-  ]
+  "backlog": []
 }

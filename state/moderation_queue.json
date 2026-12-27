@@ -9279,12 +9279,84 @@
     "approved_at": "2026-12-27T06:02:31.452804+00:00",
     "category": "other",
     "reason": "Capcom намекает на «много хороших новостей» к 40-летию Mega Man в 2027 году — интересный тизер для фанатов серии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-27T09:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-27T09:00:26.736753+03:00",
-    "updated_at": "2026-12-27T06:03:01.197836+00:00",
+    "updated_at": "2026-12-27T07:31:11.056145+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "7acf6bb44384",
+      "title": "Marvel Rivals Switch 2 Accessory Pack Supposedly Spotted In Stores",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
+      "published_at": "Sun, 27 Dec 2026 07:00:00 GMT",
+      "snippet": "<p><strong>We're ready for the game now.</strong></p><p></p><p>The free-to-play multiplayer title <strong>Marvel Rivals</strong> has <a href=\"https://www.nintendolife.com/news/2026/03/marvel-rivals-has-reportedly-been-confirmed-for-switch-2\">apparently been in the works for the Switch 2</a> for some",
+      "image_url": "https://images.nintendolife.com/dbd0786e87a0e/large.jpg"
+    },
+    "draft": {
+      "headline": "В магазинах замечен аксессуар-пак Marvel Rivals для Switch 2",
+      "body": "В магазинах появились аксессуары для Marvel Rivals, что может свидетельствовать о скором выходе игры на Switch 2. Аксессуар-пак, выпущенный компанией Flytech, включает в себя чехол, защитную пленку и тематические скины для консоли и контроллеров. Хотя игра еще не вышла на платформе, появление таких аксессуаров может указывать на предстоящие анонсы или релиз. Официальной информации от NetEase пока нет, но игроки могут ожидать новостей в ближайшее время."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/dbd0786e87a0e/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-27T07:31:48.689179+00:00",
+    "category": "release",
+    "reason": "Появление в магазинах аксессуар-пака Marvel Rivals для Switch 2 указывает на скорый выход популярного free-to-play экшена на новой платформе Nintendo — значимая платформенная новость для игроков.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-27T11:17:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-27T10:31:11.079705+03:00",
+    "updated_at": "2026-12-27T07:31:58.150502+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "202f08f3ea75",
+      "title": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\"",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
+      "published_at": "Sun, 27 Dec 2026 06:00:00 GMT",
+      "snippet": "<p><strong>He's already thinking about how to \"further leverage its capabilities\".</strong></p><p>Nintendo has already demonstrated what the Switch 2 is capable of, but it's reportedly confident it can get even more out of its new system.</p><p>In an interview with <a class=\"external\" href=\"https://",
+      "image_url": "https://images.nintendolife.com/83cd0a40c9885/large.jpg"
+    },
+    "draft": {
+      "headline": "Продюсер Zelda Эйдзи Аонума говорит о нераскрытом потенциале Switch 2",
+      "body": "Эйдзи Аонума, продюсер серии Zelda, в интервью заявил, что у консоли Switch 2 все еще есть много нераскрытого потенциала. Он отметил, что Nintendo уверена в возможности извлечь больше из своей гибридной системы, которая станет два года в следующем июне. Несмотря на технические ограничения, Nintendo уже продемонстрировала высокое качество графики и производительности в играх для Switch 2, включая успешный ремейк The Legend of Zelda: Ocarina of Time. Аонума также упомянул о планах команды по дальнейшему использованию возможностей консоли в будущих проектах."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/83cd0a40c9885/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-27T07:31:58.109802+00:00",
+    "category": "hardware",
+    "reason": "Продюсер Zelda Эйiji Aonuma говорит о нераскрытом потенциале Switch 2, что важно для понимания дальнейших планов Nintendo по развитию консоли.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-27T12:02:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-27T10:31:11.079705+03:00",
+    "updated_at": "2026-12-27T07:31:58.177110+00:00",
     "feedback": "auto"
   }
 ]

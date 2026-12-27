@@ -9389,11 +9389,11 @@
     "reason": "Новость по одной из самых крупных JRPG-франшиз: ведущий разработчик подтверждает, что финал Final Fantasy 7 Revelation закрывает одну из загадок оригинала. Интересно широкой аудитории фанатов серии.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-27T12:47:00+03:00",
+    "scheduled_at": "2026-12-27T15:02:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-27T12:00:27.611413+03:00",
-    "updated_at": "2026-12-27T09:01:59.625551+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-27T09:48:28.724400+00:00",
+    "feedback": "min interval: 3.1 min < 15"
   },
   {
     "candidate": {

@@ -1402,30 +1402,5 @@
       "reason": "article error: HTTP 403 for https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods"
     }
   ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "0b92a1497a1a",
-        "title": "The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals",
-        "source": "GameSpot",
-        "url": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/",
-        "published_at": "Tue, 22 Dec 2026 13:40:00 +0000",
-        "snippet": "<p class=\"wp-block-paragraph\">While most people are taking the week off for some festive fun, Nintendo dropped a new Direct themed entirely around its upcoming <a href=\"https://www.gamespot.com/articles/the-legend-of-zelda-movie-based-on-the-legend-of-zelda-is-called-the-legend-of-zelda/\">The Legend",
-        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Zelda-Movie-1.jpg?w=300"
-      },
-      "added_at": "2026-12-27T09:45:30.344812+00:00"
-    },
-    {
-      "candidate": {
-        "id": "47bf89a19ef1",
-        "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
-        "published_at": "Thu, 24 Dec 2026 12:41:10 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/capcom-q1.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games.</p",
-        "image_url": "https://assetsio.gnwcdn.com/capcom-q1.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2026-12-27T09:45:30.344812+00:00"
-    }
-  ]
+  "backlog": []
 }

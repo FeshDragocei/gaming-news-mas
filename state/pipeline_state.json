@@ -267,7 +267,8 @@
     "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
     "https://www.gamesradar.com/games/action/naughty-dog-reportedly-eyes-up-a-late-2027-release-window-for-intergalactic-the-heretic-prophet-its-first-new-game-of-the-ps5-generation/",
     "https://www.gamesradar.com/games/devil-may-cry/after-leaving-capcom-devil-may-cry-and-dragons-dogma-director-hideaki-itsuno-hopes-to-announce-his-all-new-action-game-in-2027/",
-    "https://www.polygon.com/metaphor-refantazio-director-new-project/"
+    "https://www.polygon.com/metaphor-refantazio-director-new-project/",
+    "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect"
   ],
   "published": [
     {
@@ -1333,14 +1334,19 @@
     {
       "url": "https://www.polygon.com/metaphor-refantazio-director-new-project/",
       "published_at": "2026-12-27T16:31:09.264079+00:00"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect",
+      "published_at": "2026-12-28T06:45:27.211853+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect",
     "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/",
     "https://www.polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date/",
     "https://www.nintendolife.com/news/2026/12/atlus-to-celebrate-35-years-of-shin-megami-tensei-in-2027",
-    "https://www.dexerto.com/uncategorized/marbles-on-stream-review-bombed-as-streamers-quit-over-ai-disclosure-3439510/"
+    "https://www.dexerto.com/uncategorized/marbles-on-stream-review-bombed-as-streamers-quit-over-ai-disclosure-3439510/",
+    "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards",
+    "https://insider-gaming.com/do-we-really-need-ps6-or-xbox-project-helix-in-2027/"
   ],
   "rejected": [
     {
@@ -1377,21 +1383,19 @@
       "url": "https://dtf.ru/gameindustry/5498065-zakrytie-studii-liquid-swords-i-sudba-igry-samson?from=rss",
       "rejected_at": "2026-12-27T12:45:28.606883+00:00",
       "reason": "article too short"
+    },
+    {
+      "url": "https://dtf.ru/games/5501139-tosihiro-nagosi-gang-of-dragon-zakrytie-studii?from=rss",
+      "rejected_at": "2026-12-28T06:45:31.308268+00:00",
+      "reason": "article too short"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6",
+      "rejected_at": "2026-12-28T06:45:31.308268+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": [
-    {
-      "candidate": {
-        "id": "f75bab7544b5",
-        "title": "Do We Really Need PS6 or XBOX Project Helix in 2027?",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/do-we-really-need-ps6-or-xbox-project-helix-in-2027/",
-        "published_at": "Sun, 27 Dec 2026 20:00:00 +0000",
-        "snippet": "<p>Sony and Microsoft are planning next-gen hardware, but between rising component costs and long dev cycles, 2027 is too early</p> <p>The post <a href=\"https://insider-gaming.com/do-we-really-need-ps6-or-xbox-project-helix-in-2027/\">Do We Really Need PS6 or XBOX Project Helix in 2027?</a> appeared ",
-        "image_url": null
-      },
-      "added_at": "2026-12-28T06:00:41.856692+00:00"
-    },
     {
       "candidate": {
         "id": "9c99c56659f4",
@@ -1402,7 +1406,31 @@
         "snippet": "A GTA 6 mod has brought Los Santos and its surrounding countryside into Rockstar’s latest blockbuster before the game has even received an official PC release.",
         "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/27/gta.jpg?width=1080&quality=75&format=auto"
       },
-      "added_at": "2026-12-28T06:00:41.856692+00:00"
+      "added_at": "2026-12-28T06:45:31.308268+00:00"
+    },
+    {
+      "candidate": {
+        "id": "84e3b7784548",
+        "title": "YouTube under fire as suggestive Minecraft channels rack up millions of views",
+        "source": "Dexerto",
+        "url": "https://www.dexerto.com/youtube/youtube-under-fire-as-suggestive-minecraft-channels-rack-up-millions-of-views-3439526/",
+        "published_at": "Sun, 27 Dec 2026 21:35:19 GMT",
+        "snippet": "YouTube is facing calls to act on channels posting sexually suggestive Minecraft videos, after removing a creator’s video that called one of them out.",
+        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/27/minecraft-but-suggestive-content-youtube.jpg?width=1080&quality=75&format=auto"
+      },
+      "added_at": "2026-12-28T06:45:31.308268+00:00"
+    },
+    {
+      "candidate": {
+        "id": "ae309b12973e",
+        "title": "Sonic Racing: CrossWorlds 'Year Two' Might Be Getting More Free Characters Than Expected",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected",
+        "published_at": "Mon, 28 Dec 2026 02:00:00 GMT",
+        "snippet": "<p><strong>Who else would you like to see join the race?</strong></p><p><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/sonic-racing-crossworlds-nintendo-switch-2-edition\">Sonic Racing: CrossWorlds</a> is now in its second season of DLC, and while Sega has already given fans a rough id",
+        "image_url": "https://images.nintendolife.com/f18447185addc/large.jpg"
+      },
+      "added_at": "2026-12-28T06:45:31.308268+00:00"
     }
   ]
 }

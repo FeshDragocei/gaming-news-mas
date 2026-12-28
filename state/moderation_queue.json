@@ -9603,12 +9603,12 @@
     "approved_at": "2026-12-28T06:02:49.607659+00:00",
     "category": "other",
     "reason": "Разработчик ремейка KOTOR (Saber) говорит, что внутри уже обсуждали возрождение Mass Effect. Заметное заявление для индустрии, хотя проект не подтверждён.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-28T09:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-28T09:00:37.265403+03:00",
-    "updated_at": "2026-12-28T06:03:25.531489+00:00",
+    "updated_at": "2026-12-28T06:45:27.218187+00:00",
     "feedback": "auto"
   },
   {
@@ -9753,6 +9753,78 @@
     "human_rewrites": 0,
     "created_at": "2026-12-28T09:00:37.265403+03:00",
     "updated_at": "2026-12-28T06:03:25.601304+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "a57fab44646e",
+      "title": "Switch 2 Game Publisher PM Studios Says It's Convinced \"A Lot\" Of Its Partners To Avoid Game-Key Cards",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards",
+      "published_at": "Mon, 28 Dec 2026 06:00:00 GMT",
+      "snippet": "<p><strong>\"I thought it was really important that we did it right\".</strong></p><p></p><p>Game-Key Card releases have become standard practice for many publishers and developers working with the Switch 2, but not everyone is on board.</p><p>Read the <a href=\"https://www.nintendolife.com/news/2026/1",
+      "image_url": "https://images.nintendolife.com/131b623bc0bb4/large.jpg"
+    },
+    "draft": {
+      "headline": "PM Studios убеждает партнёров отказаться от использования Game-Key Card на Switch 2",
+      "body": "Издатель PM Studios сообщил, что не планировал использовать формат Game-Key Card для Switch 2, учитывая негативную реакцию сообщества. Генеральный директор компании Майкл Юм отметил, что активно убеждает своих партнёров не применять этот формат, несмотря на потенциальную выгоду. По его словам, в некоторых случаях партнёры высказывали желание использовать Game-Key Card, но ему удалось убедить их в необходимости полноценного картриджа. PM Studios продолжает выпускать игры на физических носителях, включая такие проекты, как Stellar Blade: Complete Edition и Avatar Legends: The Fighting Game."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/131b623bc0bb4/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-28T06:46:11.273617+00:00",
+    "category": "hardware",
+    "reason": "Тема Game-Key Card на Switch 2 напрямую касается платформы и практик издателей. Издатель PM Studios убеждает партнёров отказываться от них — значимый сигнал для владельцев консоли.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-28T12:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-28T09:45:27.240440+03:00",
+    "updated_at": "2026-12-28T06:47:03.972541+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "f75bab7544b5",
+      "title": "Do We Really Need PS6 or XBOX Project Helix in 2027?",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/do-we-really-need-ps6-or-xbox-project-helix-in-2027/",
+      "published_at": "Sun, 27 Dec 2026 20:00:00 +0000",
+      "snippet": "<p>Sony and Microsoft are planning next-gen hardware, but between rising component costs and long dev cycles, 2027 is too early</p> <p>The post <a href=\"https://insider-gaming.com/do-we-really-need-ps6-or-xbox-project-helix-in-2027/\">Do We Really Need PS6 or XBOX Project Helix in 2027?</a> appeared ",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Insider Gaming: выпуск PS6 и Xbox Project Helix в 2027 году нецелесообразен",
+      "body": "Автор Insider Gaming считает, что выход PlayStation 6 и Xbox Project Helix в 2027 году не нужен, так как текущие консоли PS5 и Xbox Series еще не исчерпали свой потенциал. Удлинение циклов разработки игр и рост цен на консоли также играют важную роль в этом вопросе. Слухи утверждают, что PlayStation может представить новое оборудование в 2027 или 2028 году, в то время как Xbox планирует выпустить портативную версию в 2027 году и стационарную в 2028 году. Подтверждено, что Project Helix станет семейством консолей. Генеральный директор Sony, Хироки Тотоки, отметил, что компания не спешит с переходом на новое поколение и не будет активно продвигать его. В свою очередь, Аша Шарма из Xbox сообщила, что цены на память повлияют на стоимость и доступность новых устройств, поэтому сроки их выхода пока не определены."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2024/09/when-is-the-ps6-coming-out.webp",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/do-we-really-need-ps6-or-xbox-project-helix-in-2027/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-28T06:46:41.311448+00:00",
+    "category": "hardware",
+    "reason": "Insider Gaming обсуждает сроки выхода PS6 и Xbox Project Helix и целесообразность 2027 года. Авторитетный источник и актуальная тема следующего поколения консолей.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-28T13:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-28T09:45:27.240440+03:00",
+    "updated_at": "2026-12-28T06:47:04.074533+00:00",
     "feedback": "auto"
   }
 ]

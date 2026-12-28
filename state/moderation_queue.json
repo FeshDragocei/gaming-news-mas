@@ -9639,12 +9639,12 @@
     "approved_at": "2026-12-28T06:02:58.080461+00:00",
     "category": "update",
     "reason": "Любая новость про GTA 6 вызывает огромный интерес аудитории; датамайнер утверждает, что апдейт скрытно исправил эффект виньетки. Пока не подтверждено официально.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-28T09:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-28T09:00:37.265403+03:00",
-    "updated_at": "2026-12-28T06:03:25.549570+00:00",
+    "updated_at": "2026-12-28T07:31:13.038801+00:00",
     "feedback": "auto"
   },
   {
@@ -9677,11 +9677,11 @@
     "reason": "Официальный анонс приквела-романа по Baldur's Gate 3 про Шэдоухарт — значимая франшиза, хоть это и книга, а не игра.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-28T10:31:00+03:00",
+    "scheduled_at": "2026-12-28T14:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-28T09:00:37.265403+03:00",
-    "updated_at": "2026-12-28T06:03:25.566708+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-28T07:31:13.058496+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {
@@ -9825,6 +9825,114 @@
     "human_rewrites": 0,
     "created_at": "2026-12-28T09:45:27.240440+03:00",
     "updated_at": "2026-12-28T06:47:04.074533+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "fdc7a3723a51",
+      "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
+      "published_at": "Sun, 27 Dec 2026 16:00:00 +0000",
+      "snippet": "A majestic but incredibly boujee beast.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/YVi67A2AP6U5rdbCTp74AK-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Обзор ROG Xbox Ally X20: прохладный и яркий, но не самый быстрый хендхелд",
+      "body": "Asus ROG Xbox Ally X20 представляет собой интересный вариант в сегменте игровых хендхелдов. Устройство оснащено OLED-экраном размером чуть более 7 дюймов с разрешением 1080p и частотой обновления 120 Гц. Одним из ключевых преимуществ X20 является улучшенное охлаждение: при максимальной нагрузке температура процессора достигает 79°C, что на 10–20°C ниже, чем у аналогичных моделей. Однако производительность устройства уступает Acer Predator Atlas 8, который работает на чипе Intel G3 Extreme и был признан хендхелдом года. Несмотря на это, X20 предлагает доработанные элементы управления, такие как улучшенный D-pad и более отзывчивые триггеры. Стоимость нового устройства составляет $1300, что соответствует цене Atlas 8. Оценка от PC Gamer составила 80%, что ниже, чем у конкурента."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/YVi67A2AP6U5rdbCTp74AK-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-28T07:32:06.896132+00:00",
+    "category": "hardware",
+    "reason": "Обзор нового портативного ПК Asus ROG Ally X20 — заметное пополнение в сегменте игровых хендхелдов, который сейчас активно растёт. Интерес аудитории к железу высокий, новость свежая (в пределах суток).",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-28T15:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-28T10:31:13.076852+03:00",
+    "updated_at": "2026-12-28T07:32:35.203534+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "9c99c56659f4",
+      "title": "GTA 6 mod replaces Vice City with GTA 5’s Los Santos and upgraded graphics",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/gta/gta-6-mod-replaces-vice-city-with-gta-5s-los-santos-and-upgraded-graphics-3439512/",
+      "published_at": "Sun, 27 Dec 2026 20:17:06 GMT",
+      "snippet": "A GTA 6 mod has brought Los Santos and its surrounding countryside into Rockstar’s latest blockbuster before the game has even received an official PC release.",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/27/gta.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "Моддеры перенесли Лос-Сантос из GTA 5 в GTA 6 до выхода игры на ПК",
+      "body": "Мод для GTA 6 перенёс Лос-Сантос и окрестности из GTA 5 в новую игру, хотя официального PC-релиза ещё не было. Несмотря на то что GTA 6 доступна только на PS5 и Xbox Series X|S с 19 ноября, моддеры уже работают над неофициальными портами для ПК. В опубликованном на Reddit видео игрок управляет вертолётом над Лос-Сантосом, демонстрируя знакомые достопримечательности и улучшенную графику GTA 6. Однако в перенесённом городе отсутствуют пешеходы и транспорт, и мод пока не доступен для скачивания. Пользователи Reddit обсуждают возможность добавления старых персонажей и миссий, а также объединения карт Лос-Сантоса, Либерти-Сити и Леонида в одну большую локацию."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/27/gta.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/gta/gta-6-mod-replaces-vice-city-with-gta-5s-los-santos-and-upgraded-graphics-3439512/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-28T07:32:19.961390+00:00",
+    "category": "other",
+    "reason": "Вокруг GTA 6 уже появляются крупные моды — моддеры перенесли карту Лос-Сантоса из GTA 5 ещё до официального PC-релиза. Самая обсуждаемая игра индустрии, новость свежая и с наглядным результатом.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-28T15:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-28T10:31:13.076852+03:00",
+    "updated_at": "2026-12-28T07:32:35.358620+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "ae309b12973e",
+      "title": "Sonic Racing: CrossWorlds 'Year Two' Might Be Getting More Free Characters Than Expected",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected",
+      "published_at": "Mon, 28 Dec 2026 02:00:00 GMT",
+      "snippet": "<p><strong>Who else would you like to see join the race?</strong></p><p><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/sonic-racing-crossworlds-nintendo-switch-2-edition\">Sonic Racing: CrossWorlds</a> is now in its second season of DLC, and while Sega has already given fans a rough id",
+      "image_url": "https://images.nintendolife.com/f18447185addc/large.jpg"
+    },
+    "draft": {
+      "headline": "На странице Sonic Racing: CrossWorlds в Steam заметили девятый слот бесплатного персонажа",
+      "body": "На обновлённой графике на странице Sonic Racing: CrossWorlds в Steam появился дополнительный слот, что, по-видимому, увеличивает число бесплатных персонажей второго сезона с восьми до девяти. В первоначальном анонсе «Year Two» от Sega было объявлено о восьми бесплатных гонщиках, среди которых Sonic в версии McLaren Racing. В списке персонажей также встречаются утёкшие, но официально не подтверждённые персонажи. Официального подтверждения от Sega о новом слоте пока не поступало."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/f18447185addc/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-28T07:32:35.170475+00:00",
+    "category": "update",
+    "reason": "Sega расширяет второй год поддержки Sonic Racing: CrossWorlds бесплатными персонажами — значимое обновление для активной аудитории гонки. Свежая и конкретная новость об изменениях в игре.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-28T16:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-28T10:31:13.076852+03:00",
+    "updated_at": "2026-12-28T07:32:35.377899+00:00",
     "feedback": "auto"
   }
 ]

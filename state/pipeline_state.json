@@ -268,7 +268,8 @@
     "https://www.gamesradar.com/games/action/naughty-dog-reportedly-eyes-up-a-late-2027-release-window-for-intergalactic-the-heretic-prophet-its-first-new-game-of-the-ps5-generation/",
     "https://www.gamesradar.com/games/devil-may-cry/after-leaving-capcom-devil-may-cry-and-dragons-dogma-director-hideaki-itsuno-hopes-to-announce-his-all-new-action-game-in-2027/",
     "https://www.polygon.com/metaphor-refantazio-director-new-project/",
-    "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect"
+    "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect",
+    "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/"
   ],
   "published": [
     {
@@ -1338,15 +1339,21 @@
     {
       "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect",
       "published_at": "2026-12-28T06:45:27.211853+00:00"
+    },
+    {
+      "url": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/",
+      "published_at": "2026-12-28T07:31:13.033322+00:00"
     }
   ],
   "approved_urls": [
-    "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/",
     "https://www.polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date/",
     "https://www.nintendolife.com/news/2026/12/atlus-to-celebrate-35-years-of-shin-megami-tensei-in-2027",
     "https://www.dexerto.com/uncategorized/marbles-on-stream-review-bombed-as-streamers-quit-over-ai-disclosure-3439510/",
     "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards",
-    "https://insider-gaming.com/do-we-really-need-ps6-or-xbox-project-helix-in-2027/"
+    "https://insider-gaming.com/do-we-really-need-ps6-or-xbox-project-helix-in-2027/",
+    "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
+    "https://www.dexerto.com/gta/gta-6-mod-replaces-vice-city-with-gta-5s-los-santos-and-upgraded-graphics-3439512/",
+    "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected"
   ],
   "rejected": [
     {
@@ -1398,15 +1405,15 @@
   "backlog": [
     {
       "candidate": {
-        "id": "9c99c56659f4",
-        "title": "GTA 6 mod replaces Vice City with GTA 5’s Los Santos and upgraded graphics",
-        "source": "Dexerto",
-        "url": "https://www.dexerto.com/gta/gta-6-mod-replaces-vice-city-with-gta-5s-los-santos-and-upgraded-graphics-3439512/",
-        "published_at": "Sun, 27 Dec 2026 20:17:06 GMT",
-        "snippet": "A GTA 6 mod has brought Los Santos and its surrounding countryside into Rockstar’s latest blockbuster before the game has even received an official PC release.",
-        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/27/gta.jpg?width=1080&quality=75&format=auto"
+        "id": "5eb44e120dff",
+        "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
+        "source": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
+        "published_at": "Sun, 27 Dec 2026 18:01:35 +0000",
+        "snippet": "The virtual hangout tool continues its tradition of smashing records right around the new year.",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/4sgVtbLV9VBukK9pLVFQDd-1920-80.png"
       },
-      "added_at": "2026-12-28T06:45:31.308268+00:00"
+      "added_at": "2026-12-28T07:31:19.181580+00:00"
     },
     {
       "candidate": {
@@ -1418,19 +1425,7 @@
         "snippet": "YouTube is facing calls to act on channels posting sexually suggestive Minecraft videos, after removing a creator’s video that called one of them out.",
         "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/27/minecraft-but-suggestive-content-youtube.jpg?width=1080&quality=75&format=auto"
       },
-      "added_at": "2026-12-28T06:45:31.308268+00:00"
-    },
-    {
-      "candidate": {
-        "id": "ae309b12973e",
-        "title": "Sonic Racing: CrossWorlds 'Year Two' Might Be Getting More Free Characters Than Expected",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected",
-        "published_at": "Mon, 28 Dec 2026 02:00:00 GMT",
-        "snippet": "<p><strong>Who else would you like to see join the race?</strong></p><p><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/sonic-racing-crossworlds-nintendo-switch-2-edition\">Sonic Racing: CrossWorlds</a> is now in its second season of DLC, and while Sega has already given fans a rough id",
-        "image_url": "https://images.nintendolife.com/f18447185addc/large.jpg"
-      },
-      "added_at": "2026-12-28T06:45:31.308268+00:00"
+      "added_at": "2026-12-28T07:31:19.181580+00:00"
     }
   ]
 }

@@ -9574,5 +9574,185 @@
     "created_at": "2026-12-27T18:00:28.490568+03:00",
     "updated_at": "2026-12-27T16:31:09.270369+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "dec8c608d8b9",
+      "title": "Star Wars: Knights Of The Old Republic Remake Dev Says It Would Be Interested In Reviving Mass Effect",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect",
+      "published_at": "Mon, 28 Dec 2026 03:00:00 GMT",
+      "snippet": "<p><strong>It's already been discussed \"internally\".</strong></p><p>Although BioWare recently closed its doors, its legendary RPG <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/star-wars-knights-of-the-old-republic-remake\">STAR WARS: Knights of the Old Republic</a> will be returning i",
+      "image_url": "https://images.nintendolife.com/62be12cb40db6/large.jpg"
+    },
+    "draft": {
+      "headline": "Разработчик ремейка KOTOR обсуждает возможность возрождения Mass Effect",
+      "body": "Компания Saber Interactive, занимающаяся разработкой ремейка Star Wars: Knights of the Old Republic, высказала интерес к возрождению серии Mass Effect. Генеральный директор Saber, Мэттью Карч, сообщил, что внутри компании уже обсуждали эту идею, но не подтвердил, обращался ли кто-либо к Electronic Arts по этому поводу. Он отметил, что команда была бы рада рассмотреть возможность работы над Mass Effect, однако это должно быть сделано с уважением к наследию BioWare после её закрытия. В настоящий момент Saber сосредоточена на завершении ремейка KOTOR."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/62be12cb40db6/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-28T06:02:49.607659+00:00",
+    "category": "other",
+    "reason": "Разработчик ремейка KOTOR (Saber) говорит, что внутри уже обсуждали возрождение Mass Effect. Заметное заявление для индустрии, хотя проект не подтверждён.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-28T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-28T09:00:37.265403+03:00",
+    "updated_at": "2026-12-28T06:03:25.531489+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "2608a62d6bd6",
+      "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/",
+      "published_at": "Sun, 27 Dec 2026 13:39:28 +0000",
+      "snippet": "<p>Grand Theft Auto 6's next update might enable a hidden setting that players will be very grateful for, according to a dataminer.</p> <p>The post <a href=\"https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/\">GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims</a> appea",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "В GTA 6 может появиться опция уменьшения эффекта виньетки, утверждает датамайнер",
+      "body": "Датамайнер Tex2 сообщил, что в одном из последних обновлений GTA 6 была добавлена скрытая опция \"Уменьшить виньетку\", позволяющая смягчить эффект затемнения по краям экрана. Эта функция пока не доступна в меню настроек, но может быть активирована на стороне сервера. Проблема виньетки беспокоит игроков с момента первых демонстраций игры, и многие надеются на возможность её отключения. Ожидается, что следующая публикация обновления может состояться в первой или второй неделе января."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2026/12/9da46060-aacd-4851-bc7c-3148e396b4e9-1024x576.png",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-28T06:02:58.080461+00:00",
+    "category": "update",
+    "reason": "Любая новость про GTA 6 вызывает огромный интерес аудитории; датамайнер утверждает, что апдейт скрытно исправил эффект виньетки. Пока не подтверждено официально.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-28T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-28T09:00:37.265403+03:00",
+    "updated_at": "2026-12-28T06:03:25.549570+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "4c50c59ae5f7",
+      "title": "Baldur's Gate 3 Prequel Officially Announced for June 2027 Release",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date/",
+      "published_at": "Mon, 28 Dec 2026 00:45:17 GMT",
+      "snippet": "New Baldur’s Gate 3 book will explore Shadowheart’s past in an official prequel novel coming in 2027.",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25125512/shadowheart_new_outfit.jpeg"
+    },
+    "draft": {
+      "headline": "Анонсирован приквел-роман по Baldur's Gate 3 о Шэдоухарт, выход в июне 2027 года",
+      "body": "В мире Baldur's Gate 3 анонсирован новый приквел-роман под названием \"Baldur’s Gate 3: Shadowheart\", который выйдет 8 июня 2027 года. Автором книги является Таша Сури, обладательница премии World Fantasy Award. Сюжет сосредоточен на Шэдоухарт, клирике Шар, которая расследует убийство члена своей религиозной организации в богатом районе города. Роман позволит глубже понять историю персонажа и расширит вселенную Baldur's Gate 3 за пределами видеоигр. Кроме того, HBO разрабатывает сериал по франшизе, который будет происходить после событий игры."
+    },
+    "image": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25125512/shadowheart_new_outfit.jpeg?w=1600&h=900&fit=crop",
+      "source": "og",
+      "attribution": "https://www.polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-28T06:03:02.996712+00:00",
+    "category": "other",
+    "reason": "Официальный анонс приквела-романа по Baldur's Gate 3 про Шэдоухарт — значимая франшиза, хоть это и книга, а не игра.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-28T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-28T09:00:37.265403+03:00",
+    "updated_at": "2026-12-28T06:03:25.566708+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "c80844a9ce3b",
+      "title": "Atlus To Celebrate 35 Years Of Shin Megami Tensei In 2027",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/atlus-to-celebrate-35-years-of-shin-megami-tensei-in-2027",
+      "published_at": "Mon, 28 Dec 2026 01:00:00 GMT",
+      "snippet": "<p><strong>\"We hope to make 2027 a year of celebration\".</strong></p><p>More anniversary celebrations are on the way in 2027, and next year in October, the developer Atlus will celebrate the 35th anniversary of its JRPG series, <a href=\"https://www.nintendolife.com/games/snes/shin_megami_tensei\">Shi",
+      "image_url": "https://images.nintendolife.com/5afe5256dec87/large.jpg"
+    },
+    "draft": {
+      "headline": "Atlus анонсировала 35-летие Shin Megami Tensei в 2027 году",
+      "body": "Atlus сообщила, что в октябре 2027 года серия Shin Megami Tensei отметит 35-летний юбилей. Продюсер Shinjiro Takata выразил надежду, что 2027 год станет годом празднования вместе с поклонниками. Конкретные мероприятия по случаю юбилея пока не были озвучены. Последняя игра серии, Shin Megami Tensei V, вышла на Switch в 2021 году, а в 2024 году было выпущено улучшенное переиздание под названием Vengeance."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/5afe5256dec87/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/atlus-to-celebrate-35-years-of-shin-megami-tensei-in-2027"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-28T06:03:16.573543+00:00",
+    "category": "other",
+    "reason": "Atlus официально анонсировала празднование 35-летия Shin Megami Tensei в 2027 году — важная веха для поклонников JRPG.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-28T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-28T09:00:37.265403+03:00",
+    "updated_at": "2026-12-28T06:03:25.583917+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "2e2dea3ae033",
+      "title": "Marbles on Stream review-bombed as streamers quit over AI disclosure",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/uncategorized/marbles-on-stream-review-bombed-as-streamers-quit-over-ai-disclosure-3439510/",
+      "published_at": "Sun, 27 Dec 2026 19:39:16 GMT",
+      "snippet": "Marbles on Stream is facing a boycott and a wave of negative Steam reviews after its developer revealed it uses generative AI for some of its artwork.",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/27/marbles-on-stream-review-bombed.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "Marbles on Stream подвергся ревью-бомбингу из-за раскрытия использования ИИ",
+      "body": "Разработчик игры Marbles on Stream, студия Pixel by Pixel, столкнулся с бойкотом со стороны стримеров после добавления раскрытия об использовании генеративного ИИ на странице игры в Steam. С момента публикации информации, игра получила 21 новый отзыв, из которых 20 были негативными и упоминали ИИ. Рейтинг игры на Steam упал до \"Очень негативного\", с лишь 17% положительных отзывов за последний месяц. Студия утверждает, что ИИ не заменил сотрудников и помог исправить проблемы с игрой, однако это не остановило негативную реакцию сообщества. Стримеры, такие как MurphyObv, объявили о прекращении использования игры в своих трансляциях, призывая других искать альтернативы."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/27/marbles-on-stream-review-bombed.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/uncategorized/marbles-on-stream-review-bombed-as-streamers-quit-over-ai-disclosure-3439510/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-28T06:03:25.461836+00:00",
+    "category": "other",
+    "reason": "Реальный скандал: бойкот и ревью-бомбинг Marbles on Stream из-за раскрытия использования генеративного ИИ — отражает актуальный тренд в индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-28T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-28T09:00:37.265403+03:00",
+    "updated_at": "2026-12-28T06:03:25.601304+00:00",
+    "feedback": "auto"
   }
 ]

@@ -9927,12 +9927,12 @@
     "approved_at": "2026-12-28T07:32:35.170475+00:00",
     "category": "update",
     "reason": "Sega расширяет второй год поддержки Sonic Racing: CrossWorlds бесплатными персонажами — значимое обновление для активной аудитории гонки. Свежая и конкретная новость об изменениях в игре.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-28T18:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-28T10:31:13.076852+03:00",
-    "updated_at": "2026-12-28T13:31:26.153096+00:00",
+    "updated_at": "2026-12-28T15:34:53.020613+00:00",
     "feedback": "min interval: 0.0 min < 15"
   }
 ]

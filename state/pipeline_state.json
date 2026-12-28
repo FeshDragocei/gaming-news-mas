@@ -276,7 +276,8 @@
     "https://www.polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date/",
     "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
     "https://www.dexerto.com/gta/gta-6-mod-replaces-vice-city-with-gta-5s-los-santos-and-upgraded-graphics-3439512/",
-    "https://insider-gaming.com/do-we-really-need-ps6-or-xbox-project-helix-in-2027/"
+    "https://insider-gaming.com/do-we-really-need-ps6-or-xbox-project-helix-in-2027/",
+    "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected"
   ],
   "published": [
     {
@@ -1378,11 +1379,13 @@
     {
       "url": "https://insider-gaming.com/do-we-really-need-ps6-or-xbox-project-helix-in-2027/",
       "published_at": "2026-12-28T14:16:17.063929+00:00"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected",
+      "published_at": "2026-12-28T15:34:53.015137+00:00"
     }
   ],
-  "approved_urls": [
-    "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected"
-  ],
+  "approved_urls": [],
   "rejected": [
     {
       "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",

@@ -9783,12 +9783,12 @@
     "approved_at": "2026-12-28T06:46:11.273617+00:00",
     "category": "hardware",
     "reason": "Тема Game-Key Card на Switch 2 напрямую касается платформы и практик издателей. Издатель PM Studios убеждает партнёров отказываться от них — значимый сигнал для владельцев консоли.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-28T12:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-28T09:45:27.240440+03:00",
-    "updated_at": "2026-12-28T06:47:03.972541+00:00",
+    "updated_at": "2026-12-28T10:31:11.054844+00:00",
     "feedback": "auto"
   },
   {
@@ -9821,11 +9821,11 @@
     "reason": "Insider Gaming обсуждает сроки выхода PS6 и Xbox Project Helix и целесообразность 2027 года. Авторитетный источник и актуальная тема следующего поколения консолей.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-28T13:31:00+03:00",
+    "scheduled_at": "2026-12-28T17:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-28T09:45:27.240440+03:00",
-    "updated_at": "2026-12-28T06:47:04.074533+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-28T10:31:11.079021+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {

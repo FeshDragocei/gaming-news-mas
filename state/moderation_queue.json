@@ -9747,12 +9747,12 @@
     "approved_at": "2026-12-28T06:03:25.461836+00:00",
     "category": "other",
     "reason": "Реальный скандал: бойкот и ревью-бомбинг Marbles on Stream из-за раскрытия использования генеративного ИИ — отражает актуальный тренд в индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-28T12:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-28T09:00:37.265403+03:00",
-    "updated_at": "2026-12-28T06:03:25.601304+00:00",
+    "updated_at": "2026-12-28T09:43:43.060325+00:00",
     "feedback": "auto"
   },
   {

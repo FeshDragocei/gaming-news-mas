@@ -1421,6 +1421,21 @@
       "url": "https://www.polygon.com/draw-a-line-roblox-pre-release-ai-clones/",
       "rejected_at": "2026-12-29T06:45:30.188617+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
+      "rejected_at": "2026-12-29T07:41:53.527785+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/",
+      "rejected_at": "2026-12-29T07:41:53.527785+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
+      "rejected_at": "2026-12-29T07:41:53.527785+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/"
     }
   ],
   "backlog": []

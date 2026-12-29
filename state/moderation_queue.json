@@ -9963,12 +9963,12 @@
     "approved_at": "2026-12-29T06:01:06.499385+00:00",
     "category": "release",
     "reason": "Slime Rancher 2 получила дату выхода на Switch 2 — 13 января 2027 года, вместе с Nintendo-эксклюзивным внутриигровым предметом.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-29T09:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-29T09:00:27.695819+03:00",
-    "updated_at": "2026-12-29T06:01:30.360111+00:00",
+    "updated_at": "2026-12-29T06:45:25.444233+00:00",
     "feedback": "auto"
   },
   {
@@ -10041,6 +10041,114 @@
     "human_rewrites": 0,
     "created_at": "2026-12-29T09:00:27.695819+03:00",
     "updated_at": "2026-12-29T06:01:30.425120+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "4e0b47fbd36b",
+      "title": "Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory\"",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia/",
+      "published_at": "Mon, 28 Dec 2026 17:24:38 +0000",
+      "snippet": "\"Why would they still be criminals?\"",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Разработчики GTA 6 избегают ощущения \"чистилища\" после финала, как в GTA 4",
+      "body": "Роб Нельсон, руководитель GTA 6 и соруководитель Rockstar North, поделился мыслями о постигровом состоянии в новой части серии. При прохождении GTA 4 он почувствовал пустоту, когда после финала игрока возвращают в мир, что создало ощущение \"чистилища\". В отличие от этого, в Red Dead Redemption герои погибают, и их истории завершаются более эмоционально. Это побудило команду искать иное финальное состояние для персонажей Джейсона и Лусии в GTA 6.\n\nПосле завершения игры игрок попадает в Вайс-Сити в момент перед последней миссией. Разработчики решили не продолжать события после основного сюжета, так как это потребовало бы поддержки множества различных вариантов: кто-то из героев мог бы остаться жив, кто-то — нет, или они могли бы разойтись. Кроме того, Джейсон и Лусия стремятся покинуть криминальный мир, и их история не должна продолжаться, что определило выбранную структуру финала."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-29T06:46:13.369628+00:00",
+    "category": "other",
+    "reason": "Новые детали дизайна GTA 6 от разработчиков Rockstar — вокруг самой ожидаемой игры индустрии, любая официальная информация вызывает большой интерес.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-29T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-29T09:45:25.468025+03:00",
+    "updated_at": "2026-12-29T06:47:30.188391+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "7319eb6e0979",
+      "title": "Stellar Blade and Dispatch Switch 2 publisher says \"We actually never considered the Game-Key Card\"",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/platforms/nintendo-switch-2/stellar-blade-and-dispatch-switch-2-publisher-says-we-actually-never-considered-the-game-key-card/",
+      "published_at": "Mon, 28 Dec 2026 17:53:06 +0000",
+      "snippet": "PM Studios CEO Michael Yum says \"I was able to convince\" developers to go full physical",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/bgbXVXoE9BhR5RFgv7ZGmB-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "PM Studios объясняет отказ от Game-Key Card для Switch 2 в пользу полных картриджей",
+      "body": "PM Studios, издатель игр для Switch 2, подтвердил, что не рассматривает формат Game-Key Card, поскольку его CEO Майкл Юм с самого начала знал, что этот формат не нравится игрокам. Он отметил, что не хотел продавать продукт, который не будет востребован. Несмотря на то что многие третьи стороны, такие как Capcom, Square Enix и Bandai Namco, используют Game-Key Card, PM Studios выступает исключением, помогая выпускать игры на полных картриджах. Юм также сообщил, что некоторые партнеры хотели использовать Game-Key Card из-за потенциальной прибыли, но он смог убедить многих отказаться от этого формата. В регионах, где PM Studios не занимается изданием, новые игры могут выйти с Game-Key Card."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/bgbXVXoE9BhR5RFgv7ZGmB-2560-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/platforms/nintendo-switch-2/stellar-blade-and-dispatch-switch-2-publisher-says-we-actually-never-considered-the-game-key-card/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-29T06:46:37.910764+00:00",
+    "category": "hardware",
+    "reason": "Издатель Stellar Blade и Dispatch на Switch 2 объяснил отказ от Game-Key Card в пользу полного физического носителя — значимая деталь для платформы и рынка физических изданий.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-29T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-29T09:45:25.468025+03:00",
+    "updated_at": "2026-12-29T06:47:30.213495+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "398476b2e20a",
+      "title": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+      "published_at": "Mon, 28 Dec 2026 22:42:48 +0000",
+      "snippet": "Berserk Games' AI statement attempts to address the community's biggest concerns about AI.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Разработчики Tabletop Simulator признали использование ИИ в программировании, но отрицают ИИ-арт",
+      "body": "Разработчики Tabletop Simulator, компания Berserk Games, ответили на подозрения игроков о том, что в обновлении 2.0 использовались ИИ-арт и другие ассеты. Создатель игры Джейсон Генри заявил, что в игре нет ни одного ИИ-ассета, включая artwork и модели. Однако он подтвердил, что команда использует \"ИИ-помощь в программировании\" для более эффективного написания кода, автоматизации тестирования и поиска ошибок. Это особенно полезно, поскольку Unity отказывается от части своих систем, и ИИ-инструменты помогают переписывать старые компоненты.\n\nНа странице игры в Steam не указано использование ИИ в коде, так как Valve требует раскрывать только видимые игроку ИИ-ассеты. Генри также опроверг пост в X, в котором утверждалось, что в Discord использовались скриншоты с тестом стиля для логотипа, заверив, что логотип был создан вручную. Несмотря на разъяснения, некоторые пользователи остаются недовольны подходом разработчиков к этой теме."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-29T06:47:30.067413+00:00",
+    "category": "other",
+    "reason": "Разработчик Tabletop Simulator признал использование ИИ в программировании, но отрицает ИИ-арт — очередной виток споров об ИИ в разработке игр.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-29T12:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-29T09:45:25.468025+03:00",
+    "updated_at": "2026-12-29T06:47:30.280628+00:00",
     "feedback": "auto"
   }
 ]

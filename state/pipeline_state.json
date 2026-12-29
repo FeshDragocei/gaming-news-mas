@@ -285,7 +285,8 @@
     "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
     "https://stopgame.ru/newsdata/74026/gang_of_dragon_uspeli_dovesti_do_alfa_versii_pered_zakrytiem_nagoshi_studio",
     "https://stopgame.ru/newsdata/74028/srednevekovaya_rpg_pesochnica_the_end_of_history_pokinet_ranniy_dostup_11_yanvarya",
-    "https://www.dexerto.com/gta/gta-6-actor-sues-rockstar-for-using-his-likeness-3439862/"
+    "https://www.dexerto.com/gta/gta-6-actor-sues-rockstar-for-using-his-likeness-3439862/",
+    "https://www.polygon.com/resident-evil-requiem-producer-new-characters/"
   ],
   "published": [
     {
@@ -1423,11 +1424,14 @@
     {
       "url": "https://www.dexerto.com/gta/gta-6-actor-sues-rockstar-for-using-his-likeness-3439862/",
       "published_at": "2026-12-29T13:31:08.148066+00:00"
+    },
+    {
+      "url": "https://www.polygon.com/resident-evil-requiem-producer-new-characters/",
+      "published_at": "2026-12-29T14:16:17.933840+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
-    "https://www.polygon.com/resident-evil-requiem-producer-new-characters/"
+    "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/"
   ],
   "rejected": [
     {

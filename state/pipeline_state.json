@@ -278,7 +278,8 @@
     "https://www.dexerto.com/gta/gta-6-mod-replaces-vice-city-with-gta-5s-los-santos-and-upgraded-graphics-3439512/",
     "https://insider-gaming.com/do-we-really-need-ps6-or-xbox-project-helix-in-2027/",
     "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected",
-    "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy"
+    "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
+    "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027"
   ],
   "published": [
     {
@@ -1388,26 +1389,19 @@
     {
       "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
       "published_at": "2026-12-29T06:45:25.437510+00:00"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
+      "published_at": "2026-12-29T07:31:09.966716+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
     "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
     "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia/",
     "https://www.gamesradar.com/platforms/nintendo-switch-2/stellar-blade-and-dispatch-switch-2-publisher-says-we-actually-never-considered-the-game-key-card/",
     "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/"
   ],
   "rejected": [
-    {
-      "url": "https://dtf.ru/games/5501139-tosihiro-nagosi-gang-of-dragon-zakrytie-studii?from=rss",
-      "rejected_at": "2026-12-28T06:45:31.308268+00:00",
-      "reason": "article too short"
-    },
-    {
-      "url": "https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6",
-      "rejected_at": "2026-12-28T06:45:31.308268+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
       "rejected_at": "2026-12-29T06:00:34.856031+00:00",
@@ -1429,18 +1423,5 @@
       "reason": "editor rejected"
     }
   ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "d72760581c3e",
-        "title": "Альфа-тест тактического шутера Fragmentary Order стартует во второй половине января",
-        "source": "DTF",
-        "url": "https://dtf.ru/games/5502916-alfa-test-fragmentary-order-otkladyvaetsya?from=rss",
-        "published_at": "Mon, 28 Dec 2026 22:50:35 +0300",
-        "snippet": "30 декабря пройдёт проверка серверов для обладателей ранга «Основатель». <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/246696f7-6992-5612-b330-bb44c21f633c/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/246696f7-6992-5612-b330-bb44c21f633c/"
-      },
-      "added_at": "2026-12-29T06:45:30.188617+00:00"
-    }
-  ]
+  "backlog": []
 }

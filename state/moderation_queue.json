@@ -9999,12 +9999,12 @@
     "approved_at": "2026-12-29T06:01:23.229143+00:00",
     "category": "update",
     "reason": "Команда Final Fantasy Tactics: The Ivalice Chronicles пообещала показать новый контент в 2027 году — значимая новость для фанатов тактической классики.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-29T09:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-29T09:00:27.695819+03:00",
-    "updated_at": "2026-12-29T06:01:30.375009+00:00",
+    "updated_at": "2026-12-29T07:31:09.983270+00:00",
     "feedback": "auto"
   },
   {
@@ -10037,11 +10037,11 @@
     "reason": "Nintendo опубликовала официальный список самых скачиваемых игр Switch 2 в Японии за 2026 год — полезный срез платформенных трендов.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-29T10:31:00+03:00",
+    "scheduled_at": "2026-12-29T13:31:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-29T09:00:27.695819+03:00",
-    "updated_at": "2026-12-29T06:01:30.425120+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-29T07:31:10.007137+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {

@@ -284,7 +284,8 @@
     "https://www.gamesradar.com/platforms/nintendo-switch-2/stellar-blade-and-dispatch-switch-2-publisher-says-we-actually-never-considered-the-game-key-card/",
     "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
     "https://stopgame.ru/newsdata/74026/gang_of_dragon_uspeli_dovesti_do_alfa_versii_pered_zakrytiem_nagoshi_studio",
-    "https://stopgame.ru/newsdata/74028/srednevekovaya_rpg_pesochnica_the_end_of_history_pokinet_ranniy_dostup_11_yanvarya"
+    "https://stopgame.ru/newsdata/74028/srednevekovaya_rpg_pesochnica_the_end_of_history_pokinet_ranniy_dostup_11_yanvarya",
+    "https://www.dexerto.com/gta/gta-6-actor-sues-rockstar-for-using-his-likeness-3439862/"
   ],
   "published": [
     {
@@ -1418,11 +1419,14 @@
     {
       "url": "https://stopgame.ru/newsdata/74028/srednevekovaya_rpg_pesochnica_the_end_of_history_pokinet_ranniy_dostup_11_yanvarya",
       "published_at": "2026-12-29T12:45:28.210678+00:00"
+    },
+    {
+      "url": "https://www.dexerto.com/gta/gta-6-actor-sues-rockstar-for-using-his-likeness-3439862/",
+      "published_at": "2026-12-29T13:31:08.148066+00:00"
     }
   ],
   "approved_urls": [
     "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
-    "https://www.dexerto.com/gta/gta-6-actor-sues-rockstar-for-using-his-likeness-3439862/",
     "https://www.polygon.com/resident-evil-requiem-producer-new-characters/"
   ],
   "rejected": [

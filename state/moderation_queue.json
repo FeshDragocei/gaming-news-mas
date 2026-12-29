@@ -10035,12 +10035,12 @@
     "approved_at": "2026-12-29T06:01:30.333327+00:00",
     "category": "other",
     "reason": "Nintendo опубликовала официальный список самых скачиваемых игр Switch 2 в Японии за 2026 год — полезный срез платформенных трендов.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-29T13:31:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-29T09:00:27.695819+03:00",
-    "updated_at": "2026-12-29T07:31:10.007137+00:00",
+    "updated_at": "2026-12-29T10:31:06.510942+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {
@@ -10145,11 +10145,11 @@
     "reason": "Разработчик Tabletop Simulator признал использование ИИ в программировании, но отрицает ИИ-арт — очередной виток споров об ИИ в разработке игр.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-29T12:46:00+03:00",
+    "scheduled_at": "2026-12-29T15:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-29T09:45:25.468025+03:00",
-    "updated_at": "2026-12-29T06:47:30.280628+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-29T10:31:06.531346+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {
@@ -10221,6 +10221,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-29T12:00:39.723222+03:00",
     "updated_at": "2026-12-29T09:02:03.007101+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "a0c346712fe9",
+      "title": "GTA 6 actor sues Rockstar for using his likeness",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/gta/gta-6-actor-sues-rockstar-for-using-his-likeness-3439862/",
+      "published_at": "Tue, 29 Dec 2026 09:59:47 GMT",
+      "snippet": "An actor who worked on GTA 6 is suing Rockstar Games, claiming that the developer used his likeness for the character Boobie without having the rights to do so.",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/29/GTA-6-actor-sues-Rockstar-for-using-his-likeness.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "Актёр подал в суд на Rockstar за использование его внешности в GTA 6",
+      "body": "Актёр Джордж Энтони Ричардсон подал в суд на Rockstar Games, утверждая, что компания использовала его внешность для создания персонажа по имени Буби без соответствующих прав. Ричардсон, работавший над GTA 6, заявил, что его физические характеристики были использованы в игре, несмотря на то, что это не было предусмотрено его контрактом. Rockstar отрицает, что внешний вид Буби основан на Ричардсоне, однако актёр продолжает судебное разбирательство из-за предполагаемого нарушения контракта. В игре Буби играет важную роль в третьей главе, когда главные герои прибывают в Вайс-Сити."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/29/GTA-6-actor-sues-Rockstar-for-using-his-likeness.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/gta/gta-6-actor-sues-rockstar-for-using-his-likeness-3439862/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-29T10:31:28.287357+00:00",
+    "category": "business",
+    "reason": "Судебный иск актёра против Rockstar из-за использования его внешности в GTA 6 — значимая юридическая история вокруг одной из самых ожидаемых игр. Это может повлиять на практики разработчиков в работе с актёрами и likeness-правами.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-29T16:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-29T13:31:06.549993+03:00",
+    "updated_at": "2026-12-29T10:31:29.254278+00:00",
     "feedback": "auto"
   }
 ]

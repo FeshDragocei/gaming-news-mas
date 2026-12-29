@@ -9934,5 +9934,113 @@
     "created_at": "2026-12-28T10:31:13.076852+03:00",
     "updated_at": "2026-12-28T15:34:53.020613+00:00",
     "feedback": "min interval: 0.0 min < 15"
+  },
+  {
+    "candidate": {
+      "id": "dc2b572ff7e4",
+      "title": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
+      "published_at": "Tue, 29 Dec 2026 00:00:00 GMT",
+      "snippet": "<p><strong>It's almost slime time!</strong></p><p>Next month just got a little busier with <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/slime-rancher-2\">Slime Rancher 2</a> now confirmed to be coming to the Switch 2 on <strong>13th January 2027</strong>.</p><p>This sequel, which was",
+      "image_url": "https://images.nintendolife.com/084a48a040fd7/large.jpg"
+    },
+    "draft": {
+      "headline": "Slime Rancher 2 выйдет на Switch 2 13 января 2027 года с эксклюзивным предметом",
+      "body": "Slime Rancher 2 официально анонсирована для платформы Switch 2 с датой выхода 13 января 2027 года. Игра, которая была выпущена на других платформах в 2025 году, продолжает приключения Беатрис Лебо на Радужном Острове, где игроки смогут исследовать новые локации и взаимодействовать с различными видами слаймов. В версии для Switch 2 будет доступен эксклюзивный внутриигровой предмет — игрушка Glo Glo Squiggle. Это дополнение следует за выходом Slime Rancher: Plortable Edition на Switch в 2021 году."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/084a48a040fd7/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-29T06:01:06.499385+00:00",
+    "category": "release",
+    "reason": "Slime Rancher 2 получила дату выхода на Switch 2 — 13 января 2027 года, вместе с Nintendo-эксклюзивным внутриигровым предметом.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-29T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-29T09:00:27.695819+03:00",
+    "updated_at": "2026-12-29T06:01:30.360111+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "34eedfd0f084",
+      "title": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
+      "published_at": "Tue, 29 Dec 2026 05:00:00 GMT",
+      "snippet": "<p><strong>\"Please look forward to it!\".</strong></p><p>We heard earlier this year how the <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/final-fantasy-tactics-the-ivalice-chronicles-nintendo-switch-2-edition\">Final Fantasy Tactics: The Ivalice Chronicles</a> team was considering futu",
+      "image_url": "https://images.nintendolife.com/af18023b04130/large.jpg"
+    },
+    "draft": {
+      "headline": "Команда Final Fantasy Tactics: Ivalice Chronicles представит новый контент в 2027 году",
+      "body": "Команда Final Fantasy Tactics: The Ivalice Chronicles анонсировала, что в 2027 году будет показан новый контент для игры. Директор проекта Казутоё Маэхиро поблагодарил игроков за поддержку игры, выпущенной в 2025 году. Он отметил, что команда готовит новый контент, который будет представлен в 2027 году. Это заявление последовало после значительного обновления в июне, которое обновило игру до версии 1,5,0 и добавило режим New Game Plus."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/af18023b04130/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-29T06:01:23.229143+00:00",
+    "category": "update",
+    "reason": "Команда Final Fantasy Tactics: The Ivalice Chronicles пообещала показать новый контент в 2027 году — значимая новость для фанатов тактической классики.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-29T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-29T09:00:27.695819+03:00",
+    "updated_at": "2026-12-29T06:01:30.375009+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "fbd570c16bd1",
+      "title": "Nintendo Reveals Japan's Most-Downloaded Switch 2 Games In 2026",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
+      "published_at": "Tue, 29 Dec 2026 04:00:00 GMT",
+      "snippet": "<p><strong>Pokémon Pokopia takes out the top spot!</strong></p><p>As we approach the end of 2026, Nintendo has officially revealed the most-downloaded Switch 2 games of the year in Japan.</p><p>At the top of the eShop charts we've got the relaxing life sim <a href=\"https://www.nintendolife.com/games",
+      "image_url": "https://images.nintendolife.com/4e25f426968e1/large.jpg"
+    },
+    "draft": {
+      "headline": "Nintendo опубликовала список самых скачиваемых игр Switch 2 в Японии за 2026 год",
+      "body": "Nintendo представила список самых скачиваемых игр для Switch 2 в Японии за 2026 год. Лидером стал симулятор жизни Pokémon Pokopia, за которым следуют Splatoon Raiders и ремейк Ocarina of Time. В топ-20 также вошли игры от третьих сторон. Pokémon Pokopia, выпущенная в марте 2026 года, продалась более чем пятью миллионами копий по всему миру. В дополнение к этому, Nintendo опубликовала список самых скачиваемых игр Switch в Японии, где на первом месте находится Rhythm Heaven Groove."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/4e25f426968e1/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-29T06:01:30.333327+00:00",
+    "category": "other",
+    "reason": "Nintendo опубликовала официальный список самых скачиваемых игр Switch 2 в Японии за 2026 год — полезный срез платформенных трендов.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-29T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-29T09:00:27.695819+03:00",
+    "updated_at": "2026-12-29T06:01:30.425120+00:00",
+    "feedback": "auto"
   }
 ]

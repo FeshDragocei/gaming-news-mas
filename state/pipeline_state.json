@@ -1385,43 +1385,12 @@
       "published_at": "2026-12-28T15:34:53.015137+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
+    "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
+    "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026"
+  ],
   "rejected": [
-    {
-      "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
-      "rejected_at": "2026-12-27T09:00:32.600697+00:00",
-      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/"
-    },
-    {
-      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
-      "rejected_at": "2026-12-27T09:00:32.600697+00:00",
-      "reason": "editor rejected"
-    },
-    {
-      "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
-      "rejected_at": "2026-12-27T09:45:30.344812+00:00",
-      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/"
-    },
-    {
-      "url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
-      "rejected_at": "2026-12-27T09:45:30.344812+00:00",
-      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/"
-    },
-    {
-      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
-      "rejected_at": "2026-12-27T09:45:30.344812+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods"
-    },
-    {
-      "url": "https://dtf.ru/games/5497917-novyj-sezon-escape-from-tarkov-untar-control?from=rss",
-      "rejected_at": "2026-12-27T11:16:12.667846+00:00",
-      "reason": "article too short"
-    },
-    {
-      "url": "https://dtf.ru/gameindustry/5498065-zakrytie-studii-liquid-swords-i-sudba-igry-samson?from=rss",
-      "rejected_at": "2026-12-27T12:45:28.606883+00:00",
-      "reason": "article too short"
-    },
     {
       "url": "https://dtf.ru/games/5501139-tosihiro-nagosi-gang-of-dragon-zakrytie-studii?from=rss",
       "rejected_at": "2026-12-28T06:45:31.308268+00:00",
@@ -1431,32 +1400,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6",
       "rejected_at": "2026-12-28T06:45:31.308268+00:00",
       "reason": "editor rejected"
-    }
-  ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "5eb44e120dff",
-        "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
-        "published_at": "Sun, 27 Dec 2026 18:01:35 +0000",
-        "snippet": "The virtual hangout tool continues its tradition of smashing records right around the new year.",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/4sgVtbLV9VBukK9pLVFQDd-1920-80.png"
-      },
-      "added_at": "2026-12-28T07:31:19.181580+00:00"
     },
     {
-      "candidate": {
-        "id": "84e3b7784548",
-        "title": "YouTube under fire as suggestive Minecraft channels rack up millions of views",
-        "source": "Dexerto",
-        "url": "https://www.dexerto.com/youtube/youtube-under-fire-as-suggestive-minecraft-channels-rack-up-millions-of-views-3439526/",
-        "published_at": "Sun, 27 Dec 2026 21:35:19 GMT",
-        "snippet": "YouTube is facing calls to act on channels posting sexually suggestive Minecraft videos, after removing a creator’s video that called one of them out.",
-        "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/27/minecraft-but-suggestive-content-youtube.jpg?width=1080&quality=75&format=auto"
-      },
-      "added_at": "2026-12-28T07:31:19.181580+00:00"
+      "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+      "rejected_at": "2026-12-29T06:00:34.856031+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue"
+    },
+    {
+      "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+      "rejected_at": "2026-12-29T06:00:34.856031+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak"
     }
-  ]
+  ],
+  "backlog": []
 }

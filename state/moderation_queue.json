@@ -10179,12 +10179,12 @@
     "approved_at": "2026-12-29T09:01:55.491567+00:00",
     "category": "business",
     "reason": "Закрытие Nagoshi Studio и отмена Gang of Dragon — крупное событие для индустрии, особенно с учётом статуса Тосихиро Нагоси.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-29T14:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-29T12:00:39.723222+03:00",
-    "updated_at": "2026-12-29T09:02:02.988476+00:00",
+    "updated_at": "2026-12-29T11:16:09.676637+00:00",
     "feedback": "auto"
   },
   {
@@ -10257,6 +10257,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-29T13:31:06.549993+03:00",
     "updated_at": "2026-12-29T10:31:29.254278+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "ea3aeadab92e",
+      "title": "Resident Evil Requiem Producer Wants to Tell the Stories of More Characters From the Franchise",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/resident-evil-requiem-producer-new-characters/",
+      "published_at": "Tue, 29 Dec 2026 11:00:20 GMT",
+      "snippet": "Producer Masato Kumazawa envisions a future where the stories of new characters bring out the appeal of Resident Evil.",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/nvidia-dlss-5-reveal-_-resident-evil-requiem-0-14-screenshot.jpeg"
+    },
+    "draft": {
+      "headline": "Продюсер Resident Evil Requiem планирует рассказывать истории новых и существующих персонажей серии",
+      "body": "Продюсер Masato Kumazawa, работающий над Resident Evil Requiem, заявил о намерении расширить повествование игры, включая как новых, так и известных персонажей. В частности, он отметил, что в Requiem на развитие нового персонажа Грейс сделан больший акцент, чем на прежних героях, таких как Леон и Крис. Хотя эти персонажи могут оставаться в сюжете, Kumazawa подчеркнул, что введение новых героев создаст возможность для новых сценариев и развития истории. Он выразил желание рассказать о многих других персонажах, чьи истории еще не были раскрыты, что может привлечь как старых, так и новых игроков к серии."
+    },
+    "image": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/nvidia-dlss-5-reveal-_-resident-evil-requiem-0-14-screenshot.jpeg?w=1600&h=900&fit=crop",
+      "source": "og",
+      "attribution": "https://www.polygon.com/resident-evil-requiem-producer-new-characters/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-29T11:16:37.317523+00:00",
+    "category": "other",
+    "reason": "Продюсер Resident Evil Requiem говорит о планах рассказывать истории новых персонажей франшизы — это заявление о направлении развития одной из ключевых серий Capcom, а не рейтинг или мнение.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-29T17:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-29T14:16:09.695615+03:00",
+    "updated_at": "2026-12-29T11:16:37.353938+00:00",
     "feedback": "auto"
   }
 ]

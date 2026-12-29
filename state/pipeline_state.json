@@ -282,7 +282,8 @@
     "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
     "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia/",
     "https://www.gamesradar.com/platforms/nintendo-switch-2/stellar-blade-and-dispatch-switch-2-publisher-says-we-actually-never-considered-the-game-key-card/",
-    "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026"
+    "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
+    "https://stopgame.ru/newsdata/74026/gang_of_dragon_uspeli_dovesti_do_alfa_versii_pered_zakrytiem_nagoshi_studio"
   ],
   "published": [
     {
@@ -1408,13 +1409,17 @@
     {
       "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
       "published_at": "2026-12-29T10:31:06.505443+00:00"
+    },
+    {
+      "url": "https://stopgame.ru/newsdata/74026/gang_of_dragon_uspeli_dovesti_do_alfa_versii_pered_zakrytiem_nagoshi_studio",
+      "published_at": "2026-12-29T11:16:09.670926+00:00"
     }
   ],
   "approved_urls": [
     "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
-    "https://stopgame.ru/newsdata/74026/gang_of_dragon_uspeli_dovesti_do_alfa_versii_pered_zakrytiem_nagoshi_studio",
     "https://stopgame.ru/newsdata/74028/srednevekovaya_rpg_pesochnica_the_end_of_history_pokinet_ranniy_dostup_11_yanvarya",
-    "https://www.dexerto.com/gta/gta-6-actor-sues-rockstar-for-using-his-likeness-3439862/"
+    "https://www.dexerto.com/gta/gta-6-actor-sues-rockstar-for-using-his-likeness-3439862/",
+    "https://www.polygon.com/resident-evil-requiem-producer-new-characters/"
   ],
   "rejected": [
     {
@@ -1478,5 +1483,66 @@
       "reason": "article too short"
     }
   ],
-  "backlog": []
+  "backlog": [
+    {
+      "candidate": {
+        "id": "38aaa007857d",
+        "title": "What Were The Most-Watched Esports Tournaments in 2026?",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/most-watched-esports-tournaments-2026/",
+        "published_at": "Tue, 29 Dec 2026 09:00:00 +0000",
+        "snippet": "<p>Esports Charts has revealed the most-watched esports tournaments in 2026, with MLBB, League of Legends, and Counter-Strike 2 leading the way </p> <p>The post <a href=\"https://insider-gaming.com/most-watched-esports-tournaments-2026/\">What Were The Most-Watched Esports Tournaments in 2026?</a> app",
+        "image_url": null
+      },
+      "added_at": "2026-12-29T11:16:15.578109+00:00"
+    },
+    {
+      "candidate": {
+        "id": "d52de1255c77",
+        "title": "Dragon Ball FighterZ Continues The Fight In 2027 With A New Balance Patch",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/dragon-ball-fighterz-continues-the-fight-in-2027-with-a-new-balance-patch",
+        "published_at": "Tue, 29 Dec 2026 02:00:00 GMT",
+        "snippet": "<p><strong>\"Coming soon\".</strong></p><p>Towards the end of 2025, Bandai Namco shocked fighting game fans when it announced <a href=\"https://www.nintendolife.com/games/nintendo-switch/dragon_ball_fighterz\">Dragon Ball FighterZ</a> would be adding another character to the roster.</p><p>Goku (SS4, DAI",
+        "image_url": "https://images.nintendolife.com/0a37dc1e72fde/large.jpg"
+      },
+      "added_at": "2026-12-29T11:16:15.578109+00:00"
+    },
+    {
+      "candidate": {
+        "id": "1341323d9064",
+        "title": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art",
+        "published_at": "Tue, 29 Dec 2026 01:00:00 GMT",
+        "snippet": "<p><strong>Here's a closer look.</strong></p><p>Ahead of the <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/metroid_ravenous\">Metroid Ravenous</a> Direct next week, a first look at the game's Switch 2 eShop download card has surfaced online.</p><p>While a download card isn't always wo",
+        "image_url": "https://images.nintendolife.com/fc378fc3e9eb7/large.jpg"
+      },
+      "added_at": "2026-12-29T11:16:15.578109+00:00"
+    },
+    {
+      "candidate": {
+        "id": "fb29e64cc628",
+        "title": "In gaming, \"all roads lead\" from Nintendo's Shigeru Miyamoto, says ex-PlayStation boss",
+        "source": "GamesRadar+",
+        "url": "https://www.gamesradar.com/platforms/nintendo/in-gaming-all-roads-lead-from-nintendos-shigeru-miyamoto-says-ex-playstation-boss-an-inspiration-to-everybody-in-the-industry/",
+        "published_at": "Tue, 29 Dec 2026 09:00:00 +0000",
+        "snippet": "Shawn Layden has \"no notes\" about him being the inaugural recipient of the D.I.C.E. Legend Award",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/aKqKP4PbnisvkEf4NMiAim-1920-80.jpg"
+      },
+      "added_at": "2026-12-29T11:16:15.578109+00:00"
+    },
+    {
+      "candidate": {
+        "id": "bb885e53a156",
+        "title": "Роберт Эггерс не заинтересован в адаптации Dark Souls или Bloodborne — несмотря на пожелания фанатов",
+        "source": "DTF",
+        "url": "https://dtf.ru/cinema/5503747-robert-eggers-otkaz-ot-adaptatsii-dark-souls-i-bloodborne?from=rss",
+        "published_at": "Tue, 29 Dec 2026 10:59:42 +0300",
+        "snippet": "Режиссёр считает, что для этого найдутся авторы получше. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/8f0b3f10-6306-5767-9e90-31255450bb0f/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/8f0b3f10-6306-5767-9e90-31255450bb0f/"
+      },
+      "added_at": "2026-12-29T11:16:15.578109+00:00"
+    }
+  ]
 }

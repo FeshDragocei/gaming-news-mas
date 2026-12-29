@@ -10150,5 +10150,77 @@
     "created_at": "2026-12-29T09:45:25.468025+03:00",
     "updated_at": "2026-12-29T06:47:30.280628+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "97da9497ed23",
+      "title": "Gang of Dragon успели довести до альфа-версии перед закрытием Nagoshi Studio",
+      "source": "StopGame",
+      "url": "https://stopgame.ru/newsdata/74026/gang_of_dragon_uspeli_dovesti_do_alfa_versii_pered_zakrytiem_nagoshi_studio",
+      "published_at": "Mon, 28 Dec 2026 17:15:06 +0300",
+      "snippet": "Для создателя серии Yakuza и бывшего главы Ryu Ga Gotoku Studio Тосихиро Нагоси (Toshihiro Nagoshi) уходящий год оказался особенно тяжёлым. Собранная им Nagoshi Studio прекратила существование, а Gang of Dragon была отменена. О последней руководитель упомянул во время специального стрима от японског",
+      "image_url": "https://images.stopgame.ru/news/2026/12/28/4sCzeJm.jpg"
+    },
+    "draft": {
+      "headline": "Gang of Dragon достигла альфа-версии перед закрытием Nagoshi Studio",
+      "body": "Тосихиро Нагоси, создатель серии Yakuza, сообщил о закрытии своей студии Nagoshi Studio и отмене игры Gang of Dragon. В специальном стриме от японского издания Famitsu он извинился за то, что не смог выпустить проект, который находился в разработке около четырех с половиной лет и достиг стадии альфа-версии. В ноябре этого года стало известно о закрытии студии из-за потери финансирования от NetEase. Нагоси не стал раскрывать подробности ликвидации, но отметил, что в будущем может поделиться информацией. Он сообщил, что сейчас работает фактически как фрилансер, «вовсю движется к новым целям» и намерен «вернуться к основам». Напомним, Gang of Dragon была анонсирована в 2025 году на церемонии The Game Awards, а главную роль в игре должен был исполнить южнокорейский актёр Ма Дон Сок."
+    },
+    "image": {
+      "url": "https://images.stopgame.ru/news/2026/12/28/FYog0cPms.jpg",
+      "source": "og",
+      "attribution": "https://stopgame.ru/newsdata/74026/gang_of_dragon_uspeli_dovesti_do_alfa_versii_pered_zakrytiem_nagoshi_studio"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-29T09:01:55.491567+00:00",
+    "category": "business",
+    "reason": "Закрытие Nagoshi Studio и отмена Gang of Dragon — крупное событие для индустрии, особенно с учётом статуса Тосихиро Нагоси.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-29T14:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-29T12:00:39.723222+03:00",
+    "updated_at": "2026-12-29T09:02:02.988476+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "d2b8aa24ceb5",
+      "title": "Средневековая RPG-песочница The End of History покинет ранний доступ 11 января",
+      "source": "StopGame",
+      "url": "https://stopgame.ru/newsdata/74028/srednevekovaya_rpg_pesochnica_the_end_of_history_pokinet_ranniy_dostup_11_yanvarya",
+      "published_at": "Mon, 28 Dec 2026 18:43:01 +0300",
+      "snippet": "Разработчики из студии Tatamibeya объявили, что стратегическая RPG-песочница The End of History готовится выйти из раннего доступа и отправиться на консоли в январе 2027-го.… […]",
+      "image_url": "https://images.stopgame.ru/news/2026/12/28/dz_koG7.jpg"
+    },
+    "draft": {
+      "headline": "RPG-песочница The End of History выйдет из раннего доступа 11 января 2027 года",
+      "body": "Студия Tatamibeya объявила о выходе своей стратегической RPG-песочницы The End of History из раннего доступа, который состоится 11 января 2027 года. Игра, начавшая свой путь в раннем доступе в декабре 2025 года, получила множество обновлений, включая улучшенную систему диалогов и боевую механику, а также поддержку «Мастерской Steam». В The End of History игроки смогут выбирать различные роли, влияя на развитие сюжета и жизнь NPC в средневековом мире. Полноценная версия будет доступна на ПК, PlayStation 5 и Xbox Series, однако русский перевод отсутствует."
+    },
+    "image": {
+      "url": "https://images.stopgame.ru/news/2026/12/28/pKrVqOZ.jpg",
+      "source": "og",
+      "attribution": "https://stopgame.ru/newsdata/74028/srednevekovaya_rpg_pesochnica_the_end_of_history_pokinet_ranniy_dostup_11_yanvarya"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-29T09:02:02.954513+00:00",
+    "category": "release",
+    "reason": "Подтверждённая дата выхода из раннего доступа и консольный релиз The End of History — актуальная новость для поклонников RPG.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-29T15:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-29T12:00:39.723222+03:00",
+    "updated_at": "2026-12-29T09:02:03.007101+00:00",
+    "feedback": "auto"
   }
 ]

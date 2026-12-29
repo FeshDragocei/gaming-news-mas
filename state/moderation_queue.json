@@ -10107,12 +10107,12 @@
     "approved_at": "2026-12-29T06:46:37.910764+00:00",
     "category": "hardware",
     "reason": "Издатель Stellar Blade и Dispatch на Switch 2 объяснил отказ от Game-Key Card в пользу полного физического носителя — значимая деталь для платформы и рынка физических изданий.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-29T12:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-29T09:45:25.468025+03:00",
-    "updated_at": "2026-12-29T06:47:30.213495+00:00",
+    "updated_at": "2026-12-29T09:45:29.835255+00:00",
     "feedback": "auto"
   },
   {

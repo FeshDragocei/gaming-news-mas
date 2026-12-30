@@ -10431,12 +10431,12 @@
     "approved_at": "2026-12-30T06:46:12.556519+00:00",
     "category": "business",
     "reason": "Конфликт вокруг AI-игры Asmongold перешёл в плоскость угроз судебного иска от разработчиков Moteborn. Это заметный кейс на стыке стриминга, авторского права и генеративного ИИ — тема, которая сейчас бурно обсуждается в индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-30T11:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-30T09:45:27.593502+03:00",
-    "updated_at": "2026-12-30T06:46:37.465016+00:00",
+    "updated_at": "2026-12-30T08:16:07.403384+00:00",
     "feedback": "auto"
   },
   {
@@ -10473,6 +10473,114 @@
     "human_rewrites": 0,
     "created_at": "2026-12-30T09:45:27.593502+03:00",
     "updated_at": "2026-12-30T06:46:37.485837+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "b786d76fac03",
+      "title": "Итоги 2026 года в Steam: Forza Horizon 6, Resident Evil Requiem и Crimson Desert вошли в список лидеров по объёму выручки",
+      "source": "DTF",
+      "url": "https://dtf.ru/gameindustry/5505762-itogi-steam-forza-horizon-6-resident-evil-requiem-crimson-desert?from=rss",
+      "published_at": "Wed, 30 Dec 2026 11:08:41 +0300",
+      "snippet": "Также стали известны самые популярные игры на Steam Machine. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/bc300bd7-79dc-529a-9103-627ae34e2aff/-/resize/1300/\" width=\"1280\" />",
+      "image_url": "https://leonardo.osnova.io/bc300bd7-79dc-529a-9103-627ae34e2aff/"
+    },
+    "draft": {
+      "headline": "Итоги 2026 года в Steam: лидеры по выручке и популярности игр",
+      "body": "По данным Valve, в 2026 году основными лидерами по объёму выручки на платформе Steam стали игры Forza Horizon 6, Resident Evil Requiem, Crimson Desert, Subnautica 2 и Wardogs, из которых последние две находятся в раннем доступе. В списках самых популярных игр по числу уникальных пользователей выделяются Meccha Chamelion и Palworld, а также известные проекты Cyberpunk 2077 и GTA V. Кроме того, Valve представила статистику по играм на Steam Machine, где среди новинок оказались Path of Exile 2, Slay the Spire II, Star Wars: Galactic Racer и Palworld. Окончательные данные по продажам будут опубликованы 15 января."
+    },
+    "image": {
+      "url": "https://api.dtf.ru/v2.9/cover/fb/c/5505762/1798618591/cover.jpg",
+      "source": "og",
+      "attribution": "https://dtf.ru/gameindustry/5505762-itogi-steam-forza-horizon-6-resident-evil-requiem-crimson-desert?from=rss"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-30T08:16:48.273287+00:00",
+    "category": "business",
+    "reason": "Итоги года в Steam: лидеры по выручке (Forza Horizon 6, Resident Evil Requiem, Crimson Desert) и самые популярные игры на Steam Machine — важные бизнес-данные для индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-30T13:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-30T11:16:07.428033+03:00",
+    "updated_at": "2026-12-30T08:18:05.876250+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "ed92a5fbcc4e",
+      "title": "Уоррен Спектор взял на себя «70% вины за то, что произошло с System Shock 3»",
+      "source": "DTF",
+      "url": "https://dtf.ru/games/5505727-uorren-spektor-o-vine-za-system-shock-3?from=rss",
+      "published_at": "Wed, 30 Dec 2026 10:42:38 +0300",
+      "snippet": "Разработчик слишком увлёкся конкретными идеями. <img alt=\"alt\" height=\"628\" src=\"https://leonardo.osnova.io/8b612522-7186-5443-a519-66c336e4c13d/-/resize/1300/\" width=\"1200\" />",
+      "image_url": "https://leonardo.osnova.io/8b612522-7186-5443-a519-66c336e4c13d/"
+    },
+    "draft": {
+      "headline": "Уоррен Спектор взял на себя 70% вины за провал System Shock 3",
+      "body": "Известный разработчик Уоррен Спектор заявил, что 70% вины за неудачу System Shock 3 лежит на нём. Он объяснил, что слишком увлёкся своими идеями, в частности, хотел создать трилогию с завершением истории, что привело к множественным версиям игры. Спектор также отметил, что сложные механики, которые он внедрил, оказались неудачными и не были поняты игроками. Он подчеркнул, что дальнейшая судьба проекта зависит от компании Tencent."
+    },
+    "image": {
+      "url": "https://api.dtf.ru/v2.9/cover/fb/c/5505727/1798618609/cover.jpg",
+      "source": "og",
+      "attribution": "https://dtf.ru/games/5505727-uorren-spektor-o-vine-za-system-shock-3?from=rss"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-30T08:16:59.273818+00:00",
+    "category": "other",
+    "reason": "Уоррен Спектор, создатель System Shock и Deus Ex, публично взял на себя большую часть вины за провал System Shock 3 — значимое заявление известного разработчика.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-30T14:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-30T11:16:07.428033+03:00",
+    "updated_at": "2026-12-30T08:18:05.942182+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "311cdda18434",
+      "title": "GTA 6 players discover hidden scam call center & bot farm but can’t get revenge",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/",
+      "published_at": "Tue, 29 Dec 2026 21:00:53 GMT",
+      "snippet": "GTA 6 players have discovered a hidden scam call center complete with a bot farm, but getting revenge on the scammers is proving difficult.",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/29/gta-6-scam-calls-ai-bot.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "В GTA 6 обнаружен скрытый колл-центр мошенников и бот-ферма",
+      "body": "27 декабря пользователи GTA 6 нашли скрытый колл-центр мошенников, оснащенный бот-фермой и списком пожилых жертв. Находка была сделана в ходе исследования игрового мира, где главная героиня Люсия сталкивается со спам-звонками от автоматических агентов, что создает контекст для этой находки. В офисе, который оказался центром преступной деятельности, были обнаружены ряды рабочих мест с компьютерами и смартфонами. Однако, несмотря на интерес игроков, они пока не нашли миссию, позволяющую закрыть этот колл-центр. Существует предположение, что мошенники могут появиться в будущем в сюжетном DLC, но это всего лишь слух. Rockstar ранее отмечала, что даже разработчики не видели всего контента в игре, что подчеркивает масштабность проекта."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/29/gta-6-scam-calls-ai-bot.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-30T08:18:05.832385+00:00",
+    "category": "other",
+    "reason": "Игроки обнаружили в GTA 6 скрытый колл-центр мошенников с бот-фермой — заметная находка в самой обсуждаемой игре года.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-30T15:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-30T11:16:07.428033+03:00",
+    "updated_at": "2026-12-30T08:18:05.967554+00:00",
     "feedback": "auto"
   }
 ]

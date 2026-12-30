@@ -294,7 +294,8 @@
     "https://dtf.ru/games/5505068-budushchee-control-ot-remedy?from=rss",
     "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
     "https://dtf.ru/games/5505727-uorren-spektor-o-vine-za-system-shock-3?from=rss",
-    "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/"
+    "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/",
+    "https://dtf.ru/gameindustry/5505762-itogi-steam-forza-horizon-6-resident-evil-requiem-crimson-desert?from=rss"
   ],
   "published": [
     {
@@ -1468,10 +1469,13 @@
     {
       "url": "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/",
       "published_at": "2026-12-30T12:03:42.411279+00:00"
+    },
+    {
+      "url": "https://dtf.ru/gameindustry/5505762-itogi-steam-forza-horizon-6-resident-evil-requiem-crimson-desert?from=rss",
+      "published_at": "2026-12-30T12:47:29.592871+00:00"
     }
   ],
   "approved_urls": [
-    "https://dtf.ru/gameindustry/5505762-itogi-steam-forza-horizon-6-resident-evil-requiem-crimson-desert?from=rss",
     "https://www.dexerto.com/gta/gta-6-has-secretly-made-relationship-system-even-harder-in-new-update-3440142/",
     "https://www.dexerto.com/twitch/totalbiscuits-widow-calls-out-twitch-over-ghoulish-redesign-of-iconic-lul-emote-3440167/"
   ],

@@ -10395,12 +10395,12 @@
     "approved_at": "2026-12-30T06:02:20.514530+00:00",
     "category": "other",
     "reason": "Старт празднования 40-летия Street Fighter — значимая дата для одной из главных франшиз файтингов.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-30T12:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-30T09:00:30.758296+03:00",
-    "updated_at": "2026-12-30T07:31:09.450118+00:00",
+    "updated_at": "2026-12-30T10:31:09.083013+00:00",
     "feedback": "min interval: 0.0 min < 15"
   },
   {
@@ -10505,11 +10505,11 @@
     "reason": "Итоги года в Steam: лидеры по выручке (Forza Horizon 6, Resident Evil Requiem, Crimson Desert) и самые популярные игры на Steam Machine — важные бизнес-данные для индустрии.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-30T13:31:00+03:00",
+    "scheduled_at": "2026-12-30T15:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-30T11:16:07.428033+03:00",
-    "updated_at": "2026-12-30T08:18:05.876250+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-30T10:31:09.098580+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {
@@ -10581,6 +10581,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-30T11:16:07.428033+03:00",
     "updated_at": "2026-12-30T08:18:05.967554+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "1f663e505f17",
+      "title": "GTA 6 has secretly made relationship system even harder in new update",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/gta/gta-6-has-secretly-made-relationship-system-even-harder-in-new-update-3440142/",
+      "published_at": "Wed, 30 Dec 2026 10:02:24 GMT",
+      "snippet": "Rockstar Games has reportedly made it harder to maintain Jason and Lucia’s relationship in GTA 6, according to a trusted dataminer.",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/10/07/jason-lucia-gta-6-police.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "В GTA 6 усложнили систему отношений между персонажами в новом обновлении",
+      "body": "Согласно информации от датамайнера, Rockstar Games внесла изменения в систему отношений между персонажами Джейсоном и Люсией в GTA 6, сделав её более сложной. В свежем обновлении было уменьшено количество очков, получаемых за совместные действия, а также сокращено время, в течение которого эти очки остаются активными. Теперь игроки имеют всего 3 игровых часа, прежде чем их отношения начнут ухудшаться, что вдвое меньше предыдущего времени. Эти изменения не были упомянуты в патч-нотах, и Rockstar пока не подтвердила информацию. Изменения в системе отношений могут повлиять на взаимодействие персонажей и на финал игры."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/10/07/jason-lucia-gta-6-police.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/gta/gta-6-has-secretly-made-relationship-system-even-harder-in-new-update-3440142/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-30T10:31:36.718123+00:00",
+    "category": "update",
+    "reason": "GTA 6 — одна из самых ожидаемых игр, а изменение системы отношений в свежем обновлении потенциально важно для игроков. Однако информация основана на данных датамайнера и официально не подтверждена.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-30T16:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-30T13:31:09.112300+03:00",
+    "updated_at": "2026-12-30T10:31:36.746373+00:00",
     "feedback": "auto"
   }
 ]

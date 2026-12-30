@@ -296,7 +296,8 @@
     "https://dtf.ru/games/5505727-uorren-spektor-o-vine-za-system-shock-3?from=rss",
     "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/",
     "https://dtf.ru/gameindustry/5505762-itogi-steam-forza-horizon-6-resident-evil-requiem-crimson-desert?from=rss",
-    "https://www.dexerto.com/gta/gta-6-has-secretly-made-relationship-system-even-harder-in-new-update-3440142/"
+    "https://www.dexerto.com/gta/gta-6-has-secretly-made-relationship-system-even-harder-in-new-update-3440142/",
+    "https://www.dexerto.com/twitch/totalbiscuits-widow-calls-out-twitch-over-ghoulish-redesign-of-iconic-lul-emote-3440167/"
   ],
   "published": [
     {
@@ -1478,11 +1479,13 @@
     {
       "url": "https://www.dexerto.com/gta/gta-6-has-secretly-made-relationship-system-even-harder-in-new-update-3440142/",
       "published_at": "2026-12-30T13:31:14.496005+00:00"
+    },
+    {
+      "url": "https://www.dexerto.com/twitch/totalbiscuits-widow-calls-out-twitch-over-ghoulish-redesign-of-iconic-lul-emote-3440167/",
+      "published_at": "2026-12-30T14:16:05.817593+00:00"
     }
   ],
-  "approved_urls": [
-    "https://www.dexerto.com/twitch/totalbiscuits-widow-calls-out-twitch-over-ghoulish-redesign-of-iconic-lul-emote-3440167/"
-  ],
+  "approved_urls": [],
   "rejected": [
     {
       "url": "https://dtf.ru/games/5504627-warhammer-40000-dark-heresy-perenesli?from=rss",

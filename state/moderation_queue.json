@@ -10647,12 +10647,12 @@
     "approved_at": "2026-12-30T12:00:59.407960+00:00",
     "category": "other",
     "reason": "Публичный конфликт вокруг редизайна культового эмодзи Twitch LUL: вдова TotalBiscuit раскритиковала платформу, новость вызвала заметный резонанс в сообществе.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-30T17:16:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-30T15:00:29.052774+03:00",
-    "updated_at": "2026-12-30T12:00:59.446543+00:00",
+    "updated_at": "2026-12-30T14:16:05.824538+00:00",
     "feedback": "auto"
   }
 ]

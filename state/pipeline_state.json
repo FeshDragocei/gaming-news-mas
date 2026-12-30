@@ -290,7 +290,8 @@
     "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
     "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
     "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
-    "https://www.dexerto.com/twitch/spore-inspired-game-devs-call-asmongolds-ai-game-extraordinarily-uninspired-and-threaten-legal-action-3440109/"
+    "https://www.dexerto.com/twitch/spore-inspired-game-devs-call-asmongolds-ai-game-extraordinarily-uninspired-and-threaten-legal-action-3440109/",
+    "https://dtf.ru/games/5505068-budushchee-control-ot-remedy?from=rss"
   ],
   "published": [
     {
@@ -1448,11 +1449,14 @@
     {
       "url": "https://www.dexerto.com/twitch/spore-inspired-game-devs-call-asmongolds-ai-game-extraordinarily-uninspired-and-threaten-legal-action-3440109/",
       "published_at": "2026-12-30T08:16:07.396449+00:00"
+    },
+    {
+      "url": "https://dtf.ru/games/5505068-budushchee-control-ot-remedy?from=rss",
+      "published_at": "2026-12-30T09:45:30.453061+00:00"
     }
   ],
   "approved_urls": [
     "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
-    "https://dtf.ru/games/5505068-budushchee-control-ot-remedy?from=rss",
     "https://dtf.ru/gameindustry/5505762-itogi-steam-forza-horizon-6-resident-evil-requiem-crimson-desert?from=rss",
     "https://dtf.ru/games/5505727-uorren-spektor-o-vine-za-system-shock-3?from=rss",
     "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/"

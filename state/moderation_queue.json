@@ -10618,5 +10618,41 @@
     "created_at": "2026-12-30T13:31:09.112300+03:00",
     "updated_at": "2026-12-30T10:31:36.746373+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "44568378bd4e",
+      "title": "TotalBiscuit’s widow calls out Twitch over “ghoulish” redesign of iconic LUL emote",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/twitch/totalbiscuits-widow-calls-out-twitch-over-ghoulish-redesign-of-iconic-lul-emote-3440167/",
+      "published_at": "Wed, 30 Dec 2026 11:09:26 GMT",
+      "snippet": "Genna Bain, the widow of YouTuber and game critic TotalBiscuit, has called out Twitch over a new version of its iconic LUL emote featuring his likeness.",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/30/totalbiscuit.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "Вдова TotalBiscuit раскритиковала Twitch за редизайн эмодзи LUL",
+      "body": "Генна Бейн, вдова известного YouTuber и игрового критика TotalBiscuit, выразила недовольство по поводу нового дизайна эмодзи LUL, который был обновлён на платформе Twitch. 9 декабря Twitch представил Legendary Emotes — лимитированные варианты глобальных эмодзи, среди которых четыре версии LUL. После разблокировки одной из новых версий, LULEpic, 29 декабря Генна опубликовала своё недовольство в X, отметив, что не давала согласия на подобные изменения. Она также подчеркнула, что не получала никакой оплаты от Twitch за использование изображения её мужа. На данный момент Legendary Emotes доступны только в США и Германии, но Twitch планирует расширить доступ к ним в будущем."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/30/totalbiscuit.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/twitch/totalbiscuits-widow-calls-out-twitch-over-ghoulish-redesign-of-iconic-lul-emote-3440167/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-30T12:00:59.407960+00:00",
+    "category": "other",
+    "reason": "Публичный конфликт вокруг редизайна культового эмодзи Twitch LUL: вдова TotalBiscuit раскритиковала платформу, новость вызвала заметный резонанс в сообществе.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-30T17:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-30T15:00:29.052774+03:00",
+    "updated_at": "2026-12-30T12:00:59.446543+00:00",
+    "feedback": "auto"
   }
 ]

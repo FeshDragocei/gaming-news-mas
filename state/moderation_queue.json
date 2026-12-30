@@ -10323,12 +10323,12 @@
     "approved_at": "2026-12-30T06:01:31.077317+00:00",
     "category": "hardware",
     "reason": "Sony разрешила обучать ИИ на данных пользователей PlayStation без возможности отказа — значимое изменение платформенной политики, затрагивающее всех владельцев консолей.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-30T09:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-30T09:00:30.758296+03:00",
-    "updated_at": "2026-12-30T06:02:20.550428+00:00",
+    "updated_at": "2026-12-30T06:45:27.573890+00:00",
     "feedback": "auto"
   },
   {
@@ -10401,6 +10401,78 @@
     "human_rewrites": 0,
     "created_at": "2026-12-30T09:00:30.758296+03:00",
     "updated_at": "2026-12-30T06:02:20.593564+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "b34c6d843eac",
+      "title": "Spore-inspired game devs call Asmongold’s AI game “extraordinarily uninspired” and threaten legal action",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/twitch/spore-inspired-game-devs-call-asmongolds-ai-game-extraordinarily-uninspired-and-threaten-legal-action-3440109/",
+      "published_at": "Tue, 29 Dec 2026 21:15:34 GMT",
+      "snippet": "Moteborn’s developers questioned Soul’s originality and said they could send Asmongold a cease-and-desist after he demoed the AI game on stream.",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/29/asmongold-soul-moteborn.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "Разработчики Moteborn пригрозили юридическими мерами из-за ИИ-игры Asmongold Soul",
+      "body": "29 декабря разработчики браузерной игры Moteborn объявили о намерении предпринять юридические шаги в связи с ИИ-игрой Soul, созданной стримером Asmongold. В своем заявлении команда подчеркнула, что не давала разрешения на использование своих материалов, однако конкретные ассеты или код, которые могли быть использованы в Soul, не были названы. Moteborn также раскритиковали проект Asmongold, заявив, что использование генеративного ИИ и быстрая разработка не являются показателями оригинальности. В ходе стрима Asmongold продемонстрировал игру, утверждая, что создал её за один день с помощью ИИ-модели Claude. Разработчики Moteborn упомянули о возможности подачи иска, включая прекращение распространения и денежные компенсации, но формальный иск на данный момент не был подан."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/29/asmongold-soul-moteborn.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/twitch/spore-inspired-game-devs-call-asmongolds-ai-game-extraordinarily-uninspired-and-threaten-legal-action-3440109/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-30T06:46:12.556519+00:00",
+    "category": "business",
+    "reason": "Конфликт вокруг AI-игры Asmongold перешёл в плоскость угроз судебного иска от разработчиков Moteborn. Это заметный кейс на стыке стриминга, авторского права и генеративного ИИ — тема, которая сейчас бурно обсуждается в индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-30T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-30T09:45:27.593502+03:00",
+    "updated_at": "2026-12-30T06:46:37.465016+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "6317869cbb08",
+      "title": "Геймдиректор Remedy о будущем Control: «Для нас это RPG-франшиза, эксперименты должны идти на пользу ей и сюжету»",
+      "source": "DTF",
+      "url": "https://dtf.ru/games/5505068-budushchee-control-ot-remedy?from=rss",
+      "published_at": "Tue, 29 Dec 2026 22:26:34 +0300",
+      "snippet": "Он также упомянул, что Сэм Лейк сосредоточен на Alan Wake. <img alt=\"alt\" height=\"810\" src=\"https://leonardo.osnova.io/11e7280d-41a4-5330-be3d-21bbf07a8a3e/-/resize/1300/\" width=\"1280\" />",
+      "image_url": "https://leonardo.osnova.io/11e7280d-41a4-5330-be3d-21bbf07a8a3e/"
+    },
+    "draft": {
+      "headline": "Разработчики планируют привносить новые идеи в игры Remedy",
+      "body": "Команда Remedy работает над новыми идеями, чтобы сделать свои игры сильнее. Они намерены удивлять аудиторию с каждой новой игрой, предлагая разные взгляды на франшизу. Изменения могут быть как масштабными, например, внедрение нового типа геймплея, так и менее заметными, например, добавление косметических предметов. Также сообщается, что Сэм Лейк сосредоточен на проекте Alan Wake."
+    },
+    "image": {
+      "url": "https://api.dtf.ru/v2.9/cover/fb/c/5505068/1798613175/cover.jpg",
+      "source": "og",
+      "attribution": "https://dtf.ru/games/5505068-budushchee-control-ot-remedy?from=rss"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-30T06:46:36.331554+00:00",
+    "category": "other",
+    "reason": "Геймдиректор Remedy рассказал, что студия рассматривает Control как RPG-франшизу и будет строить дальнейшие эксперименты вокруг неё и сюжета. Это прямое заявление о направлении развития одной из ключевых серий студии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-30T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-30T09:45:27.593502+03:00",
+    "updated_at": "2026-12-30T06:46:37.485837+00:00",
     "feedback": "auto"
   }
 ]

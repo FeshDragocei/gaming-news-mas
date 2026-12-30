@@ -288,7 +288,8 @@
     "https://www.dexerto.com/gta/gta-6-actor-sues-rockstar-for-using-his-likeness-3439862/",
     "https://www.polygon.com/resident-evil-requiem-producer-new-characters/",
     "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
-    "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/"
+    "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+    "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released"
   ],
   "published": [
     {
@@ -1438,10 +1439,13 @@
     {
       "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
       "published_at": "2026-12-30T06:45:27.568191+00:00"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
+      "published_at": "2026-12-30T07:31:09.431015+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
     "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
     "https://www.dexerto.com/twitch/spore-inspired-game-devs-call-asmongolds-ai-game-extraordinarily-uninspired-and-threaten-legal-action-3440109/",
     "https://dtf.ru/games/5505068-budushchee-control-ot-remedy?from=rss"
@@ -1523,42 +1527,5 @@
       "reason": "article too short"
     }
   ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "02faa86344cd",
-        "title": "The five major events that shaped the game industry in 2026",
-        "source": "Game Developer",
-        "url": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
-        "published_at": "Tue, 29 Dec 2026 20:51:23 GMT",
-        "snippet": "2026 is at a close and will be remembered as a complicated year for the game industry, shaped by the prevalence of AI, an ongoing surge of layoffs, and a stellar season for video game releases.",
-        "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt72448ea6e57b30e6/6b33e840d9083a1333ed7922/2026events.png?width=720&quality=80&disable=upscale"
-      },
-      "added_at": "2026-12-30T06:45:33.270206+00:00"
-    },
-    {
-      "candidate": {
-        "id": "ab22edfc94b4",
-        "title": "Intergalactic: The Heretic Prophet could mark Naughty Dog’s biggest creative risk in decades",
-        "source": "VGC",
-        "url": "https://www.videogameschronicle.com/features/intergalactic-the-heretic-prophet/",
-        "published_at": "Tue, 29 Dec 2026 16:00:22 +0000",
-        "snippet": "<img src=\"https://www.videogameschronicle.com/files/2026/11/intergalactic.jpg\" /> 2027 Preview: It'll soon finally be time to see what's next from PlayStation's A1 studio",
-        "image_url": null
-      },
-      "added_at": "2026-12-30T06:45:33.270206+00:00"
-    },
-    {
-      "candidate": {
-        "id": "b9d895781348",
-        "title": "No dev had a better year than Capcom, and it doesn't look like it's going to stop anytime soon",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/no-dev-had-a-better-year-than-capcom-and-it-doesnt-look-like-its-going-to-stop-anytime-soon/",
-        "published_at": "Tue, 29 Dec 2026 18:00:00 +0000",
-        "snippet": "Year in Review 2026 | Capcom's new Golden Age reached a fever pitch in 2026",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/NL8JzpoUEsz9Chcyo6pgrg-1920-80.jpg"
-      },
-      "added_at": "2026-12-30T06:45:33.270206+00:00"
-    }
-  ]
+  "backlog": []
 }

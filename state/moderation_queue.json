@@ -10294,5 +10294,113 @@
     "created_at": "2026-12-29T14:16:09.695615+03:00",
     "updated_at": "2026-12-29T14:16:17.938962+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "3b232cbbb8aa",
+      "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+      "published_at": "Tue, 29 Dec 2026 18:56:30 +0000",
+      "snippet": "I am altering the deal, pray I don't alter it any further.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/zfDroHSyun2GMVQEHkt7cB-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Sony обновила политику конфиденциальности, позволяя использовать данные для разработки ИИ-инструментов",
+      "body": "Sony рассылает владельцам аккаунтов PlayStation письма об обновлении глобальной политики конфиденциальности. Согласно новым условиям, личные данные пользователей могут использоваться для разработки, улучшения и оптимизации новых технологий, включая ИИ-инструменты. Изменения действуют ретроактивно с 29 сентября 2026 года, то есть более чем за три месяца до уведомления. В числе данных, которые могут быть использованы, указаны IP-адрес, устройства, игровой процесс, голосовые и текстовые сообщения (включая содержание), записи звонков в поддержку и записи игрового процесса. Автор PC Gamer не нашёл способа отказаться от использования своих данных ни на странице поддержки, ни в аккаунте, ни в самой политике. Sony объясняет обновление стремлением сделать политику более понятной и последовательной."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/zfDroHSyun2GMVQEHkt7cB-2560-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-30T06:01:31.077317+00:00",
+    "category": "hardware",
+    "reason": "Sony разрешила обучать ИИ на данных пользователей PlayStation без возможности отказа — значимое изменение платформенной политики, затрагивающее всех владельцев консолей.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-30T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-30T09:00:30.758296+03:00",
+    "updated_at": "2026-12-30T06:02:20.550428+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "b5412f1842aa",
+      "title": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
+      "published_at": "Wed, 30 Dec 2026 05:00:00 GMT",
+      "snippet": "<p><strong>Update: Producer provides development update.</strong></p><p>Back in September, Bandai Namco announced <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/digimon-story-time-stranger\">Digimon Story Time Stranger</a> would be getting a major DLC expansion '<strong>A Hero's Eterna",
+      "image_url": "https://images.nintendolife.com/5df4d471f7c0d/large.jpg"
+    },
+    "draft": {
+      "headline": "Вышел сюжетный трейлер DLC 'A Hero's Eternal Legacy' для Digimon Story Time Stranger",
+      "body": "Продюсер Ryosuke Hara поделился подробностями о новом DLC 'A Hero's Eternal Legacy' для игры Digimon Story Time Stranger, которое запланировано на 2027 год. В интервью он отметил, что команда работает над проектом с таким же энтузиазмом, как если бы создавали половину новой игры. В дополнении игроки встретят новых персонажей Юту и Юку, которые отправятся в новое приключение в цифровом мире, чтобы восстановить его будущее с помощью своих партнеров-диджимонов. Также анонсировано более 50 новых диджимонов для сбора. Сюжетный трейлер уже доступен для просмотра."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/5df4d471f7c0d/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-30T06:02:12.609355+00:00",
+    "category": "update",
+    "reason": "Вышел сюжетный трейлер крупного DLC A Hero's Eternal Legacy для Digimon Story Time Stranger вместе с комментарием продюсера о разработке.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-30T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-30T09:00:30.758296+03:00",
+    "updated_at": "2026-12-30T06:02:20.572306+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "01e26a75a25c",
+      "title": "Street Fighter's 40th Anniversary Celebrations Start Very Soon",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
+      "published_at": "Wed, 30 Dec 2026 03:00:00 GMT",
+      "snippet": "<p><strong>\"The 40th anniversary celebration period will be a playful one\".</strong></p><p>2026 has been quite a big year for <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/street-fighter-6-years-1-2-fighters-edition\">Street Fighter</a> with the release of a new live-action movie, but",
+      "image_url": "https://images.nintendolife.com/2426f8e6dcaed/large.jpg"
+    },
+    "draft": {
+      "headline": "Празднование 40-летия Street Fighter начнется с 1 января 2027 года",
+      "body": "В 2027 году серия Street Fighter отметит свое 40-летие, и празднования начнутся с 1 января. Хотя официальная дата юбилея — 30 августа, Capcom планирует запустить мероприятия заранее. В рамках празднования Tifa из серии Final Fantasy станет играбельным персонажем в Street Fighter VI, что ожидается 26 января. Период празднования продлится до 29 августа 2028 года, и Capcom обещает множество других мероприятий и сюрпризов для фанатов."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/2426f8e6dcaed/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-30T06:02:20.514530+00:00",
+    "category": "other",
+    "reason": "Старт празднования 40-летия Street Fighter — значимая дата для одной из главных франшиз файтингов.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-30T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-30T09:00:30.758296+03:00",
+    "updated_at": "2026-12-30T06:02:20.593564+00:00",
+    "feedback": "auto"
   }
 ]

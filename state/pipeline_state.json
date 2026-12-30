@@ -1435,18 +1435,12 @@
       "published_at": "2026-12-29T15:45:26.894772+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+    "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
+    "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon"
+  ],
   "rejected": [
-    {
-      "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
-      "rejected_at": "2026-12-29T06:00:34.856031+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue"
-    },
-    {
-      "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
-      "rejected_at": "2026-12-29T06:00:34.856031+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak"
-    },
     {
       "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
       "rejected_at": "2026-12-29T06:45:30.188617+00:00",
@@ -1496,68 +1490,32 @@
       "url": "https://dtf.ru/gameindustry/5503945-genprokuratura-priznala-4a-games-i-gsc-game-world-nezhelatelnymi-v-rossii?from=rss",
       "rejected_at": "2026-12-29T10:31:11.038545+00:00",
       "reason": "article too short"
+    },
+    {
+      "url": "https://dtf.ru/games/5504627-warhammer-40000-dark-heresy-perenesli?from=rss",
+      "rejected_at": "2026-12-30T06:00:36.589950+00:00",
+      "reason": "article too short"
+    },
+    {
+      "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+      "rejected_at": "2026-12-30T06:00:36.589950+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto"
+    },
+    {
+      "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+      "rejected_at": "2026-12-30T06:00:36.589950+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness"
+    },
+    {
+      "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+      "rejected_at": "2026-12-30T06:00:36.589950+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds"
+    },
+    {
+      "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
+      "rejected_at": "2026-12-30T06:00:36.589950+00:00",
+      "reason": "editor rejected"
     }
   ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "38aaa007857d",
-        "title": "What Were The Most-Watched Esports Tournaments in 2026?",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/most-watched-esports-tournaments-2026/",
-        "published_at": "Tue, 29 Dec 2026 09:00:00 +0000",
-        "snippet": "<p>Esports Charts has revealed the most-watched esports tournaments in 2026, with MLBB, League of Legends, and Counter-Strike 2 leading the way </p> <p>The post <a href=\"https://insider-gaming.com/most-watched-esports-tournaments-2026/\">What Were The Most-Watched Esports Tournaments in 2026?</a> app",
-        "image_url": null
-      },
-      "added_at": "2026-12-29T11:16:15.578109+00:00"
-    },
-    {
-      "candidate": {
-        "id": "d52de1255c77",
-        "title": "Dragon Ball FighterZ Continues The Fight In 2027 With A New Balance Patch",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/dragon-ball-fighterz-continues-the-fight-in-2027-with-a-new-balance-patch",
-        "published_at": "Tue, 29 Dec 2026 02:00:00 GMT",
-        "snippet": "<p><strong>\"Coming soon\".</strong></p><p>Towards the end of 2025, Bandai Namco shocked fighting game fans when it announced <a href=\"https://www.nintendolife.com/games/nintendo-switch/dragon_ball_fighterz\">Dragon Ball FighterZ</a> would be adding another character to the roster.</p><p>Goku (SS4, DAI",
-        "image_url": "https://images.nintendolife.com/0a37dc1e72fde/large.jpg"
-      },
-      "added_at": "2026-12-29T11:16:15.578109+00:00"
-    },
-    {
-      "candidate": {
-        "id": "1341323d9064",
-        "title": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art",
-        "published_at": "Tue, 29 Dec 2026 01:00:00 GMT",
-        "snippet": "<p><strong>Here's a closer look.</strong></p><p>Ahead of the <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/metroid_ravenous\">Metroid Ravenous</a> Direct next week, a first look at the game's Switch 2 eShop download card has surfaced online.</p><p>While a download card isn't always wo",
-        "image_url": "https://images.nintendolife.com/fc378fc3e9eb7/large.jpg"
-      },
-      "added_at": "2026-12-29T11:16:15.578109+00:00"
-    },
-    {
-      "candidate": {
-        "id": "fb29e64cc628",
-        "title": "In gaming, \"all roads lead\" from Nintendo's Shigeru Miyamoto, says ex-PlayStation boss",
-        "source": "GamesRadar+",
-        "url": "https://www.gamesradar.com/platforms/nintendo/in-gaming-all-roads-lead-from-nintendos-shigeru-miyamoto-says-ex-playstation-boss-an-inspiration-to-everybody-in-the-industry/",
-        "published_at": "Tue, 29 Dec 2026 09:00:00 +0000",
-        "snippet": "Shawn Layden has \"no notes\" about him being the inaugural recipient of the D.I.C.E. Legend Award",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/aKqKP4PbnisvkEf4NMiAim-1920-80.jpg"
-      },
-      "added_at": "2026-12-29T11:16:15.578109+00:00"
-    },
-    {
-      "candidate": {
-        "id": "bb885e53a156",
-        "title": "Роберт Эггерс не заинтересован в адаптации Dark Souls или Bloodborne — несмотря на пожелания фанатов",
-        "source": "DTF",
-        "url": "https://dtf.ru/cinema/5503747-robert-eggers-otkaz-ot-adaptatsii-dark-souls-i-bloodborne?from=rss",
-        "published_at": "Tue, 29 Dec 2026 10:59:42 +0300",
-        "snippet": "Режиссёр считает, что для этого найдутся авторы получше. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/8f0b3f10-6306-5767-9e90-31255450bb0f/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/8f0b3f10-6306-5767-9e90-31255450bb0f/"
-      },
-      "added_at": "2026-12-29T11:16:15.578109+00:00"
-    }
-  ]
+  "backlog": []
 }

@@ -10870,5 +10870,113 @@
     "created_at": "2026-12-31T11:16:08.811919+03:00",
     "updated_at": "2026-12-31T08:16:45.804382+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "b6a1e47eda95",
+      "title": "Queen&#039;s Domain, Zero Parades: For Dead Spies и Titanium Court — Eurogamer опубликовал топ-50 лучших игр 2026 года",
+      "source": "DTF",
+      "url": "https://dtf.ru/games/5506587-luchshie-igry-eurogamer?from=rss",
+      "published_at": "Wed, 30 Dec 2026 18:10:41 +0300",
+      "snippet": "Лидером, ожидаемо, стала GTA VI. <img alt=\"alt\" height=\"720\" src=\"https://leonardo.osnova.io/cd565000-dcf7-51ac-ac8f-13f36223b2e2/-/resize/1300/\" width=\"1280\" />",
+      "image_url": "https://leonardo.osnova.io/cd565000-dcf7-51ac-ac8f-13f36223b2e2/"
+    },
+    "draft": {
+      "headline": "Eurogamer представил топ-50 лучших игр 2026 года с GTA VI на первом месте",
+      "body": "Издание Eurogamer опубликовало список из 50 лучших игр 2026 года, в котором первая позиция отведена GTA VI. Редакция отмечает, что новая игра от Rockstar выделяется проработанными деталями, создающими актуальную картину жизни и борьбы. Второе место заняла кооперативная адвенчура Big Walk, а третьим стал проект Queen's Domain, который меняет свой геймплей по мере прохождения. В пятёрку лучших также вошли инди-головоломка Titanium Court и ремейк The Legend of Zelda: Ocarina of Time. В десятке лидеров оказались Mina the Hollower, Pokémon Pokopia и другие игры."
+    },
+    "image": {
+      "url": "https://api.dtf.ru/v2.9/cover/fb/c/5506587/1798707647/cover.jpg",
+      "source": "og",
+      "attribution": "https://dtf.ru/games/5506587-luchshie-igry-eurogamer?from=rss"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-31T09:00:59.022803+00:00",
+    "category": "other",
+    "reason": "Итоговый топ-50 года от Eurogamer с GTA VI на первом месте — заметный редакционный вердикт по главному релизу 2026-го, вокруг которого строится вся индустриальная повестка.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-31T14:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-31T12:00:27.451380+03:00",
+    "updated_at": "2026-12-31T09:01:26.894327+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "c214b907a214",
+      "title": "The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/",
+      "published_at": "Wed, 30 Dec 2026 22:47:54 GMT",
+      "snippet": "The Blood of Dawnwalker director Konrad Tomaszkiewicz chats with Polygon about crafting the RPG's controversial time mechanic.",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-blood-of-dawnwalker-key-art-cropped-c8c4fe705a6e6419aeadd7b25e9aa1f9.jpg"
+    },
+    "draft": {
+      "headline": "Таймер в игре The Blood of Dawnwalker останется, но может измениться в будущих проектах",
+      "body": "Режиссёр Rebel Wolves Конрад Томашкевич подтвердил, что в игре The Blood of Dawnwalker сохраняется механика таймера, которая добавляет игрокам чувство срочности. Игроки управляют персонажем Коэном, которому необходимо спасти свою семью в течение 30 игровых дней и ночей. Хотя некоторые игроки высказывали недовольство по поводу ограниченности этой механики, Томашкевич отметил, что она является «определяющей чертой» вампирской саги. В будущих играх команда планирует сохранить концепцию времени, но с возможными изменениями, чтобы улучшить игровой опыт и повысить уровень погружения. Разработчики уверены, что это создаст уникальные впечатления для игроков."
+    },
+    "image": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-blood-of-dawnwalker-key-art-cropped-c8c4fe705a6e6419aeadd7b25e9aa1f9.jpg?w=1600&h=900&fit=crop",
+      "source": "og",
+      "attribution": "https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-31T09:01:11.225238+00:00",
+    "category": "other",
+    "reason": "Режиссёр The Blood of Dawnwalker подтвердил, что спорный таймер останется в игре — прямое слово разработчика по ключевой механике одного из самых ожидаемых RPG.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-31T15:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-31T12:00:27.451380+03:00",
+    "updated_at": "2026-12-31T09:01:26.915355+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "bf28c74a01d7",
+      "title": "Sonic Racing: CrossWorlds Balance Update Announced For January",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
+      "published_at": "Thu, 31 Dec 2026 03:00:00 GMT",
+      "snippet": "<p><strong>\"We received a wide range of feedback from players\".</strong></p><p></p><p><a href=\"https://www.nintendolife.com/games/nintendo-switch/sonic_racing_crossworlds\">Sonic Racing: CrossWorlds</a> has been a fun ride so far, but on the competitive front recently there has been some feedback fro",
+      "image_url": "https://images.nintendolife.com/258067e321b4c/large.jpg"
+    },
+    "draft": {
+      "headline": "Sega анонсировала обновления баланса для Sonic Racing: CrossWorlds на январь 2027 года",
+      "body": "Sega объявила о начале поэтапных обновлений баланса для Sonic Racing: CrossWorlds, которые стартуют в январе 2027 года. Первым шагом станет корректировка баланса гаджетов, после чего последуют другие изменения. Эти меры принимаются в ответ на отзывы соревновательных игроков, включая участников чемпионата мира, и на выявленные командой факторы, которые могли сделать гонки менее приятными в текущей соревновательной среде. Также появилась информация о возможных бесплатных DLC-персонажах, основанная на обновлённой картинке на странице игры в Steam, однако это пока не подтверждено."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/258067e321b4c/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-31T09:01:26.855104+00:00",
+    "category": "update",
+    "reason": "Sega анонсировала балансный патч Sonic Racing: CrossWorlds на январь после волны фидбэка от соревновательного сообщества — актуально для аудитории гонки.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-31T15:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-31T12:00:27.451380+03:00",
+    "updated_at": "2026-12-31T09:01:26.971724+00:00",
+    "feedback": "auto"
   }
 ]

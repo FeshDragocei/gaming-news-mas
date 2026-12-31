@@ -1485,33 +1485,11 @@
       "published_at": "2026-12-30T14:16:05.817593+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
+    "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/"
+  ],
   "rejected": [
-    {
-      "url": "https://dtf.ru/games/5504627-warhammer-40000-dark-heresy-perenesli?from=rss",
-      "rejected_at": "2026-12-30T06:00:36.589950+00:00",
-      "reason": "article too short"
-    },
-    {
-      "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
-      "rejected_at": "2026-12-30T06:00:36.589950+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto"
-    },
-    {
-      "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-      "rejected_at": "2026-12-30T06:00:36.589950+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness"
-    },
-    {
-      "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
-      "rejected_at": "2026-12-30T06:00:36.589950+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds"
-    },
-    {
-      "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
-      "rejected_at": "2026-12-30T06:00:36.589950+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://dtf.ru/gameindustry/5505621-igry-izdatelstva-akella-snyaty-s-prodazhi-v-steam?from=rss",
       "rejected_at": "2026-12-30T06:45:33.270206+00:00",
@@ -1531,6 +1509,26 @@
       "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
       "rejected_at": "2026-12-30T11:16:14.265483+00:00",
       "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/"
+    },
+    {
+      "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+      "rejected_at": "2026-12-31T06:00:46.209988+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027"
+    },
+    {
+      "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
+      "rejected_at": "2026-12-31T06:00:46.209988+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/",
+      "rejected_at": "2026-12-31T06:00:46.209988+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/"
+    },
+    {
+      "url": "https://insider-gaming.com/stalker-2-dlc-trailer-uploaded-gsc-game-world/",
+      "rejected_at": "2026-12-31T06:00:46.209988+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": []

@@ -10654,5 +10654,77 @@
     "created_at": "2026-12-30T15:00:29.052774+03:00",
     "updated_at": "2026-12-30T14:16:05.824538+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "bd3d459594f0",
+      "title": "\"We Will Take Firm Action\" - Spike Chunsoft Responds To Danganronpa 2x2 Leaks",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
+      "published_at": "Thu, 31 Dec 2026 01:00:00 GMT",
+      "snippet": "<p><strong>\"We kindly ask that you refrain from watching\".</strong></p><p><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/danganronpa-2x2\">Danganronpa 2x2</a> is set to launch on the Switch 1 &amp; 2 early next year, but it seems footage of the title is already circulating after a leak",
+      "image_url": "https://images.nintendolife.com/0d837cf977423/large.jpg"
+    },
+    "draft": {
+      "headline": "Spike Chunsoft отреагировала на утечки материалов по Danganronpa 2x2",
+      "body": "Издатель Spike Chunsoft выпустил официальное заявление в связи с утечками материалов по игре Danganronpa 2x2, которая должна выйти на Switch 1 & 2 в начале следующего года. В заявлении команда призывает фанатов не смотреть, не делиться и не взаимодействовать с утечками. Также отмечается, что в случае серьезных нарушений компания готова предпринять юридические меры. Spike Chunsoft подчеркивает, что не потерпит действий, которые могут испортить ожидания поклонников и снизить качество игрового опыта."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/0d837cf977423/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-31T06:02:17.382457+00:00",
+    "category": "other",
+    "reason": "Утечка материалов по Danganronpa 2x2 до релиза и официальный ответ Spike Chunsoft — заметная история для фанатов серии. Издатель обещает принимать меры, что добавляет новости веса.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-31T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-31T09:00:42.429219+03:00",
+    "updated_at": "2026-12-31T06:02:43.028881+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "cfc6f3e4dd5c",
+      "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+      "published_at": "Thu, 31 Dec 2026 03:06:04 +0000",
+      "snippet": "A beloved game development resource is in conflict with a vibecoded \"alternative\" made for AI users.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Создатель Game UI Database обвиняет в копировании и призывает к борьбе с угрозами ИИ для разработчиков",
+      "body": "Эдд Коутс, создатель Game UI Database 2.0, заявил, что его сайт стал жертвой копирования, когда кто-то создал аналогичную базу данных, названную \"OpenGame Game UI Database\". По его словам, тысячи скриншотов из его каталога были скопированы и незначительно изменены. Создатель OpenGame, Риши Прасад, ответил, что около 24% изображений действительно были основаны на скриншотах с сайта Коутса и уже удалены. Остальные изображения были сгенерированы ИИ на основе публичных источников, таких как Steam и YouTube. Прасад также отметил, что название базы данных менять не собирается, так как она по определению является базой данных интерфейсов игр. Коутс считает, что подобные действия представляют угрозу для небольших авторов и призывает к активным действиям в защите оригинального контента в условиях растущего влияния ИИ в индустрии."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1664-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-31T06:02:42.954081+00:00",
+    "category": "other",
+    "reason": "Скандал вокруг AI-копии Game UI Database поднимает важную для геймдева тему защиты полезных инструментов и контента. История релевантна разработчикам и всем, кто следит за применением ИИ в индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-31T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-31T09:00:42.429219+03:00",
+    "updated_at": "2026-12-31T06:02:43.048628+00:00",
+    "feedback": "auto"
   }
 ]

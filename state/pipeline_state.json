@@ -302,7 +302,8 @@
     "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
     "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
     "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
-    "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/"
+    "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
+    "https://dtf.ru/games/5507959-avtory-queens-domain-ne-delayut-sikvel?from=rss"
   ],
   "published": [
     {
@@ -1508,13 +1509,17 @@
     {
       "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
       "published_at": "2026-12-31T10:10:50.839289+00:00"
+    },
+    {
+      "url": "https://dtf.ru/games/5507959-avtory-queens-domain-ne-delayut-sikvel?from=rss",
+      "published_at": "2026-12-31T10:31:10.382506+00:00"
     }
   ],
   "approved_urls": [
-    "https://dtf.ru/games/5507959-avtory-queens-domain-ne-delayut-sikvel?from=rss",
     "https://dtf.ru/games/5506587-luchshie-igry-eurogamer?from=rss",
     "https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/",
-    "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january"
+    "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
+    "https://www.dexerto.com/twitch/asmongold-wants-twitch-to-ban-24-7-rerun-streams-calling-them-harmful-3440430/"
   ],
   "rejected": [
     {
@@ -1558,5 +1563,30 @@
       "reason": "editor rejected"
     }
   ],
-  "backlog": []
+  "backlog": [
+    {
+      "candidate": {
+        "id": "0efa099a6cce",
+        "title": "Hamster Corporation Releases Its Final Arcade Archives Game Of 2026",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/hamster-corporation-releases-its-final-arcade-archives-game-of-2026",
+        "published_at": "Thu, 31 Dec 2026 02:00:00 GMT",
+        "snippet": "<p><strong>Experience non-stop thrills with Kung-Fu Taikun.</strong></p><p>Hamster Corporation had another amazing year reviving retro releases, and to end the year, it's released <strong>Arcade Archives Kung-Fu Taikun</strong>.</p><p>This action game, delivering \"non-stop thrills and excitement\", w",
+        "image_url": "https://images.nintendolife.com/89028a0e0d06e/large.jpg"
+      },
+      "added_at": "2026-12-31T10:31:15.479751+00:00"
+    },
+    {
+      "candidate": {
+        "id": "0a813220be06",
+        "title": "Моддеры работают над переносом художественного стиля мультиплеерной Marathon в классический шутер",
+        "source": "DTF",
+        "url": "https://dtf.ru/games/5508132-perenos-hudozhestvennogo-stilya-marathon-v-klassicheskiy-shuter?from=rss",
+        "published_at": "Thu, 31 Dec 2026 12:59:09 +0300",
+        "snippet": "Вдобавок к этому фанаты обновляют звук. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/95bc426b-108b-5bb2-9e77-a9dd326a9fbe/-/resize/1300/\" width=\"1280\" />",
+        "image_url": "https://leonardo.osnova.io/95bc426b-108b-5bb2-9e77-a9dd326a9fbe/"
+      },
+      "added_at": "2026-12-31T10:31:15.479751+00:00"
+    }
+  ]
 }

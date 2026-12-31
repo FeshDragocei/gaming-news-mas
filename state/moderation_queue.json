@@ -10863,12 +10863,12 @@
     "approved_at": "2026-12-31T08:16:45.756794+00:00",
     "category": "other",
     "reason": "Свежее заявление авторов Queen's Domain о планах на вселенную: прямого сиквела не будет, но франшиза продолжится в других играх. Единственная реальная новость в подборке, остальное — ретроспективы, гайды и мнения.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-31T13:31:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-31T11:16:08.811919+03:00",
-    "updated_at": "2026-12-31T08:16:45.804382+00:00",
+    "updated_at": "2026-12-31T10:31:10.389135+00:00",
     "feedback": "auto"
   },
   {
@@ -10977,6 +10977,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-31T12:00:27.451380+03:00",
     "updated_at": "2026-12-31T09:01:26.971724+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "f3379cc64370",
+      "title": "Asmongold wants Twitch to ban 24/7 rerun streams calling them “harmful”",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/twitch/asmongold-wants-twitch-to-ban-24-7-rerun-streams-calling-them-harmful-3440430/",
+      "published_at": "Thu, 31 Dec 2026 09:58:59 GMT",
+      "snippet": "Asmongold has urged Twitch to ban 24/7 rerun channels, as he believes they are “harmful” to the platform, even though they’re making good money for streamers.",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/06/03/asmongold-hair-transplant-cosmetic-surgery.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "Asmongold призывает Twitch запретить 24/7 ретрансляции, считая их вредными",
+      "body": "Популярный стример Asmongold выступил с требованием к Twitch запретить 24/7 каналы с ретрансляциями старого контента, утверждая, что они негативно влияют на платформу. Несмотря на то, что такие каналы приносят значительный доход стримерам, Asmongold считает, что они мешают просмотру живого контента и ухудшают алгоритмы обнаружения на сайте. Он также отметил, что многие стримеры, включая его, используют эти каналы для получения дохода, но это не должно оправдывать их существование. Новый CEO Twitch, Стивен Гиллетт, обещал рассмотреть жалобы стримеров и зрителей, прежде чем вносить изменения."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/06/03/asmongold-hair-transplant-cosmetic-surgery.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/twitch/asmongold-wants-twitch-to-ban-24-7-rerun-streams-calling-them-harmful-3440430/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-31T10:31:45.301405+00:00",
+    "category": "esports",
+    "reason": "Самая свежая новость дня из игровой/стриминговой сферы: один из крупнейших стримеров публично требует от Twitch запретить 24/7-ретрансляции, что затрагивает политику платформы и экономику стримеров.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-31T16:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-31T13:31:10.408669+03:00",
+    "updated_at": "2026-12-31T10:31:45.341539+00:00",
     "feedback": "auto"
   }
 ]

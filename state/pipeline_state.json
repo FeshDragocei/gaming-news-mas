@@ -301,7 +301,8 @@
     "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
     "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
     "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
-    "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development"
+    "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
+    "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/"
   ],
   "published": [
     {
@@ -1503,10 +1504,13 @@
     {
       "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
       "published_at": "2026-12-31T09:45:21.762107+00:00"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
+      "published_at": "2026-12-31T10:10:50.839289+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
     "https://dtf.ru/games/5507959-avtory-queens-domain-ne-delayut-sikvel?from=rss",
     "https://dtf.ru/games/5506587-luchshie-igry-eurogamer?from=rss",
     "https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/",

@@ -297,7 +297,8 @@
     "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/",
     "https://dtf.ru/gameindustry/5505762-itogi-steam-forza-horizon-6-resident-evil-requiem-crimson-desert?from=rss",
     "https://www.dexerto.com/gta/gta-6-has-secretly-made-relationship-system-even-harder-in-new-update-3440142/",
-    "https://www.dexerto.com/twitch/totalbiscuits-widow-calls-out-twitch-over-ghoulish-redesign-of-iconic-lul-emote-3440167/"
+    "https://www.dexerto.com/twitch/totalbiscuits-widow-calls-out-twitch-over-ghoulish-redesign-of-iconic-lul-emote-3440167/",
+    "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks"
   ],
   "published": [
     {
@@ -1483,23 +1484,18 @@
     {
       "url": "https://www.dexerto.com/twitch/totalbiscuits-widow-calls-out-twitch-over-ghoulish-redesign-of-iconic-lul-emote-3440167/",
       "published_at": "2026-12-30T14:16:05.817593+00:00"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
+      "published_at": "2026-12-31T06:45:45.086936+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
-    "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/"
+    "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+    "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
+    "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026"
   ],
   "rejected": [
-    {
-      "url": "https://dtf.ru/gameindustry/5505621-igry-izdatelstva-akella-snyaty-s-prodazhi-v-steam?from=rss",
-      "rejected_at": "2026-12-30T06:45:33.270206+00:00",
-      "reason": "article too short"
-    },
-    {
-      "url": "https://dtf.ru/read/5504423-zhurnal-the-item-o-videoih-igrah?from=rss",
-      "rejected_at": "2026-12-30T06:45:33.270206+00:00",
-      "reason": "article too short"
-    },
     {
       "url": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
       "rejected_at": "2026-12-30T08:16:11.984423+00:00",
@@ -1529,6 +1525,16 @@
       "url": "https://insider-gaming.com/stalker-2-dlc-trailer-uploaded-gsc-game-world/",
       "rejected_at": "2026-12-31T06:00:46.209988+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+      "rejected_at": "2026-12-31T06:45:49.097214+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds"
+    },
+    {
+      "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+      "rejected_at": "2026-12-31T06:45:49.097214+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers"
     }
   ],
   "backlog": []

@@ -10683,12 +10683,12 @@
     "approved_at": "2026-12-31T06:02:17.382457+00:00",
     "category": "other",
     "reason": "Утечка материалов по Danganronpa 2x2 до релиза и официальный ответ Spike Chunsoft — заметная история для фанатов серии. Издатель обещает принимать меры, что добавляет новости веса.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-31T09:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-31T09:00:42.429219+03:00",
-    "updated_at": "2026-12-31T06:02:43.028881+00:00",
+    "updated_at": "2026-12-31T06:45:45.092527+00:00",
     "feedback": "auto"
   },
   {
@@ -10725,6 +10725,78 @@
     "human_rewrites": 0,
     "created_at": "2026-12-31T09:00:42.429219+03:00",
     "updated_at": "2026-12-31T06:02:43.048628+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "98eb1465fc50",
+      "title": "Paradox Interactive reportedly mandates generative AI usage in game development",
+      "source": "Game Developer",
+      "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
+      "published_at": "Tue, 29 Dec 2026 16:17:28 GMT",
+      "snippet": "Paradox Interactive, the developer behind games like Crusader Kings, reportedly told staff that they have to use AI in development or face consequences for refusing.",
+      "image_url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blte30412a2a8d5a3a5/670012286c8dc3553bd41402/Paradox_Header.png?width=720&quality=80&disable=upscale"
+    },
+    "draft": {
+      "headline": "Paradox Interactive, по данным Vertical Slice, обязывает сотрудников использовать ИИ в разработке игр",
+      "body": "По информации издания Vertical Slice, на внутренней встрече Paradox Interactive руководство сообщило сотрудникам, что использование генеративного ИИ в разработке теперь обязательно. Презентация, основанная на словах присутствовавших, утверждала, что отказ от ИИ не будет приниматься, и сотрудники должны будут обосновать отсутствие его применения. В ней также прозвучала фраза: \"направление компании, а не личный выбор\". Сотрудники выражают опасения, что их работа будет оцениваться по степени использования ИИ, что может повлиять на продвижение по службе, увеличение зарплаты и попадание в планы улучшения производительности. Хотя Paradox не заявляла о возможных дисциплинарных мерах, формулировки в презентации вызывают тревогу. В ответ на информацию из Vertical Slice компания подтвердила, что некоторые выражения были агрессивными, но по-прежнему ожидает от сотрудников использования ИИ и наличия плана, оставляя командам свободу в выборе методов его внедрения."
+    },
+    "image": {
+      "url": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blte30412a2a8d5a3a5/670012286c8dc3553bd41402/Paradox_Header.png?disable=upscale&width=1200&height=630&fit=crop",
+      "source": "og",
+      "attribution": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2026-12-31T06:47:17.855748+00:00",
+    "category": "business",
+    "reason": "Сообщение о том, что Paradox якобы обязывает сотрудников использовать генеративный ИИ под угрозой последствий, — один из самых резонансных сюжетов вокруг внедрения ИИ в разработку. Тема прямо касается крупной студии и рынка труда в индустрии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-31T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-31T09:45:45.110364+03:00",
+    "updated_at": "2026-12-31T06:47:26.516966+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "4300a636cd50",
+      "title": "Here Are Japan's Best-Selling Physical Games Of 2026",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
+      "published_at": "Thu, 31 Dec 2026 00:00:00 GMT",
+      "snippet": "<p><strong>Tomodachi Life takes out the top spot.</strong></p><p>As 2026 comes to a close, <a class=\"external\" href=\"https://www.famitsu.com/ranking/game-sales\">Japanese outlet Famitsu</a> has now shared a list of this year's \"best-selling\" physical games in Japan.</p><p>Nintendo games have mostly-d",
+      "image_url": "https://images.nintendolife.com/35ccb93751eda/large.jpg"
+    },
+    "draft": {
+      "headline": "Топ-продажи физических игр в Японии за 2026 год: Nintendo на первом месте",
+      "body": "По данным японского издания Famitsu, в 2026 году на рынке физических игр в Японии лидируют продукты Nintendo. Первое место занимает игра Tomodachi Life: Living the Dream для оригинального Switch, за ней следует Rhythm Heaven Groove, а третье место занимает Pokémon Pokopia для Switch 2. Tomodachi Life достигла более 8 миллионов проданных копий с момента выхода в апреле. В списке также присутствует GTA 6, однако его позиции значительно ниже по сравнению с другими регионами. На цифровом рынке Pokémon Pokopia стала самой продаваемой игрой в eShop для Switch 2."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/35ccb93751eda/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2026-12-31T06:47:26.480621+00:00",
+    "category": "other",
+    "reason": "Свежие данные Famitsu по физическим продажам в Японии за 2026 год — значимый срез рынка с лидерством Nintendo. Интересно и для аналитики, и для понимания позиций Switch 2.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-31T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-31T09:45:45.110364+03:00",
+    "updated_at": "2026-12-31T06:47:26.536816+00:00",
     "feedback": "auto"
   }
 ]

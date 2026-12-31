@@ -1890,3 +1890,13 @@
 {"ts":"2026-12-31T06:02:31.604418+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":3768,"output_tokens":1057,"cost_usd":0.018106}
 {"ts":"2026-12-31T06:02:37.593665+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":2376,"output_tokens":259,"cost_usd":0.000512}
 {"ts":"2026-12-31T06:02:42.953828+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":3827,"output_tokens":669,"cost_usd":0.014344}
+{"ts":"2026-12-31T06:46:23.133956+00:00","stage":"curator","model":"deepseek/deepseek-v4.1-flash-1017","input_tokens":11157,"output_tokens":8000,"cost_usd":0.001935}
+{"ts":"2026-12-31T06:46:42.159071+00:00","stage":"curator","model":"deepseek/deepseek-v4.1-flash-1017","input_tokens":11157,"output_tokens":4021,"cost_usd":0.001139}
+{"ts":"2026-12-31T06:46:46.450505+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":1296,"output_tokens":183,"cost_usd":0.000304}
+{"ts":"2026-12-31T06:46:54.653964+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":2569,"output_tokens":1002,"cost_usd":0.015158}
+{"ts":"2026-12-31T06:46:59.596423+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":1477,"output_tokens":229,"cost_usd":0.000359}
+{"ts":"2026-12-31T06:47:05.529588+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":2669,"output_tokens":712,"cost_usd":0.012458}
+{"ts":"2026-12-31T06:47:10.983275+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":1494,"output_tokens":258,"cost_usd":0.000379}
+{"ts":"2026-12-31T06:47:17.855522+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":2702,"output_tokens":1030,"cost_usd":0.015704}
+{"ts":"2026-12-31T06:47:22.630910+00:00","stage":"writer","model":"openai/gpt-4o-mini","input_tokens":843,"output_tokens":165,"cost_usd":0.000225}
+{"ts":"2026-12-31T06:47:26.480380+00:00","stage":"editor","model":"anthropic/claude-sonnet-5.5","input_tokens":1845,"output_tokens":398,"cost_usd":0.00767}

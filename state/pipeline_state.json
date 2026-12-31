@@ -306,7 +306,8 @@
     "https://dtf.ru/games/5507959-avtory-queens-domain-ne-delayut-sikvel?from=rss",
     "https://dtf.ru/games/5506587-luchshie-igry-eurogamer?from=rss",
     "https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/",
-    "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january"
+    "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
+    "https://www.dexerto.com/twitch/asmongold-wants-twitch-to-ban-24-7-rerun-streams-calling-them-harmful-3440430/"
   ],
   "published": [
     {
@@ -1528,11 +1529,13 @@
     {
       "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
       "published_at": "2026-12-31T13:01:04.431310+00:00"
+    },
+    {
+      "url": "https://www.dexerto.com/twitch/asmongold-wants-twitch-to-ban-24-7-rerun-streams-calling-them-harmful-3440430/",
+      "published_at": "2026-12-31T13:31:05.354981+00:00"
     }
   ],
-  "approved_urls": [
-    "https://www.dexerto.com/twitch/asmongold-wants-twitch-to-ban-24-7-rerun-streams-calling-them-harmful-3440430/"
-  ],
+  "approved_urls": [],
   "rejected": [
     {
       "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",

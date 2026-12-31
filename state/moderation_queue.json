@@ -10935,12 +10935,12 @@
     "approved_at": "2026-12-31T09:01:11.225238+00:00",
     "category": "other",
     "reason": "Режиссёр The Blood of Dawnwalker подтвердил, что спорный таймер останется в игре — прямое слово разработчика по ключевой механике одного из самых ожидаемых RPG.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-31T15:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-31T12:00:27.451380+03:00",
-    "updated_at": "2026-12-31T09:01:26.915355+00:00",
+    "updated_at": "2026-12-31T12:33:08.401679+00:00",
     "feedback": "auto"
   },
   {

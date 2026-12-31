@@ -10719,12 +10719,12 @@
     "approved_at": "2026-12-31T06:02:42.954081+00:00",
     "category": "other",
     "reason": "Скандал вокруг AI-копии Game UI Database поднимает важную для геймдева тему защиты полезных инструментов и контента. История релевантна разработчикам и всем, кто следит за применением ИИ в индустрии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2026-12-31T09:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-31T09:00:42.429219+03:00",
-    "updated_at": "2026-12-31T06:02:43.048628+00:00",
+    "updated_at": "2026-12-31T07:31:12.383026+00:00",
     "feedback": "auto"
   },
   {
@@ -10757,11 +10757,11 @@
     "reason": "Сообщение о том, что Paradox якобы обязывает сотрудников использовать генеративный ИИ под угрозой последствий, — один из самых резонансных сюжетов вокруг внедрения ИИ в разработку. Тема прямо касается крупной студии и рынка труда в индустрии.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2026-12-31T10:31:00+03:00",
+    "scheduled_at": "2026-12-31T12:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2026-12-31T09:45:45.110364+03:00",
-    "updated_at": "2026-12-31T06:47:26.516966+00:00",
-    "feedback": "auto"
+    "updated_at": "2026-12-31T07:31:12.409190+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {
@@ -10797,6 +10797,42 @@
     "human_rewrites": 0,
     "created_at": "2026-12-31T09:45:45.110364+03:00",
     "updated_at": "2026-12-31T06:47:26.536816+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "d81a0f543ec4",
+      "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
+      "published_at": "Wed, 30 Dec 2026 23:15:21 +0000",
+      "snippet": "The mod recreates gig work in Azeroth.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/DRAvip4buV4DMD7biWSmJ6-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Мод Wuber для WoW обвиняется в предоставлении преимуществ платным пользователям",
+      "body": "Мод Wuber для World of Warcraft: Forever, позволяющий игрокам за золото заказывать «поездки» с призывом варлоков, оказался в центре скандала. Как выяснили пользователи, разработчики мода предоставляли приоритет в системе бронирования для тех, кто поддерживал проект реальными деньгами. В коде мода были обнаружены строки, указывающие на возможность скрытого выделения «verified VIG drivers» и «founders». Также были выявлены другие подозрительные элементы, такие как скрытая минимальная цена, штраф за снижение цен и блокировка по слову «cheap». В ответ на критику разработчики обновили страницу Wuber на CurseForge, заявив, что с версии 3.0 приоритет для определённых пользователей отменён, и осталась лишь золотая отделка для этих аккаунтов. Неизвестно, изменились ли другие подозрительные строки кода."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/DRAvip4buV4DMD7biWSmJ6-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2026-12-31T07:32:14.965931+00:00",
+    "category": "other",
+    "reason": "Скандал вокруг популярного мода для WoW: поддерживающие проект деньгами игроки получают игровые преимущества. Тема pay-to-win и доверия к модам актуальна для сообщества.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2026-12-31T12:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2026-12-31T10:31:12.433506+03:00",
+    "updated_at": "2026-12-31T07:32:15.053019+00:00",
     "feedback": "auto"
   }
 ]

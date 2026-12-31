@@ -303,7 +303,8 @@
     "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
     "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
     "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
-    "https://dtf.ru/games/5507959-avtory-queens-domain-ne-delayut-sikvel?from=rss"
+    "https://dtf.ru/games/5507959-avtory-queens-domain-ne-delayut-sikvel?from=rss",
+    "https://dtf.ru/games/5506587-luchshie-igry-eurogamer?from=rss"
   ],
   "published": [
     {
@@ -1513,10 +1514,13 @@
     {
       "url": "https://dtf.ru/games/5507959-avtory-queens-domain-ne-delayut-sikvel?from=rss",
       "published_at": "2026-12-31T10:31:10.382506+00:00"
+    },
+    {
+      "url": "https://dtf.ru/games/5506587-luchshie-igry-eurogamer?from=rss",
+      "published_at": "2026-12-31T11:16:11.917789+00:00"
     }
   ],
   "approved_urls": [
-    "https://dtf.ru/games/5506587-luchshie-igry-eurogamer?from=rss",
     "https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/",
     "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
     "https://www.dexerto.com/twitch/asmongold-wants-twitch-to-ban-24-7-rerun-streams-calling-them-harmful-3440430/"

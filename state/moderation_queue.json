@@ -11115,12 +11115,12 @@
     "approved_at": "2027-01-01T07:32:29.906330+00:00",
     "category": "other",
     "reason": "Асмонголд запустил AI-геймджем с призовым фондом $100 000 и провокационным условием — заметное событие для инди-сообщества и дискуссии об ИИ в разработке.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2027-01-01T12:02:00+03:00",
     "human_rewrites": 0,
     "created_at": "2027-01-01T10:31:02.924406+03:00",
-    "updated_at": "2027-01-01T07:32:38.411622+00:00",
+    "updated_at": "2027-01-01T09:45:17.757311+00:00",
     "feedback": "auto"
   },
   {
@@ -11193,6 +11193,42 @@
     "human_rewrites": 0,
     "created_at": "2027-01-01T11:16:23.207783+03:00",
     "updated_at": "2027-01-01T08:17:13.678198+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "da341d41eaec",
+      "title": "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
+      "published_at": "Thu, 31 Dec 2026 22:05:32 GMT",
+      "snippet": "The Eye of Sauron greets you for the new year in Fortnite Infinite Season 1, but it also points to almighty and precious One Ring.",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/eye-of-sauron-nye_fni-11741c8e2105c9c5c991dae8bac0d364.jpg"
+    },
+    "draft": {
+      "headline": "В Fortnite Infinite Season 1 появились Око Саурона и Кольцо Всевластья",
+      "body": "В Fortnite Infinite Season 1 стартовало новогоднее событие, в рамках которого игроки могут получить Кольцо Всевластья и встретить Око Саурона. Кольцо, хотя и не обладает всеми способностями, как в «Властелине колец», позволяет игрокам становиться невидимыми. Событие начинается в начале каждого часа, и для участия необходимо находиться в игре до начала следующего часа. Око Саурона появляется в виде диско-шара, после чего игроки могут попытаться победить босса Темного Лорда Саурона, чтобы получить Кольцо. Однако стоит быть осторожными, так как использование Кольца делает игрока видимым для Ока Саурона, который будет наносить урон."
+    },
+    "image": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/eye-of-sauron-nye_fni-11741c8e2105c9c5c991dae8bac0d364.jpg?w=1600&h=900&fit=crop",
+      "source": "og",
+      "attribution": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2027-01-01T09:46:35.609995+00:00",
+    "category": "other",
+    "reason": "Крупное внутриигровое новогоднее событие в Fortnite — появление Ока Саурона и Кольца Всевластья в сезоне Infinite, заметный кроссовер с большим охватом аудитории.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2027-01-01T14:17:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2027-01-01T12:45:17.772529+03:00",
+    "updated_at": "2027-01-01T09:46:35.637734+00:00",
     "feedback": "auto"
   }
 ]

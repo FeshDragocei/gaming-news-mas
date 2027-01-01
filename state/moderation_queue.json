@@ -11189,11 +11189,11 @@
     "reason": "Свежее заявление разработчиков Queen's Domain о планах на следующую игру: отказ от сиквелов и переход к survival-action в духе Resident Evil. Это единственная реальная новость индустрии за последние сутки — остальное в ленте составляет итоги года, подборки и превью.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2027-01-01T15:47:00+03:00",
+    "scheduled_at": "2027-01-01T17:17:00+03:00",
     "human_rewrites": 0,
     "created_at": "2027-01-01T11:16:23.207783+03:00",
-    "updated_at": "2027-01-01T10:41:21.854109+00:00",
-    "feedback": "min interval: 10.2 min < 15"
+    "updated_at": "2027-01-01T13:00:16.669970+00:00",
+    "feedback": "min interval: 14.8 min < 15"
   },
   {
     "candidate": {
@@ -11301,6 +11301,42 @@
     "human_rewrites": 0,
     "created_at": "2027-01-01T15:45:28.147687+03:00",
     "updated_at": "2027-01-01T12:45:57.954397+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "7beb8d0fba1b",
+      "title": "Umamusume kicks off 2027 with new horse girl Maurice",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/gaming/umamusume-kicks-off-2027-with-new-horse-girl-maurice-3441193/",
+      "published_at": "Fri, 01 Jan 2027 12:44:53 GMT",
+      "snippet": "Umamusume has kicked off 2027 with the release of Maurice, a brand-new horse girl who has joined the game’s ever-growing cast of colorful characters.",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2027/01/01/Umamusume-kicks-off-2027-with-new-horse-girl-Maurice.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "В Umamusume добавлена новая конная девушка Морис, дата выхода в глобальной версии не объявлена",
+      "body": "В японскую версию Umamusume добавлена новая конная девушка по имени Морис. Она была анонсирована 31 декабря 2026 года вместе с новогодним баннером, который предлагает повышенный шанс на получение трёхзвёздочных персонажей. Игроки смогут получить Морис через отдельный баннер с 1 по 31 января 2027 года. Морис описывается как спокойная и доброжелательная конная девушка, которую часто не замечают окружающие. За её неприметной внешностью скрыт талант превращать эмоции в огромную концентрацию. Прототипом Морис является реальный скаковой конь, который выиграл шесть гонок Grade 1 и был признан лошадью года в Японии в 2015 году. Дата выхода Морис в глобальной версии Umamusume пока не объявлена."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2027/01/01/Umamusume-kicks-off-2027-with-new-horse-girl-Maurice.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/gaming/umamusume-kicks-off-2027-with-new-horse-girl-maurice-3441193/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2027-01-01T13:01:02.760179+00:00",
+    "category": "update",
+    "reason": "Добавление нового персонажа в популярную Umamusume — свежий контентный апдейт, актуальный на сегодня.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2027-01-01T18:02:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2027-01-01T16:00:16.696653+03:00",
+    "updated_at": "2027-01-01T13:01:02.809514+00:00",
     "feedback": "auto"
   }
 ]

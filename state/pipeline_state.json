@@ -1567,7 +1567,8 @@
   ],
   "approved_urls": [
     "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
-    "https://www.dexerto.com/gaming/riot-games-promises-ai-cheating-crackdown-as-tft-devs-look-to-overhaul-gameplay-3441122/"
+    "https://www.dexerto.com/gaming/riot-games-promises-ai-cheating-crackdown-as-tft-devs-look-to-overhaul-gameplay-3441122/",
+    "https://www.dexerto.com/gaming/umamusume-kicks-off-2027-with-new-horse-girl-maurice-3441193/"
   ],
   "rejected": [
     {
@@ -1604,7 +1605,97 @@
       "url": "https://dtf.ru/games/5510262-skyblivion-anonsirovan-novyy-uroven-oblivion-na-dvizhke-skyrim?from=rss",
       "rejected_at": "2027-01-01T09:00:30.694682+00:00",
       "reason": "article too short"
+    },
+    {
+      "url": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/",
+      "rejected_at": "2027-01-01T13:00:20.824772+00:00",
+      "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/"
     }
   ],
-  "backlog": []
+  "backlog": [
+    {
+      "candidate": {
+        "id": "0b92a1497a1a",
+        "title": "The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/",
+        "published_at": "Tue, 22 Dec 2026 13:40:00 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">While most people are taking the week off for some festive fun, Nintendo dropped a new Direct themed entirely around its upcoming <a href=\"https://www.gamespot.com/articles/the-legend-of-zelda-movie-based-on-the-legend-of-zelda-is-called-the-legend-of-zelda/\">The Legend",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Zelda-Movie-1.jpg?w=300"
+      },
+      "added_at": "2027-01-01T13:00:20.824772+00:00"
+    },
+    {
+      "candidate": {
+        "id": "665505d0c393",
+        "title": "BioShock Creator Was Asked About Things He’d Fix In Remake, But He’s Not Very Involved",
+        "source": "GameSpot",
+        "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
+        "published_at": "Mon, 21 Dec 2026 19:52:50 +0000",
+        "snippet": "<p class=\"wp-block-paragraph\">A BioShock remake was <a href=\"https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/\">announced at The Game Awards</a>, and one of the questions people had was if the franchise's creator, Ken Levine, is involved. </p> <p class=\"",
+        "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/bioshockremake.png?w=300"
+      },
+      "added_at": "2027-01-01T13:00:20.824772+00:00"
+    },
+    {
+      "candidate": {
+        "id": "d7238dd99946",
+        "title": "The 50 Most Anticipated Games of 2027",
+        "source": "Polygon",
+        "url": "https://www.polygon.com/most-anticipated-games-2027/",
+        "published_at": "Fri, 01 Jan 2027 11:00:21 GMT",
+        "snippet": "The most anticipated games of 2027 include new AAA hits like God of War Laufey and FF7 Revelation in addition to plenty of breakout indies.",
+        "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fable-key-art-79ae275c0bbdd48876f07a89c69ee792.jpg"
+      },
+      "added_at": "2027-01-01T13:00:20.824772+00:00"
+    },
+    {
+      "candidate": {
+        "id": "e7a247ebd3da",
+        "title": "Five Major Updates in 2027 Crucial To The Future of Esports",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/five-major-esports-updates-in-2027/",
+        "published_at": "Fri, 01 Jan 2027 10:00:00 +0000",
+        "snippet": "<p>Here are five major updates which should have you very excited for esports in 2027, including ENC and new versions of LoL and Rocket League</p> <p>The post <a href=\"https://insider-gaming.com/five-major-esports-updates-in-2027/\">Five Major Updates in 2027 Crucial To The Future of Esports</a> appe",
+        "image_url": null
+      },
+      "added_at": "2027-01-01T13:00:20.824772+00:00"
+    },
+    {
+      "candidate": {
+        "id": "75ef40348032",
+        "title": "11 Best Remakes and Remasters Releasing in 2027",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/11-best-remakes-and-remasters-releasing-in-2027/",
+        "published_at": "Fri, 01 Jan 2027 12:00:00 +0000",
+        "snippet": "<p>Here's a detailed guide listing out all the major remake/remasters that players should surely look forward to in 2027.</p> <p>The post <a href=\"https://insider-gaming.com/11-best-remakes-and-remasters-releasing-in-2027/\">11 Best Remakes and Remasters Releasing in 2027</a> appeared first on <a hre",
+        "image_url": null
+      },
+      "added_at": "2027-01-01T13:00:20.824772+00:00"
+    },
+    {
+      "candidate": {
+        "id": "1e3f3374dacc",
+        "title": "9 Biggest Nintendo Switch 2 Games & Exclusives Coming in 2027",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/9-biggest-nintendo-switch-2-games-exclusives-coming-in-2027/",
+        "published_at": "Thu, 31 Dec 2026 18:00:00 +0000",
+        "snippet": "<p>There are some big titles coming to the Nintendo Switch 2 in 2027. A few exclusive titles and a few that are not. These are our top picks.</p> <p>The post <a href=\"https://insider-gaming.com/9-biggest-nintendo-switch-2-games-exclusives-coming-in-2027/\">9 Biggest Nintendo Switch 2 Games &amp; Excl",
+        "image_url": null
+      },
+      "added_at": "2027-01-01T13:00:20.824772+00:00"
+    },
+    {
+      "candidate": {
+        "id": "efa046c4a3bf",
+        "title": "Guide: Upcoming Nintendo Switch 2 Games & Accessories For January & February 2027",
+        "source": "Nintendo Life",
+        "url": "https://www.nintendolife.com/guides/upcoming-nintendo-switch-2-games-and-accessories-for-january-and-february-2027",
+        "published_at": "Fri, 01 Jan 2027 12:00:00 GMT",
+        "snippet": "<p><strong>Ravenous.</strong></p><p>As we enter a whole new year, you may be thinking you've got time to catch your breath after a barnstorming 2026. Watch out, though, because 2027 is bringing out some big guns from the off.</p><p>North America is getting its first official release of SNES classic ",
+        "image_url": "https://images.nintendolife.com/bac5d92b55deb/large.jpg"
+      },
+      "added_at": "2027-01-01T13:00:20.824772+00:00"
+    }
+  ]
 }

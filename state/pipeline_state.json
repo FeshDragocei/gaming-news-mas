@@ -308,7 +308,8 @@
     "https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/",
     "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
     "https://www.dexerto.com/twitch/asmongold-wants-twitch-to-ban-24-7-rerun-streams-calling-them-harmful-3440430/",
-    "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/"
+    "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+    "https://www.dexerto.com/gaming/world-of-warcraft-uber-mod-shuts-down-after-pay-to-win-claims-3440490/"
   ],
   "published": [
     {
@@ -1538,10 +1539,13 @@
     {
       "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
       "published_at": "2027-01-01T08:16:23.183297+00:00"
+    },
+    {
+      "url": "https://www.dexerto.com/gaming/world-of-warcraft-uber-mod-shuts-down-after-pay-to-win-claims-3440490/",
+      "published_at": "2027-01-01T09:00:26.790793+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.dexerto.com/gaming/world-of-warcraft-uber-mod-shuts-down-after-pay-to-win-claims-3440490/",
     "https://www.dexerto.com/gaming/asmongold-dares-devs-to-make-a-better-game-than-concord-in-28-days-for-100000-3440472/",
     "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
     "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/"
@@ -1581,6 +1585,11 @@
       "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
       "rejected_at": "2027-01-01T06:00:24.902707+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://dtf.ru/games/5510262-skyblivion-anonsirovan-novyy-uroven-oblivion-na-dvizhke-skyrim?from=rss",
+      "rejected_at": "2027-01-01T09:00:30.694682+00:00",
+      "reason": "article too short"
     }
   ],
   "backlog": []

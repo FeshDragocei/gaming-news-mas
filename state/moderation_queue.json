@@ -11331,12 +11331,12 @@
     "approved_at": "2027-01-01T13:01:02.760179+00:00",
     "category": "update",
     "reason": "Добавление нового персонажа в популярную Umamusume — свежий контентный апдейт, актуальный на сегодня.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2027-01-01T18:02:00+03:00",
     "human_rewrites": 0,
     "created_at": "2027-01-01T16:00:16.696653+03:00",
-    "updated_at": "2027-01-01T13:01:02.809514+00:00",
+    "updated_at": "2027-01-01T15:45:37.156617+00:00",
     "feedback": "auto"
   },
   {

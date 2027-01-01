@@ -11187,12 +11187,12 @@
     "approved_at": "2027-01-01T08:17:13.639929+00:00",
     "category": "other",
     "reason": "Свежее заявление разработчиков Queen's Domain о планах на следующую игру: отказ от сиквелов и переход к survival-action в духе Resident Evil. Это единственная реальная новость индустрии за последние сутки — остальное в ленте составляет итоги года, подборки и превью.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2027-01-01T17:17:00+03:00",
     "human_rewrites": 0,
     "created_at": "2027-01-01T11:16:23.207783+03:00",
-    "updated_at": "2027-01-01T13:00:16.669970+00:00",
+    "updated_at": "2027-01-01T15:00:47.857541+00:00",
     "feedback": "min interval: 14.8 min < 15"
   },
   {

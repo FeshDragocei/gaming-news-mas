@@ -11367,12 +11367,12 @@
     "approved_at": "2027-01-01T13:31:28.123578+00:00",
     "category": "hardware",
     "reason": "Свежая новость о поступлении в продажу специальной версии Nintendo Switch 2 в стиле The Legend of Zelda — дефицит консолей и рестоки остаются одной из главных тем для аудитории канала.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2027-01-01T18:47:00+03:00",
     "human_rewrites": 0,
     "created_at": "2027-01-01T16:31:06.505357+03:00",
-    "updated_at": "2027-01-01T13:31:28.170525+00:00",
+    "updated_at": "2027-01-01T16:31:08.282820+00:00",
     "feedback": "auto"
   }
 ]

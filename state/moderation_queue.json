@@ -11338,5 +11338,41 @@
     "created_at": "2027-01-01T16:00:16.696653+03:00",
     "updated_at": "2027-01-01T13:01:02.809514+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "8e42b98a38c8",
+      "title": "Legend of Zelda Nintendo Switch 2 stock is on its way this month, here's where to buy the special edition handheld",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/hardware/legend-of-zelda-nintendo-switch-2-stock-is-on-its-way-this-month-heres-where-to-buy-the-special-edition-handheld/",
+      "published_at": "Fri, 01 Jan 2027 13:00:00 +0000",
+      "snippet": "Legend of Zelda Nintendo Switch 2 restocks are heading our way this month, so it's time to get your retailer priorities sorted and work out where's best to hunt.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/Fz2G4PcYpzjRx5J6YodDGb-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "В январе 2027 года ожидается поступление специальной версии Nintendo Switch 2 в стиле The Legend of Zelda",
+      "body": "Nintendo анонсировала, что в январе 2027 года в продажу поступит новая партия специальной версии Nintendo Switch 2, посвященной 40-летию The Legend of Zelda. Вопрос о наличии дополнительных аксессуаров, таких как Pro Controller и Carry Case, пока остается открытым. Розничные сети, такие как Best Buy и Target, ранее предлагали эту консоль, но точные детали о доступности в этом месяце еще не известны. Следует обратить внимание на обновления от крупных ритейлеров, так как спрос на данную модель остается высоким, и предстоящие поставки могут быть ограничены."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/Fz2G4PcYpzjRx5J6YodDGb-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.gamesradar.com/hardware/legend-of-zelda-nintendo-switch-2-stock-is-on-its-way-this-month-heres-where-to-buy-the-special-edition-handheld/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2027-01-01T13:31:28.123578+00:00",
+    "category": "hardware",
+    "reason": "Свежая новость о поступлении в продажу специальной версии Nintendo Switch 2 в стиле The Legend of Zelda — дефицит консолей и рестоки остаются одной из главных тем для аудитории канала.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2027-01-01T18:47:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2027-01-01T16:31:06.505357+03:00",
+    "updated_at": "2027-01-01T13:31:28.170525+00:00",
+    "feedback": "auto"
   }
 ]

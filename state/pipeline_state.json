@@ -310,7 +310,8 @@
     "https://www.dexerto.com/twitch/asmongold-wants-twitch-to-ban-24-7-rerun-streams-calling-them-harmful-3440430/",
     "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
     "https://www.dexerto.com/gaming/world-of-warcraft-uber-mod-shuts-down-after-pay-to-win-claims-3440490/",
-    "https://www.dexerto.com/gaming/asmongold-dares-devs-to-make-a-better-game-than-concord-in-28-days-for-100000-3440472/"
+    "https://www.dexerto.com/gaming/asmongold-dares-devs-to-make-a-better-game-than-concord-in-28-days-for-100000-3440472/",
+    "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream"
   ],
   "published": [
     {
@@ -1548,19 +1549,18 @@
     {
       "url": "https://www.dexerto.com/gaming/asmongold-dares-devs-to-make-a-better-game-than-concord-in-28-days-for-100000-3440472/",
       "published_at": "2027-01-01T09:45:17.752605+00:00"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
+      "published_at": "2027-01-01T10:31:07.445554+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
     "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
-    "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/"
+    "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
+    "https://www.dexerto.com/gaming/skyblivion-gets-a-release-date-after-14-years-of-development-3441121/"
   ],
   "rejected": [
-    {
-      "url": "https://dtf.ru/games/5506146-grand-theft-auto-vi-igra-goda?from=rss",
-      "rejected_at": "2026-12-31T09:45:25.924872+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
       "rejected_at": "2027-01-01T06:00:24.902707+00:00",

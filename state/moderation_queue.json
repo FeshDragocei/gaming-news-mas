@@ -11151,12 +11151,12 @@
     "approved_at": "2027-01-01T07:32:38.272846+00:00",
     "category": "other",
     "reason": "Официальный концерт-стрим к 20-летию Mother 3 — пусть нишевое, но подтверждённое событие, интересное поклонникам серии.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2027-01-01T12:47:00+03:00",
     "human_rewrites": 0,
     "created_at": "2027-01-01T10:31:02.924406+03:00",
-    "updated_at": "2027-01-01T07:32:38.438567+00:00",
+    "updated_at": "2027-01-01T10:31:07.451765+00:00",
     "feedback": "auto"
   },
   {
@@ -11229,6 +11229,42 @@
     "human_rewrites": 0,
     "created_at": "2027-01-01T12:45:17.772529+03:00",
     "updated_at": "2027-01-01T09:46:35.637734+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "f7b5a8200c1b",
+      "title": "Skyblivion gets a release date after 14 years of development",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/gaming/skyblivion-gets-a-release-date-after-14-years-of-development-3441121/",
+      "published_at": "Fri, 01 Jan 2027 10:27:54 GMT",
+      "snippet": "Skyblivion, a massive conversion mod that adds Oblivion to Skyrim’s engine, finally has a release date after over 14 years of development.",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2027/01/01/skyblivion-release-date.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "Skyblivion, ремейк Oblivion на движке Skyrim, выйдет 20 марта 2027 года",
+      "body": "Мод Skyblivion, который переносит мир Oblivion на движок Skyrim, получил дату выхода после 14 лет разработки. Команда, состоящая из более чем 50 волонтеров, подтвердила, что релиз состоится 20 марта 2027 года. Мод не является простым портом: он включает в себя переработку графики, звука, интерфейса и квестов, а также добавление новых локаций и уникального снаряжения. Skyblivion будет доступен бесплатно для пользователей ПК, при наличии копий Skyrim и Oblivion. Разработчики планируют продолжать обновления и добавление контента после релиза."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2027/01/01/skyblivion-release-date.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/gaming/skyblivion-gets-a-release-date-after-14-years-of-development-3441121/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2027-01-01T10:31:27.615186+00:00",
+    "category": "release",
+    "reason": "Долгожданный фанатский ремейк Oblivion на движке Skyrim наконец получил дату выхода после 14 лет разработки — заметное событие для сообщества моддеров и фанатов The Elder Scrolls.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2027-01-01T15:02:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2027-01-01T13:31:07.472987+03:00",
+    "updated_at": "2027-01-01T10:31:27.657635+00:00",
     "feedback": "auto"
   }
 ]

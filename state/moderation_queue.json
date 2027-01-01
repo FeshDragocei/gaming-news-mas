@@ -11259,12 +11259,48 @@
     "approved_at": "2027-01-01T10:31:27.615186+00:00",
     "category": "release",
     "reason": "Долгожданный фанатский ремейк Oblivion на движке Skyrim наконец получил дату выхода после 14 лет разработки — заметное событие для сообщества моддеров и фанатов The Elder Scrolls.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2027-01-01T15:02:00+03:00",
     "human_rewrites": 0,
     "created_at": "2027-01-01T13:31:07.472987+03:00",
-    "updated_at": "2027-01-01T10:31:27.657635+00:00",
+    "updated_at": "2027-01-01T12:45:28.130085+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "44f3d6fa092d",
+      "title": "Riot Games promises AI cheating crackdown as TFT devs look to overhaul gameplay",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/gaming/riot-games-promises-ai-cheating-crackdown-as-tft-devs-look-to-overhaul-gameplay-3441122/",
+      "published_at": "Fri, 01 Jan 2027 10:29:28 GMT",
+      "snippet": "Riot Games’ Global Head of Teamfight Tactics Esports has warned that competitive players who use AI tools to play on their behalf will face heavy punishment.",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2027/01/01/TFT.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "Riot Games усиливает борьбу с ИИ-читами в Teamfight Tactics",
+      "body": "Riot Games объявила о намерении ужесточить меры против использования ИИ-инструментов в Teamfight Tactics. После публикации игрока в X о подозрительных перестановках юнитов в матчах Брайс Блум, глобальный руководитель киберспорта TFT, поднял приоритет борьбы с этой проблемой и пообещал серьезные наказания для игроков, использующих такие технологии. Alex, руководитель продукта и геймплея TFT, подтвердил, что санкции будут применяться не только в профессиональных соревнованиях, но и в обычных матчах, включая баны аккаунтов и использование системы Vanguard. Возможные изменения в игровом процессе, такие как увеличение случайности, ограничение доступа к статистике юнитов и предметов, а также изменения в механике таргетинга и пафиндинга, пока не подтверждены. Команда обсудит эти решения в январе."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2027/01/01/TFT.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/gaming/riot-games-promises-ai-cheating-crackdown-as-tft-devs-look-to-overhaul-gameplay-3441122/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2027-01-01T12:45:57.925038+00:00",
+    "category": "esports",
+    "reason": "Riot официально предупредила о жёстких санкциях против игроков TFT, использующих ИИ-инструменты для игры вместо себя. Тема античита и ИИ в соревновательных играх напрямую касается киберспортивного сообщества и задаёт тренд на 2027 год.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2027-01-01T16:32:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2027-01-01T15:45:28.147687+03:00",
+    "updated_at": "2027-01-01T12:45:57.954397+00:00",
     "feedback": "auto"
   }
 ]

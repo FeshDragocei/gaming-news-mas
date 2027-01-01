@@ -11014,5 +11014,149 @@
     "created_at": "2026-12-31T13:31:10.408669+03:00",
     "updated_at": "2026-12-31T13:31:05.359416+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "b6e7e10cee3f",
+      "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+      "published_at": "Thu, 31 Dec 2026 22:00:00 +0000",
+      "snippet": "Thick as Thieves will live on through the community.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/8BdvTPxYvGd7YKphB5fPDB-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Отменённая стелс-игра Thick as Thieves становится открытым проектом на GitHub",
+      "body": "Студия OtherSide Entertainment выпустила исходный код отменённой стелс-игры Thick as Thieves в открытый доступ на GitHub. Исходный код доступен без сторонних ассетов, поэтому часть материалов из Steam-версии отсутствует. Онлайн-кооператив через p2p сохранится, а владельцы игры смогут продолжать играть в неё на платформе Steam. Релиз игры состоялся в мае и был встречен сдержанными отзывами. Позже студия прошла через два раунда сокращений, в результате которых в ней осталось менее 10 сотрудников. Судьба OtherSide Entertainment остаётся неопределённой, и в данный момент нет планов на создание новых игр."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/8BdvTPxYvGd7YKphB5fPDB-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2027-01-01T07:31:59.438079+00:00",
+    "category": "other",
+    "reason": "Отменённая стелс-игра Уоррена Спектора уходит в открытый исходный код, а судьба студии остаётся неизвестной — заметная новость о наследии отменённого проекта и положении команды.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2027-01-01T10:32:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2027-01-01T10:31:02.924406+03:00",
+    "updated_at": "2027-01-01T07:32:38.357827+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "78da7ba6601f",
+      "title": "World of Warcraft Uber mod shuts down after pay-to-win claims",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/gaming/world-of-warcraft-uber-mod-shuts-down-after-pay-to-win-claims-3440490/",
+      "published_at": "Thu, 31 Dec 2026 16:33:46 GMT",
+      "snippet": "The creator of WoW Forever’s Uber-style mod shut it down days after claims that donors got priority.",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/09/22/Dwarf-w-gold-world-of-warcraft.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "Мод Wuber для World of Warcraft закрыт после обвинений в pay-to-win",
+      "body": "Создатель фанатского мода Wuber для World of Warcraft объявил о его закрытии после обнаружения скрытых преимуществ для некоторых водителей. Мод, позволявший игрокам платить золото за вызов варлоков, собрал более 1,6 миллиона загрузок за месяц. Однако пользователи нашли в коде мода строки, позволяющие определённым водителям обгонять других в очереди, даже если они брали больше денег. После этого разработчик выпустил финальное обновление и завершил поддержку мода, не объяснив причины своего решения. Несмотря на это, код Wuber остаётся доступным для сообщества, и другой разработчик уже начал работу над его продолжением."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/09/22/Dwarf-w-gold-world-of-warcraft.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/gaming/world-of-warcraft-uber-mod-shuts-down-after-pay-to-win-claims-3440490/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2027-01-01T07:32:10.097734+00:00",
+    "category": "other",
+    "reason": "Крупный фанатский мод для WoW закрылся после обвинений в pay-to-win — реальный инцидент в сообществе с обсуждением этики моддинга.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2027-01-01T11:17:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2027-01-01T10:31:02.924406+03:00",
+    "updated_at": "2027-01-01T07:32:38.385024+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "71453100d0a0",
+      "title": "Asmongold dares devs to make a better game than Concord in 28 days for $100,000",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/gaming/asmongold-dares-devs-to-make-a-better-game-than-concord-in-28-days-for-100000-3440472/",
+      "published_at": "Thu, 31 Dec 2026 15:14:56 GMT",
+      "snippet": "Asmongold’s AI game jam has $100,000 in prizes, but voters will judge entries by their trailers, not the games.",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/31/Asmongold-game-jam.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "Asmongold запустил геймджем на $100 000 с вызовом сделать игру лучше Concord",
+      "body": "Asmongold анонсировал геймджем с призовым фондом $100 000, который пройдет с 1 по 28 января. Разработчики должны создать игру, превосходящую Concord, и при этом использовать ИИ-инструменты необязательно, но их применение нужно декларировать. Анонс был сделан 30 декабря. Участники должны представить трейлер длиной от 60 секунд, по которому будет проходить голосование в Discord. Сначала выберут 30 финалистов, а затем определят топ-3 после показа 1 февраля. Призы составляют $50 000 за первое место, $25 000 за второе и $15 000 за третье, также предусмотрены $10 000 от жюри для одного из финалистов. Окончательные условия участия на 31 декабря еще не были опубликованы. Контест стал актуален на фоне угроз юридических действий от разработчиков Moteborn из-за ИИ-игры Soul, показанной Asmongold."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/31/Asmongold-game-jam.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/gaming/asmongold-dares-devs-to-make-a-better-game-than-concord-in-28-days-for-100000-3440472/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2027-01-01T07:32:29.906330+00:00",
+    "category": "other",
+    "reason": "Асмонголд запустил AI-геймджем с призовым фондом $100 000 и провокационным условием — заметное событие для инди-сообщества и дискуссии об ИИ в разработке.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2027-01-01T12:02:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2027-01-01T10:31:02.924406+03:00",
+    "updated_at": "2027-01-01T07:32:38.411622+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "9bebb68ef4be",
+      "title": "The Music Of Mother Will Celebrate Mother 3's 20th Anniversary With Concert Livestream",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
+      "published_at": "Thu, 31 Dec 2026 18:30:00 GMT",
+      "snippet": "<p><strong>\"Everyone's waiting for you\".</strong></p><p>It's 2027 in Japan, and companies, developers, and people across the world are beginning to ring in the New Year with celebrations and announcements.</p><p>But here's one that surprised us, in a good way — Hobonichi Mother, the official social ",
+      "image_url": "https://images.nintendolife.com/d9cd1b2c8e2c6/large.jpg"
+    },
+    "draft": {
+      "headline": "Концерт-стрим в честь 20-летия Mother 3 пройдет 27 февраля",
+      "body": "Официальный аккаунт Hobonichi Mother анонсировал концерт-стрим, посвященный 20-летию игры Mother 3. Мероприятие состоится 27 февраля, и в его рамках композитор Шого Сакай исполнит музыку из всех трех игр серии Mother / EarthBound. Концерт будет транслироваться в прямом эфире, что позволит поклонникам по всему миру присоединиться к празднованию. Несмотря на то что Mother 3 никогда не была официально локализована за пределами Японии, поклонники могут ожидать качественное музыкальное представление."
+    },
+    "image": {
+      "url": "https://images.nintendolife.com/d9cd1b2c8e2c6/1280x720.jpg",
+      "source": "og",
+      "attribution": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2027-01-01T07:32:38.272846+00:00",
+    "category": "other",
+    "reason": "Официальный концерт-стрим к 20-летию Mother 3 — пусть нишевое, но подтверждённое событие, интересное поклонникам серии.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2027-01-01T12:47:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2027-01-01T10:31:02.924406+03:00",
+    "updated_at": "2027-01-01T07:32:38.438567+00:00",
+    "feedback": "auto"
   }
 ]

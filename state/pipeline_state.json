@@ -311,7 +311,8 @@
     "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
     "https://www.dexerto.com/gaming/world-of-warcraft-uber-mod-shuts-down-after-pay-to-win-claims-3440490/",
     "https://www.dexerto.com/gaming/asmongold-dares-devs-to-make-a-better-game-than-concord-in-28-days-for-100000-3440472/",
-    "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream"
+    "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
+    "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/"
   ],
   "published": [
     {
@@ -1553,11 +1554,14 @@
     {
       "url": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
       "published_at": "2027-01-01T10:31:07.445554+00:00"
+    },
+    {
+      "url": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
+      "published_at": "2027-01-01T12:00:23.911894+00:00"
     }
   ],
   "approved_urls": [
     "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
-    "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
     "https://www.dexerto.com/gaming/skyblivion-gets-a-release-date-after-14-years-of-development-3441121/"
   ],
   "rejected": [

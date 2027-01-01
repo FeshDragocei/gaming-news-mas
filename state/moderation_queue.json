@@ -11043,12 +11043,12 @@
     "approved_at": "2027-01-01T07:31:59.438079+00:00",
     "category": "other",
     "reason": "Отменённая стелс-игра Уоррена Спектора уходит в открытый исходный код, а судьба студии остаётся неизвестной — заметная новость о наследии отменённого проекта и положении команды.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2027-01-01T10:32:00+03:00",
     "human_rewrites": 0,
     "created_at": "2027-01-01T10:31:02.924406+03:00",
-    "updated_at": "2027-01-01T07:32:38.357827+00:00",
+    "updated_at": "2027-01-01T08:16:23.189668+00:00",
     "feedback": "auto"
   },
   {
@@ -11157,6 +11157,42 @@
     "human_rewrites": 0,
     "created_at": "2027-01-01T10:31:02.924406+03:00",
     "updated_at": "2027-01-01T07:32:38.438567+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "85ea3c773735",
+      "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+      "published_at": "Thu, 31 Dec 2026 20:43:37 +0000",
+      "snippet": "Eric Berger thinks the world needs more survival action games and he's not wrong.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/jmCS9j6pR7FX2n63Ys63QF-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Создатели Queen's Domain не планируют сиквелы, но могут сделать игру в духе Resident Evil 4 и 5",
+      "body": "Эрик Бергер из Freshly Baked Games, разработчик Queen's Domain, в интервью Polygon сообщил, что он и Брэдли Бут решили, вероятно, не делать сиквелы, а создавать все игры в одной связанной вселенной. Следующая игра не будет прямым продолжением, однако одна из будущих игр может быть вдохновлена Resident Evil 4 и 5, особенно в плане акцента на экшен. Бергер также отметил, что ему нравятся RPG, в которых герой становится очень сильным, и он хотел бы видеть больше таких игр, вместо тех, которые постоянно усложняются."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/jmCS9j6pR7FX2n63Ys63QF-2560-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2027-01-01T08:17:13.639929+00:00",
+    "category": "other",
+    "reason": "Свежее заявление разработчиков Queen's Domain о планах на следующую игру: отказ от сиквелов и переход к survival-action в духе Resident Evil. Это единственная реальная новость индустрии за последние сутки — остальное в ленте составляет итоги года, подборки и превью.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2027-01-01T13:32:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2027-01-01T11:16:23.207783+03:00",
+    "updated_at": "2027-01-01T08:17:13.678198+00:00",
     "feedback": "auto"
   }
 ]

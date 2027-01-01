@@ -307,7 +307,8 @@
     "https://dtf.ru/games/5506587-luchshie-igry-eurogamer?from=rss",
     "https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/",
     "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
-    "https://www.dexerto.com/twitch/asmongold-wants-twitch-to-ban-24-7-rerun-streams-calling-them-harmful-3440430/"
+    "https://www.dexerto.com/twitch/asmongold-wants-twitch-to-ban-24-7-rerun-streams-calling-them-harmful-3440430/",
+    "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/"
   ],
   "published": [
     {
@@ -1533,13 +1534,17 @@
     {
       "url": "https://www.dexerto.com/twitch/asmongold-wants-twitch-to-ban-24-7-rerun-streams-calling-them-harmful-3440430/",
       "published_at": "2026-12-31T13:31:05.354981+00:00"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+      "published_at": "2027-01-01T08:16:23.183297+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
     "https://www.dexerto.com/gaming/world-of-warcraft-uber-mod-shuts-down-after-pay-to-win-claims-3440490/",
     "https://www.dexerto.com/gaming/asmongold-dares-devs-to-make-a-better-game-than-concord-in-28-days-for-100000-3440472/",
-    "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream"
+    "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
+    "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/"
   ],
   "rejected": [
     {
@@ -1578,30 +1583,5 @@
       "reason": "editor rejected"
     }
   ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "0a813220be06",
-        "title": "Моддеры работают над переносом художественного стиля мультиплеерной Marathon в классический шутер",
-        "source": "DTF",
-        "url": "https://dtf.ru/games/5508132-perenos-hudozhestvennogo-stilya-marathon-v-klassicheskiy-shuter?from=rss",
-        "published_at": "Thu, 31 Dec 2026 12:59:09 +0300",
-        "snippet": "Вдобавок к этому фанаты обновляют звук. <img alt=\"alt\" height=\"900\" src=\"https://leonardo.osnova.io/95bc426b-108b-5bb2-9e77-a9dd326a9fbe/-/resize/1300/\" width=\"1280\" />",
-        "image_url": "https://leonardo.osnova.io/95bc426b-108b-5bb2-9e77-a9dd326a9fbe/"
-      },
-      "added_at": "2027-01-01T07:31:08.546195+00:00"
-    },
-    {
-      "candidate": {
-        "id": "85ea3c773735",
-        "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
-        "source": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
-        "published_at": "Thu, 31 Dec 2026 20:43:37 +0000",
-        "snippet": "Eric Berger thinks the world needs more survival action games and he's not wrong.",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/jmCS9j6pR7FX2n63Ys63QF-1920-80.jpg"
-      },
-      "added_at": "2027-01-01T07:31:08.546195+00:00"
-    }
-  ]
+  "backlog": []
 }

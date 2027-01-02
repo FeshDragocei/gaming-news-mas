@@ -11403,12 +11403,12 @@
     "approved_at": "2027-01-02T06:02:23.610264+00:00",
     "category": "release",
     "reason": "Skyblivion годами ждали — наконец объявлена дата выхода масштабного мода по Oblivion. Крупная новость для сообщества The Elder Scrolls.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2027-01-02T09:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2027-01-02T09:00:24.278763+03:00",
-    "updated_at": "2027-01-02T06:02:54.566415+00:00",
+    "updated_at": "2027-01-02T06:45:23.575983+00:00",
     "feedback": "auto"
   },
   {
@@ -11481,6 +11481,42 @@
     "human_rewrites": 0,
     "created_at": "2027-01-02T09:00:24.278763+03:00",
     "updated_at": "2027-01-02T06:02:54.623218+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "ca094673ae5e",
+      "title": "Elder Scrolls Fans Rejoice as Skyblivion Release Date Finally Revealed",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/skyblivion-release-date-revealed-new-video/",
+      "published_at": "Fri, 01 Jan 2027 16:13:25 +0000",
+      "snippet": "<p>In a new 30-minute video, the Skyblivion team has revealed a release date for the game-sized mod after many years of development.</p> <p>The post <a href=\"https://insider-gaming.com/skyblivion-release-date-revealed-new-video/\">Elder Scrolls Fans Rejoice as Skyblivion Release Date Finally Revealed",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Объявлена дата выхода Skyblivion — мода для Skyrim, воссоздающего Oblivion",
+      "body": "Команда разработчиков мода Skyblivion объявила дату его выхода — 20 марта 2027 года. Этот проект, который находится в разработке с 2012 года, представляет собой полное преобразование игры Elder Scrolls IV: Oblivion на движке Skyrim. В новом 30-минутном видео команда представила подробный обзор воссозданного мира, включая квесты, предметы и взаимодействия с NPC. Несмотря на множество задержек, фанаты проекта проявили терпение и поддержку, ожидая его завершения."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-161035.png",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/skyblivion-release-date-revealed-new-video/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2027-01-02T06:46:30.366811+00:00",
+    "category": "release",
+    "reason": "Долгожданная дата выхода Skyblivion — масштабного мода, воссоздающего Oblivion на движке Skyrim. Значимое событие для сообщества The Elder Scrolls и заметный инфоповод.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2027-01-02T11:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2027-01-02T09:45:23.599395+03:00",
+    "updated_at": "2027-01-02T06:46:30.417004+00:00",
     "feedback": "auto"
   }
 ]

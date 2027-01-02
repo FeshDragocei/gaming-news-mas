@@ -317,7 +317,8 @@
     "https://www.dexerto.com/gaming/riot-games-promises-ai-cheating-crackdown-as-tft-devs-look-to-overhaul-gameplay-3441122/",
     "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
     "https://www.dexerto.com/gaming/umamusume-kicks-off-2027-with-new-horse-girl-maurice-3441193/",
-    "https://www.gamesradar.com/hardware/legend-of-zelda-nintendo-switch-2-stock-is-on-its-way-this-month-heres-where-to-buy-the-special-edition-handheld/"
+    "https://www.gamesradar.com/hardware/legend-of-zelda-nintendo-switch-2-stock-is-on-its-way-this-month-heres-where-to-buy-the-special-edition-handheld/",
+    "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/"
   ],
   "published": [
     {
@@ -1583,12 +1584,16 @@
     {
       "url": "https://www.gamesradar.com/hardware/legend-of-zelda-nintendo-switch-2-stock-is-on-its-way-this-month-heres-where-to-buy-the-special-edition-handheld/",
       "published_at": "2027-01-01T16:31:08.274814+00:00"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+      "published_at": "2027-01-02T06:45:23.567958+00:00"
     }
   ],
   "approved_urls": [
-    "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
     "https://insider-gaming.com/xbox-ceo-asha-sharma-video-game-ai-2027-post/",
-    "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/"
+    "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/",
+    "https://insider-gaming.com/skyblivion-release-date-revealed-new-video/"
   ],
   "rejected": [
     {
@@ -1622,30 +1627,5 @@
       "reason": "article error: HTTP 403 for https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith"
     }
   ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "548be14c47ef",
-        "title": "Warren Spector's Thick as Thieves goes open source now that development has ended",
-        "source": "Eurogamer",
-        "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
-        "published_at": "Thu, 31 Dec 2026 14:57:00 +0000",
-        "snippet": "<img src=\"https://assetsio.gnwcdn.com/thick-as-thieves-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Warren Spector's stealth heist game Thick as Thieves has gone open source now developer OtherSide Entertainment has ended active development.</p> <p><a href=\"https://www.eur",
-        "image_url": "https://assetsio.gnwcdn.com/thick-as-thieves-header.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "added_at": "2027-01-02T06:00:29.580720+00:00"
-    },
-    {
-      "candidate": {
-        "id": "ca094673ae5e",
-        "title": "Elder Scrolls Fans Rejoice as Skyblivion Release Date Finally Revealed",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/skyblivion-release-date-revealed-new-video/",
-        "published_at": "Fri, 01 Jan 2027 16:13:25 +0000",
-        "snippet": "<p>In a new 30-minute video, the Skyblivion team has revealed a release date for the game-sized mod after many years of development.</p> <p>The post <a href=\"https://insider-gaming.com/skyblivion-release-date-revealed-new-video/\">Elder Scrolls Fans Rejoice as Skyblivion Release Date Finally Revealed",
-        "image_url": null
-      },
-      "added_at": "2027-01-02T06:00:29.580720+00:00"
-    }
-  ]
+  "backlog": []
 }

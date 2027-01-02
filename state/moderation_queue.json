@@ -11547,12 +11547,12 @@
     "approved_at": "2027-01-02T07:31:46.622818+00:00",
     "category": "hardware",
     "reason": "CES 2027 — главная площадка года по игровому железу: ожидаются новые CPU Intel и AMD, а также свежие OLED-мониторы для игр. Материал авторитетного PC Gamer задаёт повестку по железу на ближайшие недели.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2027-01-02T12:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2027-01-02T10:30:59.440645+03:00",
-    "updated_at": "2027-01-02T07:32:12.929814+00:00",
+    "updated_at": "2027-01-02T09:45:18.882428+00:00",
     "feedback": "auto"
   },
   {

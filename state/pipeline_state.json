@@ -320,7 +320,8 @@
     "https://www.gamesradar.com/hardware/legend-of-zelda-nintendo-switch-2-stock-is-on-its-way-this-month-heres-where-to-buy-the-special-edition-handheld/",
     "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
     "https://insider-gaming.com/xbox-ceo-asha-sharma-video-game-ai-2027-post/",
-    "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/"
+    "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/",
+    "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/"
   ],
   "published": [
     {
@@ -1598,20 +1599,18 @@
     {
       "url": "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/",
       "published_at": "2027-01-02T08:16:05.465560+00:00"
+    },
+    {
+      "url": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
+      "published_at": "2027-01-02T09:45:18.875863+00:00"
     }
   ],
   "approved_urls": [
     "https://insider-gaming.com/skyblivion-release-date-revealed-new-video/",
-    "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
     "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
     "https://www.dexerto.com/gaming/bbno-apologizes-after-new-years-concert-with-ironmouse-crashes-vrchat-servers-3441283/"
   ],
   "rejected": [
-    {
-      "url": "https://dtf.ru/games/5510262-skyblivion-anonsirovan-novyy-uroven-oblivion-na-dvizhke-skyrim?from=rss",
-      "rejected_at": "2027-01-01T09:00:30.694682+00:00",
-      "reason": "article too short"
-    },
     {
       "url": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/",
       "rejected_at": "2027-01-01T13:00:20.824772+00:00",

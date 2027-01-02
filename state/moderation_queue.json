@@ -11513,11 +11513,11 @@
     "reason": "Долгожданная дата выхода Skyblivion — масштабного мода, воссоздающего Oblivion на движке Skyrim. Значимое событие для сообщества The Elder Scrolls и заметный инфоповод.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2027-01-02T12:46:00+03:00",
+    "scheduled_at": "2027-01-02T15:01:00+03:00",
     "human_rewrites": 0,
     "created_at": "2027-01-02T09:45:23.599395+03:00",
-    "updated_at": "2027-01-02T08:16:05.501682+00:00",
-    "feedback": "min interval: 0.0 min < 15"
+    "updated_at": "2027-01-02T09:53:27.386475+00:00",
+    "feedback": "min interval: 8.1 min < 15"
   },
   {
     "candidate": {

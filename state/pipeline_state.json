@@ -321,7 +321,8 @@
     "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
     "https://insider-gaming.com/xbox-ceo-asha-sharma-video-game-ai-2027-post/",
     "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/",
-    "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/"
+    "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
+    "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/"
   ],
   "published": [
     {
@@ -1603,11 +1604,14 @@
     {
       "url": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
       "published_at": "2027-01-02T09:45:18.875863+00:00"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+      "published_at": "2027-01-02T10:31:06.122994+00:00"
     }
   ],
   "approved_urls": [
     "https://insider-gaming.com/skyblivion-release-date-revealed-new-video/",
-    "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
     "https://www.dexerto.com/gaming/bbno-apologizes-after-new-years-concert-with-ironmouse-crashes-vrchat-servers-3441283/"
   ],
   "rejected": [
@@ -1655,6 +1659,11 @@
       "url": "https://dtf.ru/games/5512148-komanda-moda-khroniki-mirtany-arholos-zavershila-rabotu?from=rss",
       "rejected_at": "2027-01-02T09:00:29.200762+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://dtf.ru/games/5512557-zakrytie-moda-spt-dlya-escape-from-tarkov?from=rss",
+      "rejected_at": "2027-01-02T10:31:11.775852+00:00",
+      "reason": "article too short"
     }
   ],
   "backlog": []

@@ -11475,12 +11475,12 @@
     "approved_at": "2027-01-02T06:02:54.412907+00:00",
     "category": "business",
     "reason": "Battlestate Games через cease-and-desist добилась закрытия проекта SPT — заметное юридическое событие вокруг сообщества Escape from Tarkov.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2027-01-02T10:31:00+03:00",
     "human_rewrites": 0,
     "created_at": "2027-01-02T09:00:24.278763+03:00",
-    "updated_at": "2027-01-02T06:02:54.623218+00:00",
+    "updated_at": "2027-01-02T08:16:05.473238+00:00",
     "feedback": "auto"
   },
   {
@@ -11513,11 +11513,11 @@
     "reason": "Долгожданная дата выхода Skyblivion — масштабного мода, воссоздающего Oblivion на движке Skyrim. Значимое событие для сообщества The Elder Scrolls и заметный инфоповод.",
     "status": "scheduled",
     "preview_message_id": null,
-    "scheduled_at": "2027-01-02T11:16:00+03:00",
+    "scheduled_at": "2027-01-02T12:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2027-01-02T09:45:23.599395+03:00",
-    "updated_at": "2027-01-02T06:46:30.417004+00:00",
-    "feedback": "auto"
+    "updated_at": "2027-01-02T08:16:05.501682+00:00",
+    "feedback": "min interval: 0.0 min < 15"
   },
   {
     "candidate": {
@@ -11553,6 +11553,78 @@
     "human_rewrites": 0,
     "created_at": "2027-01-02T10:30:59.440645+03:00",
     "updated_at": "2027-01-02T07:32:12.929814+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "09091f9bc8fd",
+      "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+      "published_at": "Fri, 01 Jan 2027 14:00:00 +0000",
+      "snippet": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/r3WBJp34y49n9WpsEZ3CnZ-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Кто такой Cyberleek? Анонимный источник утечек GTA 6 до сих пор не пойман",
+      "body": "Cyberleek — это человек или группа, стоящая за утечками GTA 6, и до сих пор не найден. Утечки начались 18 августа, когда в сети появились видео и скриншоты, предположительно, из игры. С тех пор Cyberleek продолжал публиковать материалы, включая 25-минутное видео в октябре и заявление о выпуске сборки Xbox-версии игры. 23 ноября он действительно выпустил исполняемый файл, как и обещал. Автор статьи в PC Gamer выражает удивление тем, что Cyberleek до сих пор на свободе, что создает неловкую ситуацию для Take-Two. Несмотря на ресурсы компании, она не смогла поймать нарушителя, что вызывает вопросы о ее эффективности в данной ситуации."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/r3WBJp34y49n9WpsEZ3CnZ-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 2,
+    "approved_at": "2027-01-02T08:16:54.429625+00:00",
+    "category": "rumor",
+    "reason": "Продолжение истории вокруг утечек GTA 6: анонимный «Cyberleek» остаётся на свободе спустя месяцы. Крупнейшая игра индустрии и резонансные сливы делают это значимой темой для канала.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2027-01-02T13:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2027-01-02T11:16:05.526214+03:00",
+    "updated_at": "2027-01-02T08:17:02.896078+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "4cde90a2ab15",
+      "title": "bbno$ apologizes after New Year’s concert with Ironmouse crashes VRChat servers",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/gaming/bbno-apologizes-after-new-years-concert-with-ironmouse-crashes-vrchat-servers-3441283/",
+      "published_at": "Fri, 01 Jan 2027 15:55:14 GMT",
+      "snippet": "VRChat topped 200,000 users and crashed during bbno$ and Ironmouse’s New Year’s Eve concert, giving fans a second shot at a free Burger Blaster.",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2027/01/01/bbno-ironmouse-vrchat-concert.jpg?width=1080&quality=75&format=auto"
+    },
+    "draft": {
+      "headline": "Концерт bbno$ в VRChat собрал более 200 тысяч пользователей и вызвал сбой серверов",
+      "body": "Новогодний концерт канадского рэпера bbno$ с участием VTuber Ironmouse в VRChat привлек более 200 тысяч пользователей, что привело к сбоям на платформе. Концерт состоялся 31 декабря в 23:40 по восточному времени и стал самым посещаемым событием в истории VRChat, превысив предыдущий рекорд в 158 тысяч пользователей. После инцидента VRChat сообщил о проблемах с приложением и сайтом, а также предложил пользователям компенсацию в виде бесплатного внутриигрового предмета — Burger Blaster. Пользователи, не успевшие попасть на концерт, смогут получить этот предмет 1 января."
+    },
+    "image": {
+      "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2027/01/01/bbno-ironmouse-vrchat-concert.jpg",
+      "source": "og",
+      "attribution": "https://www.dexerto.com/gaming/bbno-apologizes-after-new-years-concert-with-ironmouse-crashes-vrchat-servers-3441283/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2027-01-02T08:17:02.807501+00:00",
+    "category": "other",
+    "reason": "Новогодний концерт в VRChat собрал более 200 тысяч пользователей и обрушил серверы платформы — заметное событие для крупнейшей VR-соцсети.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2027-01-02T14:16:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2027-01-02T11:16:05.526214+03:00",
+    "updated_at": "2027-01-02T08:17:02.924369+00:00",
     "feedback": "auto"
   }
 ]

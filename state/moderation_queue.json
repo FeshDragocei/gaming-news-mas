@@ -11374,5 +11374,113 @@
     "created_at": "2027-01-01T16:31:06.505357+03:00",
     "updated_at": "2027-01-01T16:31:08.282820+00:00",
     "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "dc8c8fb6779b",
+      "title": "It's happening! Skyblivion finally has a release date",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+      "published_at": "Fri, 01 Jan 2027 17:50:25 +0000",
+      "snippet": "And since it's Skyblivion, there's also over 30 minutes of new footage to gawk at.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/faqUvjRi9B8N4ZNshXGQ7o-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Объявлена дата выхода мода Skyblivion — 20 марта 2027 года",
+      "body": "Мод Skyblivion, который ремастерит The Elder Scrolls 4: Oblivion на движке Skyrim, наконец получил дату выхода — 20 марта 2027 года. Этот день был выбран не случайно, так как оригинальная игра вышла 20 марта 2006 года. Разработчики представили более получаса нового игрового материала, демонстрируя масштаб и детали проекта. Все элементы игры, включая ландшафт и NPC, были созданы вручную, что подчеркивает высокое качество работы команды. Кроме того, в планах разработчиков — воссоздание всех девяти дополнений к Oblivion, включая большое дополнение Shivering Isles."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/faqUvjRi9B8N4ZNshXGQ7o-2560-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2027-01-02T06:02:23.610264+00:00",
+    "category": "release",
+    "reason": "Skyblivion годами ждали — наконец объявлена дата выхода масштабного мода по Oblivion. Крупная новость для сообщества The Elder Scrolls.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2027-01-02T09:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2027-01-02T09:00:24.278763+03:00",
+    "updated_at": "2027-01-02T06:02:54.566415+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "29d3147fa040",
+      "title": "XBOX CEO Believes Gaming Will Drive ‘Superintelligent’ AI in 2027",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/xbox-ceo-asha-sharma-video-game-ai-2027-post/",
+      "published_at": "Fri, 01 Jan 2027 21:27:16 +0000",
+      "snippet": "<p>In a new post on social media, XBOX CEO Asha Sharma has addressed the immediate future of gaming and the role that AI has to play.</p> <p>The post <a href=\"https://insider-gaming.com/xbox-ceo-asha-sharma-video-game-ai-2027-post/\">XBOX CEO Believes Gaming Will Drive &#8216;Superintelligent&#8217; ",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Генеральный директор Xbox предсказывает влияние игр на развитие суперинтеллекта к 2027 году",
+      "body": "Генеральный директор Xbox Аша Шарма сделала прогноз о том, что игры будут способствовать развитию суперинтеллекта к 2027 году. В своем новом посте она отметила, что искусственный интеллект будет играть ключевую роль в трансформации игровой индустрии, приводя к увеличению количества новых игр на рынке. Шарма подчеркнула, что это изменение будет сложным для разработчиков и игроков, так как растут затраты на привлечение аудитории, однако она уверена, что игровая индустрия станет более разнообразной и доступной. Она также отметила, что развитие технологий в играх способствовало созданию мощных систем ИИ, и предсказывает, что в будущем появятся более доступные аппаратные решения и интеллектуальные технологии."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2027/01/xbox-ceo-ai.webp",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/xbox-ceo-asha-sharma-video-game-ai-2027-post/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 0,
+    "approved_at": "2027-01-02T06:02:34.362638+00:00",
+    "category": "business",
+    "reason": "Заявление CEO Xbox о роли игр в развитии ИИ задаёт направление стратегии платформы на 2027 год. Значимая индустриальная новость.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2027-01-02T09:46:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2027-01-02T09:00:24.278763+03:00",
+    "updated_at": "2027-01-02T06:02:54.594692+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "e61e8c84ee77",
+      "title": "SPT Shutting Down As Battlestate Games Serves Cease-and-Desist Order",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/",
+      "published_at": "Fri, 01 Jan 2027 21:03:51 +0000",
+      "snippet": "<p>Battlestate Games has reportedly issued a cease-and-desist notice to the team behind SPT, leading to the project shutting down (again).</p> <p>The post <a href=\"https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/\">SPT Shutting Down As Battlestate Games Serves Cease-and-Desist O",
+      "image_url": null
+    },
+    "draft": {
+      "headline": "Команда SPT закроет сайты 14 января после cease-and-desist от Battlestate Games",
+      "body": "Команда проекта Single Player Tarkov (SPT) объявила о закрытии своих сайтов sp-mod и sp-tushonka 14 января 2027 года в ответ на второе юридическое уведомление (cease-and-desist) от Battlestate Games. Первое уведомление, полученное в августе, касалось использования названия «Tarkov», после чего проект продолжил работу под названием Single Player Tushonka. В новом сообщении команда признала, что высокие затраты на борьбу с обвинениями вынуждают их закрыть ресурсы. Они призвали пользователей уважительно, без оскорблений, написать Battlestate Games о значении SPT для сообщества, однако отметили, что это вряд ли изменит позицию компании. Также сообщается о дальнейших ограничениях на лимиты Forge и отключении почты поддержки. Установленная версия SPT продолжит функционировать, но обновлений не будет."
+    },
+    "image": {
+      "url": "https://insider-gaming.com/wp-content/uploads/2027/01/tarkov-spt-shut-down.jpg",
+      "source": "og",
+      "attribution": "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2027-01-02T06:02:54.412907+00:00",
+    "category": "business",
+    "reason": "Battlestate Games через cease-and-desist добилась закрытия проекта SPT — заметное юридическое событие вокруг сообщества Escape from Tarkov.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2027-01-02T10:31:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2027-01-02T09:00:24.278763+03:00",
+    "updated_at": "2027-01-02T06:02:54.623218+00:00",
+    "feedback": "auto"
   }
 ]

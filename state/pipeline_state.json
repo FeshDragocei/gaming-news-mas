@@ -1585,38 +1585,12 @@
       "published_at": "2027-01-01T16:31:08.274814+00:00"
     }
   ],
-  "approved_urls": [],
+  "approved_urls": [
+    "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+    "https://insider-gaming.com/xbox-ceo-asha-sharma-video-game-ai-2027-post/",
+    "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/"
+  ],
   "rejected": [
-    {
-      "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
-      "rejected_at": "2027-01-01T06:00:24.902707+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea"
-    },
-    {
-      "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
-      "rejected_at": "2027-01-01T06:00:24.902707+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation"
-    },
-    {
-      "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
-      "rejected_at": "2027-01-01T06:00:24.902707+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside"
-    },
-    {
-      "url": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
-      "rejected_at": "2027-01-01T06:00:24.902707+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg"
-    },
-    {
-      "url": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
-      "rejected_at": "2027-01-01T06:00:24.902707+00:00",
-      "reason": "article error: HTTP 403 for https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith"
-    },
-    {
-      "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
-      "rejected_at": "2027-01-01T06:00:24.902707+00:00",
-      "reason": "editor rejected"
-    },
     {
       "url": "https://dtf.ru/games/5510262-skyblivion-anonsirovan-novyy-uroven-oblivion-na-dvizhke-skyrim?from=rss",
       "rejected_at": "2027-01-01T09:00:30.694682+00:00",
@@ -1626,32 +1600,52 @@
       "url": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/",
       "rejected_at": "2027-01-01T13:00:20.824772+00:00",
       "reason": "article error: HTTP 403 for https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/"
+    },
+    {
+      "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+      "rejected_at": "2027-01-02T06:00:29.580720+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea"
+    },
+    {
+      "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+      "rejected_at": "2027-01-02T06:00:29.580720+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation"
+    },
+    {
+      "url": "https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/",
+      "rejected_at": "2027-01-02T06:00:29.580720+00:00",
+      "reason": "article error: HTTP 403 for https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/"
+    },
+    {
+      "url": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
+      "rejected_at": "2027-01-02T06:00:29.580720+00:00",
+      "reason": "article error: HTTP 403 for https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith"
     }
   ],
   "backlog": [
     {
       "candidate": {
-        "id": "d7238dd99946",
-        "title": "The 50 Most Anticipated Games of 2027",
-        "source": "Polygon",
-        "url": "https://www.polygon.com/most-anticipated-games-2027/",
-        "published_at": "Fri, 01 Jan 2027 11:00:21 GMT",
-        "snippet": "The most anticipated games of 2027 include new AAA hits like God of War Laufey and FF7 Revelation in addition to plenty of breakout indies.",
-        "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fable-key-art-79ae275c0bbdd48876f07a89c69ee792.jpg"
+        "id": "548be14c47ef",
+        "title": "Warren Spector's Thick as Thieves goes open source now that development has ended",
+        "source": "Eurogamer",
+        "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
+        "published_at": "Thu, 31 Dec 2026 14:57:00 +0000",
+        "snippet": "<img src=\"https://assetsio.gnwcdn.com/thick-as-thieves-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Warren Spector's stealth heist game Thick as Thieves has gone open source now developer OtherSide Entertainment has ended active development.</p> <p><a href=\"https://www.eur",
+        "image_url": "https://assetsio.gnwcdn.com/thick-as-thieves-header.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
-      "added_at": "2027-01-01T13:31:11.575020+00:00"
+      "added_at": "2027-01-02T06:00:29.580720+00:00"
     },
     {
       "candidate": {
-        "id": "86052f225fa5",
-        "title": "Авторы экшен-RPG «Гардарики» показали ещё один геймплейный ролик",
-        "source": "DTF",
-        "url": "https://dtf.ru/games/5510676-gejmplejnyj-rolik-gardariki?from=rss",
-        "published_at": "Fri, 01 Jan 2027 16:11:59 +0300",
-        "snippet": "На этот раз — четыре минуты игрового процесса. <img alt=\"alt\" height=\"536\" src=\"https://leonardo.osnova.io/1ee7adce-94a6-5035-90bf-28e5fb19c27a/-/resize/1300/\" width=\"1276\" />",
+        "id": "ca094673ae5e",
+        "title": "Elder Scrolls Fans Rejoice as Skyblivion Release Date Finally Revealed",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/skyblivion-release-date-revealed-new-video/",
+        "published_at": "Fri, 01 Jan 2027 16:13:25 +0000",
+        "snippet": "<p>In a new 30-minute video, the Skyblivion team has revealed a release date for the game-sized mod after many years of development.</p> <p>The post <a href=\"https://insider-gaming.com/skyblivion-release-date-revealed-new-video/\">Elder Scrolls Fans Rejoice as Skyblivion Release Date Finally Revealed",
         "image_url": null
       },
-      "added_at": "2027-01-01T13:31:11.575020+00:00"
+      "added_at": "2027-01-02T06:00:29.580720+00:00"
     }
   ]
 }

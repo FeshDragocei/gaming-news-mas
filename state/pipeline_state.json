@@ -1646,44 +1646,17 @@
       "url": "https://www.nintendolife.com/news/2027/01/switch-1-and-2-f2p-the-new-denpa-men-is-getting-an-offline-version",
       "rejected_at": "2027-01-02T07:31:02.530418+00:00",
       "reason": "editor rejected"
+    },
+    {
+      "url": "https://dtf.ru/read/5512103-novaya-kniga-dzheysona-shrayera-o-bungie-i-industrii-igr?from=rss",
+      "rejected_at": "2027-01-02T09:00:29.200762+00:00",
+      "reason": "article too short"
+    },
+    {
+      "url": "https://dtf.ru/games/5512148-komanda-moda-khroniki-mirtany-arholos-zavershila-rabotu?from=rss",
+      "rejected_at": "2027-01-02T09:00:29.200762+00:00",
+      "reason": "editor rejected"
     }
   ],
-  "backlog": [
-    {
-      "candidate": {
-        "id": "6e7c66085583",
-        "title": "Rumour: LEGO Star Wars: The Skywalker Saga Switch 2 Physical Release Spotted",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2027/01/rumour-lego-star-wars-the-skywalker-saga-switch-2-physical-release-spotted",
-        "published_at": "Sat, 02 Jan 2027 07:00:00 GMT",
-        "snippet": "<p><strong>Hello there!</strong></p><p>At a convention in Zurich in 2025, <a href=\"https://www.nintendolife.com/games/nintendo-switch/lego_star_wars_the_skywalker_saga\">LEGO Star Wars: The Skywalker Saga</a> was <a href=\"https://www.nintendolife.com/news/2025/09/rumour-a-bunch-of-lego-games-might-ge",
-        "image_url": "https://images.nintendolife.com/d58ca5a51f089/large.jpg"
-      },
-      "added_at": "2027-01-02T08:16:10.407050+00:00"
-    },
-    {
-      "candidate": {
-        "id": "6f24b394cad3",
-        "title": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2027/01/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
-        "published_at": "Sat, 02 Jan 2027 00:00:00 GMT",
-        "snippet": "<p><strong>Update: Three more sets listed.</strong></p><p><strong>:</strong></p><p>LEGO and The Pokémon Company have already confirmed more \"Smart Play\" Pokémon sets will be arriving in 2027, and to add to this, it looks like another one might have been leaked.</p><p>Read the <a href=\"https://www.ni",
-        "image_url": "https://images.nintendolife.com/ed2459be60087/large.jpg"
-      },
-      "added_at": "2027-01-02T08:16:10.407050+00:00"
-    },
-    {
-      "candidate": {
-        "id": "3c879e2c1181",
-        "title": "Video: Melty Blood: Twi-Lumina Official Opening Animation Unveiled",
-        "source": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2027/01/video-melty-blood-twi-lumina-official-opening-animation-unveiled",
-        "published_at": "Sat, 02 Jan 2027 02:00:00 GMT",
-        "snippet": "<p><strong>Fighting back this April.</strong></p><p>The upcoming 2D fighter <strong><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/melty-blood-twi-lumina\">Melty Blood: Twi-Lumina</a></strong> is on its way to the Switch 1 &amp; 2 this April, and to prepare fans for the next battle, th",
-        "image_url": "https://images.nintendolife.com/74b70d2cb9d49/large.jpg"
-      },
-      "added_at": "2027-01-02T08:16:10.407050+00:00"
-    }
-  ]
+  "backlog": []
 }

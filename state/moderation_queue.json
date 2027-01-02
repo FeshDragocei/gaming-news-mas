@@ -11439,12 +11439,12 @@
     "approved_at": "2027-01-02T06:02:34.362638+00:00",
     "category": "business",
     "reason": "Заявление CEO Xbox о роли игр в развитии ИИ задаёт направление стратегии платформы на 2027 год. Значимая индустриальная новость.",
-    "status": "scheduled",
+    "status": "published",
     "preview_message_id": null,
     "scheduled_at": "2027-01-02T09:46:00+03:00",
     "human_rewrites": 0,
     "created_at": "2027-01-02T09:00:24.278763+03:00",
-    "updated_at": "2027-01-02T06:02:54.594692+00:00",
+    "updated_at": "2027-01-02T07:30:59.426040+00:00",
     "feedback": "auto"
   },
   {
@@ -11517,6 +11517,42 @@
     "human_rewrites": 0,
     "created_at": "2027-01-02T09:45:23.599395+03:00",
     "updated_at": "2027-01-02T06:46:30.417004+00:00",
+    "feedback": "auto"
+  },
+  {
+    "candidate": {
+      "id": "98190ba0dbff",
+      "title": "What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
+      "published_at": "Fri, 01 Jan 2027 18:00:00 +0000",
+      "snippet": "Place your bets.",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/7ppznTWShN7JvCshMWCZ4G-1920-80.jpg"
+    },
+    "draft": {
+      "headline": "Ожидания от CES 2027: новые процессоры Intel и AMD, OLED-мониторы",
+      "body": "На выставке CES 2027, которая пройдет с 6 по 9 января, ожидается представление новых процессоров от Intel и AMD. По слухам, Intel анонсирует свои процессоры Core Ultra Series 4 (Nova Lake) 5 января, которые будут работать на новом сокете LGA 1954. Версии с большим кэшем bLLC, как предполагается, станут ответом на 3D V-Cache от AMD. Что касается AMD, то на CES, судя по слухам, компания представит только мобильные процессоры Zen 6 Medusa Point, тогда как настольные Zen 6 (Olympic Ridge) могут выйти во второй половине 2027 года. Также ожидается, что производители OLED-мониторов продемонстрируют модели с более высокой яркостью, большей частотой обновления и более низкими ценами, что может повысить интерес к этой технологии в 2027 году."
+    },
+    "image": {
+      "url": "https://cdn.mos.cms.futurecdn.net/7ppznTWShN7JvCshMWCZ4G-1920-80.jpg",
+      "source": "og",
+      "attribution": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/"
+    },
+    "editor_verdict": {
+      "verdict": "approve",
+      "issues": [],
+      "feedback": ""
+    },
+    "rewrites": 1,
+    "approved_at": "2027-01-02T07:31:46.622818+00:00",
+    "category": "hardware",
+    "reason": "CES 2027 — главная площадка года по игровому железу: ожидаются новые CPU Intel и AMD, а также свежие OLED-мониторы для игр. Материал авторитетного PC Gamer задаёт повестку по железу на ближайшие недели.",
+    "status": "scheduled",
+    "preview_message_id": null,
+    "scheduled_at": "2027-01-02T12:01:00+03:00",
+    "human_rewrites": 0,
+    "created_at": "2027-01-02T10:30:59.440645+03:00",
+    "updated_at": "2027-01-02T07:32:12.929814+00:00",
     "feedback": "auto"
   }
 ]

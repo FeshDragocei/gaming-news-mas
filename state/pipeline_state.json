@@ -318,7 +318,8 @@
     "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
     "https://www.dexerto.com/gaming/umamusume-kicks-off-2027-with-new-horse-girl-maurice-3441193/",
     "https://www.gamesradar.com/hardware/legend-of-zelda-nintendo-switch-2-stock-is-on-its-way-this-month-heres-where-to-buy-the-special-edition-handheld/",
-    "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/"
+    "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+    "https://insider-gaming.com/xbox-ceo-asha-sharma-video-game-ai-2027-post/"
   ],
   "published": [
     {
@@ -1588,12 +1589,16 @@
     {
       "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
       "published_at": "2027-01-02T06:45:23.567958+00:00"
+    },
+    {
+      "url": "https://insider-gaming.com/xbox-ceo-asha-sharma-video-game-ai-2027-post/",
+      "published_at": "2027-01-02T07:30:59.419793+00:00"
     }
   ],
   "approved_urls": [
-    "https://insider-gaming.com/xbox-ceo-asha-sharma-video-game-ai-2027-post/",
     "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/",
-    "https://insider-gaming.com/skyblivion-release-date-revealed-new-video/"
+    "https://insider-gaming.com/skyblivion-release-date-revealed-new-video/",
+    "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/"
   ],
   "rejected": [
     {
@@ -1625,6 +1630,16 @@
       "url": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
       "rejected_at": "2027-01-02T06:00:29.580720+00:00",
       "reason": "article error: HTTP 403 for https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith"
+    },
+    {
+      "url": "https://dtf.ru/games/5510676-gejmplejnyj-rolik-gardariki?from=rss",
+      "rejected_at": "2027-01-02T07:31:02.530418+00:00",
+      "reason": "article too short"
+    },
+    {
+      "url": "https://www.nintendolife.com/news/2027/01/switch-1-and-2-f2p-the-new-denpa-men-is-getting-an-offline-version",
+      "rejected_at": "2027-01-02T07:31:02.530418+00:00",
+      "reason": "editor rejected"
     }
   ],
   "backlog": []
